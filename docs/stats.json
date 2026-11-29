@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:35:34.506761Z",
-  "archive_skill_md_count_raw": 83264,
-  "archive_metadata_count_raw": 393657,
-  "indexed_skill_count_scan_shape": 350177,
-  "registry_skill_count_dedup": 349747,
+  "updated_at": "2026-11-29T14:14:32.479084Z",
+  "archive_skill_md_count_raw": 83753,
+  "archive_metadata_count_raw": 394676,
+  "indexed_skill_count_scan_shape": 351196,
+  "registry_skill_count_dedup": 350766,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -16,32 +16,32 @@
     {
       "name": "ai-llm",
       "code": "ai-llm",
-      "count": 3477
+      "count": 3483
     },
     {
       "name": "ai-ml",
       "code": "ai-ml",
-      "count": 3870
+      "count": 3884
     },
     {
       "name": "analysis",
       "code": "analysis",
-      "count": 3812
+      "count": 3815
     },
     {
       "name": "api",
       "code": "api",
-      "count": 2620
+      "count": 2641
     },
     {
       "name": "bash",
       "code": "bash",
-      "count": 11080
+      "count": 11124
     },
     {
       "name": "business",
       "code": "business",
-      "count": 1109
+      "count": 1111
     },
     {
       "name": "c-level",
@@ -51,42 +51,42 @@
     {
       "name": "communication",
       "code": "communication",
-      "count": 905
+      "count": 910
     },
     {
       "name": "context-management",
       "code": "context-management",
-      "count": 2016
+      "count": 2022
     },
     {
       "name": "creative",
       "code": "creative",
-      "count": 847
+      "count": 848
     },
     {
       "name": "data",
       "code": "dat",
-      "count": 36365
+      "count": 36396
     },
     {
       "name": "design",
       "code": "des",
-      "count": 21851
+      "count": 21922
     },
     {
       "name": "development",
       "code": "dev",
-      "count": 54512
+      "count": 54594
     },
     {
       "name": "devops",
       "code": "ops",
-      "count": 11886
+      "count": 11897
     },
     {
       "name": "documents",
       "code": "doc",
-      "count": 13472
+      "count": 13527
     },
     {
       "name": "domains",
@@ -101,22 +101,22 @@
     {
       "name": "forensics",
       "code": "forensics",
-      "count": 763
+      "count": 765
     },
     {
       "name": "gaming",
       "code": "gaming",
-      "count": 1227
+      "count": 1232
     },
     {
       "name": "generation",
       "code": "generation",
-      "count": 1526
+      "count": 1527
     },
     {
       "name": "integration",
       "code": "integration",
-      "count": 6692
+      "count": 6697
     },
     {
       "name": "language",
@@ -131,7 +131,7 @@
     {
       "name": "marketing",
       "code": "mkt",
-      "count": 8265
+      "count": 8267
     },
     {
       "name": "orchestration",
@@ -141,12 +141,12 @@
     {
       "name": "other",
       "code": "oth",
-      "count": 96254
+      "count": 96742
     },
     {
       "name": "performance",
       "code": "performance",
-      "count": 2210
+      "count": 2214
     },
     {
       "name": "personal-development",
@@ -156,32 +156,32 @@
     {
       "name": "planning",
       "code": "planning",
-      "count": 2269
+      "count": 2272
     },
     {
       "name": "platform",
       "code": "platform",
-      "count": 1636
+      "count": 1642
     },
     {
       "name": "product",
       "code": "prd",
-      "count": 5323
+      "count": 5328
     },
     {
       "name": "productivity",
       "code": "pro",
-      "count": 8105
+      "count": 8199
     },
     {
       "name": "quality",
       "code": "quality",
-      "count": 6932
+      "count": 6939
     },
     {
       "name": "security",
       "code": "sec",
-      "count": 10077
+      "count": 10087
     },
     {
       "name": "skills",
@@ -196,20 +196,20 @@
     {
       "name": "testing",
       "code": "tst",
-      "count": 12027
+      "count": 12043
     },
     {
       "name": "workflow",
       "code": "workflow",
-      "count": 5314
+      "count": 5329
     },
     {
       "name": "writing",
       "code": "writing",
-      "count": 2353
+      "count": 2357
     }
   ],
-  "unique_repo_count": 16176,
+  "unique_repo_count": 16212,
   "official_skill_count": 35,
   "top_repositories": [
     {
@@ -254,46 +254,47 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 221731,
+  "independent_skill_count": 222190,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 58
   },
   "asset_liveness_counts": {
-    "live": 57,
+    "gone": 1,
+    "live": 56,
     "partial": 1
   },
   "index_size_bytes": 324,
-  "index_size_gzip_bytes": 212,
+  "index_size_gzip_bytes": 211,
   "search_shard_count": 14,
-  "search_largest_shard_bytes": 8388678,
-  "search_largest_shard_gzip_bytes": 1947038,
+  "search_largest_shard_bytes": 8388615,
+  "search_largest_shard_gzip_bytes": 1956559,
   "category_shard_count": 69,
-  "category_largest_part_bytes": 8388755,
-  "category_largest_part_gzip_bytes": 1976024,
-  "lite_index_count": 350177,
+  "category_largest_part_bytes": 8388728,
+  "category_largest_part_gzip_bytes": 1975274,
+  "lite_index_count": 351196,
   "lite_index_included_count": 5000,
-  "lite_index_size_bytes": 4258911,
-  "lite_index_gzip_size_bytes": 819370,
+  "lite_index_size_bytes": 4258717,
+  "lite_index_gzip_size_bytes": 819446,
   "quality_index_size_bytes": 364,
   "quality_index_gzip_size_bytes": 239,
   "quality_shard_count": 13,
-  "quality_largest_shard_bytes": 8388720,
-  "quality_largest_shard_gzip_bytes": 1527974,
+  "quality_largest_shard_bytes": 8388715,
+  "quality_largest_shard_gzip_bytes": 1527159,
   "security_index_size_bytes": 368,
   "security_index_gzip_size_bytes": 238,
   "security_shard_count": 18,
-  "security_largest_shard_bytes": 8388710,
-  "security_largest_shard_gzip_bytes": 1956903,
+  "security_largest_shard_bytes": 8388712,
+  "security_largest_shard_gzip_bytes": 1963592,
   "ranking_index_size_bytes": 364,
   "ranking_index_gzip_size_bytes": 237,
   "ranking_shard_count": 11,
-  "ranking_largest_shard_bytes": 8388691,
-  "ranking_largest_shard_gzip_bytes": 1765901,
-  "largest_generated_file_bytes": 10902213,
+  "ranking_largest_shard_bytes": 8388706,
+  "ranking_largest_shard_gzip_bytes": 1764752,
+  "largest_generated_file_bytes": 10927822,
   "security_scan": {
-    "total": 83262,
-    "passed": 83262,
+    "total": 83751,
+    "passed": 83751,
     "failed": 0
   }
 }

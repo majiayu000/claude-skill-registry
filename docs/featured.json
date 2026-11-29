@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T07:35:33.861229Z",
+  "updated_at": "2026-11-29T14:14:31.882510Z",
   "count": 100,
   "skills": [
     {
@@ -28,9 +28,10 @@
       "compatible_agents": [
         "Claude Code"
       ],
-      "canonical_id": "ql-ypicldgtgls8xdts8odfwpkwoeqc0vsygwikv4wy",
-      "copies": 6,
-      "is_canonical": true
+      "canonical_id": "8hbwc93w9vyw4txj_cpovlqdgzejisp5rsioytyabxe",
+      "copies": 7,
+      "is_canonical": false,
+      "u": "skills/fix-daf59ec13873/"
     },
     {
       "name": "create-pr-n8n-io-n8n",
@@ -203,7 +204,7 @@
         "Claude Code"
       ],
       "canonical_id": "x0sowij8klzeygkg-1nnq1dnoftxvzv11u5krzdo03c",
-      "copies": 12,
+      "copies": 13,
       "is_canonical": true
     },
     {
@@ -561,7 +562,7 @@
         "Codex CLI"
       ],
       "canonical_id": "57ceqyyguhctukilt98y_8jugd8ou1kzhj6sodbnzue",
-      "copies": 54,
+      "copies": 55,
       "is_canonical": false,
       "u": "skills/skill-creator-efe5cd29f4b3/"
     },
@@ -1040,7 +1041,7 @@
         "Claude Code"
       ],
       "canonical_id": "jiebtfbah3uice17rlwltjlegyac0om4v5raftr70x8",
-      "copies": 12,
+      "copies": 13,
       "is_canonical": false,
       "u": "skills/docs-write-6ab7e6f6484d/"
     },
@@ -2021,7 +2022,7 @@
         "Claude Code"
       ],
       "canonical_id": "okcxnkqx-_ns9qlkunanovhytiafcj-oy8wvakjgo_4",
-      "copies": 29,
+      "copies": 30,
       "is_canonical": true,
       "u": "skills/docx-9942d5845041/"
     },
@@ -2053,7 +2054,7 @@
         "Claude Code"
       ],
       "canonical_id": "0uogss1djcxkk3yeodqtnte6-cambf4hialvpvz0ega",
-      "copies": 90,
+      "copies": 91,
       "is_canonical": true,
       "u": "skills/internal-comms-75ef6b7c1d3a/"
     },
@@ -2177,7 +2178,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 120,
+      "copies": 121,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-11-26T08:50:08.720198Z",
-  "total_count": 1748,
+  "updated_at": "2026-12-02T22:08:44.364478Z",
+  "total_count": 1749,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -10489,8 +10489,14 @@
       "repo": "ABO3SKRALMASAOODI/valmera-mcp",
       "branch": "main",
       "relative_path": "skills/website-demo-video/SKILL.md",
-      "commit_sha": "50951f7dbabfc710c547d0401dd5d14a5377607b",
       "updated_at": "2026-11-26T08:49:57.365893Z"
+    },
+    "Pipeyield/pipeyield-review:skills/google-ads-search-terms-review": {
+      "repo": "Pipeyield/pipeyield-review",
+      "branch": "main",
+      "relative_path": "skills/google-ads-search-terms-review/SKILL.md",
+      "commit_sha": "a6185e8e54a457a56a5d71f07bfcb56383d0c9be",
+      "updated_at": "2026-12-02T22:08:36.231005Z"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T22:08:44.364478Z",
-  "total_count": 1749,
+  "updated_at": "2026-12-04T01:45:30.759554Z",
+  "total_count": 1817,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -10495,8 +10495,483 @@
       "repo": "Pipeyield/pipeyield-review",
       "branch": "main",
       "relative_path": "skills/google-ads-search-terms-review/SKILL.md",
-      "commit_sha": "a6185e8e54a457a56a5d71f07bfcb56383d0c9be",
       "updated_at": "2026-12-02T22:08:36.231005Z"
+    },
+    "moxclaw/fork-skill:name:fork": {
+      "repo": "moxclaw/fork-skill",
+      "branch": "main",
+      "relative_path": "SKILL.md",
+      "commit_sha": "a154deae7108e6abd0128716a00943fbf51ff303",
+      "updated_at": "2026-12-04T01:44:57.567828Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-cobalt-system-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-cobalt-system-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.225003Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-inclusive-cutpaper-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-inclusive-cutpaper-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.256617Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-research-talk-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-research-talk-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.280761Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-editable-visual-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-editable-visual-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.307110Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-learning-loop-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-learning-loop-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.331863Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-article-brief-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-article-brief-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.356960Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-atmospheric-cinematic-svg-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-atmospheric-cinematic-svg-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.381985Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-consulting-storyline-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-consulting-storyline-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.473829Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-ochre-editorial-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-ochre-editorial-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.497501Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-brand-story-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-brand-story-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.555529Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-beacon-saas-landing-page": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-beacon-saas-landing-page/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.598720Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-interactive-system-map-web-page": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-interactive-system-map-web-page/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.645889Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-basalt-dev-portfolio-site": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-basalt-dev-portfolio-site/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.696777Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-project-knowledge-graph-web-page": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-project-knowledge-graph-web-page/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.939833Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-activity-calendar-chart-ui-block": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-activity-calendar-chart-ui-block/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:03.989935Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-scattered-cards-magazine-site": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-scattered-cards-magazine-site/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.045343Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-sage-sneaker-store-site": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-sage-sneaker-store-site/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.088070Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-slate-admin-console-ui-block": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-slate-admin-console-ui-block/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.134335Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-minimal-motion-hero-ui-block": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-minimal-motion-hero-ui-block/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.174363Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-confetti-gathering-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-confetti-gathering-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.200009Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-yellow-sketchnote-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-yellow-sketchnote-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.224660Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-sky-glass-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-sky-glass-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.252489Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-field-notes-deck": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-field-notes-deck/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.419267Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-scrapbook-resume-site": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-scrapbook-resume-site/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.476307Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-count-up-hero-number-driven-ui-story-film": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-count-up-hero-number-driven-ui-story-film/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.516520Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-cadence-marketing-landing-page": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-cadence-marketing-landing-page/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.569243Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-masonry-testimonial-wall-ui-block": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-masonry-testimonial-wall-ui-block/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.610188Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-title-scene-takeover-motion-clip": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-title-scene-takeover-motion-clip/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:04.904682Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-cross-device-sync-reveal-motion-clip": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-cross-device-sync-reveal-motion-clip/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:08.895244Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-dust-dissolve-card-reveal-motion-clip": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-dust-dissolve-card-reveal-motion-clip/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:08.962534Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-dot-lattice-parameter-showcase-motion-clip": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-dot-lattice-parameter-showcase-motion-clip/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:09.108119Z"
+    },
+    "tuantqse90/chordsi:skills/live-trades": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/live-trades/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.249458Z"
+    },
+    "tuantqse90/chordsi:skills/ask": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/ask/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.267320Z"
+    },
+    "tuantqse90/chordsi:skills/odds": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/odds/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.280416Z"
+    },
+    "tuantqse90/chordsi:skills/picks": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/picks/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.298647Z"
+    },
+    "tuantqse90/chordsi:skills/market-map": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/market-map/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.314257Z"
+    },
+    "tuantqse90/chordsi:skills/monad-memes": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/monad-memes/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.333715Z"
+    },
+    "tuantqse90/chordsi:skills/liquidations": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/liquidations/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.351415Z"
+    },
+    "tuantqse90/chordsi:skills/liquidity-watch": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/liquidity-watch/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.373623Z"
+    },
+    "tuantqse90/chordsi:skills/charts": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/charts/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.393373Z"
+    },
+    "tuantqse90/chordsi:skills/daily-brief": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/daily-brief/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.408315Z"
+    },
+    "tuantqse90/chordsi:skills/moltnode": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/moltnode/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.428234Z"
+    },
+    "tuantqse90/chordsi:skills/backtest": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/backtest/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.458240Z"
+    },
+    "tuantqse90/chordsi:skills/calendar": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/calendar/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.474042Z"
+    },
+    "tuantqse90/chordsi:skills/chain-overview": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/chain-overview/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.491163Z"
+    },
+    "tuantqse90/chordsi:skills/meme-screen": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/meme-screen/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.510308Z"
+    },
+    "tuantqse90/chordsi:skills/chain-status": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/chain-status/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.532095Z"
+    },
+    "tuantqse90/chordsi:skills/holders": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/holders/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.548451Z"
+    },
+    "tuantqse90/chordsi:skills/cross-chain": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/cross-chain/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.579176Z"
+    },
+    "tuantqse90/chordsi:skills/price-watch": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/price-watch/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.602232Z"
+    },
+    "tuantqse90/chordsi:skills/send-tokens": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/send-tokens/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:09.623884Z"
+    },
+    "purewater2011/skillloom-skills:skills/sl-synchronized-action-checklist-motion-clip": {
+      "repo": "purewater2011/skillloom-skills",
+      "branch": "main",
+      "relative_path": "skills/sl-synchronized-action-checklist-motion-clip/SKILL.md",
+      "commit_sha": "c4665554d4e540958af61d5f9b5e5607549c2baf",
+      "updated_at": "2026-12-04T01:45:09.939158Z"
+    },
+    "tuantqse90/chordsi:skills/token-check": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/token-check/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:19.950455Z"
+    },
+    "tuantqse90/chordsi:skills/smart-money": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/smart-money/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:19.967887Z"
+    },
+    "tuantqse90/chordsi:skills/smart-followers": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/smart-followers/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:19.985147Z"
+    },
+    "tuantqse90/chordsi:skills/x-calls": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/x-calls/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.001453Z"
+    },
+    "tuantqse90/chordsi:skills/yield-finder": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/yield-finder/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.023087Z"
+    },
+    "tuantqse90/chordsi:skills/trending": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/trending/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.038430Z"
+    },
+    "tuantqse90/chordsi:skills/solana-swap": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/solana-swap/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.061221Z"
+    },
+    "tuantqse90/chordsi:skills/whale-trades": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/whale-trades/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.079232Z"
+    },
+    "tuantqse90/chordsi:skills/token-stats": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/token-stats/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.104252Z"
+    },
+    "tuantqse90/chordsi:skills/stablecoin-fx": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/stablecoin-fx/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.122373Z"
+    },
+    "tuantqse90/chordsi:skills/stock-tokens": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/stock-tokens/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.149994Z"
+    },
+    "tuantqse90/chordsi:skills/wallet-xray": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/wallet-xray/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.174334Z"
+    },
+    "tuantqse90/chordsi:skills/wallet-pnl": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/wallet-pnl/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.200473Z"
+    },
+    "tuantqse90/chordsi:skills/swap": {
+      "repo": "tuantqse90/chordsi",
+      "branch": "main",
+      "relative_path": "skills/swap/SKILL.md",
+      "commit_sha": "ab8ef06419626548e12b19c9a9f6dc6f076675d8",
+      "updated_at": "2026-12-04T01:45:20.241727Z"
+    },
+    "X402Socks/skill:skills/x402socks": {
+      "repo": "X402Socks/skill",
+      "branch": "main",
+      "relative_path": "skills/x402socks/SKILL.md",
+      "commit_sha": "fe771452492a214a07465a376edcc7c806b64d67",
+      "updated_at": "2026-12-04T01:45:21.227352Z"
     }
   }
 }

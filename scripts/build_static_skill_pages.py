@@ -188,13 +188,13 @@ def _source_url(record: dict[str, Any], *, directory: bool = False) -> str:
     return f"{base}/{path + '/' if path else ''}SKILL.md"
 
 
-def _install_source(record: dict[str, Any]) -> str:
+def _install_source(record: dict[str, Any], ref: str | None = None) -> str:
     repo = str(record.get("repo") or "")
     path = str(record.get("path") or "").strip("/")
     # These delimiters cannot be represented as subpaths by the skills CLI.
     if not repo or repo.startswith("local/") or any(char in path for char in "#:"):
         return ""
-    branch = quote(str(record.get("branch") or "main"), safe="")
+    branch = quote(ref or str(record.get("branch") or "main"), safe="")
     return f"{repo}{'/' + path if path else ''}#{branch}"
 
 
@@ -203,9 +203,14 @@ def _pinned_skill_url(pin: dict[str, Any]) -> str:
 
 
 def _current_install_pin(record, pin, archive_source):
-    """Publish a cached pin only for the current archived bytes behind this guide."""
+    """Publish a cached pin only for the current archived bytes behind this guide.
+
+    ``pinned`` pins back the verified discovery install; ``bundled_files`` pins
+    only fix the source install command to the commit whose SKILL.md matched.
+    """
     archive_path = record.get("archive_path")
-    if not pin or pin.get("status") != "pinned" or archive_source is None or not archive_path:
+    if (not pin or pin.get("status") not in ("pinned", "bundled_files") or not pin.get("commit")
+            or archive_source is None or not archive_path):
         return None
     if pin.get("archive_path") != archive_path or pin.get("repo") != record.get("repo"):
         return None
@@ -515,8 +520,9 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     category_url = _category_page_url(category_slug)
     meta_description = esc(_meta_description(record))
     structured = _json_script(_guide_structured_data(record, slug, canonical, category_name, category_url))
-    install_heading = "Verified install" if pin else "Install"
-    cta_attr = ' class="cta"' if pin else ""
+    verified = pin if pin and pin.get("status") == "pinned" else None
+    install_heading = "Verified install" if verified else "Install"
+    cta_attr = ' class="cta"' if verified else ""
     repo = esc(record.get("repo") or "")
     tags = "".join(f'<span class="tag">{esc(tag)}</span>' for tag in record.get("tags", []))
     copies = record.get("copies", [record])
@@ -527,7 +533,8 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
         license_name = "Not declared in registry metadata"
     license_notice = "Check the original repository for permission and license terms before reuse. Registry metadata does not grant a license."
     scan_details = _render_security_scan(record, slug)
-    install_source = _install_source(record)
+    source_commit = pin["commit"] if pin and not verified else None
+    install_source = _install_source(record, source_commit)
     source = shlex.quote(install_source)
     command = f"npx skills add {source}"
     runtime_commands = "\n".join(
@@ -535,12 +542,14 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     )
     install_details = (
         f'<p>Install with the <a href="{SKILLS_CLI_URL}">skills CLI</a>. It asks which coding agents to install into:</p>'
-        f'<pre class="cmd"><code>{esc(command)}</code></pre><p>Or install globally for one agent:</p><pre class="cmd multi"><code>{esc(runtime_commands)}</code></pre>'
+        + (f'<p>The command is pinned to {esc(record.get("repo") or "")} at commit {esc(source_commit[:12])}, where SKILL.md matches '
+           'the version the registry scanned; the skill\'s bundled files come from the same commit.</p>' if source_commit else '')
+        + f'<pre class="cmd"><code>{esc(command)}</code></pre><p>Or install globally for one agent:</p><pre class="cmd multi"><code>{esc(runtime_commands)}</code></pre>'
         if install_source else
         '<p>Open the source above and copy the folder containing SKILL.md into your agent’s skills directory.</p>'
     )
     badge_markdown = f"[![Listed on Claude Skills Registry]({BADGE_URL})]({PUBLIC_SITE})"
-    if pin:
+    if verified:
         install_details = (
             f'<p>Verified install: the <a href="{SKILLS_CLI_URL}">skills CLI</a> reads this guide\'s discovery index and installs SKILL.md '
             f'from <a href="{esc(_pinned_skill_url(pin))}">{esc(pin["repo"])} at commit {esc(pin["commit"][:12])}</a>, '
@@ -703,7 +712,7 @@ def build_static_skill_pages(
         history_count += bool(history)
         lastmods[slug] = _page_lastmod(record, history if isinstance(history, list) else None)
         (detail_dir / "index.html").write_text(_render_detail_page(record, slug, related, pin, history if isinstance(history, list) else None), encoding="utf-8")
-        if pin:
+        if pin and pin.get("status") == "pinned":
             index_path = detail_dir / WELL_KNOWN_DIR / "index.json"
             index_path.parent.mkdir(parents=True)
             index_path.write_text(json.dumps(_discovery_index(pin), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -671,3 +671,27 @@ def test_archive_readme_links_category_hub_and_guide_pages(tmp_path):
     assert "Search and install skills" in readme
     assert f"{PUBLIC_SITE}skills/category/notes/" in notes
     assert "removal-request.yml" in readme
+
+
+def test_bundled_file_guides_pin_the_source_install_to_the_matched_commit(tmp_path):
+    import hashlib
+    import html
+
+    record = skill("pdf", archive_path="data/pdf/SKILL.md")
+    archive = tmp_path / "archive"
+    source = archive / record["archive_path"]
+    source.parent.mkdir(parents=True)
+    source.write_bytes(b"current scanned content")
+    digest = "sha256:" + hashlib.sha256(source.read_bytes()).hexdigest()
+    pin = {"status": "bundled_files", "repo": "acme/skills", "commit": "c" * 40, "path": "skills/pdf/SKILL.md",
+           "archive_path": record["archive_path"], "digest": digest}
+    summary = build_static_skill_pages([record], tmp_path, install_pins={record["id"]: pin}, archive_source=archive)
+    slug = skill_page_slug(record)
+    detail = html.unescape((tmp_path / "skills" / slug / "index.html").read_text())
+
+    assert summary["pinned_count"] == 0
+    assert not (tmp_path / "skills" / slug / ".well-known").exists()
+    assert "Verified install" not in detail
+    assert "npx skills add 'acme/skills/skills/pdf#" + "c" * 40 + "'" in detail
+    assert "#main'" not in detail
+    assert "at commit cccccccccccc, where SKILL.md matches" in detail

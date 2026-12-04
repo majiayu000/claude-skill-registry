@@ -62,7 +62,7 @@ def test_git_blob_sha_matches_git():
     "entries,expected",
     [
         ([blob("skills/pdf/SKILL.md")], {"status": "pinned", "path": "skills/pdf/SKILL.md"}),
-        ([blob("skills/pdf/SKILL.md"), blob("skills/pdf/run.py", b"x")], {"status": "bundled_files"}),
+        ([blob("skills/pdf/SKILL.md"), blob("skills/pdf/run.py", b"x")], {"status": "bundled_files", "path": "skills/pdf/SKILL.md"}),
         ([blob("SKILL.md")], {"status": "repo_root"}),
         ([blob("a/SKILL.md"), blob("b/SKILL.md")], {"status": "ambiguous"}),
         ([blob("skills/pdf/SKILL.md", b"changed")], {"status": "upstream_changed"}),
@@ -101,6 +101,18 @@ def test_resolve_pins_records_commit_path_and_archive_digest(tmp_path):
         "description": "Extract text and tables from PDF files.",
     }
     assert stats["api_calls"] == 2
+
+
+def test_resolve_pins_records_the_commit_for_bundled_files(tmp_path):
+    archive_dir, paths = archive(tmp_path)
+    tree = [blob("skills/pdf/SKILL.md"), blob("skills/pdf/run.py", b"x")]
+    client = FakeClient({"acme/skills": {"truncated": False, "tree": tree}})
+
+    pins, _ = resolve_pins([{"id": "id-1", "repo": "acme/skills"}], paths, archive_dir, {}, client, budget=10, now=NOW)
+
+    assert pins["id-1"]["status"] == "bundled_files"
+    assert pins["id-1"]["commit"] == COMMIT and pins["id-1"]["path"] == "skills/pdf/SKILL.md"
+    assert "name" not in pins["id-1"]
 
 
 def test_fresh_pins_are_reused_without_api_calls(tmp_path):

@@ -3,7 +3,9 @@
 
 A guide is pinned only when the archived SKILL.md is byte-identical (same git
 blob) to a SKILL.md in the upstream repository at its branch head, and that
-skill directory contains no other files. The pin records the upstream commit,
+skill directory contains no other files. A matching skill that bundles other
+files is recorded as ``bundled_files`` with the same commit, so its source
+install command can name that commit instead of a moving branch. The pin records the upstream commit,
 path and the SHA-256 of those bytes, so a well-known discovery index can point
 installers at the author's repository while guaranteeing the scanned content.
 """
@@ -90,7 +92,7 @@ def match_upstream(entries: list[dict], blob: str) -> dict[str, Any]:
         and e["path"] != path
         for e in entries
     ):
-        return {"status": "bundled_files"}
+        return {"status": "bundled_files", "path": path}
     return {"status": "pinned", "path": path}
 
 
@@ -165,6 +167,8 @@ def resolve_pins(
                    "digest": digest, "checked_at": now.isoformat()}
             if result["status"] == "pinned":
                 pin.update({"commit": commit, "name": identity[0], "description": identity[1]})
+            elif result["status"] == "bundled_files":
+                pin["commit"] = commit
             pins[record_id] = pin
     return pins, stats
 

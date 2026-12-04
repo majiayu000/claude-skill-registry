@@ -24,7 +24,7 @@ class MatchUpstreamGitlinkTests(unittest.TestCase):
             with self.subTest(path=path):
                 self.assertEqual(
                     match_upstream([entry(SKILL_PATH), entry(path, "commit")], BLOB_SHA),
-                    {"status": "bundled_files"},
+                    {"status": "bundled_files", "path": SKILL_PATH},
                 )
 
     def test_submodules_outside_skill_directory_do_not_block_pin(self):
@@ -58,7 +58,7 @@ class MatchUpstreamGitlinkTests(unittest.TestCase):
     def test_companion_blobs_still_count_as_bundled_files(self):
         self.assertEqual(
             match_upstream([entry(SKILL_PATH), entry("skills/pdf/run.py")], BLOB_SHA),
-            {"status": "bundled_files"},
+            {"status": "bundled_files", "path": SKILL_PATH},
         )
 
 

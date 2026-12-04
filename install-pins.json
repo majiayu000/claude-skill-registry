@@ -7,7 +7,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:dbb0e6ab3e3565cf49de6b2c3bcd62339aafebb099514ec3c86771a096cd920b",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "--le_pjv1srbgpwx6phx8qbc7ertddwvq7wgosxnpby": {
    "status": "pinned",
@@ -27,7 +27,7 @@
    "repo": "xiaolinbenben/food4agent",
    "branch": "main",
    "digest": "sha256:2a6073a1ad08823dbdf26be64440b54155298db38fdee52c7b0a5d1cd0cfb05d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "-1iqbtkiyzwfrs5rppexixxererclullposwvb6qyqo": {
    "status": "bundled_files",
@@ -90,7 +90,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:964398938fcd6e90657896a050b721510c689421811a228aeebdf8ed4aefdb6f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "-6odzxaprkzblvdcvq95da0kcr2_xpveeofkx1m1md8": {
    "status": "bundled_files",
@@ -324,7 +324,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:8556f29c677b93d465df6b7309914e0b1c387213f73d132b5182fa4d0af42758",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "-gfcxkf1gmnyzeohr-d0p-9te8fshaxft_4bow8rado": {
    "status": "pinned",
@@ -600,7 +600,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:665640f8fdd48c2d3f74b099f42296428baa812aeafdf367ed77e417327b5ba0",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "-rv7yqzowbz9modqkpnev3jl-dvrc_cffpdixmfn75k": {
    "status": "bundled_files",
@@ -632,7 +632,7 @@
    "repo": "xiaolinbenben/food4agent",
    "branch": "main",
    "digest": "sha256:413f4ab913d07f7fd92acbadc25d71aad63443be0c40d11234944aea688603b6",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "-soaafprrynthjxsiijdsk06mxwybcwpj700wf6ikbi": {
    "status": "pinned",
@@ -895,7 +895,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:4de0a1e7d62a28c0c9bcfdc89ce39aa402beba85bf1dae3bce77fd4ecd6c40be",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "unship",
    "description": "Compare AI agent-made UI variants locally in a real app, then keep one and clean up unused temporary code."
@@ -960,7 +960,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:0ba1a8833a58a196f6faf83471221507132dcea87741ff87cacc971d30a204d5",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "09uhlnwvnvepmkvw0c_tskyqk2fugwf182vwcdhv_xu": {
    "status": "upstream_changed",
@@ -1338,7 +1338,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:b4c840ff8ae77ebedd97748307658216afeb51277c5655b5a1daf5e179171051",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "0pbh4tdq170ouieb4dyaqgd-qv0epni8ifxssxbk3wi": {
    "status": "ambiguous",
@@ -1682,7 +1682,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:888b7651d66d66dbac4e72b7c554638eb19bd971d686d6cbdf030a5ef3788f55",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "mobile-native",
    "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo."
@@ -1872,7 +1872,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:10d248997a2bc12afb298ca67158a90e584b3da3d504e8adcf87cf9360b8c99d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "1dt6y6glk2dsxpmnfozagd5mn1gpk4mzyypvaecc458": {
    "status": "upstream_changed",
@@ -1929,7 +1929,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:2e64c269953f2656c21bf5a0fa6b4568e82fe0c72b36e8f84758e090349966a5",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "gpt-taste",
    "description": "Elite UX/UI & Advanced GSAP Motion Engineer. Enforces Python-driven true randomization for layout variance, strict AIDA page structure, wide editorial typography (bans 6-line wraps), gapless bento grids, strict GSAP ScrollTriggers (pinning, stacking, scrubbing), inline micro-images, and massive section spacing."
@@ -2021,18 +2021,6 @@
    "branch": "main",
    "digest": "sha256:1b8bb27123d7e617d85b3187d21660127dd0a9f12e166f8f12bd4e2befe04123",
    "checked_at": "2026-11-28T07:38:05+00:00"
-  },
-  "1iidpidpnw-mkbptlj-ziepoybriy38zgtpxvlfn4co": {
-   "status": "pinned",
-   "path": ".agents/skills/classify-onchain-owner/SKILL.md",
-   "archive_path": "bash/classify-onchain-owner-recoil-labs-recoil-link/SKILL.md",
-   "repo": "recoil-labs/recoil-link",
-   "branch": "main",
-   "digest": "sha256:f1fa01dfd1bdd8da40810f0b7a69e170277a54b9ee0771d42bf777265b8c23cf",
-   "checked_at": "2026-11-29T06:52:39+00:00",
-   "commit": "c2db93024f6c3c27bc67802c4fb16f7bff81ce6d",
-   "name": "classify-onchain-owner",
-   "description": "The low-level on-chain probes for identifying what an owner address is — cast code → EOA / EIP-7702-delegated EOA / contract, VERSION() → Gnosis Safe, read-only get-owner-ica.ts derive → ICA derivation, getAccountInfo → Sealevel account existence — with how to interpret each result. The primitive layer beneath validate-owners / resolve-artifacts / update-owners, which each apply their own per-chain or per-artifact policy on top."
   },
   "1in_62f7aov5hinybkszuka1gqr7tpewn1ctxv3z58w": {
    "status": "bundled_files",
@@ -2257,14 +2245,6 @@
    "branch": "main",
    "digest": "sha256:efeda0c8278b56f78275d9b24755bb7bafd10960a2848b45512b8e48059f9fc0",
    "checked_at": "2026-12-04T03:33:40+00:00"
-  },
-  "1sb53kjtdlhlb0w6kwjyll2fubkeer6srka3z2thv-e": {
-   "status": "upstream_changed",
-   "archive_path": "agent/claude-agent-sdk-jezweb-claude-skills/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:52e2cce3d7c26489e3537f3daebf2ffda2f0237e35dbb89dcfae3a2ae498d0c7",
-   "checked_at": "2026-11-29T06:52:39+00:00"
   },
   "1slzqi6bavsqn1wal9dpnacj3ze7ifkwmozo5bpspg8": {
    "status": "upstream_changed",
@@ -2501,7 +2481,7 @@
    "repo": "tbdavid2019/ai-hedge-fund-API",
    "branch": "main",
    "digest": "sha256:3443a9d952d50fbbcdc553f7fc8923b46f6dc63abdd40d39ae1d86fc90fc97e9",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "b507b8263a08b44d217cd5088bdf2f7f18a0d618",
    "name": "openspec-propose",
    "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
@@ -2589,7 +2569,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:77bb63b7043bb93aca2ff4ab040c249484eef35682bb6ff7163433c31d30adc7",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "apple-design",
    "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
@@ -2781,6 +2761,14 @@
    "digest": "sha256:c2bbedc1d615ba9969755054bae4fb9d6733df17226b8010b02e064e7838f0c1",
    "checked_at": "2026-12-01T17:35:38+00:00"
   },
+  "2g-b5rebdbtwhupnr13hp-k4-gqupbh7i7szj4hsd5k": {
+   "status": "bundled_files",
+   "archive_path": "other/babysit-pr-voyager67-agent-workbench/SKILL.md",
+   "repo": "voyager67/Agent-Workbench",
+   "branch": "main",
+   "digest": "sha256:5dff16e388fa2583e065192940a7c4cff2e0ad88a2ddfa180e805a14f4b51e57",
+   "checked_at": "2026-12-04T16:19:14+00:00"
+  },
   "2gfhbxgib4pjwf3aae9ss7dt0q2e7zcuydnf4d1gc3q": {
    "status": "ambiguous",
    "archive_path": "development/systematic-debugging-maslennikov-ig-buhbot/SKILL.md",
@@ -2956,7 +2944,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:964751caf966afce308c5b222a709a36e5af48e661341110b3c095238d3cc143",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "idea-os",
    "description": "Five-phase pipeline (triage → clarify → research → PRD → plan) that turns a raw idea into four linked files: clarifying questions, deep research, a PRD with non-goals and metrics, and a phased execution plan with mermaid user journey and kill criteria."
@@ -3505,7 +3493,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:675fdce308683256ed617351a9b74d23457a5fbd0a562d9831b9c764b8c5e682",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "pick-ui-library",
    "description": "Pick the right library for a given frontend task from a curated, opinionated list — numbers, OTP inputs, charts, command menus, virtualization, drag and drop, toasts, state, styling, and more. Only runs when explicitly invoked; it does not trigger on its own."
@@ -3868,7 +3856,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:6e767565594734fa325fef61f393d23effaa4ecaf636a33da1939e3d712ef45c",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "3ygqdmbqwgl_f_trpphd0qqarmjnhqcto9vrhx-ti1q": {
    "status": "pinned",
@@ -4199,7 +4187,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:4ba753eec9f330b1fcb2824e0cb1b3a2e632c7c1472e705d15d7901d617dd2ad",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "4iyyfnnmoq7hlu21o_gkm5nmgg4utbktcuapshxb2h4": {
    "status": "bundled_files",
@@ -4928,7 +4916,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:fbb2766f9f172cc9b525c4dfda9eba335676593ff4d600f93e6b9318597f64b5",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "5ip7pg_srwugwjripx3nyzpfchazt11sopvsijzy67g": {
    "status": "pinned",
@@ -5179,7 +5167,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:3037479dd6cffaf043f27cd6b6eaec3cb5fb209210241f73757d15790271b1f2",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "5q1syebam8g6smygaui3v5vesnlf7kt_vsx71jix3hg": {
    "status": "upstream_changed",
@@ -5215,7 +5203,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:9d647209e862b5fc5b6c49b4977db38e338d480fbe835a37de8598eecb46a50d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "5skosa8uwzsj9egkzypa5vqd6afqq-ejprukvua9a0w": {
    "status": "pinned",
@@ -5267,7 +5255,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:dfa9eda654c7904aed87d80e081817a0bbbbddc82aff2292c96a95c420f54594",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "5um-ho7yupuc6owasizljzfus0gl7x-nv23ojty9knu": {
    "status": "pinned",
@@ -5553,7 +5541,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:2fb368ecf05ca8955c205985a12474ce42ac21533267b614d5f6db6bfb5a4ae7",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "6ctooq2f7jlyvk-xr8bqemfl8hv1drxfblrqwepxuee": {
    "status": "bundled_files",
@@ -6485,7 +6473,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:07ef389848b071e023b457b2b054abb4d1d7a35a4eb1cd9f6e5ef91c18fab18e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "7jz7opcgrnhpwvjgtug86pal0tcdji77j-133j-k9ls": {
    "status": "bundled_files",
@@ -6509,7 +6497,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:bae9c0bcd1ab1fc2ec220eb7cedc4d141c515d0adee84358630092d73ae74a7c",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "7kuds07qtrlymyjjwzpyszc_zyqsby7dephrscovnfi": {
    "status": "upstream_changed",
@@ -6525,7 +6513,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:a1cfb7e52a5f4a673ad1d9100d3045ee5030e4a178e82cf5c67e51694e8966b5",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "7lppwpbjwd2vcliq8cfsqmbiglma-1xieevqwf4yzvw": {
    "status": "bundled_files",
@@ -6921,7 +6909,7 @@
    "repo": "KPISTOLAS/claude-skills",
    "branch": "main",
    "digest": "sha256:8383ae480e27163b9dbe1d9af822e05f0e85dd05b5bab1f6444588d57f569837",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "82_zm66z0e2ovchttgbo6vwrbfjvz9od7o_u9fa9h4i": {
    "status": "pinned",
@@ -7316,7 +7304,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:a8283db56e73879413311cbcde1db4c72dd4390bbe21ab2f62f1f968610b5de1",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "8ky51mcms3pvf0pl210ca-pupjl_jfdohws54_dwoj0": {
    "status": "bundled_files",
@@ -7445,7 +7433,7 @@
    "repo": "risingfish/myjobbot",
    "branch": "main",
    "digest": "sha256:9e97fc0b4ce895c70a1ea720dc0377618c23e27c83ecf4d87b6e0f6c323790a4",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "aab7ef87cecedc66b7ed21a5b31577cddd3594f7",
    "name": "speckit-plan",
    "description": "Execute the implementation planning workflow using the plan template to generate design artifacts."
@@ -7876,14 +7864,6 @@
    "digest": "sha256:745c272ebd7d2fa2b8301d73a96f522acd4c82e2924dc9bb585e7a85541c0a50",
    "checked_at": "2026-11-30T19:06:28+00:00"
   },
-  "9atf7lavlu9vg_lya3em_oecza-868s86ixmqdmb3jw": {
-   "status": "ambiguous",
-   "archive_path": "other/claude-coach-sinhoneyy-master-skills/SKILL.md",
-   "repo": "sinhoneyy/master-skills",
-   "branch": "master",
-   "digest": "sha256:f4faf08c2042a5ec0649b4a3e75a6941ff9d3704beb53231e248ea0119c5ea0e",
-   "checked_at": "2026-11-29T06:52:39+00:00"
-  },
   "9bda2mvwblpdl7fplyfp9tvpyb1_-2pzelyvseedyjs": {
    "status": "upstream_changed",
    "archive_path": "development/tanstack-table-jezweb-claude-skills/SKILL.md",
@@ -7931,7 +7911,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:3bbab5d3eb5d45486f8d60520ad5e7d435242033e74945dbca0b435a9c2657b7",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "qiskit",
    "description": "Qiskit is the world's most popular open-source quantum computing framework with 13M+ downloads. Build quantum circuits, optimize for hardware, execute on simulators or real quantum computers, and analyze results. Supports IBM Quantum (100+ qubit systems), IonQ, Amazon Braket, and other providers."
@@ -7964,6 +7944,14 @@
    "name": "pubsub-topic-setup",
    "description": "Configure pubsub topic setup operations. Auto-activating skill for GCP Skills.\nTriggers on: pubsub topic setup, pubsub topic setup\nPart of the GCP Skills skill category. Use when working with pubsub topic setup functionality. Trigger with phrases like \"pubsub topic setup\", \"pubsub setup\", \"pubsub\"."
   },
+  "9ebmkj-rhnse4o7crdg4wqtm3rygpj45np5xftkwnnq": {
+   "status": "bundled_files",
+   "archive_path": "other/company-os-vikasvardhanv-jerry-skills/SKILL.md",
+   "repo": "vikasvardhanv/jerry_skills",
+   "branch": "main",
+   "digest": "sha256:beb4f6dac3dc1380548230bd278664e850af7bd8930142be2e2051f97bd85b6f",
+   "checked_at": "2026-12-04T16:19:14+00:00"
+  },
   "9eyzanjyuzykhvk-pcdby5cdnka_csp1r3ft02wlem4": {
    "status": "upstream_changed",
    "archive_path": "data/startup-ideation-refoundai-lenny-skills/SKILL.md",
@@ -7986,7 +7974,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:94176c5ae13b9056215daaaba1c55c012d9ca169eba1e42f147d11479d439b20",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "9fhmmfn484s2gr38vwtdyyukzj8sdzcgxt0jja3iyfe": {
    "status": "upstream_unavailable",
@@ -8093,7 +8081,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:ca064e9b7dffe80d9c3bcabb060f81c651e4926eb1c069a04c6416a8e58fed93",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "9k-anfpdwaokathf8co2dwgb0fb57f-uujg8rjfwrs4": {
    "status": "pinned",
@@ -8182,7 +8170,7 @@
    "repo": "solimancifuentes/pstack-codex",
    "branch": "main",
    "digest": "sha256:027aed9a01adf208aeac3a134f47d12f7c1e42d6fea03095aedc2bae58cdcfd1",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "6c10e8fa36d544588e86fd6386c57ccbe51eec50",
    "name": "ketchup-video",
    "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video."
@@ -8281,7 +8269,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:0a7bc737cb92847fad5d3c759d1038b6e7e1be3da76707fa252f7050393b3d30",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "9qdhw3igtay-ap_tb_m-vtd7e77xmvls2iadblm7zjk": {
    "status": "bundled_files",
@@ -8747,7 +8735,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:63a10198d01794265f39293c5f27c4b669f609f9a795254581ed36ee6ac291a8",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "_etub754_v1tsaxjftczex6qwvhd8jqwqnb0dkll0ai": {
    "status": "ambiguous",
@@ -9151,7 +9139,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:491b333f92e31f97395d6ca54f1a6e390f223db4174935f024be6ba9a0ba1a8f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "_wze0hr0v5zn6uablibudbsdk9v2fdvj7p3uuvxf9x4": {
    "status": "bundled_files",
@@ -9300,14 +9288,6 @@
    "branch": "main",
    "digest": "sha256:22d1556a5ae53aa5fc5e47ee82d8b75545a1ad49f717822830ac1f4b6ad5cbf8",
    "checked_at": "2026-11-29T06:52:39+00:00"
-  },
-  "a39dlbdvueo7glqd0ifpdtdtv_tzp5kbstseowwfl3g": {
-   "status": "bundled_files",
-   "archive_path": "other/company-os-hassaan146-event/SKILL.md",
-   "repo": "Hassaan146/event",
-   "branch": "main",
-   "digest": "sha256:beb4f6dac3dc1380548230bd278664e850af7bd8930142be2e2051f97bd85b6f",
-   "checked_at": "2026-11-30T19:06:28+00:00"
   },
   "a41inofbflvrz1h3wik0u3q83czjqp7hk-bm6euxivo": {
    "status": "pinned",
@@ -9509,7 +9489,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:4ebe6e2d8152e0b7ef6ce2910c8726c131744648925cfd6e1cb16da5b200b64c",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "seaborn",
    "description": "Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-panel figures with minimal code."
@@ -9927,8 +9907,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:47eda6d614488461c8727858e8518db238b767e48f9f21bb9e2495c73af6330f",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "database-migrations",
    "description": "Safe, reversible schema migrations (Postgres, Drizzle, Prisma and more), zero-downtime patterns. Use when writing a migration."
   },
@@ -10110,7 +10090,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:bba39c955eb1871c5a02733976ceec5d0324198e0812e667604756489c89f7b9",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "prototype",
    "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. Only runs when explicitly invoked; it does not trigger on its own."
@@ -10273,7 +10253,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:2e5f5ce665023cdc460126c9c8403503c17961145a2b052d25200f9bbd9a9b4d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "apdibiw2i1evqp5ytbbfcyhzdyyly0olscjryvhv9t8": {
    "status": "ambiguous",
@@ -10906,18 +10886,6 @@
    "digest": "sha256:9f7b57e86e610bf264d0150bda9090a8bde7ec576cb0d4e3c70cb2d8f1831bd7",
    "checked_at": "2026-11-29T06:52:39+00:00"
   },
-  "b2pcrx1skdwn3mjoo88r5jjzanorisl3rfkbvjgqjj4": {
-   "status": "pinned",
-   "path": "skills/claude-code-expert/SKILL.md",
-   "archive_path": "productivity/claude-code-expert-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
-   "repo": "iamanacarolinarezende/antigravity-awesome-skills",
-   "branch": "main",
-   "digest": "sha256:ecb6e025813d9740d586fccbf796dd4bf7d5c4adb621cd3492ff42472000a0f3",
-   "checked_at": "2026-11-29T06:52:39+00:00",
-   "commit": "fdf161e6d19f0676cef9cf5ed620ae49848b4500",
-   "name": "claude-code-expert",
-   "description": "Especialista profundo em Claude Code - CLI da Anthropic. Maximiza produtividade com atalhos, hooks, MCPs, configuracoes avancadas, workflows, CLAUDE.md, memoria, sub-agentes, permissoes e integracao com ecossistemas."
-  },
   "b2r9qflgahyhljenvbgybbuiedteecuvxm5cm3xdpuy": {
    "status": "ambiguous",
    "archive_path": "data/data-report-nexu-io-openmotion/SKILL.md",
@@ -11070,7 +11038,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:d59343f6b6f4e54681191eca8262499a3889c4e558d7aeeb6bbac6bef930e38a",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "b70rrd71txs2t8bguuvri23ypuw4tcp2nhduqaz_hkm": {
    "status": "tree_truncated",
@@ -11254,7 +11222,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:e7eec1d70ac56a04255e9c0dbe98084ea3d544cc04aaad34f32c95d6fa9dff5e",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "break-ui",
    "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with the fix for each. Use when the user asks to stress-test, break, or find edge cases in a component or screen, or to \"try the worst case\". For visual design critique use emil-design-eng; for motion use review-animations."
@@ -11496,7 +11464,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:9d31e32d2a63cf2f27a843e171c652327596c3f9e911c265660618d4ba27c48e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "bh7oys8xmt38uk_zwfgkiymk77bg8sr-2h_pstn-dqq": {
    "status": "bundled_files",
@@ -11614,14 +11582,6 @@
    "digest": "sha256:f46f4941251cd3f2cad2b572c9f0401df28f5c47be27f51e06f09edae4a55268",
    "checked_at": "2026-11-29T06:52:39+00:00"
   },
-  "bihs-is4skggpumxgwdmg5bk0a1tglimiyy_lawkzg0": {
-   "status": "upstream_changed",
-   "archive_path": "other/datamol-ntanduy25-ai-careerguide-2/SKILL.md",
-   "repo": "ntanduy25/ai-careerguide_2",
-   "branch": "main",
-   "digest": "sha256:39d11469c8997b0eb56fa2c92caada89835f8f2021affcc53eead42e868ab027",
-   "checked_at": "2026-11-29T06:52:39+00:00"
-  },
   "biimq8eq3kauy3egtyikpfzudfe1uk-mklgmuks6mq8": {
    "status": "bundled_files",
    "archive_path": "other/ux-trompetilla-skills/SKILL.md",
@@ -11717,7 +11677,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:e5bf48b1ae561511439cf71672209a10a88cee0968cc925909ff861dfa0a96a7",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "full-output-enforcement",
    "description": "Overrides default LLM truncation behavior. Enforces complete code generation, bans placeholder patterns, and handles token-limit splits cleanly. Apply to any task requiring exhaustive, unabridged output."
@@ -12231,7 +12191,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:ce7c4d20329b96b03b0f0c0bb744411b1b4deaa7a7b69b90757705a83c195b12",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "buou4grjxxl4yp4cbnq8u8ioi5hy_mfu78wb2yptnae": {
    "status": "bundled_files",
@@ -13093,7 +13053,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:c9ffd1e95004f591d6bc17e1a5bf16864f0c0230f446d60c6fc2b3890afb71de",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "chinfvlc54l8w8eecjoz_xfz5ag76nhedldud975fm0": {
    "status": "ambiguous",
@@ -13625,7 +13585,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:e8ade5c8d48728db6c1137e4392308b6d56290a19d4f78d365122d7ab05276a1",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "cuj6w2zheqwbbjssawic1unn43mr8esj1tukq2kfjuc": {
    "status": "upstream_unavailable",
@@ -14006,7 +13966,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:3d914e73f023cab4f247d82f906a948307de8a867fd6c33df999badf67c5d5f2",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "d4xd-qklgpc91o_t591bu45oejnrfztma6abyyjws1e": {
    "status": "upstream_changed",
@@ -14226,7 +14186,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:edbec57980bfc7b9135708afa0c241cebb7a5d2d8540cb1c050d3f0efbd3832e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "dazbfhmdw9q69xcytmkfu4nrrf_gzkuqvzkxrvxraww": {
    "status": "pinned",
@@ -14398,7 +14358,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:727b093c8f8284923e54619b9193e5dee9e9ae0ea87b5fb65e1e01e0206fe621",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "dfdnlvx-ayihelwjwr11kyugfoevfbo6avjgesfrpuw": {
    "status": "pinned",
@@ -14681,8 +14641,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:5e293d00fe40175679762f0af3f6c4dd175fd86c025e78a543d7207783ffa4b7",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "seo",
    "description": "SEO audit and fixes: technical SEO, on-page, structured data, Core Web Vitals. Use for search visibility work."
   },
@@ -14692,7 +14652,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:775ae946b15f03d787077c35d166a9addb1e241cb9ffea03ceee3a1be198175e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "dkx-wifti5orkl_pbezfv1lsspy_fb8rpdisbd6eu7a": {
    "status": "pinned",
@@ -14744,7 +14704,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:999a5c1b116558133d0389ce6c1bbc3dc9cf5242d1be2870358789769d97a84e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "dlzkotbzv5tpviuggwtkhu_nkzydhyqosj9q7vven0u": {
    "status": "ambiguous",
@@ -15052,7 +15012,7 @@
    "repo": "trevorotts1/openclaw-onboarding",
    "branch": "main",
    "digest": "sha256:10094272d6d1b4ad0f2c2e0880cb646fe4991454a2dc3d854aecb27e7407ee1f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "dr7rk3oqr3itriwjwt3kldmxxijvu8zl3zw0hbz266s": {
    "status": "upstream_changed",
@@ -15396,7 +15356,7 @@
    "repo": "wellingtonspdev/skills-wsp",
    "branch": "main",
    "digest": "sha256:b6062f6b3487b5835cf0b0ade87263d735b48255422dd0a9bbffdf54babfdb5d",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "f3f9b58f3f9a1c9879bd297bac33888d4d8b801f",
    "name": "pr-writer",
    "description": "Create pull requests following Sentry's engineering practices."
@@ -15698,7 +15658,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:7a4924f8ba8cde23daf8426c2c10c6d1eea03493b40c7096fe119fb9c263bd08",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ea0rfqsrsmrfsyfbct0wug6dffprsloarl3rpliub78": {
    "status": "ambiguous",
@@ -16543,7 +16503,7 @@
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
    "archive_path": "writing/humanizer-nourdean22-mainnicks-tire-auton/SKILL.md",
    "digest": "sha256:0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "eqrgboiguzbx3wxukvboerym8zbuslcyl2nu7qdn15c": {
    "status": "upstream_changed",
@@ -16567,7 +16527,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:f1656cb00b9af8dc625a9655448b410b37ce6f1e523048a5abf09fda25cbfd32",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "er75cqyi2pdpckrlv8r0gmqpcopdapkroqa4q7ypfoe": {
    "status": "upstream_changed",
@@ -16663,7 +16623,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:93951e5e83f616a3e046491c00d770bd54c0a64164706cd1191822a233d27592",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "esyeniq7vfvhwspg7wgyau07fvxtkqzj5aimzuw-lhg": {
    "status": "bundled_files",
@@ -16822,7 +16782,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:4d8418660c0423164a0319d4429a196ee0ec86b4f05f764bae1a212f73e287e1",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "exh5fgerqo2wmgtiar3_w46j10qs3stnbn9twuda_du": {
    "status": "upstream_changed",
@@ -17009,7 +16969,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:6748418f33fe028b5cbb8fe491eb45a52405f5326ba613c42b95d52a47880de1",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "f0elckzureq5iwn0z03jkpwnlbgmgyca_muz49hys44": {
    "status": "ambiguous",
@@ -17699,7 +17659,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:9391b2a2487306cf2ed560377d4bc10c339fd2c220a79db278cb7f9d31e79023",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "fjwpf-8rvn_hgbavwqxgzzauzhcht_vn3wsuyvqgisy": {
    "status": "pinned",
@@ -17902,7 +17862,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:4625cb178cc344ab56ae30f1eb0b721a0efaae5102094a398c25ecaea9811905",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "fp04qy0ucdorbdtgvf9vt2qbozny_fdbibrvwq13vws": {
    "status": "upstream_changed",
@@ -18255,8 +18215,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:9ef18e9ed5762778e2afef72b9f8e6839209bca19cf8b04c2bcf3e46ca608c05",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "nuxt4-patterns",
    "description": "Nuxt 4 patterns: hydration safety, route rules, lazy loading, SSR data fetching. Use when building or debugging Nuxt 4."
   },
@@ -18313,7 +18273,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:b8ede161270458e6ae2e45e8a1985373515d4c63de5568ddb0f9012d7634356c",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "animate",
    "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations."
@@ -18532,7 +18492,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:1cbbba418927306799c7961c6364f286721d64d6ddd87fc41e2bf4a16cfbed26",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "g0mpyi37okdozxs8dfgzwxvqs1e0lom9rgz-bnang4o": {
    "status": "ambiguous",
@@ -18781,7 +18741,7 @@
    "repo": "xiaolinbenben/food4agent",
    "branch": "main",
    "digest": "sha256:3ed457c2b8d5d9c33ab3817cea9753cbcf7f165105eb9da488633a624216d51f",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "3792aae4c44a74d6cbcf6af57f961813f9cdc00b",
    "name": "codex",
    "description": "Delegate coding to OpenAI Codex CLI (features, PRs)."
@@ -18991,7 +18951,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:8ca28cc8e8bda2b5254056940d2a696dc0d3cabcd5573cdec98ffc3cbd162610",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "gbypqi9thw6ght-zqpf4memi0yuxsp3tv3j-umietzs": {
    "status": "upstream_unavailable",
@@ -19246,7 +19206,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:16a4b6adb74e338e55e704ce5753ad54d825438b8a63930eeaede9f3c04c9447",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "write-swift",
    "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features agents don't know about yet. Use when writing, reviewing, or migrating Swift, or when a concurrency error, a hang, a data race, a retain cycle, or a performance problem needs fixing."
@@ -19346,7 +19306,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:ffbe68e6007fb42cb8149f089b400a1ca007d59ba23e8948e2be4476f3175939",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "emil-design-eng",
    "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great."
@@ -20022,7 +19982,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:b29768b326deb18b41dc76cd72964173d42058122a52a5d2592512c4a7b042ae",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "networkx",
    "description": "NetworkX is a Python package for creating, manipulating, and analyzing complex networks and graphs."
@@ -20210,6 +20170,14 @@
    "branch": "main",
    "digest": "sha256:9f0bc14c44ec5c11eb753c02afa843b6ace5043d44b23da25fbca73e8098857a",
    "checked_at": "2026-11-30T19:06:28+00:00"
+  },
+  "gzu_jyyvmmbp-mpuozqk6t-sh1giecuffi8t6m-uxfo": {
+   "status": "bundled_files",
+   "archive_path": "other/datamol-wlscksdjs-bit-skills/SKILL.md",
+   "repo": "wlscksdjs-bit/skills",
+   "branch": "main",
+   "digest": "sha256:39d11469c8997b0eb56fa2c92caada89835f8f2021affcc53eead42e868ab027",
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "gzwixeebptpoy3axt408quszbmaqsgcyxzw_7_-o_kc": {
    "status": "ambiguous",
@@ -21290,7 +21258,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:a2b3473f051517171eb7192da1b0db084669fdcb5e5e017f35f8b22418f8f41a",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "hpug9i8k6lkjpxg99vj6h6qlbakk78gvmd-93pqmmrq": {
    "status": "bundled_files",
@@ -21398,7 +21366,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:f52ac42637adf0122a4d4ab9355a68eb4e1b30a29e553fb74f375c9d43de8302",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "hrrwfwpdxezanyx8d-2vgg7actvn_0yxyjk8jmtw3a0": {
    "status": "tree_truncated",
@@ -21604,7 +21572,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:6ad7965f22a2f11c0b2d73a9426d1ee527f0a30672e1882181ff89db4e20a541",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "hv_o1p8woj6jimex0hvemh2gl2d8c8zfzbyx0i9uc1y": {
    "status": "upstream_changed",
@@ -21720,7 +21688,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:62dc5735aae7a37a4a21739e674beb7aa38958eefa3a5a94cef925473dd97793",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "hyllhhuwq7gcbiogyobrsnxvevwnlin-wra7frenyem": {
    "status": "pinned",
@@ -22145,7 +22113,7 @@
    "repo": "xiaolinbenben/food4agent",
    "branch": "main",
    "digest": "sha256:fd4232fa8ae704fadd92f57ebd698efe616e64a6d5fabcaafa45802347736965",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ib2nn4evg6_aqewshh9nacvtdjlp6yedecglf-8tcru": {
    "status": "pinned",
@@ -22458,6 +22426,18 @@
    "digest": "sha256:5f54e35145e36248fad03ac054273737cddcca123101811b706352bc6b2c83d2",
    "checked_at": "2026-11-29T06:52:39+00:00"
   },
+  "ieqadwzqwoa8ivjrfoe2pa4fkbyjzus-fqi-iliqlum": {
+   "status": "pinned",
+   "path": "skills/architecture-review/SKILL.md",
+   "archive_path": "other/architecture-review-voyager67-agent-workbench/SKILL.md",
+   "repo": "voyager67/Agent-Workbench",
+   "branch": "main",
+   "digest": "sha256:31be8af14613312106c282ffc8bfbf0024f24e2f9d9a758c503035a4d10efe42",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "d4fcc4a3ea4d0aae08ad67249a83816e79a55905",
+   "name": "architecture-review",
+   "description": "Assess module boundaries and architectural change opportunities. Use when a codebase is becoming hard to change or a new feature crosses multiple components."
+  },
   "if41yryykqne0ahvipkzyndlm7moz9aug1wxn5c8eka": {
    "status": "tree_truncated",
    "archive_path": "security/api-patterns-seaxen-agentskills/SKILL.md",
@@ -22472,7 +22452,7 @@
    "repo": "themusebook/skills",
    "branch": "main",
    "digest": "sha256:4fc440a720536fef741eff824755b190f053496772c2ae25412fb3a3a1261b3d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "iffio6507scdhuxfqxcjzyxi19oic3owk04rdrqguca": {
    "status": "upstream_unavailable",
@@ -22820,8 +22800,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:5bc038abd0c2e16ecc3b3ced3b32be0d6e1cb321b7c067ac8e198d58be3c3b04",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "vite-patterns",
    "description": "Vite patterns: config, plugins, env, proxy, SSR, build optimisation. Use when working on vite.config or Vite projects."
   },
@@ -22997,7 +22977,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:a8d0fd14ca0863602cfc76305467d0f5a6ac2c104abedd7f7e86dfcf46bf04cf",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "iowyhtgwhaaeueh7gtaocmxyafp1j5vyu-i88s7mkva": {
    "status": "pinned",
@@ -23158,8 +23138,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:dfcbe25fbbdd8af9c52ab1307073fc21e5eed43e3e764521688589dcafec97b1",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "api-design",
    "description": "REST API design: resource names, status codes, pagination, errors, versioning, rate limits. Use when designing or reviewing endpoints."
   },
@@ -23425,7 +23405,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:946823a7f8a9ebdb044991ae2587c11bb1ea5fe6f235b8c50b658ec030ab00df",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "iwxkcsrim4m2-whsrigx4l4vg_syi4xasqejymnpmu8": {
    "status": "upstream_unavailable",
@@ -23558,14 +23538,6 @@
    "digest": "sha256:6309098dbcb79a69181b285a737ff725d771efc6a3509813b271a5c70af085d3",
    "checked_at": "2026-11-30T19:06:28+00:00"
   },
-  "iz5gz1pc5zbv0tylumitgasilsirpmgjeiih0_sots4": {
-   "status": "upstream_changed",
-   "archive_path": "ai-llm/claude-capabilities/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:132d97bd48719e1ae4a702e43de18ab24d61ed740c4943cc20e220427e29d619",
-   "checked_at": "2026-11-29T06:52:39+00:00"
-  },
   "iz7rp87lepu9ag6owxtq4-_egtb-f3e2rbajjfocj1u": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -23608,7 +23580,7 @@
    "repo": "xiaolinbenben/food4agent",
    "branch": "main",
    "digest": "sha256:c9472691dbd91b31710d9ace3d05a81a5cedcf524a1707f8b3e410b27ed0a243",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "3792aae4c44a74d6cbcf6af57f961813f9cdc00b",
    "name": "sketch",
    "description": "Throwaway HTML mockups: 2-3 design variants to compare."
@@ -24314,7 +24286,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:4ef9c383411b069265901e9f157cb4d73861f42f6ddd28611084005e67eafa43",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "jmslriwuv_4t_sgrkjygbxjw9uvphdfbdzg67aie61w": {
    "status": "pinned",
@@ -24466,7 +24438,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:3923d5633ee7b7e2033dda45fcd86fe19acc405ae620ed9e958723afe0bb9f37",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "jpxwwrgtt3cnr5nb1qe18rzisjnkzr210yl5fnhhizu": {
    "status": "pinned",
@@ -24861,7 +24833,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:72bf6ae780d21e4789eb3b536f1da40c707d7ac59188022a8bec8e94c00e6275",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "jy2ps8xqqju_2kdejvimf__ti6yi7rnezrhkr8cfh4w": {
    "status": "upstream_changed",
@@ -25320,7 +25292,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:5a985c6ffbf82d66e3cd896e76ba38bb24ffa8f628e867a97af5b98ca132afbb",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "kbd9cqbfxsihidqabu87surtsjj3n-unjrt6bu4gzu4": {
    "status": "bundled_files",
@@ -25385,6 +25357,14 @@
    "branch": "main",
    "digest": "sha256:1c53d6b8405fc2992b92524d4782c826845916d64f90a5af483b9401865b9a76",
    "checked_at": "2026-12-01T17:35:38+00:00"
+  },
+  "kcwpzhflrcqrj8yqj5eny2giymqgqvxcz0-3ulleswe": {
+   "status": "bundled_files",
+   "archive_path": "development/implement-with-tdd-thoughtbot-the-process/SKILL.md",
+   "repo": "thoughtbot/the-process",
+   "branch": "main",
+   "digest": "sha256:8ba6df798a4d3f483a3ca16c605c1d392549f7333679342f0f7d97a0ce4cfe42",
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "kd2_uj1pwu3v0glidyf5mlc77xpuv8ofvmwcr8x-fqc": {
    "status": "upstream_changed",
@@ -25993,7 +25973,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:3c9dfd6e03645644ae026cc841a4be970299b9efe5dc3c87205f83ee2c8e3862",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "kqyvdvxo4zikzvim1a06os-4lnqq0vmu-vmnqiniqqe": {
    "status": "bundled_files",
@@ -26196,7 +26176,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:a97f772a19aa6ad1aa64813bc0fbd6c60f83d9f11c14ca54b7d62157a72befce",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "kvgr-v2sxavtyx3wxntnkc7nfpu6sz5-0ymyb2w7nnk": {
    "status": "upstream_unavailable",
@@ -26327,7 +26307,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:f313e596afbfc7e88a10def82c9438d0715942cc4e945480a27c809b099c3585",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "kxuq4hayplhbjl0vpszlvkbvy67sfks98lkzveaon1a": {
    "status": "ambiguous",
@@ -27079,8 +27059,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:3d3148eeeef6b9d3a1edbe63f1e682b3d1f7d83b40511684add74c7c402fb0e7",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "product-lens",
    "description": "Product diagnostics before building: go/no-go brief, founder review, journey audit, ICE ranking. Use to pressure-test a direction."
   },
@@ -27847,7 +27827,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:fffbaac8597f07679e9d87145533567658aedba3b5eca6f16a7075a333048caa",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "industrial-brutalist-ui",
    "description": "Raw mechanical interfaces fusing Swiss typographic print with military terminal aesthetics. Rigid grids, extreme type scale contrast, utilitarian color, analog degradation effects. For data-heavy dashboards, portfolios, or editorial sites that need to feel like declassified blueprints."
@@ -28426,7 +28406,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:6571649bdd407bd5a563b9a3b5041f2e4aa187438835a08b63734edff2ccd785",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "mam3l6i-rripiy3r_kwcyhd27vwflhxez_qt1r9j4em": {
    "status": "upstream_changed",
@@ -28601,7 +28581,7 @@
    "repo": "Solizardking/skillhub-main",
    "branch": "main",
    "digest": "sha256:c44e45e7bd748643f6f906329b13c70f4ba1c4804172a1728d6ec036cbbfd066",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "me7vpz1c2fbcbgjdaniweniu6upxmop2b3qerjsw0nc": {
    "status": "bundled_files",
@@ -29643,7 +29623,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:29922d93a5bd9693f2ef7d600d1bd6f7c3ccb9b4a5b834a982e0edfe6cbad229",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "n2s7al_vzh3e_b_qgyee5srvpigv41jns9zde0vk0tq": {
    "status": "bundled_files",
@@ -29715,7 +29695,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:65c7b0e8526370daae02664b1186a815b11bcdd138f4f3a97775a315e693906f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "n5obys7h1n54me-b3y1stfujtvddnojybzqalomufyq": {
    "status": "upstream_changed",
@@ -29784,7 +29764,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:7f051f513865493bef626135af4b392a04b7ee90201e0baf3a83321f4c123570",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71",
    "name": "tiledbvcf",
    "description": "Efficient storage and retrieval of genomic variant data using TileDB. Scalable VCF/BCF ingestion, incremental sample addition, compressed storage, parallel queries, and export capabilities for population genomics."
@@ -30722,7 +30702,7 @@
    "repo": "gutsofpratik/Horizon-Skills",
    "branch": "main",
    "digest": "sha256:5a652f8132cc901eb5ca61f89157839f87a2f20aed037fc7a2b51051bc37cd19",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "nq0qxzbgregasy4zs2wkixfjglihws9dzdmmhnnmlqs": {
    "status": "tree_truncated",
@@ -31145,7 +31125,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:bef68a5cb664e212f299667773f6367b90ad3447b68cacc399186655fb02f9f8",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "nzwrcn-z-5xojc19d59-w4cj2c7wwff9es23ip3rjgi": {
    "status": "pinned",
@@ -31747,7 +31727,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:15c98d73d4a79da9bfc4bcf0de35da15cf3aed00d32c75b34016ad79f4065dd0",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "odzucxkgs-fkbvopb62pd28ypn_jrtrga5rwgwl-a1g": {
    "status": "bundled_files",
@@ -31925,7 +31905,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:acc78a749e9414a1559c3100cc476cf3923439ef9e37d21581161ba4dcd1d013",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ohjisrn157otaq6dvs0z85tzwru42qrs0van1a8_-7e": {
    "status": "pinned",
@@ -31945,7 +31925,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:a3e17bf66e7c2eb198f4b04c06adaff29bf62b7cbd09005c7c234cdcf4ad796b",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "oi8lywy1hiwpg_8gqfx9aoke7jas48ktqls9fv8r2za": {
    "status": "ambiguous",
@@ -32333,7 +32313,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:68fc818ad939151be2db9e358e4295a71830c19d61f3aff849f1599307f39f9d",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ooohitrpfb8ljkx7ut1q0xyssj3mngplv2qo5zsjsgs": {
    "status": "ambiguous",
@@ -33053,7 +33033,7 @@
    "repo": "zrwangems/dsh-zrwang-plugin",
    "branch": "main",
    "digest": "sha256:93434ad579983f4cff639c2b7230c311e0785cc48a25b66b1498e1802be7de91",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "p6sfqlhd-yels4ulmmc1zxn9dnh5wrn57yosobr0gyk": {
    "status": "upstream_unavailable",
@@ -33183,7 +33163,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:cb1ea3de8b6e605614cc59b21d41830d2d82af22e51069bb4c5bb53790cd622b",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "p_xfkljz5vvljjjjjfjetxorp0hx4eodndell0ewnvk": {
    "status": "bundled_files",
@@ -33729,7 +33709,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:e1e32f5e2d420872c6c7332b53d5ff7721946766b78c4822b424c2d512c8fdbc",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "high-end-visual-design",
    "description": "Teaches the AI to design like a high-end agency. Defines the exact fonts, spacing, shadows, card structures, and animations that make a website feel expensive. Blocks all the common defaults that make AI designs look cheap or generic."
@@ -34048,7 +34028,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:7da94c88c7d84f11497d970d3ce149ae4dbbaa74bb5d3bed3abbfc59165e02f1",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "pradetudo0gbpjhrkhbvdw7u8kioo0ky5hq3sc4xie8": {
    "status": "bundled_files",
@@ -34483,7 +34463,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:cec5e9ef16aaf8d42a7b86e3b17678d57920ab7692bbbfe710a34ac0d09b32c7",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "q03vdftewcf2yy0or3m53na7oe273nwqvumeqbm0zlk": {
    "status": "tree_truncated",
@@ -35714,7 +35694,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:c2467ad7b4c915d6e3d51b975d60d2626cc1da58f3b202fc03b753907f737b0c",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "qsjgkzaeuak2yfwmkhp08ph_hz5qlm4diuiuwaqcjse": {
    "status": "upstream_unavailable",
@@ -36779,7 +36759,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:d45e4f3d727134506fd162c205883f447310797fb876b496dcfd1ba993f1e26e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "rj1xkojsulf_fpnsj1ederl5ygz2bwa2tz24ywhvfaq": {
    "status": "ambiguous",
@@ -37085,7 +37065,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:74e9b4e39941e5579f203b858673c22c246762351179ae49b4feac7308b3fc84",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "plotly",
    "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scientific-visualization."
@@ -37566,7 +37546,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:474be36fb19d0dd99ddc8c6fa2d684836a45dca9d02051d98b5c79ac979307ed",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "rxeiuoqxez-xasfy2gymyrd56xepp_od8sbeklckxzu": {
    "status": "upstream_changed",
@@ -38044,7 +38024,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:561e5cd67da7dd133c42fa73594dce8e82bf08fa1cd8018c2a7b00ab440d4813",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "sabs-6ttaauhmkcw91lrazm_sqlg__qcplvg9hg0cj8": {
    "status": "bundled_files",
@@ -38464,7 +38444,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:033d45af1ed23832730642f95f40ab49db7fb5222848489a6c5656144bfc6dae",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "design-taste-frontend-v1",
    "description": "The original v1 taste-skill, preserved for projects depending on its exact behavior. The current default is `design-taste-frontend` (v2 experimental), which is a substantial rewrite. Use this v1 install name only if you need exact backward compatibility."
@@ -38679,7 +38659,7 @@
    "repo": "risingfish/myjobbot",
    "branch": "main",
    "digest": "sha256:7186d59488f89dcf23abd17baed118b05c242d4f62f1de3f9f44625a2b1728f0",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "aab7ef87cecedc66b7ed21a5b31577cddd3594f7",
    "name": "speckit-implement",
    "description": "Execute the implementation plan by processing and executing all tasks defined in tasks.md"
@@ -39149,7 +39129,7 @@
    "repo": "zhtyyx/codex-seo",
    "branch": "main",
    "digest": "sha256:77e1ee2da2e212a6f30382658589c094f5880f617ae39a352896859e74a00578",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "su0otde4mlo8eu_edsgo3mvr1yxoz754b55icbhhi1k": {
    "status": "upstream_changed",
@@ -39480,6 +39460,18 @@
    "digest": "sha256:3b03a2e07578e9964acac0b6907ae343a904c6547bfefe779ba326db5eedd1cb",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
+  "t39xoxhveh4pri6dutlavaodxeldoxkrsrinugvl2na": {
+   "status": "pinned",
+   "path": "skills/api-design-review/SKILL.md",
+   "archive_path": "api/api-design-review-voyager67-agent-workbench/SKILL.md",
+   "repo": "voyager67/Agent-Workbench",
+   "branch": "main",
+   "digest": "sha256:85baf387c1c5e4dc7576e91003dcfb51dbe52de2ea4f242ae419005f8a30cbb2",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "d4fcc4a3ea4d0aae08ad67249a83816e79a55905",
+   "name": "api-design-review",
+   "description": "Design or review HTTP, RPC, or library APIs for stable contracts and predictable behavior. Use when adding endpoints or changing public interfaces."
+  },
   "t3_ehovep2wih9czpqmoyb3eyaevwc3mg6xxreb36ic": {
    "status": "bundled_files",
    "archive_path": "other/om-qa-buddy-polo-blue-sds/SKILL.md",
@@ -39602,7 +39594,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:aac5193dad332ebf6861720018bdd455ccb9e3f9e08bf6a746ca61ac1a1a69fa",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "t7l4oddhvf-g6xyfqhg8tlec71ivpxeyuevmei8xoks": {
    "status": "pinned",
@@ -40238,7 +40230,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:98ad3e5b051bfb71b2795f7e8a6aa0d32b51ee095606c098a4b2822ac07926c9",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "redesign-existing-projects",
    "description": "Upgrades existing websites and apps to premium quality. Audits current design, identifies generic AI patterns, and applies high-end design standards without breaking functionality. Works with any CSS framework or vanilla CSS."
@@ -40294,7 +40286,7 @@
    "repo": "tbdavid2019/ai-hedge-fund-API",
    "branch": "main",
    "digest": "sha256:c193717b9e0cfbed076d551e3e28a287589e44e931448826c11416360f6a6970",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "b507b8263a08b44d217cd5088bdf2f7f18a0d618",
    "name": "openspec-explore",
    "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
@@ -40918,7 +40910,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:1a5f798558018fe6c8faa8b9997ac4cd1076aceb73cfb5bdc261e5de5727f7e2",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "tya5mpw-uyv5_taevsboxrzbtxu82im2frw_8chxery": {
    "status": "upstream_changed",
@@ -41292,7 +41284,7 @@
    "repo": "tbdavid2019/ai-hedge-fund-API",
    "branch": "main",
    "digest": "sha256:dbbb248d82a0c00756d625e83ad2216bdb231cf5bb5e4eb8f63aa4a8a37dbec9",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "b507b8263a08b44d217cd5088bdf2f7f18a0d618",
    "name": "openspec-sync-specs",
    "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\"."
@@ -41303,7 +41295,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:64c879f6f1eab0decc306ca52ad32d41327c05c4d2fb7e708335e956c61dadf8",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "u9c8gpizwjexjqkwhxh63aa4kcgtdzkoe_6mwuendug": {
    "status": "upstream_changed",
@@ -41402,7 +41394,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:b3318f6263629467d895d71a281cb64575d9d5de12c96d97cd1d19c66734e98e",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ubbgtod6qszhck8yo9mlpmgykunke-hpklhywfvvheg": {
    "status": "upstream_changed",
@@ -41435,8 +41427,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:ad1ce5c8dfad5d6adc6134629ee73391bd59c6cfc9e403c0ea7d55601471b898",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "vue-patterns",
    "description": "Vue 3 Composition API, Pinia, Vue Router and Nuxt SSR patterns. Use when building or reviewing Vue code."
   },
@@ -41612,7 +41604,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:4fe0a10132650ad36bc79676b12c8f58b19035a40ac6587c864387d0f808cf04",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "uduc6dlf_yqkzmevjhtt0yutmymcrg_iecagnqo2xbc": {
    "status": "ambiguous",
@@ -41648,7 +41640,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:b19d75e0dc620ed6e44682876f943989e3184a1d3f92d9a1da95cc9d8c50879a",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "uf-tzo29ynh4gcs53uowq0lp8qaz6utnmqhqfrfyo5w": {
    "status": "ambiguous",
@@ -41930,7 +41922,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:46bdb08fee2dded38b6ba0a051230a502d6ac6e4044afd47592cb40c256028b5",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "stitch-design-taste",
    "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance."
@@ -42087,7 +42079,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:fab3474f7b11ef9f41092cc722b1d64c2080c117e2225644548de2ddba99c2ce",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "unshhficcpd1_zljmo0jgqnzhkmf8eutefylgu6qvew": {
    "status": "bundled_files",
@@ -42602,7 +42594,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:416c7eb9229554a1ef113bbb873ff0b260a2ad9ae6e6075a75c375955d3fcf6f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "uxge1kfhstkvqctwbdkqh-zo3lvwmblpxpm1ueer_pc": {
    "status": "bundled_files",
@@ -42610,7 +42602,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:0fc3c32a595e1bf96f535e64dead716656b1ef2928cd3d2c995113cec05468b4",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "uxjghata45qhc_pa0ql3lqipao14axz_3hpzfzsqxze": {
    "status": "tree_truncated",
@@ -42787,6 +42779,18 @@
    "branch": "main",
    "digest": "sha256:0e1512b9cb270d48e464d851c1187a61045d7f5a6e78da09377cfd1fb0ebcd7c",
    "checked_at": "2026-11-29T06:52:39+00:00"
+  },
+  "v1gbkhx2kbm__xmm0ayk9q0fqvvn7pv9va3_go1ddvy": {
+   "status": "pinned",
+   "path": "skills/ask-claude/SKILL.md",
+   "archive_path": "productivity/ask-claude-thoughtbot-the-process/SKILL.md",
+   "repo": "thoughtbot/the-process",
+   "branch": "main",
+   "digest": "sha256:ffc413f31bbb3ab8adfb7c92cef4fd0fef0db782673390bfd1f12c65de6cfd2f",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "a9adb213980851ced8c9b3481250510d444643de",
+   "name": "ask-claude",
+   "description": "Recommend the best way to have Claude do something, checked against Anthropic's current docs, then write the prompt and run it once approved. Use when someone asks how they should prompt you, what the best way to ask for something is, or which Claude feature fits a job (CLAUDE.md, skill, hook, subagent, workflow, plan mode, /goal, MCP, headless, the API), even if they don't name a feature."
   },
   "v1nea0azuvhtb0bk5ox6-k_1m3j86a9kcl61j8eovqu": {
    "status": "pinned",
@@ -43340,7 +43344,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:56ca1a929b7bc360d42f66324a4e735f44b5ac913c9e43bc70a5b16d68b04d61",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "lookdev",
    "description": "Human-in-the-loop web studio to tune AI-generated output by eye. Stand up a local interactive studio (sliders, pickers, drag handles) or an inline edit/highlight/comment annotation studio for prose & media, instead of guessing values or shipping a static comparison grid."
@@ -43600,7 +43604,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:39f3ee185b3aa2cf70a689052ff078953ce7ba5915ed7a9391d232e9d4dcf57f",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "ask-sonner",
    "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts that don't appear, appear twice, lose their styles, ignore Tailwind classes, sit behind a modal, or don't follow dark mode."
@@ -43740,6 +43744,18 @@
    "branch": "main",
    "digest": "sha256:bd9fc956c347233fb17698fd5ed22caabfc0a35a210b90b9eea874f033ef1c30",
    "checked_at": "2026-11-30T19:06:28+00:00"
+  },
+  "vodkronxivlvrb-40wyx5vv_dfvznoxrvi2zupokztg": {
+   "status": "pinned",
+   "path": "skills/storage/affaan-m_ECC/change-impact/SKILL.md",
+   "archive_path": "data/change-impact/SKILL.md",
+   "repo": "mdnaimul22/human-skills",
+   "branch": "main",
+   "digest": "sha256:b8d8a11417af8b84e93983a8eb682e3b9a16d04f926778eb635c96e90019bf18",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "8cda7b2b8eda2b95b2728b5d053d2e85133bbddd",
+   "name": "change-impact",
+   "description": "Perform evidence-backed impact analysis before changing code, data, interfaces, or governance documents, then compare the planned impact with the actual diff after implementation. Covers call paths, data and schema, API contracts, tests, documentation, ADRs, deployment, migration, and rollback. Use for cross-module or high-risk changes, database migrations, authentication, public interfaces, blast-radius questions, pre-change checks, and post-implementation alignment."
   },
   "vof2kgr7pz4t9ul-1n_n1g097rdlxl8at5sjzy3g_f4": {
    "status": "ambiguous",
@@ -44043,7 +44059,7 @@
    "repo": "sergiovazquezdml/Base-de-datos-aluminio",
    "branch": "main",
    "digest": "sha256:09277b8d3a340739a757af04d0a97b6d8257f1caa6a7a395a1642a9d393c53aa",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "5ded9856961c0c73ad69caa6ab5e37de0325e9f1",
    "name": "lemmaly",
    "description": "Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults."
@@ -44106,7 +44122,7 @@
    "repo": "seafeetstarken/antigravity-awesome-skills",
    "branch": "main",
    "digest": "sha256:906c0859e7ba7b7464b81038e67cef568c2ea9ab86f300d3804a62c9215f2f58",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "vvxhtwkfiw_emc2xlwvk_e3_4t9lwwynkqv6z5kel-a": {
    "status": "ambiguous",
@@ -44395,8 +44411,8 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:db91748e7777fc0966f11244389c4f1cfdd9b251a8f82940df73bd4e45a9ee10",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "07d88fac866c67e65eccb9b97da67b2ac3c6a59d",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "bf1cac65c401876de9c6af81c91e27d2ae5d7c93",
    "name": "e2e-testing",
    "description": "Playwright E2E patterns: page objects, config, CI, flaky-test fixes. Use when writing or fixing Playwright tests."
   },
@@ -44422,7 +44438,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:e3e2d3b70e2f7096a0d4d259f77efd1960896930843d62407ccb690aa23f909f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "w21cfjc_f4gxkzka4rllte4ipymok96_n2wnnh8n9z0": {
    "status": "ambiguous",
@@ -44642,7 +44658,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:03cbf9165deda5b22c457a4edd09d31505515d49de815596ca54f82c3c644220",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "w9roayj6ovzbkjymbo2stzswx1ce3lceplswq5wxc5s": {
    "status": "upstream_changed",
@@ -44958,7 +44974,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:7432a1d9ebdd42b27666da8458af252edf549f723fb14bcd4791425103930310",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "stop-slop",
    "description": "Remove AI writing patterns from prose. Use when drafting, editing, or reviewing text to eliminate predictable AI tells."
@@ -45847,7 +45863,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:14c707f85997127502c02be5c574424d66abc6ee2832416e84950b9287d25ee6",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "x4fifcmx4m17yft4vnvpxyjz2syawjkgmdmrdghni9u": {
    "status": "bundled_files",
@@ -46030,7 +46046,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:4d46b62231dc66dc26e08d7433949c4fe25e59486d47666fe03de14846445e80",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "xbeanrm72kunrfuucv8c_yksc9g0ibmvosaxu8c-neg": {
    "status": "bundled_files",
@@ -46206,7 +46222,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:9185f39bb7e56c503db93867a5f97b99034fedea6a66a962755182a696be00ec",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "xfluvycvfughzfzddcqsdxdqclhyuwpg-t1nwdw_ite": {
    "status": "ambiguous",
@@ -46371,14 +46387,6 @@
    "branch": "main",
    "digest": "sha256:1363cc07343fe86aab42853b1bd4563288cbcbdf12f1c265b3b3b1afa25c09cb",
    "checked_at": "2026-11-29T06:52:39+00:00"
-  },
-  "xiacqrsax4u7n5--s0rhoqu9h8pcpcgutk1ciuvabaw": {
-   "status": "ambiguous",
-   "archive_path": "other/claude-ally-health-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:26a45c518a5b2d6f967e723391f7171d9ccccc8a8efeecf019ad02b28af39076",
-   "checked_at": "2026-11-30T19:06:28+00:00"
   },
   "xik5wqrnr76-hmklxgfihydgtgqah6wuf96rvp9rlku": {
    "status": "ambiguous",
@@ -46757,7 +46765,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:9a01a91701e6563c67677dde6b66ab30f066a5341d42c21a90ba51d99679274a",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "animate-expo",
    "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
@@ -46808,7 +46816,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:b084baf0a2123f4dd136f2a9371ce76a24b4d2f91f0856a391d67fbc47ac00b4",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "xth7jtytskafg9bpcub6c46xmmes0ewkwhttqcjxueq": {
    "status": "ambiguous",
@@ -46937,14 +46945,6 @@
    "digest": "sha256:3ada40fc2c17bd031f9baaa956414523cf00315ec1c61c9cdb7054356ef15cd5",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
-  "xwkvf2slbc4zhndzwaw7x_8ufg3l2-mqdsziqbjooos": {
-   "status": "bundled_files",
-   "archive_path": "other/clarity-moessimple-dotfiles/SKILL.md",
-   "repo": "moessimple/dotfiles",
-   "branch": "main",
-   "digest": "sha256:6ddb091c98595a7a718842b6877cfa94384df6a72feea50441322070827e684c",
-   "checked_at": "2026-12-02T23:36:56+00:00"
-  },
   "xwlvigybyccp1rsusi4__peew0mwyraigx-rfz0qspg": {
    "status": "upstream_changed",
    "archive_path": "other/review-roadmap-lovrozagar-oat-4/SKILL.md",
@@ -46968,6 +46968,13 @@
    "branch": "main",
    "digest": "sha256:9e9dace009cf3fa8dc8b3fc9af867ba44999289a3fdbd21ac9d9bddf585e29cc",
    "checked_at": "2026-11-30T19:06:28+00:00"
+  },
+  "xwzizlwdoafinhkfg1o8ghrjlkadrg_fq-0m6e2joxg": {
+   "status": "upstream_unavailable",
+   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
+   "archive_path": "other/bun-runtime-mhyahya854-ai-second-brain-univ/SKILL.md",
+   "digest": "sha256:27c101ca25477e7e70442a465d803395910c7264e321157b0ad30bb40e2d319e",
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "xx4-qeyftrztxyxanyg_-ceme_onvf0pe80hz3drbai": {
    "status": "bundled_files",
@@ -47766,7 +47773,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:57ef2682adcb78484e475eeeb1cca9d65427ebf70b6e0d7eb6f1a253f959ed46",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "yh7ly4bmi7rugdzzcgum29qkz-msjxc3qfvguezb5os": {
    "status": "bundled_files",
@@ -48053,7 +48060,7 @@
    "repo": "toanpham2111/kio-agent-system",
    "branch": "main",
    "digest": "sha256:b179dfea06e41d8a953fc07047b42981797fc9793800a9446b9ed4316a574349",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ym981njlnwmhl8ql6kypsgaoirl09wz77zv390w-l3c": {
    "status": "bundled_files",
@@ -48195,7 +48202,7 @@
    "repo": "yverse-studio/claude-setup",
    "branch": "main",
    "digest": "sha256:ddfc68c927f9a482d78cc0e103edb2e2711bc876a5965ff53eabd9a7d308dfab",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ypd6q_vrfqmjogx4fr6gzdfq7ummyfizx1g2hkzti_4": {
    "status": "bundled_files",
@@ -48259,7 +48266,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:f984dc04545e7cab0781fc518e9bc7ed5121175cac15a53707e8fc5bbd97c95f",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "yr6xhmgxfqhyfatjtoi0v_ksoczevdhywsp4p4azvx0": {
    "status": "upstream_changed",
@@ -48340,7 +48347,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:59469635bbbd21acddbc664d95e8d97147f454b2d8f4a0a89c7d2c5afbe67577",
-   "checked_at": "2026-11-27T10:01:29+00:00",
+   "checked_at": "2026-12-04T16:19:14+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "hallmark",
    "description": "Anti-AI-slop design skill for greenfield pages, audits, redesigns, and design extraction from URLs or screenshots. Use when the user asks to build a new app or landing page, wants to redesign something, invokes Hallmark by name, or uses audit/redesign/study."
@@ -48635,7 +48642,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:ee5b1ace6f0d112f7c20e80c9b6c34957fe0c1bd48e2bd7c6e238fde26b654ac",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "ywsb-8cd2ib_2arbbl2u92tcw0ammh-mybhmnt1bflk": {
    "status": "ambiguous",
@@ -48926,7 +48933,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:57f7287bb6d415a551f8b39215704ef6005b423983406fa4f8de23fc4d63b052",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "z5kv8u4avzagmult1z1cduwbvl0zmudq6wkm7szrwm8": {
    "status": "pinned",
@@ -49600,7 +49607,7 @@
    "repo": "prabaharshyam/xplaind",
    "branch": "main",
    "digest": "sha256:ef1e404eb8f5d0a5fcc44a9e4207faec3c121ff663c12c3442a585844acae01c",
-   "checked_at": "2026-11-27T10:01:29+00:00"
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "zkgcvwu_1qysxrdgyjaadasylpm3-haochilzuu1wus": {
    "status": "bundled_files",
@@ -50020,14 +50027,6 @@
    "digest": "sha256:0bfe35cdce6bcab10f93872d0f4fccd36c69ee709cf889642396e1d8f336af98",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
-  "zr-rgoe-kqc99vo-7fbwuvdwwyq2mtcgxadqc4qzxrq": {
-   "status": "ambiguous",
-   "archive_path": "development/claude-code-guide-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
-   "repo": "iamanacarolinarezende/antigravity-awesome-skills",
-   "branch": "main",
-   "digest": "sha256:59acfc2816fa12f5558f8a3784a2979b0c2f0bb0a84eb7cebecf8559278fa1bc",
-   "checked_at": "2026-11-29T06:52:39+00:00"
-  },
   "zr9_hln4arq7cqnjvi9h8wku0e9vhuargnk_l2eujza": {
    "status": "bundled_files",
    "archive_path": "other/json-canvas-errorproofdev-skills/SKILL.md",
@@ -50151,10 +50150,18 @@
    "repo": "todoist/todoist-cli",
    "branch": "main",
    "digest": "sha256:20cf263cd06c468e0a1cc53c23395d0424ea74647a7fcc1ef3fc96be66940ae6",
-   "checked_at": "2026-11-27T10:01:29+00:00",
-   "commit": "2f6a491d3b6b49131d887333b5f1716e1bbd36f8",
+   "checked_at": "2026-12-04T16:19:14+00:00",
+   "commit": "38e2db272ff7a2525d885d3dad2adedf82ff3054",
    "name": "build-feature",
    "description": "Builds a new command, flag or behaviour in thin test-first slices, after settling the open decisions with the owner. Use when asked to \"add\", \"build\", \"implement\", \"support\" or \"create\" something, such as a new command, subcommand or flag."
+  },
+  "zwf2xhxakusco6coulmpvn_avej6mcahztezygqth8w": {
+   "status": "bundled_files",
+   "archive_path": "design/prototype-emilkowalski-skills/SKILL.md",
+   "repo": "emilkowalski/skills",
+   "branch": "main",
+   "digest": "sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
+   "checked_at": "2026-12-04T16:19:14+00:00"
   },
   "zwyi6eimfr8dm5fn_yuo-ctwn4jizk7re9dmucgfmmw": {
    "status": "pinned",

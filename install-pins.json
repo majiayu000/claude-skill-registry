@@ -18826,14 +18826,6 @@
    "digest": "sha256:9c9fecca7f509ff5b0d1b40f9ab349bcd4d18536b02dd179f177eb46d210ef93",
    "checked_at": "2026-11-30T19:06:28+00:00"
   },
-  "g_vfkiadtnx_cnnou_f6cyc-u6ofuzhct-ygzx3nm_s": {
-   "status": "bundled_files",
-   "archive_path": "other/clarify-docs-serpro69-agentstakk-2/SKILL.md",
-   "repo": "serpro69/agentstakk",
-   "branch": "master",
-   "digest": "sha256:76120f129e6e1b56b6c07346efed4aa22f02336ad6db7e865d4019d70407a4a3",
-   "checked_at": "2026-12-04T03:33:40+00:00"
-  },
   "gacasrnrcjnek9g8igorfye-k0jy7nu_qjd63uvujeq": {
    "status": "pinned",
    "path": "skills/gh-image/SKILL.md",
@@ -37487,6 +37479,16 @@
    "archive_path": "skills/skill-creator-charlie-818-clawd/SKILL.md",
    "digest": "sha256:75721bda3535b4e87d528f02de10c7b9f7f9a63ebcdc9de5b0cd588d3323096f",
    "checked_at": "2026-11-30T19:06:28+00:00"
+  },
+  "rvu6ptev6gbc29w2kq1oyqwpec7x-d5uzkmtupmgnjc": {
+   "status": "bundled_files",
+   "path": "testing/skills/bug-trap/SKILL.md",
+   "archive_path": "product/bug-trap-wednesday-solutions-alfred/SKILL.md",
+   "repo": "wednesday-solutions/alfred",
+   "branch": "main",
+   "digest": "sha256:98564de0d374e8aaf5d8e829681e89a5176e9510bb96bb2a22d756ca1fb11093",
+   "checked_at": "2026-12-05T07:18:21+00:00",
+   "commit": "4db650e75bc0aebfe417dc320cdfe68ccff56789"
   },
   "rwbolhquu7awmppidkhj0ch295xmovgcxwt7kybrdew": {
    "status": "upstream_changed",

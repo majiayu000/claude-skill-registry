@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T08:02:32.293809Z",
-  "archive_skill_md_count_raw": 88367,
-  "archive_metadata_count_raw": 402219,
-  "indexed_skill_count_scan_shape": 358742,
-  "registry_skill_count_dedup": 358312,
+  "updated_at": "2026-12-06T07:07:33.371605Z",
+  "archive_skill_md_count_raw": 88369,
+  "archive_metadata_count_raw": 402221,
+  "indexed_skill_count_scan_shape": 358744,
+  "registry_skill_count_dedup": 358314,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -76,7 +76,7 @@
     {
       "name": "development",
       "code": "dev",
-      "count": 55225
+      "count": 55226
     },
     {
       "name": "devops",
@@ -171,7 +171,7 @@
     {
       "name": "productivity",
       "code": "pro",
-      "count": 8481
+      "count": 8482
     },
     {
       "name": "quality",
@@ -209,7 +209,7 @@
       "count": 2418
     }
   ],
-  "unique_repo_count": 16440,
+  "unique_repo_count": 16442,
   "official_skill_count": 35,
   "top_repositories": [
     {
@@ -254,7 +254,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 226871,
+  "independent_skill_count": 226873,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 170
@@ -266,14 +266,14 @@
     "partial": 1
   },
   "index_size_bytes": 324,
-  "index_size_gzip_bytes": 212,
+  "index_size_gzip_bytes": 213,
   "search_shard_count": 15,
-  "search_largest_shard_bytes": 8388654,
+  "search_largest_shard_bytes": 8388675,
   "search_largest_shard_gzip_bytes": 1977669,
   "category_shard_count": 71,
   "category_largest_part_bytes": 8388685,
-  "category_largest_part_gzip_bytes": 1975540,
-  "lite_index_count": 358742,
+  "category_largest_part_gzip_bytes": 1975542,
+  "lite_index_count": 358744,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4286247,
   "lite_index_gzip_size_bytes": 817808,
@@ -281,21 +281,21 @@
   "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 13,
   "quality_largest_shard_bytes": 8388708,
-  "quality_largest_shard_gzip_bytes": 1540293,
+  "quality_largest_shard_gzip_bytes": 1540287,
   "security_index_size_bytes": 368,
   "security_index_gzip_size_bytes": 238,
   "security_shard_count": 19,
-  "security_largest_shard_bytes": 8388722,
-  "security_largest_shard_gzip_bytes": 1977070,
+  "security_largest_shard_bytes": 8388708,
+  "security_largest_shard_gzip_bytes": 1976957,
   "ranking_index_size_bytes": 364,
-  "ranking_index_gzip_size_bytes": 237,
+  "ranking_index_gzip_size_bytes": 239,
   "ranking_shard_count": 11,
-  "ranking_largest_shard_bytes": 8388712,
-  "ranking_largest_shard_gzip_bytes": 1758261,
+  "ranking_largest_shard_bytes": 8388716,
+  "ranking_largest_shard_gzip_bytes": 1758232,
   "largest_generated_file_bytes": 11189176,
   "security_scan": {
-    "total": 88365,
-    "passed": 88365,
+    "total": 88367,
+    "passed": 88367,
     "failed": 0
   }
 }

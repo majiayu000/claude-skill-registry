@@ -1,7 +1,7 @@
 {
-  "discovered_at": "2026-12-05T06:55:27.196564Z",
+  "discovered_at": "2026-12-06T06:42:52.329513Z",
   "total_repos": 300,
-  "total_skills": 108,
+  "total_skills": 2,
   "scanned_repos": 300,
   "limits": {
     "max_repos": 300,
@@ -130,7 +130,6 @@
     "alchaincyf/zhang-yiming-skill",
     "alchaincyf/zhangxuefeng-skill",
     "alexgreensh/anidoodle",
-    "alexgreensh/attention-span",
     "alirezarezvani/claude-skills",
     "alookai/alook",
     "amElnagdy/delegate-skills",
@@ -195,6 +194,7 @@
     "hypnguyen1209/offensive-claude",
     "iart-ai/motion-skills",
     "ikaijua/Awesome-AITools",
+    "ilang-ai/Imprint",
     "ilang-ai/autocode",
     "ilyautov/humanizer-ru",
     "jabrena/plinth",
@@ -219,7 +219,6 @@
     "latent-spaces/brag",
     "levi-qiao/longgraph-skill",
     "levnikolaevich/claude-code-skills",
-    "lisresearchgroup/math-rsi",
     "liustack/modlens",
     "ljagiello/ctf-skills",
     "longbridge/skills",
@@ -235,6 +234,7 @@
     "michtio/craftcms-claude-skills",
     "microsoft/power-platform-skills",
     "mliu98/awesome-human-distillation",
+    "mohitagw15856/pm-claude-skills",
     "morganlinton/BeautifulRust",
     "motiful/product-shots",
     "mxyhi/ok-skills",
@@ -314,436 +314,12 @@
   ],
   "skills": [
     {
-      "repo": "Claude-Guardian/Claude-Guardian",
-      "path": "skills/claude-guardian/SKILL.md"
+      "repo": "c2g-dev/city2graph",
+      "path": "skills/city2graph/SKILL.md"
     },
     {
-      "repo": "Illyism/seo-skills",
-      "path": "seo/google-search-console/SKILL.md"
-    },
-    {
-      "repo": "JasonColapietro/suede-creator-skills",
-      "path": "skills/suede-app-rea/SKILL.md"
-    },
-    {
-      "repo": "Jeffallan/claude-skills",
-      "path": "plugin/skills/playwright-recording-processor/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/pacing-monitor/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/meta-ads-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/cpa-diagnostics/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/reddit-ads-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/roas-forecasting/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/tiktok-ads-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/anomaly-detection/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/ad-spend-allocator/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/search-term-mining/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/landing-page-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/content-repurposer/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/linkedin-ads-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/wasted-spend-finder/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/ai-visibility-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/competitor-teardown/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/channel-mix-optimizer/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/content-aeo-optimizer/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/email-sequence-writer/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/weekly-account-summary/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/utm-tracking-generator/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/icp-research-assistant/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/budget-scenario-planner/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/quality-score-breakdown/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/brand-answer-monitoring/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/conversion-path-analysis/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/device-performance-split/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/client-report-narratives/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/account-structure-review/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/performance-benchmarking/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/programmatic-seo-builder/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/geo-performance-analysis/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/ad-copy-variant-generator/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/programmatic-seo-playbook/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/audience-overlap-analysis/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/citation-source-gap-finder/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/creative-fatigue-detection/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/microsoft-ads-search-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/retargeting-window-analysis/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/attribution-model-comparison/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/bid-strategy-recommendations/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/competitor-creative-analysis/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/frequency-cap-recommendations/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/day-hour-performance-breakdown/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/campaign-naming-convention-builder/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
-      "path": "skills/ab-test-analyzer/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/seo-audit/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/seo-vs-ads/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/rank-tracking/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/content-brief/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/ai-visibility/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/backlink-check/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/competitor-gap/SKILL.md"
-    },
-    {
-      "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
-      "path": "skills/keyword-research/SKILL.md"
-    },
-    {
-      "repo": "alirezarezvani/claude-skills",
-      "path": "engineering/figure-view/SKILL.md"
-    },
-    {
-      "repo": "backnotprop/pstack",
-      "path": "skills/no-prose/SKILL.md"
-    },
-    {
-      "repo": "devcelio/resume-template",
-      "path": "skills/build-pdf/SKILL.md"
-    },
-    {
-      "repo": "devcelio/resume-template",
-      "path": "skills/create-resume/SKILL.md"
-    },
-    {
-      "repo": "devcelio/resume-template",
-      "path": "skills/tailor-resume/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/firecrawl-claude-plugin",
-      "path": "skills/coupon-codes/SKILL.md"
-    },
-    {
-      "repo": "getaero-io/gtm-eng-skills",
-      "path": "skills/build-view/SKILL.md"
-    },
-    {
-      "repo": "google/elephant-goldfish-model",
-      "path": "openai/skills/egm-in-chat/SKILL.md"
-    },
-    {
-      "repo": "sickn33/agentic-awesome-skills",
-      "path": "skills/a2a/SKILL.md"
-    },
-    {
-      "repo": "taxueseek/argo",
-      "path": "SKILL.md"
-    },
-    {
-      "repo": "taxueseek/argo",
-      "path": "sub-skills/local-seek/SKILL.md"
-    },
-    {
-      "repo": "taxueseek/argo",
-      "path": "sub-skills/argo-wide-research/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "testing/skills/bug-trap/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "review/skills/code-check/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "review/skills/never-twice/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "review/skills/safe-to-merge/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "testing/skills/dont-break-it/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "testing/skills/fix-it-for-real/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/audit-a-module/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "testing/skills/click-everything/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/stay-in-the-lines/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/plan-from-scratch/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/deploy-without-fear/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/learn-this-codebase/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/see-what-a-change-breaks/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "testing/skills/test-like-a-user/SKILL.md"
-    },
-    {
-      "repo": "wednesday-solutions/alfred",
-      "path": "codebase/skills/tests-for-old-code/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-1/description-first/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-3/dot-claude/skills/changelog/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-1/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-6/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-7/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/solutions/i-capstone/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-3/project/dot-claude/skills/changelog/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-9/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-7/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-5/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-4/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-3/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-1/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-8/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-5/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-2/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-4/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-6/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-7/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-8/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-3/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-6/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/i-capstone/project/dot-claude/skills/add-menu-item/SKILL.md"
-    },
-    {
-      "repo": "wesammustafa/Claude-Code-Quest",
-      "path": "courses/real-world/practice-template/lessons/a-capstone/project/dot-claude/skills/add-menu-item/SKILL.md"
+      "repo": "ilang-ai/Imprint",
+      "path": "skills/imprint/SKILL.md"
     }
   ]
 }

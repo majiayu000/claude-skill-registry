@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "runs": 230,
-  "updated_at": "2026-12-05T06:55:27.196564Z",
+  "runs": 231,
+  "updated_at": "2026-12-06T06:43:52.851609Z",
   "repo_priors": {
     "shanraisshan/claude-code-best-practice": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 360,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 69661,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 69682,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wshobson/agents": {
-      "seen_runs": 118,
-      "selected_runs": 110,
+      "seen_runs": 119,
+      "selected_runs": 111,
       "downloaded_skills": 3404,
-      "topic_hits": 150,
+      "topic_hits": 151,
       "code_hits": 0,
-      "max_stars": 43228,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 43251,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sickn33/antigravity-awesome-skills": {
       "seen_runs": 74,
@@ -40,49 +40,49 @@
       "last_seen_at": "2026-05-23T03:35:32.115033Z"
     },
     "VoltAgent/awesome-agent-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 392,
+      "topic_hits": 394,
       "code_hits": 0,
-      "max_stars": 37797,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 37846,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alirezarezvani/claude-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 658,
-      "topic_hits": 392,
+      "topic_hits": 394,
       "code_hits": 0,
-      "max_stars": 30918,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 30958,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wanshuiyin/Auto-claude-code-research-in-sleep": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3911,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 20434,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 20477,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zebbern/claude-code-guide": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1087,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 4735,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4738,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "parcadei/Continuous-Claude-v3": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3925,
-      "topic_hits": 376,
+      "topic_hits": 378,
       "code_hits": 0,
       "max_stars": 3956,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "KhazP/vibe-coding-prompt-template": {
       "seen_runs": 116,
@@ -94,22 +94,22 @@
       "last_seen_at": "2026-08-20T01:46:55.457830Z"
     },
     "rohitg00/pro-workflow": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1239,
-      "topic_hits": 376,
+      "topic_hits": 378,
       "code_hits": 0,
       "max_stars": 2976,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ljagiello/ctf-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 401,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 3842,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3844,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "theDakshJaitly/mex": {
       "seen_runs": 62,
@@ -121,94 +121,94 @@
       "last_seen_at": "2026-06-21T04:52:12.111931Z"
     },
     "23blocks-OS/ai-maestro": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 1,
-      "topic_hits": 196,
-      "code_hits": 0,
-      "max_stars": 864,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "keskinonur/claude-code-ios-dev-guide": {
-      "seen_runs": 196,
-      "selected_runs": 188,
-      "downloaded_skills": 0,
-      "topic_hits": 188,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 868,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "keskinonur/claude-code-ios-dev-guide": {
+      "seen_runs": 197,
+      "selected_runs": 189,
+      "downloaded_skills": 0,
+      "topic_hits": 189,
+      "code_hits": 0,
+      "max_stars": 869,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wondelai/skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1757,
-      "topic_hits": 384,
+      "topic_hits": 386,
       "code_hits": 0,
-      "max_stars": 2947,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3035,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "a5c-ai/babysitter": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3623,
-      "topic_hits": 392,
+      "topic_hits": 394,
       "code_hits": 19,
-      "max_stars": 1956,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1957,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "jiweiyeah/Skills-Manager": {
-      "seen_runs": 195,
-      "selected_runs": 187,
+      "seen_runs": 196,
+      "selected_runs": 188,
       "downloaded_skills": 1,
-      "topic_hits": 195,
+      "topic_hits": 196,
       "code_hits": 0,
       "max_stars": 1073,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "decebals/claude-code-java": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 738,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 783,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 784,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "VikashLoomba/copilot-mcp": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 329,
+      "topic_hits": 330,
       "code_hits": 0,
       "max_stars": 508,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "mliu98/awesome-human-distillation": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 766,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "levnikolaevich/claude-code-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 4167,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 599,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Weizhena/Deep-Research-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 820,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 2658,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2664,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "jabrena/cursor-rules-java": {
       "seen_runs": 65,
@@ -220,67 +220,67 @@
       "last_seen_at": "2026-06-29T04:34:31.257978Z"
     },
     "nWave-ai/nWave": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 4205,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 638,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kazukinagata/shinkoku": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 984,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 373,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "marketingjuliancongdanh79-pixel/skill-generator": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 21,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 342,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tzachbon/smart-ralph": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1232,
-      "topic_hits": 317,
+      "topic_hits": 318,
       "code_hits": 0,
       "max_stars": 567,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "karanb192/awesome-claude-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 313,
+      "topic_hits": 314,
       "code_hits": 0,
-      "max_stars": 618,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 619,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "oliver-kriska/claude-elixir-phoenix": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2344,
-      "topic_hits": 329,
+      "topic_hits": 330,
       "code_hits": 0,
       "max_stars": 580,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "browser-act/skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1483,
-      "topic_hits": 341,
+      "topic_hits": 343,
       "code_hits": 0,
-      "max_stars": 6463,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6465,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "BrianRWagner/ai-marketing-claude-code-skills": {
       "seen_runs": 184,
@@ -292,247 +292,247 @@
       "last_seen_at": "2026-11-22T11:44:02.365816Z"
     },
     "mxyhi/ok-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1907,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 0,
       "max_stars": 519,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ombulabs/claude-code_rails-upgrade-skill": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 63,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 415,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "giuseppe-trisciuoglio/developer-kit": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3842,
-      "topic_hits": 230,
+      "topic_hits": 231,
       "code_hits": 0,
-      "max_stars": 374,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 375,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "y49/tlive": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 43,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 216,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "gbessoni/seobuild-onpage": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 268,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JayantDevkar/claude-code-karma": {
-      "seen_runs": 189,
-      "selected_runs": 188,
+      "seen_runs": 190,
+      "selected_runs": 189,
       "downloaded_skills": 12,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 342,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "microsoft/power-platform-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1656,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 1211,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1212,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "LukasNiessen/terrashark": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 39,
-      "topic_hits": 247,
+      "topic_hits": 248,
       "code_hits": 0,
       "max_stars": 722,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "aofp/yume": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 155,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "secondsky/claude-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 4021,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 257,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "AlpacaLabsLLC/skills-for-architects": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 1537,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 455,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 461,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nexscope-ai/eCommerce-Skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3561,
-      "topic_hits": 301,
+      "topic_hits": 302,
       "code_hits": 0,
-      "max_stars": 1621,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1629,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "bitwize-music-studio/claude-ai-music-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2128,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 738,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 743,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "haddock-development/claude-reflect-system": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 80,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 387,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 388,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ToluVictor/canvas-apps-tools": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 39,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 152,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wrsmith108/linear-claude-skill": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 142,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "damionrashford/RivalSearchMCP": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 45,
-      "topic_hits": 194,
+      "topic_hits": 195,
       "code_hits": 0,
       "max_stars": 142,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ilang-ai/autocode": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2710,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 109,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "claude-world/claude-skill-antivirus": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 61,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 87,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "claude-world/director-mode-lite": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1252,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 82,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "fvadicamo/dev-agent-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 202,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 73,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Ashad001/remotion-transitions": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 72,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tamtom/play-console-cli": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 0,
       "max_stars": 304,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "avibebuilder/claude-prime": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 834,
-      "topic_hits": 201,
+      "topic_hits": 202,
       "code_hits": 0,
       "max_stars": 141,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kromahlusenii-ops/ham": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 80,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 73,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "2389-research/claude-plugins": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 1,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 109,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Tibsfox/gsd-skill-creator": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3958,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 72,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alec-c4/claude-rails-dev": {
       "seen_runs": 188,
@@ -571,13 +571,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "baidu-netdisk/bdpan-storage": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 61,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 0,
-      "max_stars": 380,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 382,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "radekamirko/C.R.I.S.P": {
       "seen_runs": 188,
@@ -616,13 +616,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "oprogramadorreal/optimus-claude": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 636,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 75,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sequenzia/agent-alchemy": {
       "seen_runs": 188,
@@ -634,13 +634,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "michtio/craftcms-claude-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 318,
-      "topic_hits": 197,
+      "topic_hits": 198,
       "code_hits": 0,
       "max_stars": 93,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "theogbrand/yoink": {
       "seen_runs": 172,
@@ -670,13 +670,13 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "Hainrixz/skill-vault": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 82,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Othmane-Khadri/gtm-engineer-playbook": {
       "seen_runs": 193,
@@ -760,13 +760,13 @@
       "last_seen_at": "2026-05-27T04:33:13.147929Z"
     },
     "khendzel/skills-janitor": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 304,
-      "topic_hits": 193,
+      "topic_hits": 194,
       "code_hits": 0,
       "max_stars": 153,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Shelpuk-AI-Technology-Consulting/agent-skill-tdd": {
       "seen_runs": 156,
@@ -940,13 +940,13 @@
       "last_seen_at": "2026-04-19T01:55:30.558920Z"
     },
     "MetcalfSolutions/Satori": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 44,
-      "topic_hits": 198,
+      "topic_hits": 199,
       "code_hits": 0,
       "max_stars": 127,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "maigentic/stratarts": {
       "seen_runs": 188,
@@ -994,13 +994,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "flysheep-ai/education-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 200,
-      "topic_hits": 201,
+      "topic_hits": 202,
       "code_hits": 0,
       "max_stars": 133,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "2dubu/liquid-glass": {
       "seen_runs": 105,
@@ -1165,13 +1165,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "REMvisual/claude-handoff": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 89,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "johnkozaris/jko-claude-plugins": {
       "seen_runs": 64,
@@ -1273,22 +1273,22 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "dream-num/skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 99,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 83,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "gcpdev/llm-council-skill": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 41,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 518,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 522,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tuan3w/obsidian-vault-agent": {
       "seen_runs": 187,
@@ -1354,13 +1354,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "ahacker-1/cre-agent-skills": {
-      "seen_runs": 189,
-      "selected_runs": 181,
+      "seen_runs": 190,
+      "selected_runs": 182,
       "downloaded_skills": 230,
-      "topic_hits": 181,
+      "topic_hits": 182,
       "code_hits": 0,
       "max_stars": 153,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "huzaifa525/claude-code-optimizer": {
       "seen_runs": 37,
@@ -1372,13 +1372,13 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "meshy-dev/meshy-3d-agent": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 120,
-      "topic_hits": 200,
+      "topic_hits": 201,
       "code_hits": 0,
-      "max_stars": 139,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 142,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "proyecto26/autoresearch-ai-plugin": {
       "seen_runs": 46,
@@ -1471,13 +1471,13 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "getaero-io/gtm-eng-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 418,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 90,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tmssoftware/skills": {
       "seen_runs": 83,
@@ -1804,22 +1804,22 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "thedotmack/claude-mem": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 443,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 121783,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 121900,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "code-yeongyu/oh-my-openagent": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 155,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 71329,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 71333,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "qwibitai/nanoclaw": {
       "seen_runs": 21,
@@ -1831,67 +1831,67 @@
       "last_seen_at": "2026-05-04T02:20:36.627747Z"
     },
     "OthmanAdi/planning-with-files": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 618,
-      "topic_hits": 297,
+      "topic_hits": 299,
       "code_hits": 0,
-      "max_stars": 28366,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 28377,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "K-Dense-AI/scientific-agent-skills": {
-      "seen_runs": 189,
-      "selected_runs": 188,
+      "seen_runs": 190,
+      "selected_runs": 189,
       "downloaded_skills": 4123,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 59595,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 59685,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JimLiu/baoyu-skills": {
-      "seen_runs": 189,
-      "selected_runs": 188,
+      "seen_runs": 190,
+      "selected_runs": 189,
       "downloaded_skills": 914,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 0,
-      "max_stars": 28224,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 28242,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "NevaMind-AI/memU": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 14663,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "yusufkaraaslan/Skill_Seekers": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 106,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 15409,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 15414,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "travisvn/awesome-claude-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 16010,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 16018,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "teng-lin/notebooklm-py": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 20482,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 20498,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Lum1104/Understand-Anything": {
       "seen_runs": 49,
@@ -1903,76 +1903,76 @@
       "last_seen_at": "2026-06-08T04:40:12.291893Z"
     },
     "Jeffallan/claude-skills": {
-      "seen_runs": 189,
-      "selected_runs": 188,
+      "seen_runs": 190,
+      "selected_runs": 189,
       "downloaded_skills": 2716,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 12609,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 12611,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Orchestra-Research/AI-Research-SKILLs": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 3658,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 8,
-      "max_stars": 15021,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 15041,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ikaijua/Awesome-AITools": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 0,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 6406,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6410,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nidhinjs/prompt-master": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 16582,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 16605,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "gosom/google-maps-scraper": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 0,
-      "max_stars": 8627,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 8640,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "deanpeters/Product-Manager-Skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 2009,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 8262,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 8275,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "glitternetwork/pinme": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 160,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 3766,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "davepoon/buildwithclaude": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 4002,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 3833,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3834,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "lackeyjb/playwright-skill": {
       "seen_runs": 124,
@@ -1984,31 +1984,31 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "codeaashu/claude-code": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 39,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 3467,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3472,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "addyosmani/web-quality-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 234,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 3173,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3174,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "timescale/pg-aiguide": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 324,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 1891,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1892,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "maxritter/pilot-shell": {
       "seen_runs": 133,
@@ -2020,13 +2020,13 @@
       "last_seen_at": "2026-10-22T05:17:23.149805Z"
     },
     "antonbabenko/terraform-skill": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 41,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
-      "max_stars": 2522,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2523,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "foryourhealth111-pixel/Vibe-Skills": {
       "seen_runs": 24,
@@ -2038,22 +2038,22 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "feiskyer/claude-code-settings": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 852,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 1689,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1690,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "geekjourneyx/md2wechat-skill": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 82,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
       "max_stars": 3837,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ComposioHQ/awesome-claude-plugins": {
       "seen_runs": 76,
@@ -2065,13 +2065,13 @@
       "last_seen_at": "2026-07-10T03:57:18.825985Z"
     },
     "Prat011/awesome-llm-skills": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 1269,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 1900,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1904,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "itsmostafa/aws-agent-skills": {
       "seen_runs": 187,
@@ -2101,22 +2101,22 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "Natively-AI-assistant/natively-cluely-ai-assistant": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 112,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 3456,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3461,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "BayramAnnakov/claude-reflect": {
-      "seen_runs": 188,
-      "selected_runs": 188,
+      "seen_runs": 189,
+      "selected_runs": 189,
       "downloaded_skills": 41,
-      "topic_hits": 188,
+      "topic_hits": 189,
       "code_hits": 0,
-      "max_stars": 2014,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2015,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "instavm/coderunner": {
       "seen_runs": 183,
@@ -2191,13 +2191,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "zanwei/design-dna": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 40,
-      "topic_hits": 204,
+      "topic_hits": 205,
       "code_hits": 2,
-      "max_stars": 2196,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2202,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "mhattingpete/claude-skills-marketplace": {
       "seen_runs": 173,
@@ -2299,13 +2299,13 @@
       "last_seen_at": "2026-10-27T05:41:24.000295Z"
     },
     "romainsimon/paperasse": {
-      "seen_runs": 196,
-      "selected_runs": 188,
+      "seen_runs": 197,
+      "selected_runs": 189,
       "downloaded_skills": 233,
-      "topic_hits": 196,
+      "topic_hits": 197,
       "code_hits": 0,
       "max_stars": 2653,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "memvid/claude-brain": {
       "seen_runs": 159,
@@ -2740,13 +2740,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "arvindrk/extract-design-system": {
-      "seen_runs": 194,
-      "selected_runs": 186,
+      "seen_runs": 195,
+      "selected_runs": 187,
       "downloaded_skills": 39,
-      "topic_hits": 202,
+      "topic_hits": 203,
       "code_hits": 0,
-      "max_stars": 368,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 371,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nelson820125/iforgeai": {
       "seen_runs": 20,
@@ -2785,13 +2785,13 @@
       "last_seen_at": "2026-04-16T01:59:07.479180Z"
     },
     "omergocmen/vibe-coder-kit": {
-      "seen_runs": 193,
-      "selected_runs": 185,
+      "seen_runs": 194,
+      "selected_runs": 186,
       "downloaded_skills": 333,
-      "topic_hits": 185,
+      "topic_hits": 186,
       "code_hits": 0,
       "max_stars": 102,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "leejpsd/typescript-react-patterns": {
       "seen_runs": 75,
@@ -2848,13 +2848,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "DheerG/swarms": {
-      "seen_runs": 177,
-      "selected_runs": 177,
+      "seen_runs": 178,
+      "selected_runs": 178,
       "downloaded_skills": 305,
-      "topic_hits": 177,
+      "topic_hits": 178,
       "code_hits": 0,
       "max_stars": 86,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "aayushsoam/motionsites.ai": {
       "seen_runs": 32,
@@ -2875,13 +2875,13 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "shanraisshan/claude-code-hooks": {
-      "seen_runs": 190,
-      "selected_runs": 182,
+      "seen_runs": 191,
+      "selected_runs": 183,
       "downloaded_skills": 0,
-      "topic_hits": 182,
+      "topic_hits": 183,
       "code_hits": 0,
       "max_stars": 576,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "respira-press/claude-skills-wordpress": {
       "seen_runs": 15,
@@ -2947,13 +2947,13 @@
       "last_seen_at": "2026-07-21T03:16:09.282191Z"
     },
     "ronnythedev/dotnet-clean-architecture-skills": {
-      "seen_runs": 187,
-      "selected_runs": 179,
+      "seen_runs": 188,
+      "selected_runs": 180,
       "downloaded_skills": 928,
-      "topic_hits": 179,
+      "topic_hits": 180,
       "code_hits": 0,
       "max_stars": 79,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "backblaze-labs/claude-skill-b2-cloud-storage": {
       "seen_runs": 22,
@@ -2974,40 +2974,40 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "jeecgboot/skills": {
-      "seen_runs": 186,
-      "selected_runs": 178,
+      "seen_runs": 187,
+      "selected_runs": 179,
       "downloaded_skills": 309,
-      "topic_hits": 178,
+      "topic_hits": 179,
       "code_hits": 0,
       "max_stars": 255,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ginuim/skill-base": {
-      "seen_runs": 186,
-      "selected_runs": 178,
+      "seen_runs": 187,
+      "selected_runs": 179,
       "downloaded_skills": 3,
-      "topic_hits": 183,
+      "topic_hits": 184,
       "code_hits": 0,
       "max_stars": 123,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JuneYaooo/gpt-image2-ppt-skills": {
-      "seen_runs": 179,
-      "selected_runs": 178,
+      "seen_runs": 180,
+      "selected_runs": 179,
       "downloaded_skills": 27,
-      "topic_hits": 178,
+      "topic_hits": 179,
       "code_hits": 0,
-      "max_stars": 1518,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1520,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JuneYaooo/social-account-doctor": {
-      "seen_runs": 179,
-      "selected_runs": 178,
+      "seen_runs": 180,
+      "selected_runs": 179,
       "downloaded_skills": 10,
-      "topic_hits": 178,
+      "topic_hits": 179,
       "code_hits": 0,
       "max_stars": 413,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "bjwanneng/veriflow-cc": {
       "seen_runs": 176,
@@ -3019,13 +3019,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "SnailSploit/Claude-Red": {
-      "seen_runs": 186,
-      "selected_runs": 178,
+      "seen_runs": 187,
+      "selected_runs": 179,
       "downloaded_skills": 55,
-      "topic_hits": 178,
+      "topic_hits": 179,
       "code_hits": 0,
-      "max_stars": 11924,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 11938,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "imarvinle/Claude-Pro": {
       "seen_runs": 85,
@@ -3046,13 +3046,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "JuneYaooo/xhs-writer-skill": {
-      "seen_runs": 177,
-      "selected_runs": 176,
+      "seen_runs": 178,
+      "selected_runs": 177,
       "downloaded_skills": 29,
-      "topic_hits": 176,
+      "topic_hits": 177,
       "code_hits": 0,
-      "max_stars": 223,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 224,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "worldwonderer/oh-story-claudecode": {
       "seen_runs": 107,
@@ -3091,13 +3091,13 @@
       "last_seen_at": "2026-11-09T06:39:18.809774Z"
     },
     "chengzhongwei/Prompt-sensei": {
-      "seen_runs": 181,
-      "selected_runs": 173,
+      "seen_runs": 182,
+      "selected_runs": 174,
       "downloaded_skills": 19,
-      "topic_hits": 181,
+      "topic_hits": 182,
       "code_hits": 0,
       "max_stars": 119,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "2389-research/simmer": {
       "seen_runs": 39,
@@ -3145,13 +3145,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "dembrandt/dembrandt-skills": {
-      "seen_runs": 167,
-      "selected_runs": 159,
+      "seen_runs": 168,
+      "selected_runs": 160,
       "downloaded_skills": 378,
-      "topic_hits": 173,
+      "topic_hits": 174,
       "code_hits": 0,
       "max_stars": 253,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "OdradekAI/bundles-forge": {
       "seen_runs": 45,
@@ -3190,13 +3190,13 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "ciembor/agent-rules-books": {
-      "seen_runs": 175,
-      "selected_runs": 167,
+      "seen_runs": 176,
+      "selected_runs": 168,
       "downloaded_skills": 14,
-      "topic_hits": 183,
+      "topic_hits": 184,
       "code_hits": 0,
-      "max_stars": 3434,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3441,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nostrband/ServiceGraph": {
       "seen_runs": 169,
@@ -3253,13 +3253,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "scdenney/open-science-skills": {
-      "seen_runs": 175,
-      "selected_runs": 167,
+      "seen_runs": 176,
+      "selected_runs": 168,
       "downloaded_skills": 302,
-      "topic_hits": 167,
+      "topic_hits": 168,
       "code_hits": 0,
       "max_stars": 73,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "redhat-community-ai-tools/claude-code-setup-evaluator": {
       "seen_runs": 30,
@@ -3307,13 +3307,13 @@
       "last_seen_at": "2026-11-27T08:20:50.400817Z"
     },
     "nanocoai/nanoclaw": {
-      "seen_runs": 175,
-      "selected_runs": 167,
+      "seen_runs": 176,
+      "selected_runs": 168,
       "downloaded_skills": 1139,
-      "topic_hits": 167,
+      "topic_hits": 168,
       "code_hits": 0,
-      "max_stars": 31214,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 31215,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nowork-studio/toprank": {
       "seen_runs": 13,
@@ -3325,13 +3325,13 @@
       "last_seen_at": "2026-05-24T04:14:58.954855Z"
     },
     "WenyuChiou/awesome-agentic-ai-zh": {
-      "seen_runs": 175,
-      "selected_runs": 167,
+      "seen_runs": 176,
+      "selected_runs": 168,
       "downloaded_skills": 1,
-      "topic_hits": 167,
+      "topic_hits": 168,
       "code_hits": 0,
-      "max_stars": 9104,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 9135,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "jherrodthomas/robotics-skills-suite": {
       "seen_runs": 46,
@@ -3379,13 +3379,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "hqhq1025/skill-optimizer": {
-      "seen_runs": 172,
-      "selected_runs": 164,
+      "seen_runs": 173,
+      "selected_runs": 165,
       "downloaded_skills": 51,
-      "topic_hits": 180,
+      "topic_hits": 181,
       "code_hits": 0,
-      "max_stars": 198,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 200,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ursazoo/lanhu-to-code": {
       "seen_runs": 69,
@@ -3406,13 +3406,13 @@
       "last_seen_at": "2026-11-12T07:43:24.539120Z"
     },
     "adityaarsharma/youtube-marketing-skills": {
-      "seen_runs": 171,
-      "selected_runs": 163,
+      "seen_runs": 172,
+      "selected_runs": 164,
       "downloaded_skills": 8,
-      "topic_hits": 163,
+      "topic_hits": 164,
       "code_hits": 0,
       "max_stars": 94,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "BharathKumarSuresh/claude-design-system-hooks": {
       "seen_runs": 4,
@@ -3460,40 +3460,40 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "hypnguyen1209/offensive-claude": {
-      "seen_runs": 166,
-      "selected_runs": 158,
+      "seen_runs": 167,
+      "selected_runs": 159,
       "downloaded_skills": 216,
-      "topic_hits": 158,
+      "topic_hits": 159,
       "code_hits": 0,
       "max_stars": 437,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "mohitagw15856/pm-claude-skills": {
-      "seen_runs": 161,
-      "selected_runs": 154,
+      "seen_runs": 162,
+      "selected_runs": 155,
       "downloaded_skills": 1427,
-      "topic_hits": 161,
+      "topic_hits": 162,
       "code_hits": 3,
-      "max_stars": 1614,
-      "last_seen_at": "2026-12-04T01:43:39.581412Z"
+      "max_stars": 1644,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Klotzkette/claude-fuer-deutsches-recht": {
-      "seen_runs": 161,
-      "selected_runs": 158,
+      "seen_runs": 162,
+      "selected_runs": 159,
       "downloaded_skills": 1708,
-      "topic_hits": 158,
+      "topic_hits": 159,
       "code_hits": 20,
-      "max_stars": 2005,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2014,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "elementalsouls/Claude-BugHunter": {
-      "seen_runs": 164,
-      "selected_runs": 156,
+      "seen_runs": 165,
+      "selected_runs": 157,
       "downloaded_skills": 402,
-      "topic_hits": 156,
+      "topic_hits": 157,
       "code_hits": 0,
-      "max_stars": 35402,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 35609,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "larajuniorlara/Claude-Design-Studio": {
       "seen_runs": 2,
@@ -3514,13 +3514,13 @@
       "last_seen_at": "2026-05-25T04:30:09.993570Z"
     },
     "Frappucc1no/recall-loom": {
-      "seen_runs": 154,
-      "selected_runs": 154,
+      "seen_runs": 155,
+      "selected_runs": 155,
       "downloaded_skills": 7,
-      "topic_hits": 168,
+      "topic_hits": 169,
       "code_hits": 0,
       "max_stars": 156,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "majiayu000/claude-arsenal": {
       "seen_runs": 5,
@@ -3541,13 +3541,13 @@
       "last_seen_at": "2026-08-12T02:29:32.489626Z"
     },
     "existential-birds/beagle": {
-      "seen_runs": 160,
-      "selected_runs": 152,
+      "seen_runs": 161,
+      "selected_runs": 153,
       "downloaded_skills": 571,
-      "topic_hits": 153,
+      "topic_hits": 154,
       "code_hits": 0,
       "max_stars": 92,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zhristophe/Claude-Mythos-AI-Anthropic-App": {
       "seen_runs": 8,
@@ -3559,13 +3559,13 @@
       "last_seen_at": "2026-06-03T04:46:54.936780Z"
     },
     "alookai/alook": {
-      "seen_runs": 160,
-      "selected_runs": 152,
+      "seen_runs": 161,
+      "selected_runs": 153,
       "downloaded_skills": 0,
-      "topic_hits": 152,
+      "topic_hits": 153,
       "code_hits": 0,
-      "max_stars": 1552,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1555,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "rampstackco/claude-skills": {
       "seen_runs": 146,
@@ -3595,31 +3595,31 @@
       "last_seen_at": "2026-06-09T04:10:07.333767Z"
     },
     "longbridge/skills": {
-      "seen_runs": 158,
-      "selected_runs": 150,
+      "seen_runs": 159,
+      "selected_runs": 151,
       "downloaded_skills": 309,
-      "topic_hits": 158,
+      "topic_hits": 159,
       "code_hits": 0,
       "max_stars": 78,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "activeloopai/hivemind": {
-      "seen_runs": 158,
-      "selected_runs": 150,
+      "seen_runs": 159,
+      "selected_runs": 151,
       "downloaded_skills": 29,
-      "topic_hits": 150,
+      "topic_hits": 151,
       "code_hits": 0,
-      "max_stars": 1664,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1665,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "majiayu000/spellbook": {
-      "seen_runs": 157,
-      "selected_runs": 149,
+      "seen_runs": 158,
+      "selected_runs": 150,
       "downloaded_skills": 190,
-      "topic_hits": 165,
+      "topic_hits": 166,
       "code_hits": 3,
       "max_stars": 303,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JuneYaooo/nihaixia": {
       "seen_runs": 3,
@@ -3703,22 +3703,22 @@
       "last_seen_at": "2026-06-02T04:38:18.315515Z"
     },
     "CesiumGS/cesiumjs-skills": {
-      "seen_runs": 146,
-      "selected_runs": 146,
+      "seen_runs": 147,
+      "selected_runs": 147,
       "downloaded_skills": 15,
-      "topic_hits": 154,
+      "topic_hits": 155,
       "code_hits": 0,
       "max_stars": 199,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Kaelio/ktx": {
-      "seen_runs": 147,
-      "selected_runs": 146,
+      "seen_runs": 148,
+      "selected_runs": 147,
       "downloaded_skills": 16,
-      "topic_hits": 154,
+      "topic_hits": 155,
       "code_hits": 0,
-      "max_stars": 1650,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1651,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JuneYaooo/nihaisha-tcm": {
       "seen_runs": 3,
@@ -3757,13 +3757,13 @@
       "last_seen_at": "2026-10-18T09:02:37.652382Z"
     },
     "ComPDFKit/compdf-skills": {
-      "seen_runs": 143,
-      "selected_runs": 143,
+      "seen_runs": 144,
+      "selected_runs": 144,
       "downloaded_skills": 18,
-      "topic_hits": 151,
+      "topic_hits": 152,
       "code_hits": 0,
       "max_stars": 111,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "iziqing/-disk-cleaner": {
       "seen_runs": 124,
@@ -3802,58 +3802,58 @@
       "last_seen_at": "2026-06-13T04:25:33.712284Z"
     },
     "JuneYaooo/nihaisha-nishi-tcm": {
-      "seen_runs": 143,
-      "selected_runs": 142,
+      "seen_runs": 144,
+      "selected_runs": 143,
       "downloaded_skills": 1,
-      "topic_hits": 150,
+      "topic_hits": 151,
       "code_hits": 0,
-      "max_stars": 2316,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2317,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "anbeime/skill": {
-      "seen_runs": 150,
-      "selected_runs": 142,
+      "seen_runs": 151,
+      "selected_runs": 143,
       "downloaded_skills": 114,
-      "topic_hits": 150,
+      "topic_hits": 151,
       "code_hits": 0,
-      "max_stars": 10207,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 10234,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "syahiidkamil/Software-Engineer-AI-Agent-Atlas": {
-      "seen_runs": 148,
-      "selected_runs": 140,
+      "seen_runs": 149,
+      "selected_runs": 141,
       "downloaded_skills": 26,
-      "topic_hits": 140,
+      "topic_hits": 141,
       "code_hits": 0,
       "max_stars": 407,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Egonex-AI/Understand-Anything": {
-      "seen_runs": 139,
-      "selected_runs": 139,
+      "seen_runs": 140,
+      "selected_runs": 140,
       "downloaded_skills": 9,
-      "topic_hits": 147,
+      "topic_hits": 148,
       "code_hits": 0,
-      "max_stars": 95493,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 95575,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "laolaoshiren/claude-code-skills-zh": {
-      "seen_runs": 132,
-      "selected_runs": 124,
+      "seen_runs": 133,
+      "selected_runs": 125,
       "downloaded_skills": 22,
-      "topic_hits": 127,
+      "topic_hits": 128,
       "code_hits": 0,
       "max_stars": 933,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "pedrohcgs/claude-code-my-workflow": {
-      "seen_runs": 145,
-      "selected_runs": 137,
+      "seen_runs": 146,
+      "selected_runs": 138,
       "downloaded_skills": 98,
-      "topic_hits": 140,
+      "topic_hits": 141,
       "code_hits": 0,
-      "max_stars": 1759,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1764,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Benkapner/claude-code-basecamp": {
       "seen_runs": 28,
@@ -3874,13 +3874,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "specstoryai/getspecstory": {
-      "seen_runs": 144,
-      "selected_runs": 136,
+      "seen_runs": 145,
+      "selected_runs": 137,
       "downloaded_skills": 2,
-      "topic_hits": 152,
+      "topic_hits": 153,
       "code_hits": 0,
-      "max_stars": 1387,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1389,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "bawadou/claude-engineer": {
       "seen_runs": 85,
@@ -4009,13 +4009,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "mex-memory/mex": {
-      "seen_runs": 134,
-      "selected_runs": 126,
+      "seen_runs": 135,
+      "selected_runs": 127,
       "downloaded_skills": 7,
-      "topic_hits": 134,
+      "topic_hits": 135,
       "code_hits": 0,
       "max_stars": 1797,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "x0c/doc-skills": {
       "seen_runs": 24,
@@ -4027,13 +4027,13 @@
       "last_seen_at": "2026-07-20T03:41:41.139968Z"
     },
     "plugin87/ux-ui-agent-skills": {
-      "seen_runs": 134,
-      "selected_runs": 126,
+      "seen_runs": 135,
+      "selected_runs": 127,
       "downloaded_skills": 27,
-      "topic_hits": 126,
+      "topic_hits": 127,
       "code_hits": 0,
-      "max_stars": 3278,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3288,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zebbern/skills": {
       "seen_runs": 88,
@@ -4045,13 +4045,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "wanshuiyin/Anti-Autoresearch": {
-      "seen_runs": 132,
-      "selected_runs": 124,
+      "seen_runs": 133,
+      "selected_runs": 125,
       "downloaded_skills": 12,
-      "topic_hits": 124,
+      "topic_hits": 125,
       "code_hits": 0,
       "max_stars": 184,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "EAIconsulting/cowork-skills-library": {
       "seen_runs": 45,
@@ -4072,49 +4072,49 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "jabrena/plinth": {
-      "seen_runs": 131,
-      "selected_runs": 123,
+      "seen_runs": 132,
+      "selected_runs": 124,
       "downloaded_skills": 123,
-      "topic_hits": 174,
+      "topic_hits": 175,
       "code_hits": 0,
       "max_stars": 470,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "rse/ase": {
-      "seen_runs": 131,
-      "selected_runs": 123,
+      "seen_runs": 132,
+      "selected_runs": 124,
       "downloaded_skills": 77,
-      "topic_hits": 123,
+      "topic_hits": 124,
       "code_hits": 1,
       "max_stars": 78,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "slimeglitch/gryffin-calorai-ventus": {
-      "seen_runs": 130,
-      "selected_runs": 122,
+      "seen_runs": 131,
+      "selected_runs": 123,
       "downloaded_skills": 0,
-      "topic_hits": 122,
+      "topic_hits": 123,
       "code_hits": 0,
       "max_stars": 152,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Vitorlindo201/Themata-Claude-Scribe": {
-      "seen_runs": 130,
-      "selected_runs": 122,
+      "seen_runs": 131,
+      "selected_runs": 123,
       "downloaded_skills": 0,
-      "topic_hits": 122,
+      "topic_hits": 123,
       "code_hits": 0,
       "max_stars": 152,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "MIKOTOKAWAII25/local-ai-code-assistant": {
-      "seen_runs": 130,
-      "selected_runs": 122,
+      "seen_runs": 131,
+      "selected_runs": 123,
       "downloaded_skills": 0,
-      "topic_hits": 122,
+      "topic_hits": 123,
       "code_hits": 0,
       "max_stars": 157,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "appleboy/skills": {
       "seen_runs": 51,
@@ -4135,13 +4135,13 @@
       "last_seen_at": "2026-07-28T03:07:06.983687Z"
     },
     "XiaoMaColtAI/math-modeling-skill": {
-      "seen_runs": 127,
-      "selected_runs": 119,
+      "seen_runs": 128,
+      "selected_runs": 120,
       "downloaded_skills": 12,
-      "topic_hits": 119,
+      "topic_hits": 120,
       "code_hits": 0,
-      "max_stars": 2020,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2021,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wesammustafa/Claude-Code-Everything-You-Need-to-Know": {
       "seen_runs": 110,
@@ -4153,40 +4153,40 @@
       "last_seen_at": "2026-11-06T06:31:46.444574Z"
     },
     "billy-enrizky/openbrowser-ai": {
-      "seen_runs": 125,
-      "selected_runs": 117,
+      "seen_runs": 126,
+      "selected_runs": 118,
       "downloaded_skills": 7,
-      "topic_hits": 125,
+      "topic_hits": 126,
       "code_hits": 0,
       "max_stars": 280,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sickn33/agentic-awesome-skills": {
-      "seen_runs": 122,
-      "selected_runs": 114,
+      "seen_runs": 123,
+      "selected_runs": 115,
       "downloaded_skills": 927,
-      "topic_hits": 130,
+      "topic_hits": 131,
       "code_hits": 7,
-      "max_stars": 50841,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 50899,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "composio-community/awesome-claude-plugins": {
-      "seen_runs": 120,
-      "selected_runs": 112,
+      "seen_runs": 121,
+      "selected_runs": 113,
       "downloaded_skills": 23,
-      "topic_hits": 112,
+      "topic_hits": 113,
       "code_hits": 0,
       "max_stars": 2013,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "vitaecontext/vitaecontext": {
-      "seen_runs": 119,
-      "selected_runs": 111,
+      "seen_runs": 120,
+      "selected_runs": 112,
       "downloaded_skills": 26,
-      "topic_hits": 119,
+      "topic_hits": 120,
       "code_hits": 0,
-      "max_stars": 92,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 93,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nexscope-ai/Amazon-Skills": {
       "seen_runs": 100,
@@ -4225,13 +4225,13 @@
       "last_seen_at": "2026-07-18T03:02:40.858047Z"
     },
     "Gabberflast/academic-pptx-skill": {
-      "seen_runs": 108,
-      "selected_runs": 108,
+      "seen_runs": 109,
+      "selected_runs": 109,
       "downloaded_skills": 1,
-      "topic_hits": 116,
+      "topic_hits": 117,
       "code_hits": 0,
-      "max_stars": 1791,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1797,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "noluyorAbi/claude-code-recap": {
       "seen_runs": 70,
@@ -4252,13 +4252,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "sergebulaev/linkedin-skills": {
-      "seen_runs": 109,
-      "selected_runs": 101,
+      "seen_runs": 110,
+      "selected_runs": 102,
       "downloaded_skills": 26,
-      "topic_hits": 109,
+      "topic_hits": 110,
       "code_hits": 0,
-      "max_stars": 6420,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6436,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "artokun/comfyui-mcp": {
       "seen_runs": 27,
@@ -4288,22 +4288,22 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "ayghri/i-have-adhd": {
-      "seen_runs": 111,
-      "selected_runs": 103,
+      "seen_runs": 112,
+      "selected_runs": 104,
       "downloaded_skills": 2,
-      "topic_hits": 103,
+      "topic_hits": 104,
       "code_hits": 0,
-      "max_stars": 64418,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 64719,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Vincentwei1021/video-shotcraft": {
-      "seen_runs": 107,
-      "selected_runs": 100,
+      "seen_runs": 108,
+      "selected_runs": 101,
       "downloaded_skills": 1,
-      "topic_hits": 206,
+      "topic_hits": 208,
       "code_hits": 0,
-      "max_stars": 24923,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 25178,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "0xwilliamortiz/agents-council": {
       "seen_runs": 21,
@@ -4333,13 +4333,13 @@
       "last_seen_at": "2026-10-09T05:26:06.081976Z"
     },
     "UiPath/coder_eval": {
-      "seen_runs": 109,
-      "selected_runs": 101,
+      "seen_runs": 110,
+      "selected_runs": 102,
       "downloaded_skills": 5,
-      "topic_hits": 115,
+      "topic_hits": 116,
       "code_hits": 0,
       "max_stars": 163,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "indranilbanerjee/digital-marketing-pro": {
       "seen_runs": 96,
@@ -4351,13 +4351,13 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "joeyvansommeren/journey-mapper": {
-      "seen_runs": 108,
-      "selected_runs": 100,
+      "seen_runs": 109,
+      "selected_runs": 101,
       "downloaded_skills": 1,
-      "topic_hits": 100,
+      "topic_hits": 101,
       "code_hits": 0,
       "max_stars": 95,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "fcavalcantirj/claude-code-eyes": {
       "seen_runs": 100,
@@ -4369,31 +4369,31 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "nuwa-skills/awesome-nuwa": {
-      "seen_runs": 106,
-      "selected_runs": 98,
+      "seen_runs": 107,
+      "selected_runs": 99,
       "downloaded_skills": 0,
-      "topic_hits": 106,
+      "topic_hits": 107,
       "code_hits": 0,
-      "max_stars": 526,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 527,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Cassette-Editor/oh-my-cassette": {
-      "seen_runs": 98,
-      "selected_runs": 98,
+      "seen_runs": 99,
+      "selected_runs": 99,
       "downloaded_skills": 5,
-      "topic_hits": 106,
+      "topic_hits": 107,
       "code_hits": 0,
       "max_stars": 221,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "arbiterForge/codeArbiter": {
-      "seen_runs": 106,
-      "selected_runs": 98,
+      "seen_runs": 107,
+      "selected_runs": 99,
       "downloaded_skills": 164,
-      "topic_hits": 114,
+      "topic_hits": 115,
       "code_hits": 0,
       "max_stars": 155,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "worldwonderer/novel-to-game": {
       "seen_runs": 26,
@@ -4423,13 +4423,13 @@
       "last_seen_at": "2026-08-10T02:21:48.449123Z"
     },
     "amElnagdy/delegate-skills": {
-      "seen_runs": 101,
-      "selected_runs": 93,
+      "seen_runs": 102,
+      "selected_runs": 94,
       "downloaded_skills": 21,
-      "topic_hits": 101,
+      "topic_hits": 102,
       "code_hits": 0,
-      "max_stars": 2702,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2705,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "evanca/flutter-ai-rules": {
       "seen_runs": 76,
@@ -4495,13 +4495,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "levi-qiao/longgraph-skill": {
-      "seen_runs": 81,
-      "selected_runs": 77,
+      "seen_runs": 82,
+      "selected_runs": 78,
       "downloaded_skills": 5,
-      "topic_hits": 78,
+      "topic_hits": 79,
       "code_hits": 0,
       "max_stars": 79,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "costiash/claude-code-docs": {
       "seen_runs": 87,
@@ -4513,22 +4513,22 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "aaddrick/attention-control": {
-      "seen_runs": 95,
-      "selected_runs": 87,
+      "seen_runs": 96,
+      "selected_runs": 88,
       "downloaded_skills": 2,
-      "topic_hits": 93,
-      "code_hits": 0,
-      "max_stars": 168,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "agiwhitelist/auteur": {
-      "seen_runs": 95,
-      "selected_runs": 87,
-      "downloaded_skills": 1,
       "topic_hits": 94,
       "code_hits": 0,
+      "max_stars": 168,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "agiwhitelist/auteur": {
+      "seen_runs": 96,
+      "selected_runs": 88,
+      "downloaded_skills": 1,
+      "topic_hits": 95,
+      "code_hits": 0,
       "max_stars": 1102,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "FRACerqueira/PromptPlus": {
       "seen_runs": 85,
@@ -4540,22 +4540,22 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "serejaris/personal-corp-os": {
-      "seen_runs": 93,
-      "selected_runs": 85,
+      "seen_runs": 94,
+      "selected_runs": 86,
       "downloaded_skills": 50,
-      "topic_hits": 93,
+      "topic_hits": 94,
       "code_hits": 0,
       "max_stars": 250,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JasonColapietro/suede-creator-skills": {
-      "seen_runs": 86,
-      "selected_runs": 85,
+      "seen_runs": 87,
+      "selected_runs": 86,
       "downloaded_skills": 101,
-      "topic_hits": 99,
+      "topic_hits": 100,
       "code_hits": 0,
       "max_stars": 153,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "vasilyu1983/AI-Agents-public": {
       "seen_runs": 69,
@@ -4576,13 +4576,13 @@
       "last_seen_at": "2026-08-10T02:21:48.449123Z"
     },
     "seb1n/awesome-ai-agent-skills": {
-      "seen_runs": 90,
-      "selected_runs": 82,
+      "seen_runs": 91,
+      "selected_runs": 83,
       "downloaded_skills": 96,
-      "topic_hits": 106,
+      "topic_hits": 107,
       "code_hits": 0,
       "max_stars": 268,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Optim-Agent/optim-plans": {
       "seen_runs": 20,
@@ -4603,31 +4603,31 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "jangviktor-web/nihaixia": {
-      "seen_runs": 88,
-      "selected_runs": 80,
+      "seen_runs": 89,
+      "selected_runs": 81,
       "downloaded_skills": 1,
-      "topic_hits": 88,
+      "topic_hits": 89,
       "code_hits": 1,
-      "max_stars": 4420,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4424,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tance-mang/chinese-webnovel-skills": {
-      "seen_runs": 88,
-      "selected_runs": 80,
+      "seen_runs": 89,
+      "selected_runs": 81,
       "downloaded_skills": 39,
-      "topic_hits": 80,
+      "topic_hits": 81,
       "code_hits": 0,
       "max_stars": 181,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zenbu-labs/terminal-browser": {
-      "seen_runs": 88,
-      "selected_runs": 80,
+      "seen_runs": 89,
+      "selected_runs": 81,
       "downloaded_skills": 1,
-      "topic_hits": 80,
+      "topic_hits": 81,
       "code_hits": 0,
-      "max_stars": 5197,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 5212,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "karanb192/itr-wala": {
       "seen_runs": 75,
@@ -4639,22 +4639,22 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "JuneYaooo/self-media-compliance-review": {
-      "seen_runs": 80,
-      "selected_runs": 79,
+      "seen_runs": 81,
+      "selected_runs": 80,
       "downloaded_skills": 1,
-      "topic_hits": 79,
+      "topic_hits": 80,
       "code_hits": 0,
       "max_stars": 142,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nowork-studio/notfair-plugin": {
-      "seen_runs": 87,
-      "selected_runs": 79,
+      "seen_runs": 88,
+      "selected_runs": 80,
       "downloaded_skills": 97,
-      "topic_hits": 79,
+      "topic_hits": 80,
       "code_hits": 0,
-      "max_stars": 4369,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4371,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Leutenegger/book-to-skill": {
       "seen_runs": 9,
@@ -4666,40 +4666,40 @@
       "last_seen_at": "2026-08-23T01:51:41.964274Z"
     },
     "liustack/modlens": {
+      "seen_runs": 87,
+      "selected_runs": 79,
+      "downloaded_skills": 1,
+      "topic_hits": 87,
+      "code_hits": 0,
+      "max_stars": 5153,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "seyedehsanhadi/sloptrim": {
       "seen_runs": 86,
       "selected_runs": 78,
       "downloaded_skills": 1,
-      "topic_hits": 86,
-      "code_hits": 0,
-      "max_stars": 5149,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "seyedehsanhadi/sloptrim": {
-      "seen_runs": 85,
-      "selected_runs": 77,
-      "downloaded_skills": 1,
-      "topic_hits": 77,
+      "topic_hits": 78,
       "code_hits": 0,
       "max_stars": 442,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "drobins25/craft": {
-      "seen_runs": 85,
-      "selected_runs": 77,
+      "seen_runs": 86,
+      "selected_runs": 78,
       "downloaded_skills": 22,
-      "topic_hits": 77,
+      "topic_hits": 78,
       "code_hits": 0,
       "max_stars": 74,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "motiful/product-shots": {
-      "seen_runs": 84,
-      "selected_runs": 76,
+      "seen_runs": 85,
+      "selected_runs": 77,
       "downloaded_skills": 7,
-      "topic_hits": 81,
+      "topic_hits": 82,
       "code_hits": 0,
-      "max_stars": 176,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 182,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "titanwings/colleague-skill": {
       "seen_runs": 5,
@@ -4711,22 +4711,22 @@
       "last_seen_at": "2026-08-23T01:51:41.964274Z"
     },
     "Avijit07x/claude-db": {
-      "seen_runs": 74,
-      "selected_runs": 74,
+      "seen_runs": 75,
+      "selected_runs": 75,
       "downloaded_skills": 3,
-      "topic_hits": 82,
+      "topic_hits": 83,
       "code_hits": 0,
       "max_stars": 237,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "GaZmagik/iso-24495": {
-      "seen_runs": 74,
-      "selected_runs": 74,
+      "seen_runs": 75,
+      "selected_runs": 75,
       "downloaded_skills": 8,
-      "topic_hits": 90,
+      "topic_hits": 91,
       "code_hits": 0,
       "max_stars": 217,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "HIDORAKAI002/ai-workspace-archive": {
       "seen_runs": 53,
@@ -4747,22 +4747,22 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "mattgierhart/PRD-driven-context-engineering": {
-      "seen_runs": 81,
-      "selected_runs": 73,
+      "seen_runs": 82,
+      "selected_runs": 74,
       "downloaded_skills": 70,
-      "topic_hits": 81,
+      "topic_hits": 82,
       "code_hits": 0,
       "max_stars": 194,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sunchaokun/PPT-Design-Skill": {
-      "seen_runs": 81,
-      "selected_runs": 73,
+      "seen_runs": 82,
+      "selected_runs": 74,
       "downloaded_skills": 1,
-      "topic_hits": 81,
+      "topic_hits": 82,
       "code_hits": 0,
       "max_stars": 1224,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Leutenegger/watermarks-remover": {
       "seen_runs": 4,
@@ -4774,13 +4774,13 @@
       "last_seen_at": "2026-08-23T01:51:41.964274Z"
     },
     "titanwings/distilly": {
-      "seen_runs": 77,
-      "selected_runs": 69,
+      "seen_runs": 78,
+      "selected_runs": 70,
       "downloaded_skills": 4,
-      "topic_hits": 85,
+      "topic_hits": 86,
       "code_hits": 0,
-      "max_stars": 27019,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 27029,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ShadowAqueduct/watermark-remover": {
       "seen_runs": 12,
@@ -4792,40 +4792,40 @@
       "last_seen_at": "2026-09-04T03:46:36.728019Z"
     },
     "zenstory-ai/novel-to-game": {
-      "seen_runs": 76,
-      "selected_runs": 68,
+      "seen_runs": 77,
+      "selected_runs": 69,
       "downloaded_skills": 8,
-      "topic_hits": 125,
+      "topic_hits": 126,
       "code_hits": 0,
-      "max_stars": 1340,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1347,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zenstory-ai/oh-story-claudecode": {
-      "seen_runs": 76,
-      "selected_runs": 68,
+      "seen_runs": 77,
+      "selected_runs": 69,
       "downloaded_skills": 14,
-      "topic_hits": 124,
+      "topic_hits": 126,
       "code_hits": 0,
-      "max_stars": 9152,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 9177,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kharmanskyi/open-steps": {
-      "seen_runs": 74,
-      "selected_runs": 66,
+      "seen_runs": 75,
+      "selected_runs": 67,
       "downloaded_skills": 8,
-      "topic_hits": 74,
+      "topic_hits": 75,
       "code_hits": 0,
       "max_stars": 1364,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ScrapeCreators/social-media-research-skills": {
-      "seen_runs": 74,
-      "selected_runs": 66,
+      "seen_runs": 75,
+      "selected_runs": 67,
       "downloaded_skills": 13,
-      "topic_hits": 74,
+      "topic_hits": 75,
       "code_hits": 0,
-      "max_stars": 8828,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 8890,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "pale-knight/redteam-skill": {
       "seen_runs": 65,
@@ -4837,13 +4837,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "cbrock84/headcount": {
-      "seen_runs": 60,
-      "selected_runs": 54,
+      "seen_runs": 61,
+      "selected_runs": 55,
       "downloaded_skills": 111,
-      "topic_hits": 54,
+      "topic_hits": 55,
       "code_hits": 0,
-      "max_stars": 2591,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2594,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wdhwg001/csift": {
       "seen_runs": 37,
@@ -4873,13 +4873,13 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "Appllama/appllama-skills": {
-      "seen_runs": 58,
-      "selected_runs": 58,
+      "seen_runs": 59,
+      "selected_runs": 59,
       "downloaded_skills": 2,
-      "topic_hits": 66,
+      "topic_hits": 67,
       "code_hits": 0,
-      "max_stars": 5781,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 5802,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "aiworkskills/wechat-article-skills": {
       "seen_runs": 38,
@@ -4909,22 +4909,22 @@
       "last_seen_at": "2026-12-05T06:55:27.196564Z"
     },
     "coldteadotai/pr-lens": {
-      "seen_runs": 62,
-      "selected_runs": 54,
+      "seen_runs": 63,
+      "selected_runs": 55,
       "downloaded_skills": 3,
-      "topic_hits": 62,
+      "topic_hits": 63,
       "code_hits": 0,
-      "max_stars": 2473,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2474,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "michael-denyer/pstack-claude": {
-      "seen_runs": 61,
-      "selected_runs": 53,
+      "seen_runs": 62,
+      "selected_runs": 54,
       "downloaded_skills": 69,
-      "topic_hits": 103,
+      "topic_hits": 105,
       "code_hits": 0,
-      "max_stars": 5243,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 5285,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "irinabuht12-oss/marketing-skills": {
       "seen_runs": 60,
@@ -4936,22 +4936,22 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "ilyautov/humanizer-ru": {
-      "seen_runs": 60,
-      "selected_runs": 52,
+      "seen_runs": 61,
+      "selected_runs": 53,
       "downloaded_skills": 3,
-      "topic_hits": 68,
+      "topic_hits": 69,
       "code_hits": 0,
-      "max_stars": 643,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 648,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zenstory-ai/drama-skills": {
-      "seen_runs": 58,
-      "selected_runs": 50,
+      "seen_runs": 59,
+      "selected_runs": 51,
       "downloaded_skills": 13,
-      "topic_hits": 106,
+      "topic_hits": 108,
       "code_hits": 0,
-      "max_stars": 5400,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 5425,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "LLMQuant/awesome-trading-agents": {
       "seen_runs": 44,
@@ -4999,13 +4999,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "JayPokale/Chisle": {
-      "seen_runs": 46,
-      "selected_runs": 45,
+      "seen_runs": 47,
+      "selected_runs": 46,
       "downloaded_skills": 4,
-      "topic_hits": 59,
+      "topic_hits": 60,
       "code_hits": 0,
-      "max_stars": 1317,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1320,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "suboss87/FDEOps": {
       "seen_runs": 42,
@@ -5017,13 +5017,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "coldteadotai/abide": {
-      "seen_runs": 51,
-      "selected_runs": 43,
+      "seen_runs": 52,
+      "selected_runs": 44,
       "downloaded_skills": 1,
-      "topic_hits": 43,
+      "topic_hits": 44,
       "code_hits": 0,
-      "max_stars": 635,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 636,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "filtalgo/Filtmall-Shopping-Skill": {
       "seen_runs": 36,
@@ -5035,49 +5035,49 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "kishormorol/cli-faq-shortcuts": {
-      "seen_runs": 47,
-      "selected_runs": 39,
-      "downloaded_skills": 1,
-      "topic_hits": 44,
-      "code_hits": 0,
-      "max_stars": 135,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "OneMoh/html-explainer": {
-      "seen_runs": 46,
-      "selected_runs": 38,
-      "downloaded_skills": 1,
-      "topic_hits": 54,
-      "code_hits": 0,
-      "max_stars": 336,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "Jakeschincariol/linkedin-agent-skill": {
-      "seen_runs": 39,
-      "selected_runs": 38,
-      "downloaded_skills": 11,
-      "topic_hits": 46,
-      "code_hits": 0,
-      "max_stars": 4246,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "sevenevesai/riso-windowseat": {
-      "seen_runs": 45,
-      "selected_runs": 37,
-      "downloaded_skills": 3,
-      "topic_hits": 37,
-      "code_hits": 0,
-      "max_stars": 328,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "eatmoreduck/boss-zhipin-scraper": {
-      "seen_runs": 45,
-      "selected_runs": 37,
+      "seen_runs": 48,
+      "selected_runs": 40,
       "downloaded_skills": 1,
       "topic_hits": 45,
       "code_hits": 0,
+      "max_stars": 135,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "OneMoh/html-explainer": {
+      "seen_runs": 47,
+      "selected_runs": 39,
+      "downloaded_skills": 1,
+      "topic_hits": 55,
+      "code_hits": 0,
+      "max_stars": 338,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "Jakeschincariol/linkedin-agent-skill": {
+      "seen_runs": 40,
+      "selected_runs": 39,
+      "downloaded_skills": 11,
+      "topic_hits": 47,
+      "code_hits": 0,
+      "max_stars": 4263,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "sevenevesai/riso-windowseat": {
+      "seen_runs": 46,
+      "selected_runs": 38,
+      "downloaded_skills": 3,
+      "topic_hits": 38,
+      "code_hits": 0,
+      "max_stars": 328,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "eatmoreduck/boss-zhipin-scraper": {
+      "seen_runs": 46,
+      "selected_runs": 38,
+      "downloaded_skills": 1,
+      "topic_hits": 46,
+      "code_hits": 0,
       "max_stars": 1847,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "prekuter/dryforge": {
       "seen_runs": 40,
@@ -5089,13 +5089,13 @@
       "last_seen_at": "2026-11-28T07:10:59.399023Z"
     },
     "tonone-ai/tonone": {
-      "seen_runs": 44,
-      "selected_runs": 36,
+      "seen_runs": 45,
+      "selected_runs": 37,
       "downloaded_skills": 132,
-      "topic_hits": 36,
+      "topic_hits": 37,
       "code_hits": 20,
-      "max_stars": 85,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 86,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "superdesigndev/superdesign-skill": {
       "seen_runs": 17,
@@ -5107,85 +5107,85 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "undefined-ui/second-brain-os": {
-      "seen_runs": 43,
-      "selected_runs": 35,
+      "seen_runs": 44,
+      "selected_runs": 36,
       "downloaded_skills": 23,
-      "topic_hits": 43,
+      "topic_hits": 44,
       "code_hits": 0,
-      "max_stars": 1655,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1656,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "aaddrick/building-with-typesafe-jev": {
-      "seen_runs": 42,
-      "selected_runs": 34,
+      "seen_runs": 43,
+      "selected_runs": 35,
       "downloaded_skills": 1,
-      "topic_hits": 40,
+      "topic_hits": 41,
       "code_hits": 0,
       "max_stars": 158,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "joetawil7/first-pass": {
-      "seen_runs": 42,
-      "selected_runs": 34,
+      "seen_runs": 43,
+      "selected_runs": 35,
       "downloaded_skills": 10,
-      "topic_hits": 34,
+      "topic_hits": 35,
       "code_hits": 0,
       "max_stars": 142,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "scenario-labs/skills": {
-      "seen_runs": 41,
-      "selected_runs": 33,
+      "seen_runs": 42,
+      "selected_runs": 34,
       "downloaded_skills": 128,
-      "topic_hits": 41,
+      "topic_hits": 42,
       "code_hits": 4,
-      "max_stars": 4809,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4841,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alexgreensh/anidoodle": {
-      "seen_runs": 40,
-      "selected_runs": 32,
+      "seen_runs": 41,
+      "selected_runs": 33,
       "downloaded_skills": 2,
-      "topic_hits": 40,
+      "topic_hits": 41,
       "code_hits": 0,
-      "max_stars": 2713,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2783,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kaankiziltug/logo-design-skill": {
-      "seen_runs": 40,
-      "selected_runs": 32,
+      "seen_runs": 41,
+      "selected_runs": 33,
       "downloaded_skills": 1,
-      "topic_hits": 40,
+      "topic_hits": 41,
       "code_hits": 0,
-      "max_stars": 8537,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 8591,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "justxor/claude-code-pro-course": {
-      "seen_runs": 38,
-      "selected_runs": 30,
+      "seen_runs": 39,
+      "selected_runs": 31,
       "downloaded_skills": 9,
-      "topic_hits": 30,
+      "topic_hits": 31,
       "code_hits": 0,
-      "max_stars": 361,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 362,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "latent-spaces/brag": {
+      "seen_runs": 39,
+      "selected_runs": 31,
+      "downloaded_skills": 2,
+      "topic_hits": 39,
+      "code_hits": 0,
+      "max_stars": 23482,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "rebelytics/one-skill-to-rule-them-all": {
       "seen_runs": 38,
       "selected_runs": 30,
       "downloaded_skills": 2,
-      "topic_hits": 38,
+      "topic_hits": 68,
       "code_hits": 0,
-      "max_stars": 23400,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "rebelytics/one-skill-to-rule-them-all": {
-      "seen_runs": 37,
-      "selected_runs": 29,
-      "downloaded_skills": 2,
-      "topic_hits": 66,
-      "code_hits": 0,
-      "max_stars": 4110,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4115,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wanshuiyin/ALIGN-Agentic-Loop-Image-GeneratioN": {
       "seen_runs": 29,
@@ -5197,22 +5197,22 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "Ar9av/obsidian-wiki": {
-      "seen_runs": 29,
-      "selected_runs": 29,
+      "seen_runs": 30,
+      "selected_runs": 30,
       "downloaded_skills": 82,
-      "topic_hits": 37,
+      "topic_hits": 38,
       "code_hits": 0,
-      "max_stars": 3855,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3863,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "voygr-tech/placecall": {
-      "seen_runs": 29,
-      "selected_runs": 21,
+      "seen_runs": 30,
+      "selected_runs": 22,
       "downloaded_skills": 2,
-      "topic_hits": 22,
+      "topic_hits": 23,
       "code_hits": 0,
       "max_stars": 123,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "maxritter/open-claude-design": {
       "seen_runs": 14,
@@ -11452,13 +11452,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "zhuyansen/awesome-claude-video-skills": {
-      "seen_runs": 27,
-      "selected_runs": 19,
+      "seen_runs": 28,
+      "selected_runs": 20,
       "downloaded_skills": 0,
-      "topic_hits": 27,
+      "topic_hits": 28,
       "code_hits": 0,
-      "max_stars": 3392,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3442,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "agamm/claude-code-owasp": {
       "seen_runs": 16,
@@ -11704,13 +11704,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "arjun988/blender-skills": {
-      "seen_runs": 27,
-      "selected_runs": 19,
+      "seen_runs": 28,
+      "selected_runs": 20,
       "downloaded_skills": 100,
-      "topic_hits": 27,
+      "topic_hits": 28,
       "code_hits": 0,
-      "max_stars": 5955,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6058,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "danjdewhurst/story-skills": {
       "seen_runs": 16,
@@ -11929,13 +11929,13 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "Jakeschincariol/arena-skill": {
-      "seen_runs": 22,
-      "selected_runs": 21,
+      "seen_runs": 23,
+      "selected_runs": 22,
       "downloaded_skills": 1,
-      "topic_hits": 21,
+      "topic_hits": 22,
       "code_hits": 0,
-      "max_stars": 1696,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1706,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "tamdogood/builder-essential-skills": {
       "seen_runs": 16,
@@ -18040,13 +18040,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "tt-a1i/archify": {
-      "seen_runs": 36,
-      "selected_runs": 28,
+      "seen_runs": 37,
+      "selected_runs": 29,
       "downloaded_skills": 6,
-      "topic_hits": 35,
+      "topic_hits": 36,
       "code_hits": 0,
-      "max_stars": 103428,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 103925,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ComposioHQ/awesome-claude-skills": {
       "seen_runs": 8,
@@ -19003,13 +19003,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "alchaincyf/huashu-skills": {
-      "seen_runs": 24,
-      "selected_runs": 16,
+      "seen_runs": 25,
+      "selected_runs": 17,
       "downloaded_skills": 22,
-      "topic_hits": 30,
+      "topic_hits": 32,
       "code_hits": 0,
-      "max_stars": 2393,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2398,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "fy-agent/fyagent": {
       "seen_runs": 16,
@@ -48577,67 +48577,67 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "QingYunA/answer-me-with-html": {
-      "seen_runs": 32,
-      "selected_runs": 25,
+      "seen_runs": 33,
+      "selected_runs": 26,
       "downloaded_skills": 1,
-      "topic_hits": 25,
-      "code_hits": 0,
-      "max_stars": 6830,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "oil-oil/oil-ui": {
-      "seen_runs": 32,
-      "selected_runs": 25,
-      "downloaded_skills": 2,
-      "topic_hits": 32,
-      "code_hits": 0,
-      "max_stars": 4278,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "coreyhaines31/marketingskills": {
-      "seen_runs": 31,
-      "selected_runs": 24,
-      "downloaded_skills": 39,
-      "topic_hits": 31,
-      "code_hits": 0,
-      "max_stars": 64408,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "Jakeschincariol/replica-skill": {
-      "seen_runs": 24,
-      "selected_runs": 24,
-      "downloaded_skills": 11,
-      "topic_hits": 31,
-      "code_hits": 0,
-      "max_stars": 11569,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "sno-ai/sno-station-skills": {
-      "seen_runs": 30,
-      "selected_runs": 23,
-      "downloaded_skills": 52,
-      "topic_hits": 37,
-      "code_hits": 0,
-      "max_stars": 876,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "firecrawl/firecrawl-claude-plugin": {
-      "seen_runs": 30,
-      "selected_runs": 23,
-      "downloaded_skills": 32,
       "topic_hits": 26,
       "code_hits": 0,
+      "max_stars": 6847,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "oil-oil/oil-ui": {
+      "seen_runs": 33,
+      "selected_runs": 26,
+      "downloaded_skills": 2,
+      "topic_hits": 33,
+      "code_hits": 0,
+      "max_stars": 4300,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "coreyhaines31/marketingskills": {
+      "seen_runs": 32,
+      "selected_runs": 25,
+      "downloaded_skills": 39,
+      "topic_hits": 32,
+      "code_hits": 0,
+      "max_stars": 64612,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "Jakeschincariol/replica-skill": {
+      "seen_runs": 25,
+      "selected_runs": 25,
+      "downloaded_skills": 11,
+      "topic_hits": 32,
+      "code_hits": 0,
+      "max_stars": 11635,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "sno-ai/sno-station-skills": {
+      "seen_runs": 31,
+      "selected_runs": 24,
+      "downloaded_skills": 52,
+      "topic_hits": 38,
+      "code_hits": 0,
+      "max_stars": 876,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "firecrawl/firecrawl-claude-plugin": {
+      "seen_runs": 31,
+      "selected_runs": 24,
+      "downloaded_skills": 32,
+      "topic_hits": 27,
+      "code_hits": 0,
       "max_stars": 277,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "firecrawl/skills": {
-      "seen_runs": 29,
-      "selected_runs": 22,
+      "seen_runs": 30,
+      "selected_runs": 23,
       "downloaded_skills": 37,
-      "topic_hits": 28,
+      "topic_hits": 29,
       "code_hits": 0,
       "max_stars": 191,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "qa-aman/claude-skills": {
       "seen_runs": 14,
@@ -49018,13 +49018,13 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "Jakeschincariol/founder-skill": {
-      "seen_runs": 20,
-      "selected_runs": 20,
+      "seen_runs": 21,
+      "selected_runs": 21,
       "downloaded_skills": 11,
-      "topic_hits": 20,
+      "topic_hits": 21,
       "code_hits": 0,
-      "max_stars": 5967,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6049,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Aryanutkarsh/SeeCode": {
       "seen_runs": 7,
@@ -49072,13 +49072,13 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "Leonxlnx/cinetic": {
-      "seen_runs": 18,
-      "selected_runs": 11,
+      "seen_runs": 19,
+      "selected_runs": 12,
       "downloaded_skills": 1,
-      "topic_hits": 18,
+      "topic_hits": 19,
       "code_hits": 0,
-      "max_stars": 1692,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1709,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "phuryn/work-humanizer": {
       "seen_runs": 14,
@@ -49144,13 +49144,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "Illyism/seo-skills": {
-      "seen_runs": 14,
-      "selected_runs": 14,
+      "seen_runs": 15,
+      "selected_runs": 15,
       "downloaded_skills": 32,
-      "topic_hits": 20,
+      "topic_hits": 21,
       "code_hits": 0,
-      "max_stars": 2319,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2322,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sebastianhaba/book-to-course-skill": {
       "seen_runs": 14,
@@ -52942,31 +52942,31 @@
       "last_seen_at": "2026-10-17T19:10:16.439551Z"
     },
     "0xS4N4TG/papercut-explainer": {
-      "seen_runs": 19,
-      "selected_runs": 19,
+      "seen_runs": 20,
+      "selected_runs": 20,
       "downloaded_skills": 9,
-      "topic_hits": 22,
+      "topic_hits": 23,
       "code_hits": 0,
-      "max_stars": 274,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 275,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "ShadowSwaps/REA-Reconstruction-Companion": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 1,
-      "topic_hits": 33,
+      "topic_hits": 34,
       "code_hits": 0,
-      "max_stars": 147,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 149,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "matteotitta/repo-structure-in-house": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 6,
-      "topic_hits": 25,
+      "topic_hits": 26,
       "code_hits": 0,
       "max_stars": 74,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "dvwinck/capybara-toolbox": {
       "seen_runs": 12,
@@ -53320,49 +53320,49 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "paperclipai/paperclip": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 84,
-      "topic_hits": 25,
+      "topic_hits": 26,
       "code_hits": 0,
-      "max_stars": 119564,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 119788,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "oil-oil/oil-motion": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 1,
-      "topic_hits": 25,
+      "topic_hits": 26,
       "code_hits": 0,
-      "max_stars": 3211,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3235,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "oil-oil/beautify-github-readme": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 1,
-      "topic_hits": 25,
+      "topic_hits": 26,
       "code_hits": 0,
-      "max_stars": 2053,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2056,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Mahanaicoach/google-maps-scraper-kit": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 1,
-      "topic_hits": 31,
+      "topic_hits": 32,
       "code_hits": 0,
-      "max_stars": 2730,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2739,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zhuyansen/new-term-radar": {
-      "seen_runs": 25,
-      "selected_runs": 19,
+      "seen_runs": 26,
+      "selected_runs": 20,
       "downloaded_skills": 3,
-      "topic_hits": 25,
+      "topic_hits": 26,
       "code_hits": 0,
-      "max_stars": 2262,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2263,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "hanlulong/awesome-ai-for-economists": {
       "seen_runs": 12,
@@ -53383,13 +53383,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "juliobsz/skills": {
-      "seen_runs": 20,
-      "selected_runs": 14,
+      "seen_runs": 21,
+      "selected_runs": 15,
       "downloaded_skills": 2,
-      "topic_hits": 20,
+      "topic_hits": 21,
       "code_hits": 0,
-      "max_stars": 1761,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1800,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "oil-oil/oil-icon": {
       "seen_runs": 12,
@@ -53491,13 +53491,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "EL4CTEO/blender-skills": {
-      "seen_runs": 13,
-      "selected_runs": 13,
+      "seen_runs": 14,
+      "selected_runs": 14,
       "downloaded_skills": 28,
-      "topic_hits": 18,
+      "topic_hits": 19,
       "code_hits": 0,
-      "max_stars": 4827,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 4954,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "sfrangulov/claude-code-handbook-ru": {
       "seen_runs": 12,
@@ -53545,13 +53545,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "Jakeschincariol/trader-skill": {
-      "seen_runs": 15,
-      "selected_runs": 15,
+      "seen_runs": 16,
+      "selected_runs": 16,
       "downloaded_skills": 11,
-      "topic_hits": 15,
+      "topic_hits": 16,
       "code_hits": 0,
-      "max_stars": 2339,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2356,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "revfactory/showreel": {
       "seen_runs": 12,
@@ -53761,13 +53761,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "kaomei/stickman-video-director": {
-      "seen_runs": 18,
-      "selected_runs": 12,
+      "seen_runs": 19,
+      "selected_runs": 13,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 9953,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 10090,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kajisho5/ffmpeg-skill": {
       "seen_runs": 12,
@@ -53806,13 +53806,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "sno-ai/sno-station": {
-      "seen_runs": 24,
-      "selected_runs": 18,
+      "seen_runs": 25,
+      "selected_runs": 19,
       "downloaded_skills": 12,
-      "topic_hits": 23,
+      "topic_hits": 24,
       "code_hits": 0,
       "max_stars": 1088,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "morluto/awesome-reverse-engineering": {
       "seen_runs": 12,
@@ -55750,22 +55750,22 @@
       "last_seen_at": "2026-10-22T05:17:23.149805Z"
     },
     "georgeguimaraes/elixir-agent-tools": {
-      "seen_runs": 23,
-      "selected_runs": 18,
+      "seen_runs": 24,
+      "selected_runs": 19,
       "downloaded_skills": 5,
-      "topic_hits": 18,
+      "topic_hits": 19,
       "code_hits": 0,
       "max_stars": 193,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "actionow-ai/c2c_img": {
-      "seen_runs": 23,
-      "selected_runs": 18,
+      "seen_runs": 24,
+      "selected_runs": 19,
       "downloaded_skills": 1,
-      "topic_hits": 23,
+      "topic_hits": 24,
       "code_hits": 0,
       "max_stars": 136,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "SubhiSec/claude-ai-cyber-security-skills": {
       "seen_runs": 15,
@@ -55777,22 +55777,22 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "alchaincyf/huashu-design": {
-      "seen_runs": 23,
-      "selected_runs": 18,
+      "seen_runs": 24,
+      "selected_runs": 19,
       "downloaded_skills": 1,
-      "topic_hits": 34,
+      "topic_hits": 36,
       "code_hits": 0,
-      "max_stars": 31671,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 31710,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Jakeschincariol/day-trader-skill": {
-      "seen_runs": 17,
-      "selected_runs": 17,
+      "seen_runs": 18,
+      "selected_runs": 18,
       "downloaded_skills": 11,
-      "topic_hits": 17,
+      "topic_hits": 18,
       "code_hits": 0,
-      "max_stars": 11007,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 11108,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "devohmycode/Skills-Atlas": {
       "seen_runs": 10,
@@ -56083,22 +56083,22 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "DozenTwelve/Papermorph": {
-      "seen_runs": 14,
-      "selected_runs": 14,
+      "seen_runs": 15,
+      "selected_runs": 15,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 2703,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2764,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "UnderleveledBuilder/awesome-short-drama-skills": {
-      "seen_runs": 21,
-      "selected_runs": 16,
+      "seen_runs": 22,
+      "selected_runs": 17,
       "downloaded_skills": 1,
-      "topic_hits": 21,
+      "topic_hits": 22,
       "code_hits": 0,
-      "max_stars": 3115,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3140,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "zhuyansen/wx-favorites-report": {
       "seen_runs": 10,
@@ -56110,13 +56110,13 @@
       "last_seen_at": "2026-12-04T14:36:05.162920Z"
     },
     "google/elephant-goldfish-model": {
-      "seen_runs": 21,
-      "selected_runs": 16,
+      "seen_runs": 22,
+      "selected_runs": 17,
       "downloaded_skills": 16,
-      "topic_hits": 21,
+      "topic_hits": 22,
       "code_hits": 0,
-      "max_stars": 25062,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 25341,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "koki7o/claude-code-for-beginners": {
       "seen_runs": 10,
@@ -56137,13 +56137,13 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "morganlinton/BeautifulRust": {
-      "seen_runs": 21,
-      "selected_runs": 16,
+      "seen_runs": 22,
+      "selected_runs": 17,
       "downloaded_skills": 3,
-      "topic_hits": 20,
+      "topic_hits": 21,
       "code_hits": 0,
-      "max_stars": 2224,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2227,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "appariciojunior/video-editor-skills": {
       "seen_runs": 10,
@@ -56155,13 +56155,13 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "EricJujianZou/rederive": {
-      "seen_runs": 9,
-      "selected_runs": 9,
+      "seen_runs": 10,
+      "selected_runs": 10,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 2239,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2284,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Jakeschincariol/console-skill": {
       "seen_runs": 5,
@@ -56380,13 +56380,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "alchaincyf/huashu-motion": {
-      "seen_runs": 18,
-      "selected_runs": 13,
+      "seen_runs": 19,
+      "selected_runs": 14,
       "downloaded_skills": 1,
-      "topic_hits": 27,
+      "topic_hits": 29,
       "code_hits": 0,
-      "max_stars": 3468,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3487,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "nucliweb/webperf-snippets": {
       "seen_runs": 10,
@@ -58729,13 +58729,13 @@
       "last_seen_at": "2026-10-25T09:26:14.261923Z"
     },
     "backnotprop/pstack": {
-      "seen_runs": 19,
-      "selected_runs": 15,
+      "seen_runs": 20,
+      "selected_runs": 16,
       "downloaded_skills": 63,
-      "topic_hits": 19,
+      "topic_hits": 20,
       "code_hits": 0,
-      "max_stars": 6032,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 6112,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "DUNHKpcc/Claude-Guardian": {
       "seen_runs": 14,
@@ -59062,22 +59062,22 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "HeyChengC/vibe-knowledge-film": {
-      "seen_runs": 11,
-      "selected_runs": 11,
+      "seen_runs": 12,
+      "selected_runs": 12,
       "downloaded_skills": 1,
-      "topic_hits": 15,
+      "topic_hits": 16,
       "code_hits": 0,
-      "max_stars": 1794,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 1811,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "NiazMorshed2007/reanimate": {
-      "seen_runs": 17,
-      "selected_runs": 13,
+      "seen_runs": 18,
+      "selected_runs": 14,
       "downloaded_skills": 1,
-      "topic_hits": 17,
+      "topic_hits": 18,
       "code_hits": 0,
-      "max_stars": 3241,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3363,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "MiniMax-AI/mcode-stack": {
       "seen_runs": 8,
@@ -62716,265 +62716,265 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "wesammustafa/Claude-Code-Quest": {
-      "seen_runs": 15,
-      "selected_runs": 12,
+      "seen_runs": 16,
+      "selected_runs": 13,
       "downloaded_skills": 39,
-      "topic_hits": 15,
+      "topic_hits": 16,
       "code_hits": 0,
-      "max_stars": 3747,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3750,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "me2resh/apexyard": {
-      "seen_runs": 15,
-      "selected_runs": 12,
+      "seen_runs": 16,
+      "selected_runs": 13,
       "downloaded_skills": 76,
-      "topic_hits": 12,
+      "topic_hits": 13,
       "code_hits": 0,
       "max_stars": 556,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JuneYaooo/teacher-to-skills": {
-      "seen_runs": 12,
-      "selected_runs": 12,
+      "seen_runs": 13,
+      "selected_runs": 13,
       "downloaded_skills": 1,
-      "topic_hits": 15,
+      "topic_hits": 16,
       "code_hits": 0,
-      "max_stars": 498,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 499,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "yanstd888/humanizer-lint": {
-      "seen_runs": 15,
-      "selected_runs": 12,
+      "seen_runs": 16,
+      "selected_runs": 13,
       "downloaded_skills": 1,
-      "topic_hits": 12,
+      "topic_hits": 13,
       "code_hits": 0,
       "max_stars": 119,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "DataWithBaraa/claude-code-data-engineering-skills": {
-      "seen_runs": 12,
-      "selected_runs": 12,
+      "seen_runs": 13,
+      "selected_runs": 13,
       "downloaded_skills": 16,
-      "topic_hits": 12,
+      "topic_hits": 13,
       "code_hits": 0,
-      "max_stars": 124,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 128,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "caru-ini/stack-diagram": {
+      "seen_runs": 16,
+      "selected_runs": 13,
+      "downloaded_skills": 1,
+      "topic_hits": 16,
+      "code_hits": 0,
+      "max_stars": 3137,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/nuwa-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 16,
+      "topic_hits": 27,
+      "code_hits": 0,
+      "max_stars": 39836,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/zhangxuefeng-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 27,
+      "code_hits": 0,
+      "max_stars": 10876,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/darwin-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 27,
+      "code_hits": 0,
+      "max_stars": 7161,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-art-motion": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 27,
+      "code_hits": 0,
+      "max_stars": 8311,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/x-mentor-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 23,
+      "code_hits": 0,
+      "max_stars": 1363,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/steve-jobs-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 990,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-md-html": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 954,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/elon-musk-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 593,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-report": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 513,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-excel": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 488,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/munger-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 415,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-mac-use": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 352,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/karpathy-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 335,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/feynman-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 327,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/trump-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 280,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/naval-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 277,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/sun-yuchen-perspective": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 256,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/zhang-yiming-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 18,
+      "code_hits": 0,
+      "max_stars": 185,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/huashu-weread": {
+      "seen_runs": 15,
+      "selected_runs": 12,
+      "downloaded_skills": 1,
+      "topic_hits": 16,
+      "code_hits": 0,
+      "max_stars": 164,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "alchaincyf/taleb-skill": {
       "seen_runs": 15,
       "selected_runs": 12,
       "downloaded_skills": 1,
       "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 3124,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 137,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
-    "alchaincyf/nuwa-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 16,
-      "topic_hits": 25,
-      "code_hits": 0,
-      "max_stars": 39768,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/zhangxuefeng-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 25,
-      "code_hits": 0,
-      "max_stars": 10872,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/darwin-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 25,
-      "code_hits": 0,
-      "max_stars": 7155,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-art-motion": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 25,
-      "code_hits": 0,
-      "max_stars": 8253,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/x-mentor-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 22,
-      "code_hits": 0,
-      "max_stars": 1362,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/steve-jobs-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 989,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-md-html": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 954,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/elon-musk-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 591,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-report": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 511,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-excel": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 487,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/munger-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 414,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-mac-use": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 352,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/karpathy-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 335,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/feynman-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 327,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/trump-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 280,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/naval-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 277,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/sun-yuchen-perspective": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 256,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/zhang-yiming-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 17,
-      "code_hits": 0,
-      "max_stars": 185,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/huashu-weread": {
-      "seen_runs": 14,
-      "selected_runs": 11,
+    "alchaincyf/mrbeast-skill": {
+      "seen_runs": 15,
+      "selected_runs": 12,
       "downloaded_skills": 1,
       "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 164,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/taleb-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 14,
-      "code_hits": 0,
-      "max_stars": 137,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "alchaincyf/mrbeast-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
-      "downloaded_skills": 1,
-      "topic_hits": 14,
-      "code_hits": 0,
       "max_stars": 127,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alchaincyf/huashu-flash": {
-      "seen_runs": 14,
-      "selected_runs": 11,
+      "seen_runs": 15,
+      "selected_runs": 12,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 115,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 117,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alchaincyf/paul-graham-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
+      "seen_runs": 15,
+      "selected_runs": 12,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 108,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 109,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Galehashoid/flow-map-resp": {
       "seen_runs": 4,
@@ -62986,22 +62986,22 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "alchaincyf/agent-skills-orange-book": {
-      "seen_runs": 14,
-      "selected_runs": 11,
+      "seen_runs": 15,
+      "selected_runs": 12,
       "downloaded_skills": 0,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
-      "max_stars": 72,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 73,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alchaincyf/seedance-skill": {
-      "seen_runs": 14,
-      "selected_runs": 11,
+      "seen_runs": 15,
+      "selected_runs": 12,
       "downloaded_skills": 1,
-      "topic_hits": 14,
+      "topic_hits": 15,
       "code_hits": 0,
       "max_stars": 75,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "alchaincyf/freud-skill": {
       "seen_runs": 13,
@@ -63310,13 +63310,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "artemnovitckii/claude-animation-skills": {
-      "seen_runs": 8,
-      "selected_runs": 5,
+      "seen_runs": 9,
+      "selected_runs": 6,
       "downloaded_skills": 10,
-      "topic_hits": 5,
+      "topic_hits": 6,
       "code_hits": 0,
-      "max_stars": 1991,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2047,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "mhfed/vn-law-check": {
       "seen_runs": 6,
@@ -65452,22 +65452,22 @@
       "last_seen_at": "2026-12-04T01:43:39.581412Z"
     },
     "obsidianmd/obsidian-skills": {
-      "seen_runs": 11,
-      "selected_runs": 9,
+      "seen_runs": 12,
+      "selected_runs": 10,
       "downloaded_skills": 7,
-      "topic_hits": 9,
+      "topic_hits": 10,
       "code_hits": 0,
-      "max_stars": 56282,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 56524,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "iart-ai/motion-skills": {
-      "seen_runs": 11,
-      "selected_runs": 9,
+      "seen_runs": 12,
+      "selected_runs": 10,
       "downloaded_skills": 0,
-      "topic_hits": 11,
+      "topic_hits": 12,
       "code_hits": 0,
-      "max_stars": 2653,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 2687,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "lisresearchgroup/math-rsi": {
       "seen_runs": 10,
@@ -65479,22 +65479,22 @@
       "last_seen_at": "2026-12-05T06:55:27.196564Z"
     },
     "kjagsadvisors/keeran.ai": {
-      "seen_runs": 9,
-      "selected_runs": 7,
+      "seen_runs": 10,
+      "selected_runs": 8,
       "downloaded_skills": 11,
-      "topic_hits": 9,
+      "topic_hits": 10,
       "code_hits": 0,
-      "max_stars": 70,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 71,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "JensHeitmann/rocket-fuel-skill": {
-      "seen_runs": 6,
-      "selected_runs": 6,
+      "seen_runs": 7,
+      "selected_runs": 7,
       "downloaded_skills": 0,
-      "topic_hits": 6,
+      "topic_hits": 7,
       "code_hits": 0,
       "max_stars": 82,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "serejaris/telegram-skills": {
       "seen_runs": 4,
@@ -69916,31 +69916,31 @@
       "last_seen_at": "2026-12-01T16:21:20.271165Z"
     },
     "BrianRWagner/ai-marketing-skills": {
-      "seen_runs": 4,
-      "selected_runs": 4,
+      "seen_runs": 5,
+      "selected_runs": 5,
       "downloaded_skills": 20,
-      "topic_hits": 5,
+      "topic_hits": 6,
       "code_hits": 0,
-      "max_stars": 469,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 471,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "LCY000/zh-tw-writing": {
-      "seen_runs": 5,
-      "selected_runs": 4,
+      "seen_runs": 6,
+      "selected_runs": 5,
       "downloaded_skills": 1,
-      "topic_hits": 5,
+      "topic_hits": 6,
       "code_hits": 0,
       "max_stars": 104,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "adamentwistle/fable-skills": {
-      "seen_runs": 5,
-      "selected_runs": 4,
+      "seen_runs": 6,
+      "selected_runs": 5,
       "downloaded_skills": 37,
-      "topic_hits": 4,
+      "topic_hits": 5,
       "code_hits": 0,
       "max_stars": 99,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "kinlace/parent-recap": {
       "seen_runs": 4,
@@ -69952,22 +69952,22 @@
       "last_seen_at": "2026-12-02T22:07:54.880369Z"
     },
     "dryforge-ai/dryforge-plugin": {
-      "seen_runs": 4,
-      "selected_runs": 3,
+      "seen_runs": 5,
+      "selected_runs": 4,
       "downloaded_skills": 18,
-      "topic_hits": 4,
+      "topic_hits": 5,
       "code_hits": 0,
       "max_stars": 453,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "shifulegend/claude-ready": {
-      "seen_runs": 3,
-      "selected_runs": 2,
+      "seen_runs": 4,
+      "selected_runs": 3,
       "downloaded_skills": 1,
-      "topic_hits": 2,
+      "topic_hits": 3,
       "code_hits": 0,
-      "max_stars": 162,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 167,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "maxritter/open-claude-artifacts": {
       "seen_runs": 2,
@@ -70186,13 +70186,13 @@
       "last_seen_at": "2026-11-29T12:29:38.802599Z"
     },
     "erkamyaman/unslop-anything": {
-      "seen_runs": 3,
-      "selected_runs": 2,
+      "seen_runs": 4,
+      "selected_runs": 3,
       "downloaded_skills": 1,
-      "topic_hits": 3,
+      "topic_hits": 4,
       "code_hits": 0,
-      "max_stars": 2912,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 3087,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "fahniazz/claude-shorts-skills": {
       "seen_runs": 2,
@@ -72283,115 +72283,124 @@
       "last_seen_at": "2026-11-30T08:19:13.736231Z"
     },
     "taxueseek/argo": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 3,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
       "max_stars": 291,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "VortexInspectorCram/claude-jailbreak-prompt": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 0,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
       "max_stars": 196,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "wednesday-solutions/alfred": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 15,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
       "max_stars": 191,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "SeamanSpiral/crash-plan": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 0,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
       "max_stars": 100,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "lufox-digital/claude-code-marketplace": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 0,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
       "max_stars": 98,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Ryze-AI-Adgent/open-seo-mcp-claude-skills": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 8,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
-      "max_stars": 11319,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 11546,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Ryze-AI-Adgent/marketing-engineering-skills": {
-      "seen_runs": 1,
-      "selected_runs": 1,
+      "seen_runs": 2,
+      "selected_runs": 2,
       "downloaded_skills": 45,
-      "topic_hits": 1,
+      "topic_hits": 2,
       "code_hits": 0,
-      "max_stars": 8953,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 9110,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     },
     "Claude-Guardian/Claude-Guardian": {
+      "seen_runs": 2,
+      "selected_runs": 2,
+      "downloaded_skills": 1,
+      "topic_hits": 2,
+      "code_hits": 0,
+      "max_stars": 2462,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "c2g-dev/city2graph": {
+      "seen_runs": 2,
+      "selected_runs": 2,
+      "downloaded_skills": 1,
+      "topic_hits": 2,
+      "code_hits": 0,
+      "max_stars": 2073,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "fengyiqicoder/awesome-fable-5.2": {
+      "seen_runs": 2,
+      "selected_runs": 2,
+      "downloaded_skills": 0,
+      "topic_hits": 2,
+      "code_hits": 0,
+      "max_stars": 1990,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "devcelio/resume-template": {
+      "seen_runs": 2,
+      "selected_runs": 2,
+      "downloaded_skills": 3,
+      "topic_hits": 2,
+      "code_hits": 0,
+      "max_stars": 1795,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
+    },
+    "ilang-ai/Imprint": {
       "seen_runs": 1,
       "selected_runs": 1,
       "downloaded_skills": 1,
       "topic_hits": 1,
       "code_hits": 0,
-      "max_stars": 2436,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "c2g-dev/city2graph": {
-      "seen_runs": 1,
-      "selected_runs": 1,
-      "downloaded_skills": 0,
-      "topic_hits": 1,
-      "code_hits": 0,
-      "max_stars": 2073,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "fengyiqicoder/awesome-fable-5.2": {
-      "seen_runs": 1,
-      "selected_runs": 1,
-      "downloaded_skills": 0,
-      "topic_hits": 1,
-      "code_hits": 0,
-      "max_stars": 1939,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
-    },
-    "devcelio/resume-template": {
-      "seen_runs": 1,
-      "selected_runs": 1,
-      "downloaded_skills": 3,
-      "topic_hits": 1,
-      "code_hits": 0,
-      "max_stars": 1795,
-      "last_seen_at": "2026-12-05T06:55:27.196564Z"
+      "max_stars": 104,
+      "last_seen_at": "2026-12-06T06:42:52.329513Z"
     }
   },
   "topic_yield": {
     "claude-code-skills": {
-      "repo_hits": 44000,
-      "repo_selected": 37264,
-      "downloaded_skills": 128908
+      "repo_hits": 44200,
+      "repo_selected": 37464,
+      "downloaded_skills": 128909
     },
     "claude-skills": {
-      "repo_hits": 28720,
-      "repo_selected": 21889,
-      "downloaded_skills": 107010
+      "repo_hits": 28840,
+      "repo_selected": 22009,
+      "downloaded_skills": 107011
     },
     "agent-skills": {
       "repo_hits": 7994,
@@ -73792,121 +73801,121 @@
     },
     "purewater2011/skillloom-skills:skills/sl-minimal-cinematic-launch-film": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:21.800668Z",
-      "cooldown_until": "2026-12-05T14:37:21.800668Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:36.575102Z",
+      "cooldown_until": "2026-12-09T06:43:36.575102Z",
       "repo": "purewater2011/skillloom-skills",
       "path": "skills/sl-minimal-cinematic-launch-film"
     },
     "netresearch/claude-code-marketplace:skills/agents-md-generator": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:26.884641Z",
-      "cooldown_until": "2026-12-05T14:37:26.884641Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:40.096604Z",
+      "cooldown_until": "2026-12-09T06:43:40.096604Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/agents-md-generator"
     },
     "netresearch/claude-code-marketplace:skills/cli-tools": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.298157Z",
-      "cooldown_until": "2026-12-05T14:37:27.298157Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:40.947221Z",
+      "cooldown_until": "2026-12-09T06:43:40.947221Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/cli-tools"
     },
     "netresearch/claude-code-marketplace:skills/enterprise-readiness": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.725064Z",
-      "cooldown_until": "2026-12-05T14:37:27.725064Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.252699Z",
+      "cooldown_until": "2026-12-09T06:43:41.252699Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/enterprise-readiness"
     },
     "netresearch/claude-code-marketplace:skills/git-workflow": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.903137Z",
-      "cooldown_until": "2026-12-05T14:37:27.903137Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.352149Z",
+      "cooldown_until": "2026-12-09T06:43:41.352149Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/git-workflow"
     },
     "netresearch/claude-code-marketplace:skills/go-development": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.936404Z",
-      "cooldown_until": "2026-12-05T14:37:27.936404Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.434478Z",
+      "cooldown_until": "2026-12-09T06:43:41.434478Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/go-development"
     },
     "netresearch/claude-code-marketplace:skills/jira-integration": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.954197Z",
-      "cooldown_until": "2026-12-05T14:37:27.954197Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.402952Z",
+      "cooldown_until": "2026-12-09T06:43:41.402952Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/jira-integration"
     },
     "netresearch/claude-code-marketplace:skills/github-project": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.970488Z",
-      "cooldown_until": "2026-12-05T14:37:27.970488Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.372379Z",
+      "cooldown_until": "2026-12-09T06:43:41.372379Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/github-project"
     },
     "netresearch/claude-code-marketplace:skills/coach": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:27.970951Z",
-      "cooldown_until": "2026-12-05T14:37:27.970951Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.112218Z",
+      "cooldown_until": "2026-12-09T06:43:41.112218Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/coach"
     },
     "netresearch/claude-code-marketplace:skills/typo3-documentation": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.013794Z",
-      "cooldown_until": "2026-12-05T14:37:28.013794Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.600882Z",
+      "cooldown_until": "2026-12-09T06:43:41.600882Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/typo3-documentation"
     },
     "netresearch/claude-code-marketplace:skills/typo3-extension-upgrade": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.017084Z",
-      "cooldown_until": "2026-12-05T14:37:28.017084Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.585353Z",
+      "cooldown_until": "2026-12-09T06:43:41.585353Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/typo3-extension-upgrade"
     },
     "netresearch/claude-code-marketplace:skills/typo3-testing": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.076120Z",
-      "cooldown_until": "2026-12-05T14:37:28.076120Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.588966Z",
+      "cooldown_until": "2026-12-09T06:43:41.588966Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/typo3-testing"
     },
     "netresearch/claude-code-marketplace:skills/security-audit": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.546138Z",
-      "cooldown_until": "2026-12-05T14:37:28.546138Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.498537Z",
+      "cooldown_until": "2026-12-09T06:43:41.498537Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/security-audit"
     },
     "netresearch/claude-code-marketplace:skills/php-modernization": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.546791Z",
-      "cooldown_until": "2026-12-05T14:37:28.546791Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.498318Z",
+      "cooldown_until": "2026-12-09T06:43:41.498318Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/php-modernization"
     },
     "netresearch/claude-code-marketplace:skills/typo3-ddev-setup": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-04T14:37:28.547025Z",
-      "cooldown_until": "2026-12-05T14:37:28.547025Z",
+      "count": 2,
+      "last_seen_at": "2026-12-06T06:43:41.579313Z",
+      "cooldown_until": "2026-12-09T06:43:41.579313Z",
       "repo": "netresearch/claude-code-marketplace",
       "path": "skills/typo3-ddev-setup"
     }

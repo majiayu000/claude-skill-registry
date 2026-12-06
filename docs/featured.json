@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T07:34:12.006360Z",
+  "updated_at": "2026-12-06T13:55:05.670683Z",
   "count": 100,
   "skills": [
     {
@@ -562,7 +562,7 @@
         "Codex CLI"
       ],
       "canonical_id": "57ceqyyguhctukilt98y_8jugd8ou1kzhj6sodbnzue",
-      "copies": 55,
+      "copies": 56,
       "is_canonical": false,
       "u": "skills/skill-creator-efe5cd29f4b3/"
     },
@@ -2115,7 +2115,7 @@
         "Claude Code"
       ],
       "canonical_id": "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g",
-      "copies": 112,
+      "copies": 113,
       "is_canonical": true,
       "u": "skills/pdf-46fd5befeeda/"
     },
@@ -2178,7 +2178,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 122,
+      "copies": 123,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },

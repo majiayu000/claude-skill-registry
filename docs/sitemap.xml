@@ -149,6 +149,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-327c7a225139/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sql-pro-5523cc4e12af/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fix-review-7ad84a7c6dfe/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-design-c2d74e4d9ed0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adhx-da3ce49b301a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ai-ml-14f0bf2f23ff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/codebase-design-9c4351678fca/</loc><lastmod>2026-12-07</lastmod></url>
@@ -162,7 +163,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wizard-2f893a392045/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/yes-md-f08ee6e9798e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/test-driven-development-19360619d46d/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-design-c2d74e4d9ed0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/axiom-773348a98e6b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-019f582f5f00/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/clip-8386aa11c49d/</loc><lastmod>2026-12-07</lastmod></url>
@@ -181,6 +181,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/satori-8a2b721ad61f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/simpy-242f0bf0fb36/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wordpress-76c800d52b3a/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/yes-md-bcdd82868b78/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/clean-code-064b4e21d86d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cpp-pro-b9734de0c4fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/faiss-ac9717acefc4/</loc><lastmod>2026-12-07</lastmod></url>
@@ -189,7 +190,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/shadcn-47c3be25a6a1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vercel-react-best-practices-79f7d2d83e41/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/videodb-baf884e41372/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/yes-md-bcdd82868b78/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bro-f1a7236bb31e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bash-linux-8c0c9a8bc916/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bash-linux-f24aae33f16a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -408,6 +408,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/camsnap-9b43db4edb21/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/eightctl-c2d8bb7f8c88/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/songsee-e940a59e95fb/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-design-450b4bb62e96/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/arboreto-25707a96369d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blueprint-e8144069caf2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cirq-e0fd7bfb7da9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -417,6 +418,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-async-bdcf8db4b9be/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-react-8ca4e62e3074/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grilling-5c97e18d3b95/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-core-1c80b2dcab9b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/java-pro-44a08e2d457d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jpa-patterns-b5b9771968d0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/json-canvas-7147795d9f5a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -452,7 +454,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/deepchem-cf3361667373/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/deeptools-1f73cefa823f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/diagnose-5699342bf507/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-core-1c80b2dcab9b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/invoice-organizer-07a90d40a7bb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/manim-video-04d7c554651e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/migrate-to-shoehorn-3001bce56119/</loc><lastmod>2026-12-07</lastmod></url>
@@ -479,7 +480,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-eval-d1879205af14/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentfolio-e52e8b70e472/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/api-documenter-394107415585/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-design-450b4bb62e96/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/axolotl-c2149644c836/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-83915f3d20bd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/clarity-gate-351d59f7b305/</loc><lastmod>2026-12-07</lastmod></url>
@@ -527,6 +527,8 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/figma-b515882828fc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gh-fix-ci-6d9887a52c54/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/github-multi-repo-0f518589bf70/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-timeline-ac5819adf801/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-utils-62f692554fc8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/histolab-a5de8efa578a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mcp-builder-e256227171d1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mcp-integration-0b57761ec91a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -566,7 +568,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/commit-a3354944a50b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/eval-harness-a3fb1d2f5687/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/graphql-1531d097d891/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-utils-62f692554fc8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-react-c16922155019/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/handoff-e71989315d1b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hig-inputs-1c76a2000a33/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hook-development-1b06e53bde77/</loc><lastmod>2026-12-07</lastmod></url>
@@ -604,8 +606,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/geopandas-011e582bf7fc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gitops-workflow-55a97d67a939/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grilling-9bf744048c4b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-react-c16922155019/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-timeline-ac5819adf801/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-plugins-8cecc2612f4c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/i18n-localization-8b02df73a89b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jira-6b73232061a7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/launch-strategy-25f5eca5bd72/</loc><lastmod>2026-12-07</lastmod></url>
@@ -623,6 +624,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sora-e902c0beab36/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tdd-3e90bcee97fd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/torchdrug-08ae8a42b166/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-ux-pro-max-f2972053df87/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/web-games-17654af56529/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-api-a83c80abc8f1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gifgrep-5866cb30d4d9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -664,7 +666,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-builder-32a61fab39f5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-installer-5fbc2de9303d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/triage-50794f1a7c45/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-ux-pro-max-f2972053df87/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/verification-before-completion-dca5ab6d3093/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/videodb-f6e8692f335c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-api-e08b1b4e3c59/</loc><lastmod>2026-12-07</lastmod></url>
@@ -693,7 +694,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fix-292c821b41d7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-async-c94036c89222/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-ts-errors-03d9b09c2662/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-plugins-8cecc2612f4c/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-performance-dcf6824c188b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hads-24d5600c3119/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/kotlin-testing-81427757d135/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/langsmith-fetch-def8b87a6584/</loc><lastmod>2026-12-07</lastmod></url>
@@ -749,11 +750,12 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-slides-78266c5deb77/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/game-design-2164165be245/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gemini-bf727d7307cf/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-performance-dcf6824c188b/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-scrolltrigger-5bd3f01fafb6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/himalaya-3551ec7a3bab/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hooks-automation-3f567c2197de/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/idor-testing-14bb78eba1e5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/image-to-code-08c6eae8204c/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-animations-8858e7c1c0c5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/learn-143c9d54c657/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/market-research-9661205ac15e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mysql-66866cb435d3/</loc><lastmod>2026-12-07</lastmod></url>
@@ -776,6 +778,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/scvelo-058e4a897ffa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/senior-frontend-59de751f63e6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/setup-pre-commit-71fb3631acf2/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/shadcn-206856e337ee/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/stitch-design-taste-4f2b5ba7f859/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sveltekit-7f4e01dce692/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/swarm-orchestration-06a730638532/</loc><lastmod>2026-12-07</lastmod></url>
@@ -807,11 +810,13 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sonoscli-7be3265582ca/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-memory-mcp-4ed5d063d8a2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/algolia-search-9fafab43ba37/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-expo-952738d590a5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-design-1ecb1440d1b0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aso-b1892f08ffe5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-serverless-ecca464e1711/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-5066deeb58ad/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brand-41d0f2d2eb35/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/break-ui-c4bd2d7b3332/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ci-cd-and-automation-8260471a11f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-tour-d61ab490ffe6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/codex-011d256bec2b/</loc><lastmod>2026-12-07</lastmod></url>
@@ -830,9 +835,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/github-5bcf2191dca9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/graphql-02e0edc9b1da/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grill-with-docs-0fea36f83902/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-scrolltrigger-5bd3f01fafb6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/imagegen-frontend-web-c234712ee515/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-animations-8858e7c1c0c5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ios-icon-gen-1dc591248030/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lore-a319cb6b3d0b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mobile-games-3a22ff62ec62/</loc><lastmod>2026-12-07</lastmod></url>
@@ -842,7 +845,9 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nuxt-5caf7512257f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-explore-e93ebc7effc4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/peer-review-d293c9c8b9df/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pick-ui-library-a4bfb3a586de/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/popups-c49004ff2c34/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-a74411089146/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/quant-analyst-693d96c50fb5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/receiving-code-review-ed53ec33ac2f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/redis-3b20fbee3aeb/</loc><lastmod>2026-12-07</lastmod></url>
@@ -874,11 +879,12 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agents-v2-py-6f8876713de4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ai-md-d5819b0310b8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-migration-b33c2d890465/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-expo-952738d590a5/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-vocabulary-a0b88d241257/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/architecture-patterns-942a77fd6dcc/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-sonner-15fdb08ba9bf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-s3-a7ced36f8775/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/break-ui-c4bd2d7b3332/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/canary-watch-ee527ed910eb/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ckm-brand-00655866ec27/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claude-handoff-aceeb34973b8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cmux-e70cbbe26b40/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-review-c2491b1affa6/</loc><lastmod>2026-12-07</lastmod></url>
@@ -907,21 +913,21 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/inngest-145f75a89de5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/karpathy-guidelines-601fc17150f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/langfuse-1ed60f93d985/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/laravel-tdd-54742fd94269/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/legal-advisor-fdf0b809a751/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/loki-mode-a42dbe85739a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/manim-9b5c0a17c1e7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/merge-15ad823f9153/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mobile-native-b9ac0c1026a6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/notion-meeting-intelligence-122468aa5786/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/notion-research-documentation-98a52248214c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/notion-spec-to-implementation-9f9a118c622c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-sync-specs-f2041e471c7e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pair-programming-0159403da0d3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/peft-9617070f3743/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pick-ui-library-a4bfb3a586de/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pinia-eaa675813ce2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/principle-make-operations-idempotent-b221ef9d3377/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/product-lens-530533d4c330/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-a74411089146/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/react-best-practices-a5a6a80a8363/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/react-testing-be16012c9d2e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reasoningbank-intelligence-cc6a4ace974e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -930,7 +936,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/senior-architect-63d6c295b9fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/senior-fullstack-b537b9938d5c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/senior-qa-a16c647d4452/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/shadcn-206856e337ee/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/shadcn-ui-41bc45ea081f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-comply-be2262700d39/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sms-47ad59cac855/</loc><lastmod>2026-12-07</lastmod></url>
@@ -954,6 +959,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/unslop-70dda03162de/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-audit-136762b7cbde/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-copy-f9b5ecc22679/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-design-d254afd4b66a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-flow-ce25cda76eec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/v3-mcp-optimization-c785ef797fa8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vercel-optimize-f901b5df7ff1/</loc><lastmod>2026-12-07</lastmod></url>
@@ -964,6 +970,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/web-design-reviewer-eadf653e2f04/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/webapp-testing-592c10e5d5d1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wiki-qa-dd6ae4b8e5ba/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/write-swift-910bf161b527/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-notes-222ab23d09fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ascii-art-bcbc1fb69d0f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/audiocraft-audio-generation-f851958c7660/</loc><lastmod>2026-12-07</lastmod></url>
@@ -985,23 +992,23 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-manager-skill-ed9b4f8e0a4c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentmail-36c8c243006f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ai-artist-755f2a093584/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-vocabulary-a0b88d241257/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/api-security-best-practices-61d6a09243d6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-reminders-482549b7831b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/architect-review-fe91b0ad36af/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/art-bible-8b1a9c0f880e/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-sonner-15fdb08ba9bf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/asset-spec-0fa833714f85/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bug-triage-381f87bc412d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-component-08c7dc912f01/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cdk-patterns-627c17ec345f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ckm-design-f7ef6b03282c/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ckm-ui-styling-7c629a7e4763/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-review-3188d1e956a2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-simplification-b8b34376d621/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/competitor-alternatives-5b7df6cb21f2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/content-creator-18cc05299146/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/context-manager-27dd7775526f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-0bf4a99e91f7/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/correct-b99e60d21d98/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/create-epics-cbcf5cdee3c6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/create-stories-42f647b12d71/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/day-one-patch-977b589aef19/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1011,6 +1018,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/enhance-prompt-5036133c195b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/evaluation-3fd24e5357ff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fal-ai-media-48d918729b48/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/find-animation-opportunities-95832aebd4da/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/firecrawl-scraper-4c3f5c551451/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/flutter-expert-20df7e9fe744/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/form-cro-e8516a080b73/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1025,16 +1033,15 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hookify-rules-26e381cd7aca/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/huggingface-tokenizers-8447a3e5ce91/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/julia-pro-af31e121d755/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/laravel-tdd-54742fd94269/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/llm-app-patterns-0b5b24d57d92/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/map-systems-307afd59d435/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/markitdown-7e38fe323fb1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/moatmri-812c5b30d40f/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mobile-native-b9ac0c1026a6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/multi-agent-patterns-2869eb426ed4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mysql-patterns-b2068d1490d0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nb-f027529ae5ab/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/neon-postgres-c9926bc6611e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nuxt4-patterns-299b93fb2020/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-archive-change-1cfcc67b0479/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-sync-specs-5f863bcc53c6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/playground-926c21ab8416/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1062,10 +1069,10 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tdd-84ed15ad021e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-live-ops-ef5eb567061d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-qa-9c23cb817cd3/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-ui-672dd612af1f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tech-debt-1f7a91a193b3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-page-7a9f27af54f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/using-git-worktrees-3828ddd5aea8/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-design-d254afd4b66a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-review-30022e365cbb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/v3-core-implementation-defedb35b8e0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/v3-memory-unification-f8461a7bc611/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1074,7 +1081,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vexor-cli-10236fbb9dcb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wayfinder-034306c7bb1f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wiki-qa-903402d08270/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/write-swift-910bf161b527/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bird-0be9f2ab7181/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bird-1f1db6b647ff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/conductor-manage-690c37da9b98/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1103,7 +1109,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bug-report-70c6df10dabe/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c-pro-447948737365/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/changelog-1b227e796f40/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ckm-ui-styling-7c629a7e4763/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claude-md-improver-5c89bcb92782/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/clickhouse-io-fe43147674ff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-review-8b3cc4feedc1/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1124,7 +1129,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/convex-security-audit-562e844b150e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/convex-security-check-ae6d4ec8fa21/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copilot-sdk-692dabd649e2/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/correct-b99e60d21d98/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/create-plan-3555e7b15863/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/csharp-testing-80ca308ea7d5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dask-7c73f835d0ec/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1135,13 +1139,13 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dmux-workflows-8d1cb5d37835/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/docx-9ccf492247c2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/estimate-31ea048eeed1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/find-animation-opportunities-95832aebd4da/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/firebase-cffbeed97e7e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fix-ci-6af6b309af30/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-backend-f89170d5fed9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gate-check-57ed2a86fa03/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gcp-cloud-run-bdf3aa228ba7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gpt-taste-02d40a3b0b5f/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-frameworks-7c097d868d90/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hotfix-904b00659497/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/humanizer-8ad78cc04dde/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/image-abb830463a56/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1157,7 +1161,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mmx-cli-3c0bd769eb21/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nanogpt-56ba854adbd7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nemo-guardrails-9a9bb4fa62b1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/nuxt4-patterns-299b93fb2020/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/onboard-ad7c1c1cf1b4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-apply-change-4aad8004ded5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-ff-change-62a676b714b7/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1195,7 +1198,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-level-37044d1fb173/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-polish-12dcea1461de/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-release-3a87e1fe4df2/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/team-ui-672dd612af1f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/testing-patterns-98a342e74ade/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/thermo-nuclear-code-quality-review-18cac11fec78/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/to-issues-89ba2c710163/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1245,6 +1247,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/azure-role-selector-669d394e60cf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/backend-architect-826b884671f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/backend-patterns-b37dfd2bb733/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beads-0b96000e4983/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/behuman-916b1cd1be8b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blast-radius-0d51166c732e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blueprint-48afa45d0d3b/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1272,7 +1275,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gno-8a33df7fca98/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grants-af37a82aaea6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/graphql-4f684c445c65/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-frameworks-7c097d868d90/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hallmark-8b463bfecc55/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/high-end-visual-design-4ceb15f54b5f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/hmdb-database-b3e1354ee479/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1343,6 +1345,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tokenwise-bf6ad6e5668e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/trellis-update-spec-4733c7719238/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/triage-32561bda3a66/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-design-system-9795fbea66ec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/uniprot-database-a2079a93bbd9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ux-copy-4733c775c063/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/v3-ddd-architecture-c2d63b4a39d7/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1353,6 +1356,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/web-design-guidelines-3f75e3c8fc86/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/workorai-40953398df01/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-plans-22450b027b1e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-plans-3b22595246bb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-plans-8db663bb04c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xlsx-official-08460718de1a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/youtube-downloader-31654ad71d45/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1387,9 +1391,9 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-ec2-9730829fcee7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-iam-0a6a6162c84d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/azure-functions-b087b95ee501/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beads-0b96000e4983/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beatra-d634527892a7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-cb4b927ff8ae/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/break-ui-26eff54380f8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bug-hunter-9df008960de4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/build-3d0f9d3782d3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/building-soc-escalation-matrix-24ce38e59612/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1536,6 +1540,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-all-gdds-91ca5ef4e863/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/revops-e709d181de30/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sales-automator-02935c8f7746/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/schema-f660634920d3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/security-audit-4236ab223232/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sentence-transformers-94a9787032f1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/shap-0f7b85975505/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1565,7 +1570,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vizcom-c8cf6cd076fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vscode-ext-commands-a858e39944a2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/workflow-patterns-8d135a370a52/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-plans-3b22595246bb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ai-analyzer-5fd0cba864c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/amap-b5ee42b26261/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/card-twitter-af49dc417f8a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1601,6 +1605,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/analyzing-heap-spray-exploitation-20375c750f56/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/analyzing-linux-system-artifacts-07e28176e14a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/api-and-interface-design-a15c1ba4dc2e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-design-a74f577d0d54/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/arboreto-a841e11bc9f8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aso-bb9bfbe417eb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/auditing-kubernetes-cluster-rbac-f99244756877/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1617,7 +1622,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blast-radius-22e6c2ef1268/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/box-b7946e551833/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brand-extract-8fa8c4411cba/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/break-ui-26eff54380f8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/browser-use-02f4f133113d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/building-chat-interfaces-2d3245099cfa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/building-chat-widgets-8395f651d089/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1720,6 +1724,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mintlify-9c0dffdbfc58/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ml-paper-writing-443c6dcf2d0a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mmx-cli-91b4cbb52426/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mobile-native-9cd48575cc9f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/model-merging-076fdc8e0545/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/n8n-code-javascript-2f3e39bbb3af/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/n8n-mcp-tools-expert-7394c2ed9b65/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1756,6 +1761,20 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/programmatic-seo-8468771ba6f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-03ff6b1c0ff9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pytdc-9d6ccc700218/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-add-community-skill-de0281d836f6/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-add-module-5b6410c10112/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-audit-57a071762c15/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-base-db78b42fd350/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-changelog-1927ecd04210/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-fix-ci-763f179307e1/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-release-1068f397a707/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-setup-machine-36716950c896/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-setup-repo-fd645ddafdeb/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-upgrade-deps-fb71b2fe4c99/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-doc-0d5d5292f983/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-maintain-skill-151b2d83d4af/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-pypi-skill-bb34f55197ff/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-test-7e7d6683c67b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pyzotero-c0ab51338e4d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qmd-a01f10b1fab0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qutip-279ad0a960cf/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1782,7 +1801,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-writer-bdb30fc4fa37/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sam-altman-91bc19822813/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/scala-pro-b9b4c5ab98e4/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/schema-f660634920d3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/scrape-2e8245502272/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seaborn-1b78a1e9d22c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/search-fefafae499ce/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1825,6 +1843,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/top-web-vulnerabilities-eb395d0dd0e4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/typesafe-ai-490abb535047/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-review-c887e842b8a2/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/using-superpowers-061fc6dc7154/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/uspto-database-a7f569c07e77/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vitepress-2af8b3719cf8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vue-best-practices-af5fdc7b0f46/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1867,10 +1886,11 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ai-sdk-c699e1bd1c45/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aieos-fe89df4c5381/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-799db94ed765/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-98ffb653e92b/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-expo-e8772fb75dc5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anndata-fc86d3a89b6c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anywrite-f6956739e114/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/api-fuzzing-bug-bounty-ab00a6a2597a/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-design-a74f577d0d54/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-matt-8bb649200573/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/assay-a0df7107242b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/audiocraft-add4e75c5730/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1894,6 +1914,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-commit-8a703bb3970b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cc-skill-clickhouse-io-66451b554e6d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/chai-bff25bd41cc8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/choreograph-763fa60587db/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ck-3577b43f81b6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claude-handoff-2557b7a9bb65/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claw-876f0945d08f/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1941,6 +1962,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fortify-development-c50ccf5b7436/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/free-tool-strategy-2e6c2585c2bf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-a11y-fec3c2c50901/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gestures-c30633a130c6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gguf-8078a93f5076/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/git-guardrails-claude-code-2d0cf07b41ac/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/git-workflow-and-versioning-65e48c4d0006/</loc><lastmod>2026-12-07</lastmod></url>
@@ -1986,7 +2008,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mixpost-bb71076dc4fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ml-pipeline-workflow-a54c96b74029/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/moatmri-c99bfa142d04/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mobile-native-9cd48575cc9f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/molfeat-95fb8aa5b564/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/moodle-external-api-development-972086d47be2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mtls-configuration-2c0fe2f26ffa/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2071,6 +2092,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-principles-d20d5e78e459/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-strategist-adf00422fdc2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reverse-engineering-rust-malware-76c5571d10de/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-animations-fd083c405450/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/revops-25a13355e629/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/risk-metrics-calculation-d49e6f67510c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rwkv-12a83978cda9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2112,7 +2134,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-designer-9b3f1e43e4b8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-score-0e1f09bc2f66/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/unifi-95d927471263/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/using-superpowers-061fc6dc7154/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/visa-doc-translate-c25bfd1236eb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/visual-4b93ed39e7ff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vitest-c9aff97bfb30/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2141,6 +2162,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qlty-check-a6726d237ccc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/session-logs-980c3c9395f7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sharpen-b31f34fea9c1/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/speckit-git-remote-67719a85f6a9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/spotify-d6335ffab0db/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/test-driven-development-381a0e9cedc1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/typescript-best-practices-17a0c6050aa8/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2177,14 +2199,15 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/analyzing-financial-statements-a20d566eece9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-39b9ddfec16c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-developer-cc5fdcb2ad11/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-98ffb653e92b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-expo-e8772fb75dc5/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-vocabulary-6fdd7d9f6c41/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ant-569f8c3594bd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/antfu-382f66fd2e78/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/antislop-human-474c0b72e9b4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/archify-9984fbfc6551/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/article-writing-8ccd812e1d7b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/arxiv-0aecae138559/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-emil-75a2bbe7f073/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-sonner-cc84b4352a6d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/assay-ec31e11cc373/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/astro-508d275dd657/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/atheris-e8e3faad512e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2234,7 +2257,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cc-e218615eb636/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cdp-connect-0a8b87beb2f2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/chatgpt-apps-5b5db1497cf1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/choreograph-763fa60587db/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claude-code-guide-9e4bb67be9f0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/claude-reflect-b975f0c34332/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/clean-2ff94dfea6c5/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2254,6 +2276,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/commit-push-a54124d86dd3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/commit-push-deploy-648d31a4409a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/commit-smart-273965329b26/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/competitors-e758b4932f7b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/content-trend-researcher-7996fa37ee54/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/context-budget-7a5f2275b86c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/context-compression-df94d1c52c15/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2297,6 +2320,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dynamodb-681d645f07eb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/eks-45427e93f172/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/emails-d8319df90922/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/emil-design-eng-c96aa72a3b99/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/entra-agent-id-aee913765b83/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/esm-06fba98452ae/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/evaluation-810a8386d6bd/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2317,6 +2341,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/figure-it-out-dd2c2838a3a2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/filesystem-context-61eb38e69191/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/finance-skills-76a8e2f1dde3/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/find-animation-opportunities-3a7c4fe72e83/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/finishing-a-development-branch-6ab6fe6e25ca/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/firebase-4f1e04225646/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/firecrawl-qa-171399b22818/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2331,15 +2356,16 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fp-check-5e433e5857a5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-design-c03425b730cc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-patterns-5a0305b0d0d8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/game-feel-398227ecbbe2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gastown-f801152620a8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/generate-image-7a2b48f4d230/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/geo-rewrite-416fc3dde864/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gestures-c30633a130c6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gget-cf2c75a83846/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/github-0b6063da0b47/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gitmoji-2d56ce22d718/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gmod-addon-maker-cd73e93636e2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grilling-fd5dc91df19f/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-ed9a7f50f7b0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-web-9212c965e20a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gtm-ai-gtm-eed1ee741a6f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/handoff-7465bbd64c83/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2357,6 +2383,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/imagegen-4d558178e6e4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/imagen-6de2f161e476/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/impeccable-143441e93a96/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/impeccable-2db001ffbfa1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implementing-siem-use-case-tuning-9a3458fec443/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-codebase-architecture-b8a555cd5ef1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/incremental-implementation-db1baef9a13c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2374,6 +2401,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/last30days-96dd9459881b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/launch-3390438292c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lead-magnets-4d7c3e2c1b6b/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/learn-taste-b0ef7e9c46cf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lingo-8b61d1c3d71e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/litgpt-dbad2ba720d5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/llm-ops-29c58de1119f/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2384,11 +2412,13 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mamba-ab51b14c4c86/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/md-review-feb6ba9f4dc3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mdpr-skill-f391f12a2041/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mercury-mcp-18886d425e79/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mermaid-diagrams-47888b9b3ef9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/migrate-517f323ac04a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/miles-2395539f6446/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/modellix-1eaa10303f8c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mono-f353ecbb8a46/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-021adbd54f71/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-advanced-c39d62dd697e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-design-f03f95d1205f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ms365-tenant-manager-d3e26245d853/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2430,6 +2460,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pdf-official-9d74b322ed03/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/performance-fa803814bd51/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/performing-red-team-with-covenant-dbc87bf88c73/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pick-ui-library-0b8037bf0775/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ponytail-help-5da142afe461/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/popup-cro-140912b0db81/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/postgres-ac3abacfc4d1/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2452,20 +2483,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pydantic-models-py-6e2d76591cf3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pyopenms-aadb4a2b4e2a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/python-testing-patterns-84dd6f324a41/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-add-community-skill-de0281d836f6/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-add-module-5b6410c10112/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-audit-57a071762c15/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-base-db78b42fd350/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-changelog-1927ecd04210/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-fix-ci-763f179307e1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-release-1068f397a707/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-setup-machine-36716950c896/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-setup-repo-fd645ddafdeb/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-upgrade-deps-fb71b2fe4c99/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-doc-0d5d5292f983/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-maintain-skill-151b2d83d4af/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-pypi-skill-bb34f55197ff/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pywf-oss-write-test-7e7d6683c67b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qa-981a063693ab/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qdrant-703ee2b4c72c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qiskit-d38948a024a9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2486,7 +2503,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-new-4243bcf45db1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-pricing-size-02e87e5cf271/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-agent-09f88cb90e06/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-animations-fd083c405450/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-animations-e84e7c898090/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rfp-responder-3ed63bff57a8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/riffkit-4b17ac6cf1a5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rust-async-patterns-9670ac664bc8/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2530,6 +2547,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/step-functions-a8d445beadab/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/swap-planner-9b2af361f4b0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/system-design-2af7b5a14f96/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/systematic-debugging-00ab43203b5a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/systematic-debugging-09c0143be124/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tailwind-v4-shadcn-b8389e8b3bd9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tapestry-29714fcb8783/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2586,6 +2604,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wed-fc6c87c18eeb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/whitepaper-5fc5eccd4079/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/winapp-cli-4c952af84d23/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/write-swift-536039e44d4e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-skills-d0ab7c5c0588/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wycheproof-68f321a3a3d6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xai-91c9b27bb33d/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2619,6 +2638,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sherlock-e05b0e6d3c8c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/su-6a985bf3539e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/unslop-3d09cd7412bd/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/whoop-c3a2afe1d743/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/winamp-bef34fe3ca5e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/worker-integration-e6e43a7f7abb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xiaohongshu-skills-28c8578118f6/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2731,7 +2751,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/analytics-a9a32735c64b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/analyzing-disk-image-with-autopsy-559c5d5abd14/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/android-dev-f310c5c6aa3f/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-vocabulary-6fdd7d9f6c41/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anndata-03b157615a31/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anndata-d4371b300bfc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anti-sleep-c907039bf2d2/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2744,9 +2763,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/apple-hig-e383911adbbc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/architecture-decision-records-2c98675b2dcf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/arm-cortex-expert-8bdb53450e50/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-emil-75a2bbe7f073/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-matt-ad2e4561db72/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ask-sonner-cc84b4352a6d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aspnet-core-ec79770d2124/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/astropy-3f2dadcf146a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/astropy-f16eeff446f9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2785,6 +2802,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blueprint-356d2b435574/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bmad-module-builder-b4f8a6d1b75d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brag-sheet-1fb9234a66a8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-1de2ba2f0ed0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-3afa98123773/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-5e967beb6e69/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/brainstorming-75d8288e0439/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2831,16 +2849,17 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/color-expert-e002036ac81f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/color-palette-76fc2ff2d619/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/command-creator-d605eedb89d8/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/competitors-e758b4932f7b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/compressed-pda-71ed5022b551/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/conducting-pass-the-ticket-attack-b4f0aeaf578b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/configure-auth-66b72e8f2ea5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/constant-time-analysis-2180cca5e08c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/content-creator-0a3dde8b6dc4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/content-modeling-83f6c71452c1/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/context-degradation-6773bf9556c2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/context-window-management-c4b1ce7a75d0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/controlnet-pose-7ffcfb560f6d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/coordinate-components-27201f80d2ff/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copy-editing-8f6fe3802add/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-020702cb65cb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-36bd158f8e6e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-92a3f6ed935c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2910,7 +2929,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/eks-cluster-config-0c9af81bf57d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/electron-8405eb73d00e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/elevenlabs-music-generation-8ba14bc8e5ad/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/emil-design-eng-c96aa72a3b99/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/emily-radix-assistant-90820aed0084/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/entr-d356e504dcae/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/error-diagnostics-error-analysis-00d3b356142d/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2930,7 +2948,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fastapi-router-py-558b18c3dfc9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fetch-and-send-data-9e124b09df2a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/financial-analyst-c0a0af908b96/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/find-animation-opportunities-3a7c4fe72e83/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/find-hypertable-candidates-e248d5f09b7d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fine-tuning-serving-openpi-8013ec422ac9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/finish-branch-f2df18b4f00e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2950,7 +2967,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-dev-6f4fb3209d2d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-skill-8bc164036cc6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/frontend-ui-dark-ts-defb165559be/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/game-feel-398227ecbbe2/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/game-ai-cefa478311c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gateguard-32205c95ef65/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gdrive-manager-7e62f51bf242/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/geniml-3d259cce68a9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -2972,7 +2989,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grill-me-479254271d17/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grilling-dd3d248736bc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/grow-app-a27a828c1cd9/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gsap-ed9a7f50f7b0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gtars-fbef26ec9732/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/guru-mcp-8700da8dfef4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/handoff-9ddba7e0adac/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3010,13 +3026,14 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/image-outpainting-09fd7601caf2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/image-to-video-0a789d681499/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/imagegen-40b863fcedbc/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/impeccable-2db001ffbfa1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/impeccable-5a803c76fc70/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implement-roadmap-0cb6cfda93a8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-animations-ba5bd41133fb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-code-quality-989c6e4a5aad/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/incident-responder-ee3eee4ec2d6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/init-308ba67ccfea/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/interactive-portfolio-feaf51bc9758/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/interface-design-2520305c8300/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/interface-review-2f1cadaf456c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ios-developer-bc40a411641d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ip-lookup-a8622a5b3995/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3032,7 +3049,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/laravel-permission-development-206603b62b95/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/latex-compilation-0d725fb6332b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lead-magnets-a7374245838b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/learn-taste-b0ef7e9c46cf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/level-design-bc9862733413/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/levels-b18c944e5c9e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lex-99b2eea1c38e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3056,7 +3072,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mcp-builder-1d4a0eb534fb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/medchem-bd9127d622f6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/meme-factory-d2d91553091b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mercury-mcp-18886d425e79/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mesh-memory-a051e07b0d72/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/metasploit-framework-331f9f64dfaa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/minimax-docx-ec80bf3da762/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3069,7 +3084,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/modern-df5fc65f674e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/molfeat-78bda8804ea0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/monopoly-6bd8a6941d35/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-021adbd54f71/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-background-becf83d001f2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/motion-foundations-b69ff201e320/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mysql-951a5cdfba50/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3112,13 +3126,13 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/page-cro-52a7b3633461/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/paid-ads-82bde1f0b66b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/paper-compile-0ffe761fe857/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/para-memory-files-1f0788bcd349/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/paywall-upgrade-cro-8ed27f5130fc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/paywalls-00ec04cfdab7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pdf-parser-f1d2f084aa7a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/phoenix-cli-0f729ecdd98a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/php-pro-98ae6e144918/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pi-agent-f56a45f434b5/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pick-ui-library-0b8037bf0775/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pint-compute-cb87c93c991a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pixelbin-media-51c6489682c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/plan-74bc861af5e2/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3154,6 +3168,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/protein-qc-0e4a48ab8db0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/proteinmpnn-78d8fe7c76fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-04871c957a25/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-de4fc71cbb08/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pump-ts-vanity-43a20f937441/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pwa-expert-4e97b68ac74d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pydicom-26a2158e1ccd/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3173,6 +3188,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/qutip-c6e0667e5eec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/r3f-best-practices-8274823cc291/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ra-qm-skills-1356d6e010a5/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/radare2-39a4e4bcf80a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/radare2-ffa4373074d1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rag-architect-a9e02d157411/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rag-perf-18cf7f0c28cf/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3187,6 +3203,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/referrals-3b213fc65c3c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/releasenotes-15c3481049fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/remotion-video-creation-7173a7ffd12e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/remove-animations-f27859ab7f10/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/replica-architect-b91be0d588a5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/replica-backend-4c0fdd999db6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/replica-brand-578143e9983c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3208,7 +3225,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-reconstructor-fdc97df6c5d8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reversa-requirements-a7d2039f22e2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reverse-engineer-079fe5a40d7b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-animations-e84e7c898090/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/review-resume-df81a97062cf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/revops-fa3d9d7f406e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rfdiffusion-a11dddaeca9b/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3254,6 +3270,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-writer-ec4af0343638/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sl-890b327560be/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/slash-command-factory-b131cd5db2f0/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/snap-87ea15a4ac6b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sns-a63413c9351f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sns-topic-config-912ecd3371c1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/software-architecture-6a7d70fa73ed/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3285,7 +3302,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/syllabus-83a1774eb0b9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/system-design-4854769d9114/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/system-profile-b37a4635a101/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/systematic-debugging-00ab43203b5a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/taasky-57442f051ed6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/taco-3073e96acc96/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/task-filter-d1f19c360eb0/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3305,6 +3321,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-core-raycaster-c18f174dcad6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-core-renderer-fe63475bb3af/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-dc1ef64b2619/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-f624b7e47430/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-impl-animation-f35bc678d06a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-impl-audio-392dd581a322/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-impl-drei-d73a316a460a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3358,11 +3375,11 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/webmcpify-d9f78f421b8a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/winui-app-d87693a5a76c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wizard-f580a962d07f/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wled-c6b20beb0625/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/workflow-orchestration-patterns-615505b6a448/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/workorai-c42f69b174d9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wp-abilities-api-2256a6474d7b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wpds-4e7d7cfb19d7/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/write-swift-536039e44d4e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-great-skills-e66e5b77e012/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-guidelines-9400781d4e18/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-plans-05ba0d3b8e4f/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3439,7 +3456,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/venice-video-494332cb10f1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vexor-92985a171670/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/watchers-8b321f80ffa1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/whoop-c3a2afe1d743/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xhs-auth-87556b771322/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xhs-content-ops-8d0f61478692/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xhs-interact-f005f2bcdca1/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3549,6 +3565,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/admin-dashboard-39e457d50bcb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adobe-7d857d36c4eb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adobe-c3d1a9dde9d0/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aegisops-ai-1dae8e891792/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aegisops-ai-c9297b51f3b3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aem-workflow-4efe09858b41/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/after-effects-dc8632551592/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3582,6 +3599,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-developer-f43b33657dba/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-ui-patterns-fff3910e9890/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-9207e8e310ff/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-performance-790040579832/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animejs-animation-8458619619f8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anndata-49b1e1e9e659/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anndata-de0c1a958484/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3648,6 +3666,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/azure-storage-file-share-py-d03ff74a3365/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/backend-development-feature-development-1ccdb1b61e12/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/backend-security-coder-135e8e68d57e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/baseline-ui-ee63d9a0a893/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bash-defensive-patterns-2d2468db3c72/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bat-cat-b8e6b56cea24/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bazel-build-optimization-b45ac9265b92/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3770,6 +3789,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/co-marketing-9c1d5619655d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/co-marketing-aa47d8bb78b7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/coaching-pms-5090a4b91706/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cobejs-993801e85a94/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cobrapy-90cf3e7e97c8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cockney-846618fc2bff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/code-99b5affb1c3d/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3819,7 +3839,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/convex-backend-5bf625480827/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/convex-realtime-9bfe731f1283/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copilot-sdk-acbf925d9d9e/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copy-editing-8f6fe3802add/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copy-trade-56958e4ec838/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-9484843b092c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/copywriting-e674f9a08e5f/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3924,6 +3943,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/drone-inspection-specialist-7ec907951112/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dspy-8f3fd5db710c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dump-collect-d1325ac4eaa8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dx-optimizer-5438eab2fd2e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/dynamic-debugger-6fad15092af1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/e2e-9a1b3941bf7b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/e2e-testing-5ae0874a968c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -3959,7 +3979,9 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/email-sequence-6cab1576136f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/email-systems-4001030cc21e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/embedded-captions-7899cf05bbd8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/emil-design-eng-ac16cbb4e859/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/energy-management-247d7e4f79eb/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/energy-procurement-66d315c54d7e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/engineer-analyst-b0bae5de2915/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/engineering-culture-7d6e1f7a4fcf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/enterprise-agent-ops-ef0b7cc8a137/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4037,6 +4059,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/futuristic-35efeb59f20f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fuzzing-apis-b073ebbc9b3b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fuzzing-obstacles-de4470cb94b4/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/game-docs-6c28e540e383/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gamma-c2e6b9323a78/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gamma-rate-limits-bc8490062259/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gcs-bucket-config-d40e38550c9e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4058,6 +4081,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gke-basics-c18f7aa2fd19/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gke-cluster-config-0988fa964e56/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/glassmorphism-75a630b4941f/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/globe-gl-808eb15e0620/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/gmail-automation-1fde446f60df/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/go-2ed73074a9bd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/goal-loop-c4fe990bbeac/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4149,7 +4173,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implementing-api-patterns-d781bfdfe3bf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implementing-endpoint-dlp-controls-e098404a32e4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implementing-realtime-sync-8309222c04c1/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-animations-ba5bd41133fb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-app-3247e9629103/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-business-20a76590d1ed/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/improve-retention-f2ee4d32bc2b/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4160,13 +4183,13 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/inngest-c3431123c309/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/insecure-defaults-4ff1350b723f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/instructree-ef526da0a839/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/interface-design-2520305c8300/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/invariant-guard-4baf3a37c035/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/investigation-workflow-29ad004bcb13/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/investor-outreach-ac20b0163455/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ios-screens-7c182e7c488c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/isms-audit-expert-32cd1db27182/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jest-skill-558f73c85d61/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jet-browser-cdd27e2eb677/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jev-social-82375ab80f72/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/jira-issues-be761258659f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/journalist-analyst-32d433e27063/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4237,6 +4260,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/marketplace-liquidity-0c2458be8cec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/material-adef96a91800/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/matlab-8043a0c5b6d9/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/matterjs-6347ee874243/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/maxia-2f3bc8847007/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mbta-0892e4571d0f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/mcp-builder-504168e9351c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4312,6 +4336,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/oauth-integrations-b9b5d35aaac7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/oauth-oidc-implementer-f335f1dac5d1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/obsess-6141df0bac39/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/obsidian-cli-e59cd5740a51/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/obsidian-clipper-template-creator-dae13d04004c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/office-39e9a2ddaf95/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/oil-motion-3b7c484a09d9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4359,14 +4384,21 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openai-assistants-6b44d654de20/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openapi-spec-writer-375db8cdfd1b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openfda-4fb51360da5a/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-93819b98f24a/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-apply-change-95cca39beb43/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-apply-change-b8ee5ca03946/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-apply-change-c7b4522c75e9/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-archive-change-0eaf5f1570bb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-continue-change-557a720063f0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-explore-23673143366c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-explore-523e124904b8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-explore-c32d175cf4bc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-propose-64ee4eb26eb4/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-propose-9bcc71de85ec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-propose-d57d3ba5d110/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-sync-specs-9df47f57540d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-sync-specs-dcd83d3be0a4/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-update-change-8eefbdfcc1dd/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-update-change-a871554e4c0d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/openspec-verify-change-a51a44f83034/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/optim-agent-673ea7eda549/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4424,6 +4456,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/postgresql-55213d434e23/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/postgresql-ad8e98bbf753/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/power-3b66843c2850/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/pr-report-f110295bcc26/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prd-3caf80d500e4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prd-generator-8fc9c1ca1587/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/premium-0dc95217e0fe/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4454,7 +4487,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prospecting-7e5762681a5e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prospecting-b61e8a67924f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/protocolsio-integration-a9e3d35af2c8/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-de4fc71cbb08/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-prompt-generator-d247e20f03b1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prototype-strategy-41ff82842579/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/prpm-json-best-practices-skill-58a9c7a4d528/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4484,7 +4516,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/quality-manager-qmr-b9af92033f46/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/quality-run-linters-60725f4b5c6b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/r3f-best-practices-24da1dada587/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/radare2-39a4e4bcf80a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rag-curator-62676b000507/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/rag-engineer-f90550a6f56a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ragas-a2a033c86296/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4507,7 +4538,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/reflect-8b7db48e5241/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/release-it-34effccbc09d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/remotion-video-4e8a1446ce3b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/remove-animations-f27859ab7f10/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/remove-technical-debt-cf09c83b2523/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/renhua-ce8f52f262a9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/replica-recon-9e38792bd56c/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4574,6 +4604,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-audit-15384f534847/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-audit-cc36803aee25/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-competitor-pages-4b09cbdbe103/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-content-4c483805261d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-content-aa91dff9c48e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-content-brief-2cff028fabb0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/seo-content-brief-73686f0fb0ff/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4614,6 +4645,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-io-creator-fe9740280de8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-review-f2c61834d09b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/skill-skeleton-de897a0b481b/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/slack-0151cb6d6d10/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/slack-automation-51a726de4e9f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/slack-bot-builder-097864981276/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/slides-d073920c12f6/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4706,11 +4738,11 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tetris-cc570fdceb8a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/theme-factory-2f448370151a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/theme-factory-3ae776906c34/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/thick-client-55cbf4445fa4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/think-9a5562ee57f4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threat-hunting-8536c4aa1460/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threat-modeling-expert-1e2408fc033a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-asset-pipeline-c60b1e1ca556/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-f624b7e47430/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-lighting-bae8f7dffebb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-loaders-5d1ea8c10027/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/threejs-performance-f6b647b965ea/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4735,6 +4767,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/typeset-0fb413394d6c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-demo-25044be938fa/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-setup-6c0aadefbcf8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ui-ux-pro-max-c1008d568c0d/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ultracave-9f25b3c35766/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/uncle-bob-craft-760b9e1ba359/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/unlazy-de036483a68e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4754,6 +4787,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/v2ex-293e2bc925c4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vaex-e609883d9cef/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/validate-mojo-patterns-4b3fd7e2f8ca/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vantajs-daa20c67cd07/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/variant-analysis-a15c68a329c2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vector-index-tuning-d3733ac68240/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/vega-49b814821052/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4785,6 +4819,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wellally-tech-a84f2000241e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wgm-0f2924a2f381/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/whatsapp-automation-f9016a9d24d2/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wiki-ingest-73f0a82ad410/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wiki-qa-fc3e81b792e6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/wiki-yylo-b1238cf01ef1/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/windsurf-observability-9dc76e0d6a02/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4801,6 +4836,12 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-skills-ff525dd6348a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/writing-specs-designs-785d64ca6e2c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/written-communication-7fcd6c8ca6a8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-commit-5ff978011d43/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-fix-ebc397dbe55d/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-overhaul-cc6cdb1994ea/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-review-6dfcca48e882/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-tidy-code-ec43f77cf38e/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/x-tidy-docs-ef1edc996a82/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/xata-c4e3a37d12f3/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/youtube-transcript-analyzer-22abfebae017/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/zellij-cc8ea9d64200/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4836,6 +4877,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/email-inbox-triage-48936f7511cf/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fal-ai-eb8069782809/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fal-upscale-4a4c63735316/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fal-workflow-5effeb02e30c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fal-workflow-c29a29c6ad21/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/file-organizer-96b42ae6f116/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/fix-review-2015a1f6f44a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4851,6 +4893,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/implement-with-tdd-6c7cdc1ae5ca/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/kb-4ddf65aac893/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/loogle-search-2aba53f831d8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/lore-7b86f4653259/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/math-model-selector-71b3f62b57da/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/memory-checkpoint-b3983e7d16ec/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/memory-updater-8fe4997af73a/</loc><lastmod>2026-12-07</lastmod></url>
@@ -4895,10 +4938,12 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/smart-git-automation-ebc8d619cc5f/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/solana-77eae52acd25/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/speckit-checklist-ce7419995d2f/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/speckit-git-remote-e03b18f7cdff/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/spike-957373616e96/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/sqlmap-641b55328c59/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/styling-27a1e484a8f7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tcm-constitution-analyzer-e77f428f79a5/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tdd-workflow-aae958a5ca8b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/test-generator-9213a8afc035/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tldr-overview-08ba8d2872b0/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/tldr-router-a30f36acf717/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5228,6 +5273,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/add-dashboard-polyfill-d76f1637e98e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/add-memory-kind-3e9aa0da9c01/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/add-registry-changeset-5caacf4c3fb9/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/add-runner-eval-987046858f47/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adf-master-1546f170c74e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adhd-daily-planner-e0c598f62ede/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/adk-agent-builder-8746ad9ec7f7/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5253,7 +5299,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aea-multi-agent-report-review-1f3e7d2951ee/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aea-replication-run-f167052c4cf6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aea-report-finalize-5e8a2f8c568f/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aegisops-ai-1dae8e891792/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aem-workflow-db48df66f7cc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aeo-optimization-386985a33ead/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aesthetic-usability-effect-c062cb225acd/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5261,6 +5306,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/affordances-dd6bdc1383c2/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/after-f7ad10cdc54e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-assistant-e005c1634ae0/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-browser-2860fe63a949/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-browser-33a8a2e86ae7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-browser-8bde2c89002c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agent-builder-74b176463112/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5274,6 +5320,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentic-actions-auditor-9b556725b67a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentic-docs-c3e81a13bdf4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentica-prompts-333a477ad39b/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agentmail-69378a2de7a4/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agents-2ffdd6f9f141/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agents-sdk-e0c7c759fca5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/agenttrace-session-audit-8e72b3c51988/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5383,7 +5430,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/angular-tooling-a8e413ee2986/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animate-cf53c5a5cf90/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-motion-98c9272ab460/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-performance-790040579832/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/animation-principles-2dac07f403dc/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/annualreports-16c70e8d757a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/anthropic-e0aaaf8f7ea9/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5503,6 +5549,8 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/autoresearch-47cf0fa03c88/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/autoresearch-ed81b66d8832/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/autoviz-44faae353bb2/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-cdk-01e40c009c04/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-deployment-2f75e35b5d97/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-mcp-setup-afb258afc400/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-rds-cb2f97948b41/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/aws-s3-c1bb026e146e/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5652,7 +5700,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/basalam-b70cf23f7de6/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/base44-cli-07a6ff909f9e/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/base44-sdk-6c7039a14810/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/baseline-ui-ee63d9a0a893/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bash-defensive-patterns-9ea392aa021b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bat-33a179d2748a/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/batch-correction-8957a9edc663/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5660,6 +5707,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bats-a7855a9f05c5/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bbc-news-0dbddfcd7406/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beads-5d14603f6ddc/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beautify-flutter-931dd8eef595/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/becreative-2e2fb3de3cde/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beehiiv-e094c153321b/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/beep-554474b9ae28/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5668,6 +5716,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/belos-street-5c0472e6b128/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/benchling-integration-9e27a855f904/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/benchmark-checklist-be413c8189f8/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/benchmark-checklist-e4ff11b819b8/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/benchmark-functions-74f64a54d1c9/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/benchmark-methodology-f27dd5932ef7/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bens-voice-d7cac30953de/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5682,6 +5731,7 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/binder-design-616234adc48c/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/biomcp-ab67f76c7f99/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/biomcp-research-08329587c46d/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blast-radius-da6a8c2de1fb/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blazor-5cacff9c35da/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blog-rewrite-ac6ed9898955/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/blog-write-1d3facb26700/</loc><lastmod>2026-12-07</lastmod></url>
@@ -5792,56 +5842,6 @@
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bulkrna-qc-0852415b7713/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bulkrna-read-qc-35aa17459276/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bulkrna-splicing-c4d1aacea7c6/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bulkrna-survival-2024f694cfe6/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bulkrna-trajblend-4a2eec9350f8/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bumblebee-ca635170f662/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/business-brainstorm-176f151aecfa/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/business-plan-skill-19ede3a0ad0b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/buzz-6911c17ee572/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/bypassing-authentication-with-forced-browsing-32ab3809d312/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-code-144bcca35934/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-code-e8a07d3409ba/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-component-e046de271222/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-container-036e5e974176/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/c4-modeling-02e0111dc898/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cache-invalidation-8574d4882714/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caching-strategist-b7b753a2f4ea/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caching-strategy-c8681fa71940/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/calcom-9fb83baef04e/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/calculate-coverage-4aabcac5dad8/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/calendar-a661789bf510/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/calendly-api-d203cbe234a5/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/calendly-automation-7807e0d68afb/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/call-prep-cbc7fd98a6e0/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/camera-systems-9fd19dce3ee3/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/canary-fa5b26c70221/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cancel-5818a17fd219/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/canva-23969695f6ec/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/canvas-design-351062f13df6/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/capacity-planning-helper-de9ef9571e62/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caption-styles-ebac1014e1da/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/capture-learning-bb7270ebdd86/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/car-rental-business-968693d94f7d/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/card-refresh-c9c18ab8d71c/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/carrier-relationship-management-f5e2528e50a0/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/carta-portfolio-alerts-4167434af964/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/carta-portfolio-valuations-6f155de3c380/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/case-study-e6d83e967338/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cavecrew-aa5691eaa38f/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-cdd761fdafee/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-compress-e16933ff51b0/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-discover-aec93b57a9de/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-explore-a530c89cfb74/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-help-12a84c5a861d/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/caveman-optimize-8f60fe9a5057/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cc-cursor-cc-817c040b8bbe/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cc-skill-frontend-patterns-a0f0366138d6/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ccw-loop-65b06fdd2a57/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ccxt-csharp-36cf48033733/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ccxt-go-1336f4822fa3/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ccxt-php-4d7d7045e17c/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/cdp-16a441f6ba7b/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://majiayu000.github.io/claude-skill-registry/skills/ceo-personal-os-65fc6cf07365/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/guides/code-review.html</loc></url>
   <url><loc>https://majiayu000.github.io/claude-skill-registry/reports/skill-drift-2026-10/</loc></url>
 </urlset>

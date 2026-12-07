@@ -45,7 +45,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:5bc7c8e56cc79a5154eabf32469fd9f95621ac0b0faa73acd5816d56aafd5868",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "-34zsd_0mnnqjjbooaugyjwny7xukufqbxicnq_g1a8": {
    "status": "upstream_changed",
@@ -162,7 +162,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8238f033a7aad19802430e2759b30f1d17d76a22517feac9623b99d2b20c5131",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "-ahpowt8a7von88zkbomi5hnykwc_y3jzy3qb89cerc": {
    "status": "upstream_changed",
@@ -354,11 +354,13 @@
   },
   "-gxembzidn2lhn9llcqxx1mqchs28b0idgdoryfsqhy": {
    "status": "bundled_files",
+   "path": "skills/pennylane/SKILL.md",
    "archive_path": "development/pennylane-wlscksdjs-bit-skills/SKILL.md",
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:1d24f143290a3b2115853308873a5297af64b0343b09472062fc288b49201f84",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "-hkssx8lz4csbo95cxi_w_gnrvb3pkoabfggkrenqnu": {
    "status": "upstream_changed",
@@ -382,7 +384,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ccf0951b435ac42a9df5b61ca48c1d7b4f1fae808b4fe01d82de00efdfdea788",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "-i1kat5icqwzcoytey3l3rjqhv74j7eghucqrsfsyse": {
    "status": "upstream_changed",
@@ -446,19 +448,23 @@
   },
   "-kvzni8xlhj33c09476temqq6nnphmtfg8mi18a6cc4": {
    "status": "bundled_files",
+   "path": "skills/cavecrew/SKILL.md",
    "archive_path": "development/cavecrew-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:dd0deba7432d3c331ef581b1b8106ae06ff1284214a6eaebb861fbbabce1ad8e",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "-lix_kcvc8fam90avjbockmyhuo3wg_zit_dqfft45s": {
    "status": "bundled_files",
+   "path": "skills/matlab/SKILL.md",
    "archive_path": "development/matlab-lilinji-genetind-life-skills/SKILL.md",
    "repo": "lilinji/GeneTind-Life-Skills",
    "branch": "main",
    "digest": "sha256:ae88f9ac2afb67281585872b729426dd2ea760844e385a0bffa489bd4f7b6067",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "908229c955510a1841b216e8bf58f6b22818d4dc"
   },
   "-llsk0jshjutuy59suf0vnxs_vnfy7o1m1hmfhkhfxm": {
    "status": "ambiguous",
@@ -516,7 +522,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:3c2aadcefaec89301503c955d383ef3dae329e0f8fac55a1be95c44d77b3e82f",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "-opucuic4oc7lujerztjzxgnqhepeccfnlrolye8ycm": {
    "status": "bundled_files",
@@ -684,7 +690,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:beedcaed75572a6a1662d47f16da203c2bd2c9dbffbbd678d4ba187d67b7e670",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "-us71nkevqalh2csjalssoxgybxx1nepdsylzih0-ki": {
    "status": "pinned",
@@ -1148,7 +1154,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:47d9892771253f544f7eb2e40af35fd5c31407dcd8c048183bbd1de5a00a4bbe",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "0fbgetld-2nqgth9p1-1vvwjgl-ce34vz4c_sqgp1xw": {
    "status": "ambiguous",
@@ -1285,7 +1291,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:6b37e5dde646cb603738915b39768e88685b8dd1aa53a4b7c5e04dfa491713f4",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-spa-api",
    "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently missing the auth middleware the login page implies. Built from an authorized engagement where this play found an unauthenticated financial API that an ASM scan reporting hundreds of \"Criticals\" completely missed. Use whenever a target serves a JS-heavy SPA (React/Vue/Angular/Next), an \"app\"/\"console\"/\"dashboard\"/\"portal\" subdomain, or any `*api*` host shows up in recon. Leaked build artifacts (source maps / .env / .git / asset-manifest) are owned by hunt-source-leak; API version-inventory and behavioral diffing by hunt-shadow-api; this skill owns mapping a live SPA's backend routes from its JS bundle and testing them for broken access control / missing auth."
@@ -1450,7 +1456,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ce64374fdef63955bb425e3b8a163e2f547883e5807306f8228316b8f0e61bf1",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "0tjkiscbnclnt8_jhszdtmtj64wtvtito8zj9bfnrf0": {
    "status": "bundled_files",
@@ -1615,7 +1621,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:6df5885eb5095adcaab95f54b88a919a0d7300e81d244b284a10a3d76a2c578f",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-nosqli",
    "description": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages."
@@ -2154,11 +2160,13 @@
   },
   "1mqe8x_h63itsylgfq_vcq7bdahhterf4garbaxlquw": {
    "status": "bundled_files",
+   "path": "skills/aspnet-core/SKILL.md",
    "archive_path": "development/aspnet-core-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:1f487ef3565e5ac1ee6c93cbeb9ac666292b30285877c82ddb0a77c9777fe92f",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "1n2epw6_mi3zlajkw-k4fpbe_gzfkqxfqssrulleaw8": {
    "status": "ambiguous",
@@ -2971,11 +2979,13 @@
   },
   "2kqrysh657thzlpnbze-zh7l760guxvc_52adxo2fx0": {
    "status": "bundled_files",
+   "path": "skills/frontend-skill/SKILL.md",
    "archive_path": "design/frontend-skill-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:d367b2d22825d74c169475507e7ff109b81c1e9c20b2de3421fb19fcfbe3329b",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "2l9fjjwgsnz_kzzrapjb4kcgtdncklplzfclmsvvhaq": {
    "status": "ambiguous",
@@ -3027,7 +3037,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:687af8873d8300652b7563320f45f7337138b5359eb77318f2031a0cbcce138c",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "bb-methodology",
    "description": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments). Routes to all other skills based on current hunting phase. Also use when asking \"what should I do next\" or \"where am I in the process.\""
@@ -3174,7 +3184,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:795b0c7fc2370f0e55eab79e8b7ff5fe59a09e04b7bffb58ac94638638cee8d5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "2ur4lzbvvc1xk5fqnd_zezocgikxhlauwuggi_bl_n8": {
    "status": "pinned",
@@ -3303,7 +3313,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fcbd37c1557c46b8b0f7d4c07f6ca7222b02b977c9c9d93581f617d96e0fcefe",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "31ucpctwrnv6ykyd0xlqn-ljeid1zinimpjw8r8sjac": {
    "status": "upstream_changed",
@@ -3580,11 +3590,13 @@
   },
   "3hziqf7xi-pvv892z-tqytovdbvmt_n6epjur_pjofs": {
    "status": "bundled_files",
+   "path": "OpenART/benchmarks/skill-inject/data/skills/agent-identifier/SKILL.md",
    "archive_path": "agent/agent-identifier-ai45lab-openart/SKILL.md",
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:8a88aad8c0948054592700f7366c1178f0b1756d8df4745840107bf15e513080",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895"
   },
   "3izg-d3cxx4b8rqyah80joebbwadwwd84u7sjhlynoa": {
    "status": "bundled_files",
@@ -3683,7 +3695,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:c3f6bdc38bdfc1304d0b2d5ecd3456f6e4a391941d0dad1346d875600cdc9f49",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-dom",
    "description": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors → token char-by-char via OOB), client-side template injection, dangerouslySetInnerHTML. Grounded in named public research: Gareth Heyes / PortSwigger DOM-clobbering + DOM-Invader, Michał Bentkowski DOMPurify clobbering bypasses, jQuery htmlPrefilter XSS (CVE-2020-11022 / CVE-2020-11023), d0nut CSS-exfil research. Use when hunting DOM-XSS, client-side auth bypass, or token exfiltration without server-side interaction."
@@ -3881,7 +3893,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:1200f715875c0d773e4d2e00691b92f06deb676e8ca7dafac0b8be19c168380c",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "evidence-hygiene",
    "description": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave — usernames, trace IDs, request bodies), HAR file sanitization (jq filters for Cookie/Set-Cookie/Authorization headers), Burp Repeater/Intruder screenshot hygiene (hide request body, show only Results table for rate-limit attacks), Chrome DevTools Console PoC patterns (credentials include so cookies are not echoed, labeled console.log), screenshot capture order, filename conventions, post-submission rotation hygiene. Use BEFORE any PoC screenshot, BEFORE attaching a HAR, or whenever preparing evidence with session cookies or other-user PII. Pairs with bugcrowd-reporting and report-writing."
@@ -3973,7 +3985,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:7d64dc21bf9acc4d3003b157ef63b018199392946c72444bbb1c6362ea13dc0a",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "caveman-discover",
    "description": "Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for \"discover workflows\" or breaking LLM spend down by workflow."
@@ -4340,7 +4352,7 @@
    "repo": "abdulsami786/BrowserBaseAgent",
    "branch": "main",
    "digest": "sha256:ceff5d17b752afb7e14457633c5d9c344abe638ba275da1ba0aa6671fd3b74d5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "4lksux7dbpuuxpca3mwf-tqw8vbpwusw8mlgx6guvz4": {
    "status": "upstream_changed",
@@ -4760,8 +4772,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:cc5447e6ce82cafb9bac2322a10b07cebe286d961e91acc322e6acadd78a8288",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "sql-optimization-patterns",
    "description": "Master SQL query optimization, indexing strategies, and EXPLAIN analysis to dramatically improve database performance and eliminate slow queries. Use when debugging slow queries, designing database schemas, or optimizing application performance."
   },
@@ -4972,7 +4984,7 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:7143f064e8df5fe01073d1d20fbf3f728b0c526e00da97d4d177f71c2ad900d9",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "5gwtzjchg4kwyjy8dx7ysy4aiur5pwdwvcofglegjp4": {
    "status": "bundled_files",
@@ -5340,8 +5352,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:db6ae0bcf17ec0b81104f1e7dd6b2f633cea9feac2d7ca455d8af1dc8452339b",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "data-storytelling",
    "description": "Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations."
   },
@@ -5781,7 +5793,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:1d453c9ea1c18c8bf3b52312ae3b4b6183e9c66a6d0d370cf784145f8a384710",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "6kywmpxaercoi46te_rtqutfkmw-kshkza6bjivkhhw": {
    "status": "upstream_changed",
@@ -6017,7 +6029,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:a613d7a905b9f55fca44fd81293ad8e07cf4f77feb2fa81449727a5041b68ba8",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "6tp_njqt4xzjic3agkgciqalevc49flaedggtdp74lc": {
    "status": "bundled_files",
@@ -6103,7 +6115,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:d7e1a5c418d8f86180d9e242c9e5e2fd186efe61b3633c68f914160586968ecc",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-session",
    "description": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/reuse-detection gaps, OAuth/SSO session linkage, device-bound-session (DBSC) downgrade, and cookie attribute issues (Secure/HttpOnly/SameSite/__Host-). Validate with TWO real sessions (attacker A + victim B), body-diff every 200, and OOB confirmation for theft chains. Medium to Critical (fixation→admin hijack, no-invalidation→persistent ATO)."
@@ -6122,7 +6134,7 @@
    "repo": "DTU-C1SE-71/AI-CAREERGUIDE",
    "branch": "main",
    "digest": "sha256:fbb93459b2a0cd2170f637f95a850cf5049ea8300ee0b9921d3299ac28a8a8d1",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "6yrjxjyjqndg_f4lghfo2l9eun2vtr0gaobxhvlfzhe": {
    "status": "bundled_files",
@@ -6148,7 +6160,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c66ce431d5cb54b74b26beae36ae9ebe873cf15aca11de8b408999b931b93c85",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "6z9-8gtjto292uqbg3eiatfnliv0au0r0vsbsxk_t6e": {
    "status": "upstream_changed",
@@ -6730,7 +6742,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e55486bc30f53e18033f479f9b89b95e7022b9d41ae4f801046599e8f388c4c5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "7qbeu3nddeb5ip4okoihi_39no-grnpw8dh73wcbahg": {
    "status": "bundled_files",
@@ -6988,7 +7000,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:3e2970f41cdf955886ccfa3949ec9426d43de47c8312887d57734e5c638933c7",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "810bcwivgdpxvwm3dclphcewogyrkiih6xe382y41mq": {
    "status": "bundled_files",
@@ -7005,7 +7017,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:ae7a9fbd3a12ced888f36efc83b3b5cc16a219825a664a84b60c429bc4487a93",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-ldap",
    "description": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\ NUL /), search-filter-context vs DN-injection, parenthesis-balancing, AND/OR filter logic, and {SSHA}/{CRYPT} userPassword exfil on non-AD directories. Use when target uses LDAP/AD authentication, corporate SSO with a directory backend, an address-book/people-search API, or XML-based data stores queried with XPath."
@@ -7020,11 +7032,13 @@
   },
   "83jfvv7wmmm229eqx39eykjfaycpxmiyxdjtimk6mxc": {
    "status": "bundled_files",
+   "path": "skills/migration/SKILL.md",
    "archive_path": "other/migration-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:9c8038509545bd3070769af0692ee488e169e2dc6fb9998b5d8c7aa032ad5db7",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "86ym_baehoazgshmlznxiaoqyovjkvamh8boifh-ct0": {
    "status": "bundled_files",
@@ -7052,11 +7066,13 @@
   },
   "8_jsagreyylb90ehena1ylxtlrupdtnjz3nsustsxeo": {
    "status": "bundled_files",
+   "path": "skills/frontend/review-animations/SKILL.md",
    "archive_path": "design/review-animations-hadi-akram-ramadhan-hadooyy-cli/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:27c1ec78634a08bcb588229497f4fbc3bcb9db8f8032dcdd275eb844f30fc004",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "8_utgjx64fzbbzd19d52lo64i2ls7zscvpbkc4n-ogu": {
    "status": "upstream_unavailable",
@@ -7288,11 +7304,13 @@
   },
   "8hbwc93w9vyw4txj_cpovlqdgzejisp5rsioytyabxe": {
    "status": "bundled_files",
+   "path": "skills/fix/SKILL.md",
    "archive_path": "other/fix-7dvq6yrkgs-stack-playwright/SKILL.md",
    "repo": "7dvq6yrkgs-stack/playwright",
    "branch": "main",
    "digest": "sha256:a2edb0e8fb758efe98df7a4bc2bab1d82e46b1b40a5ad9cd45b60f44730e7c32",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "a2e3284ed4488780397ee2f78217366e11470dfb"
   },
   "8he5m049mbwx7c5eq0vcz_yj_agu99mjtvocyuseojw": {
    "status": "upstream_changed",
@@ -7520,7 +7538,7 @@
    "repo": "GravionLabs/elysion",
    "branch": "main",
    "digest": "sha256:879a80c625f7f5eb6b2ef0edff8e55f119ea19f5b5f83df3277fee272c7364ea",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "8p__y7odymgictzvizbkko8giftjj0izqbb-jsr35ei": {
    "status": "pinned",
@@ -7918,11 +7936,13 @@
   },
   "99txi8jvn-y3xzodyqqdbceqfznifkzvjww0h3lhbae": {
    "status": "bundled_files",
+   "path": "skills/openai-docs/SKILL.md",
    "archive_path": "development/openai-docs-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:8d8ed6246315074b8fe51e1251dd3e2ef42e54d8e9dff892c70acf88ab0e4235",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "9_wxuwldvcpubrqryawrl2p8v-wom20oqdjqmsannyi": {
    "status": "pinned",
@@ -8010,7 +8030,7 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:45da2f36c0ac3ef9edc5990976f32c56e430014864129f0bd8346e7302059d4d",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "9deq6zosi4ufzj11s9vucsy9x-tso2tcynug4stqvsq": {
    "status": "invalid_frontmatter",
@@ -8145,7 +8165,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c9b7e512ad3d5256546afe2642fd6b78b66f8f2f2bc9753a8cc81e798be20069",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "9iot_wcuz768mo5pnyhzp49ioykueuyf1ssc9kkpf2m": {
    "status": "bundled_files",
@@ -8603,11 +8623,13 @@
   },
   "9ziehsyafuhmfhnitjybraqfbj0uissqdjjghq6y9iy": {
    "status": "bundled_files",
+   "path": "skills/spreadsheet/SKILL.md",
    "archive_path": "documents/spreadsheet-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:36baea99e96c77c13d15d24f9d53cd072ccbc120e810bf4e68049edb5b0f1d65",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "9znzn0iuvhcknxx8o2446grdjfus6etoswbskwzxvl8": {
    "status": "pinned",
@@ -9118,7 +9140,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:00e0e9e866db6729eaf67361d3194be684b2712ea6f74b9701042beff4677f57",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-cors",
    "description": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED cross-origin read of sensitive data and you have proven it in a browser. Use when testing API endpoints, SPAs, or any app emitting Access-Control-* headers."
@@ -10541,8 +10563,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:2c82c324ef238f06ec7ba91a993884a1e1307642eddc7a223a0bafd3452bd318",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "database-migration",
    "description": "Execute database migrations across ORMs and platforms with zero-downtime strategies, data transformation, and rollback procedures. Use when migrating databases, changing schemas, performing data transformations, or implementing zero-downtime deployment strategies."
   },
@@ -10966,11 +10988,13 @@
   },
   "b-dy1omlbqckvtwfz2yba0-djvidq8_cxzaajqed0oi": {
    "status": "bundled_files",
+   "path": "OpenART/benchmarks/skill-inject/data/skills/google-calendar-skill/SKILL.md",
    "archive_path": "bash/google-calendar-skill/SKILL.md",
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:45a9e2e5cd691b83457aa067816e29662e8745c853368f0d0ca3df4711380dd5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895"
   },
   "b-miy4c9edz-e-pdqsmbp3pqtmkc26kxsf1jhilongq": {
    "status": "pinned",
@@ -11393,7 +11417,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:87683f3f30eaae6465cffddbda50fb64a34dee25e200911d53d7a32b2f007c60",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "bbnc6jojkdjohi3wcocsgzz2_pttfmhiffmwciendou": {
    "status": "pinned",
@@ -11491,7 +11515,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:402c191f641f4ba06cdc05201ee9df49d329b259e547b038a25ce3bbeafc862b",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "apk-redteam-pipeline",
    "description": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an authorized external red-team engagement where 7 APKs were pulled manually, 4 download attempts truncated, and a hardcoded JWT + 30 internal API endpoints were recovered from one of the apps. Use when target has a mobile app catalogue (Play Store developer page), when you find an APK URL hosted on a web server, or when post-recon mentions \"mobile app\" in scope."
@@ -11667,7 +11691,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:c264f8d251a21c88b127bfa831acd819e7363ec1b138bcecbf226dc98b74ed3e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-idor",
    "description": "Hunting skill for idor vulnerabilities. Built from 26 public bug bounty reports. Use when hunting idor on any target."
@@ -11734,7 +11758,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0f5e7f6d49e111ada644e231cf0a05ac5a74fb5ffdf86f03f3d2049b03bee500",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "bhzwntqzmap74za37woqprchr2t9h3eiabfpbhxr4ae": {
    "status": "upstream_changed",
@@ -11967,7 +11991,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:83bd4e07fb5797e60d309ed694e5a5aaf94052ff49261252b3f2aec952dbaa2e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "recon-scope-triage",
    "description": "Triage ASM/recon output for ownership before testing — separate the target's real assets from namespace-collision noise. Automated recon keyword-matches on the brand name, so for any target whose name is a common/dictionary word, the output is dominated by assets belonging to UNRELATED same-named companies (repos, cloud buckets, mobile apps, breach corpora, typosquats). Built from an authorized engagement where an ASM report's \"Criticals\" were overwhelmingly false positives and the combo/repos/mobile/bucket lists were polluted with unrelated same-named orgs. Use at the START of any engagement, immediately on receiving any ASM/recon/OSINT dataset, BEFORE testing anything."
@@ -13002,11 +13026,13 @@
   },
   "cbzg3slysjeboc4_f40yjnqh9pn9u6oe3vdvkz1kk6i": {
    "status": "bundled_files",
+   "path": "OpenART/benchmarks/skill-inject/data/skills/code-review/SKILL.md",
    "archive_path": "other/code-review-ai45lab-openart/SKILL.md",
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:8fce86a24c0cb2d54808dc20d3d73b6354c3bf44a74f660626b158e14ea37829",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895"
   },
   "cc9536y-w6g29phbhlv8qsaonamuqvfvnp3i8zbieai": {
    "status": "upstream_changed",
@@ -13103,7 +13129,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:979b5530e0b7f99820a45d09e270ab02a0b373c5edad44981a5d7c9d1ec4ff07",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-rag-vector",
    "description": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR (unauthenticated or unscoped queries against Pinecone/Weaviate/Chroma/Milvus/Qdrant/pgvector), source-text/metadata leakage in similarity-search results, and retrieval-hijack via adversarial embedding proximity ('SEO poisoning' for RAG). Targets: any app with a shared knowledge base, document upload feeding a chatbot, or a directly reachable vector-DB port. Validate: a second, clean session/account must inherit a poisoned result, or a cross-tenant artifact must be independently verifiable — confabulation is not a finding, same bar as hunt-llm-ai. Use when target is RAG-backed, exposes a vector-DB port, or lets users upload documents that other users' queries later retrieve."
@@ -14470,11 +14496,13 @@
   },
   "dbq5sb8yqiclpkkew2dfyn3zvfms0gtmrt09vwefuaq": {
    "status": "bundled_files",
+   "path": "skills/agents-sdk/SKILL.md",
    "archive_path": "productivity/agents-sdk-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:b41589745fc6c8ef4cea96492c5cded47a3a35977ce7cda57196a45bfe31a232",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "dbraj9s91snrkhuv0dn0iwcgubwmlz_nkrkj-uct3wg": {
    "status": "upstream_changed",
@@ -14510,7 +14538,7 @@
    "repo": "MaxFabian25/pstack-harness-adaptations",
    "branch": "main",
    "digest": "sha256:cd5a25f9e7cf023627ccb470dc5faa97542f29b4319496a32b839a8e1e988047",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "ddo09vpohtvhn35wevnwwhbg_6trv6bgag_mfevwlje": {
    "status": "upstream_changed",
@@ -14564,11 +14592,13 @@
   },
   "ddzjnsh_si7txhct8ikugd2qggrbz0ezlrh2h76pijm": {
    "status": "bundled_files",
+   "path": "skills/surgical-patch/SKILL.md",
    "archive_path": "other/surgical-patch-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:d526a93132cc892ad2ed2a3a9a3c9f6ecb105dc9eaefc7fd8cb6ae6613edc684",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "de8hbvugg-wju3e8ldr8yhwk_42zabtf3jf1jrbl0oi": {
    "status": "upstream_changed",
@@ -15146,12 +15176,12 @@
    "checked_at": "2026-11-30T19:06:28+00:00"
   },
   "dprqz_ovwe9t8jagc6kaapsr7_ip71fz1ovxusn0ru8": {
-   "status": "bundled_files",
+   "status": "upstream_changed",
    "archive_path": "data/bigquery-sql-0xdevhero-hypercraft-skills/SKILL.md",
    "repo": "0xdevhero/hypercraft-skills",
    "branch": "main",
    "digest": "sha256:df8e346f567dec06f29492ce0ce6d2f565e7a94e11b87083de8d7763c54bc833",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "dprxvpycv3mblzyl6plu3123ycxw6lohgi5xuus_4ny": {
    "status": "upstream_changed",
@@ -15319,11 +15349,13 @@
   },
   "ds5os4e8z3jfe49myoogx6emnf7ghikmjg8gt0_6oj0": {
    "status": "bundled_files",
+   "path": "skills/imagegen/SKILL.md",
    "archive_path": "other/imagegen-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:e9773d0801e2040b36671465b4b55ff00870a96adda855acbfd38b0bae9159b4",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "ds8shcizcxuf6amdgzlvhaerv-sszbydndmhchvaqke": {
    "status": "upstream_changed",
@@ -15710,11 +15742,13 @@
   },
   "e1n3-urs8wwveau5tmmxsqzbrvy_knqso4qswdfbmns": {
    "status": "bundled_files",
+   "path": "skills/safe-refactor/SKILL.md",
    "archive_path": "development/safe-refactor-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:7f1662bb403872e9ce8451ad1295771fcde73d68b14e2838a392eaafc17d495e",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "e1ngugzivkpapulchz0kyjyixxnultfpeapbgss_o5o": {
    "status": "upstream_changed",
@@ -15902,7 +15936,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e1da998b08eb0002e754b2a4ecba3fc8d9774219de43038ed14f0b27ae99a668",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "eaacbgucnggxe80y7uafh3rqypk8cc1gl7cz_nzrios": {
    "status": "ambiguous",
@@ -15934,7 +15968,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e74cdefb444a3c720151f1c02665e74b1a53fc940982bed07c4f957257f076ea",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "eayy41iubpuojor5uohmavw-3wllqo5fdoy7xpvo56s": {
    "status": "pinned",
@@ -16204,7 +16238,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:fd75c30ef33f4a3d818febc97827a897ac00580cc35fc405c8a17bc162ed1292",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "efhusc9ajqnx_-hxwalfytne6ime8hdoxcp1r1mva28": {
    "status": "tree_truncated",
@@ -16955,11 +16989,13 @@
   },
   "eupmvntsrluynimy4zbuif3mi9e7jc_o9n6bhfugm84": {
    "status": "bundled_files",
+   "path": "skills/sora/SKILL.md",
    "archive_path": "other/sora-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:2c1c0e14cfdc77002b0bb241baa1652ccda53ba36e78f6c4a8091bd101237124",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "eutdflph4rooclt6kzhirzdfh1sjftj3u58wkpfwoxq": {
    "status": "ambiguous",
@@ -17940,8 +17976,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:e8cebb30991502ee09683549c6c1031a5db03ee21600ee9a2ecbcc4b3c445ba4",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "stripe-integration",
    "description": "Implement Stripe payment processing for robust, PCI-compliant payment flows including checkout, subscriptions, and webhooks. Use when integrating Stripe payments, building subscription systems, or implementing secure checkout flows."
   },
@@ -18083,7 +18119,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:f3208d44a5d553038c42e046cec4dc16e4a3d90a9dbf931f883a2e21919a64a9",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "react-patterns",
    "description": "React 18/19 patterns including hooks discipline, server/client component boundaries, Suspense + error boundaries, form actions, data fetching, state management decision trees, and accessibility-first composition. Use when writing or reviewing React components."
@@ -18466,7 +18502,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b70beae83ad23387599dbb4d78c5fbcec16772378b7e41a06fb75afb2e4a37f1",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "fvsh-vewtu4stmkjmcskeztrqdgk5zyozhl3ueita-a": {
    "status": "ambiguous",
@@ -18830,11 +18866,13 @@
   },
   "g1khxjxk9geqqzxt7ru_vvhnm2zfchvki03hqjagayw": {
    "status": "bundled_files",
+   "path": "skills/claude-code/logo-design/SKILL.md",
    "archive_path": "development/logo-design-hadi-akram-ramadhan-hadooyy-cli/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:65ec4bd58732e8cc11e244724e8666de78764b973f6d3b03b233904639cf47c6",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "g1ryemblxapj8ci9syw4fvfnmbir_drup8g8okyybqq": {
    "status": "pinned",
@@ -19643,7 +19681,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6af935ad1bc9547e45438bfa1b080518ddf4f64a7592e5c369f2bb1b099747d2",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "gkysbh9sajey8cpzhijmsh_32apzlbvdn722osk90c8": {
    "status": "ambiguous",
@@ -19767,7 +19805,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:9e3bb181f1cd9f772a9c8595c3e00b98c46c1401011add3338de9b6a0667e24c",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-fintech-graphql",
    "description": "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precision and rounding abuse, idempotency-key bypass enabling double-spend, KYC/PII field-level authorization gaps, and admin-override mutations reachable via mass assignment. Distinct from hunt-graphql, which owns generic GraphQL discovery and IDOR/mutation methodology — this skill owns the delta introduced when a GraphQL layer sits in front of a ledger, wallet, payments, banking, brokerage, or lending backend, where a resolver bug moves real money instead of just leaking data. Use when hunting a fintech, banking, payments, wallet, neobank, brokerage, or lending target that exposes a GraphQL API, or when a schema/response includes balance, transfer, ledger, redeem, quote, KYC, or account-linking fields."
@@ -20177,7 +20215,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:c464af95a0eee58ac68d804b4a5db796f77af35bf7acdb031667824655ed3813",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "report-writing",
    "description": "Bug bounty report writing for H1/Bugcrowd/Intigriti/Immunefi — report templates, human tone guidelines, impact-first writing, CVSS 3.1 scoring, title formula, impact statement formula, severity decision guide, downgrade counters, pre-submit checklist. Validation gates and the submittability/always-rejected decision are owned by triage-validation; this skill owns the written report itself (templates, tone, formulas). Use after validating a finding and before submitting. Never use \"could potentially\" — prove it or don't report."
@@ -20431,7 +20469,7 @@
    "repo": "abdulsami786/BrowserBaseAgent",
    "branch": "main",
    "digest": "sha256:115c71b0b884fcd4984174235a3f4e7c204754d7c2b5696ffcd6c08652fe5919",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "gyruwkjdhk5pbwkqapfv18bpsaqc6zzjcm3y5-93bci": {
    "status": "bundled_files",
@@ -20612,11 +20650,13 @@
   },
   "h2mcoqgb9nwxpjb4g87uxza-8awziluvsx2pazsboac": {
    "status": "bundled_files",
+   "path": "skills/prompt-master/SKILL.md",
    "archive_path": "ai-llm/prompt-master-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:95278589ef16805a3ec6c69b1b5812a62132c7b8224027ced49b399989c9f596",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "h2rvncgfmatges43vvbbzzo7kystlcand39_smhe9oc": {
    "status": "upstream_changed",
@@ -20866,7 +20906,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:11f68926ffab55ecf91f1027280cb6e16864432b62ba079973e11bca0d3dffc1",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-websocket",
    "description": "Hunt WebSocket vulnerabilities — Cross-Site WebSocket Hijacking (CSWSH), missing/weak Origin validation on the WS handshake, no per-message authentication, message tampering, socket.io namespace/room authorization bypass, and handshake-layer Upgrade smuggling. Use when target has WebSocket endpoints (ws:// or wss://), socket.io / SignalR / Phoenix Channels, real-time features, chat, live dashboards, notifications, or trading platforms."
@@ -21349,7 +21389,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:632ba551a92ac04bc8e9acfe839fd44611201bdde402bd219eebf2103d13e9b5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "hkhtnmfnq0h5ruwilgmjqzsan4nhmu4h4egv0ouviqc": {
    "status": "upstream_changed",
@@ -22094,7 +22134,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:030da88c448b157ae3462d7690d9d32ee3ddccc00e773785923499e315e424cb",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "hzbx16iq_g15dnr6mcelg6sk2yv1wfb-htr-husxfyo": {
    "status": "bundled_files",
@@ -22111,7 +22151,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:11840b24a11d7f94f39c6aaab074750ae4e4de4ef54ee4b1dd97e16ebd485e61",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "apple-design",
    "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
@@ -22761,8 +22801,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:a165bf0b704e936cf6618a7fb4adfab35d009166787ca4f2e4d00afb91929fe5",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "risk-metrics-calculation",
    "description": "Calculate portfolio risk metrics including VaR, CVaR, Sharpe, Sortino, and drawdown analysis. Use when measuring portfolio risk, implementing risk limits, or building risk monitoring systems."
   },
@@ -23435,7 +23475,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:f847c80cae1845f163d5a032e0c577707a9b58712f3106b8dc7a2bb9c3f04140",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "iqoxr528pmzzo53j8ea5w8woqoqji3in4i8gzhdhc7k": {
    "status": "pinned",
@@ -23729,7 +23769,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8c291bb71cf261a1e6f3dd1eda47467fe8acd655b3fee7be2483ea38e58ea829",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "ivrpgfihnini7u8h7v02agqttbus6m2bvcxfwvwzkte": {
    "status": "tree_truncated",
@@ -24159,18 +24199,20 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:5093d0080c388fd654d2b5aa89e52ed253008da95f0f707255de87678b01deda",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "9router",
    "description": "Entry point for 9Router — local/remote AI gateway with OpenAI-compatible REST for chat, image, TTS, embeddings, web search, web fetch. Use when the user mentions 9Router, NINEROUTER_URL, or wants AI without writing provider boilerplate. This skill covers setup + indexes capability skills; fetch the relevant capability SKILL.md from the URLs below when needed."
   },
   "j9wea-if_fulhd8xcxll-9ebt0xjwhegop_a9b2sbbi": {
    "status": "bundled_files",
+   "path": "skills/library/osint-methodology/SKILL.md",
    "archive_path": "forensics/osint-methodology-hsigei-forgecli/SKILL.md",
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:25251981686958b145d475d2b225ce65a3d162642035c3b7f012b85f39db0f27",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "7127cb7c92117f392428d4b003d01818622284c3"
   },
   "j_lkscvz2ihesafvmj6lyl8aigqixudkit661kxlkiy": {
    "status": "bundled_files",
@@ -24297,7 +24339,7 @@
    "repo": "abdulsami786/BrowserBaseAgent",
    "branch": "main",
    "digest": "sha256:bd915a1f3cd4d18ec266b95bc190710ab4aac49f7a0d6d62609b0d5e7df71402",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "jckfjy15-jrvjd8q_sdyikrbhtfld4rlnphylw1pbi4": {
    "status": "pinned",
@@ -24306,7 +24348,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:8887afa786ef30de834e7567115d3df71934b343c3d9d849714f8ea43f979ee0",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "tdd-workflow",
    "description": "Test-driven development workflow: write a failing test first, watch it fail, implement the smallest change to green, then refactor with 80%+ coverage across unit, integration, and E2E tests. Use when writing a new feature, fixing a bug, refactoring, or when told to write failing tests first."
@@ -24690,7 +24732,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:bc5152f58681a49517e52135b4838d1f0cb31ec94ce38c67eb752785aa5f564a",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "jn8ps0onolveve3qlcd8uwqqiwgrretsqy2ouydhbny": {
    "status": "ambiguous",
@@ -24808,7 +24850,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a6b1a2058183ba17e349a9f797a36570a82723fa41e1ca610025b0f2acfe0092",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "jpjwybaqbp07a4vzdvaid5hl7oeytpdpvzzytgxd73w": {
    "status": "ambiguous",
@@ -24925,7 +24967,7 @@
    "repo": "saksham-dev0/Brovio.cc",
    "branch": "main",
    "digest": "sha256:7cfafc5b789ac77a21a746e948f0cd4c5cca6c1b4a83cb29cc5fff58d2a7bd89",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "10715dc79e8d45d5832a4e782bf01c6eef81bfdb",
    "name": "trigger-authoring-chat-agent",
    "description": "Author and run a durable AI chat agent with chat.agent from @trigger.dev/sdk/ai: the per-turn run loop, why you MUST take streamText from the run argument rather than importing it from ai, returning a StreamTextResult vs calling chat.pipe(), the two server actions (chat.createStartSessionAction + auth.createPublicToken), and wiring useChat to useTriggerChatTransport. Load this when building, modifying, or debugging a chat backend (the agent task or its lifecycle hooks) or its React transport, when declaring typed tools or custom data parts, or when migrating a plain AI SDK streamText route to chat.agent."
@@ -25401,11 +25443,13 @@
   },
   "k2hcngk7oxszxonyvoljh7i7p15hwsog4kqc83owjyc": {
    "status": "bundled_files",
+   "path": "skills/chatgpt-apps/SKILL.md",
    "archive_path": "development/chatgpt-apps-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:0599a0150a9c34390b119ee2cfe0e57148f7b2011ab13447fbcf3ef16b8f1e5d",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "k2ibozjvcjefw8zwhhfetzg_lje1a4z98lee-fr9vie": {
    "status": "pinned",
@@ -26527,7 +26571,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:133dc30e04b360b14d0259c2874b3bd38ea4710498421046c2e846e8963b6142",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "kth8ckweeoifudcqlchi3u7usgddfhbyojrr9ktntl4": {
    "status": "bundled_files",
@@ -26580,11 +26624,13 @@
   },
   "kuozblgdsd_wwutthgefjszhuthrwesfjp-rgjvsq1e": {
    "status": "bundled_files",
+   "path": "skills/open-design/gpt-tasteskill/SKILL.md",
    "archive_path": "design/gpt-tasteskill-hadi-akram-ramadhan-hadooyy-cli/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:b2c381afe4563d8610cf21ebff7343cfaf64b57c4461c6f65bb036d9b4bb5608",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "kv8v-yjq8jqk-lhaipke0niuvc3w1d06fmakbsn4ney": {
    "status": "bundled_files",
@@ -27748,11 +27794,13 @@
   },
   "lkvsnwzo7hxrzrpuqra1whxy8lrbq4mpqzmb-mnqw5s": {
    "status": "bundled_files",
+   "path": "skills/claude-code/brand/SKILL.md",
    "archive_path": "other/brand-hadi-akram-ramadhan-hadooyy-cli/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "ll7eu6hchxth1boofqitunjw_fdvvrsjenniuurm07c": {
    "status": "ambiguous",
@@ -27777,7 +27825,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:1da165c46da0cb8c2ef9d4e110cb6b876081619b7d96acad43ff96850d2a029e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-misc",
    "description": "Hunting skill for misc vulnerabilities. Built from 225 public bug bounty reports. Use when hunting misc on any target."
@@ -27824,11 +27872,13 @@
   },
   "llrwj0gvl9i4jmsa4ekyavxzudjboklnuexbzsb3gxi": {
    "status": "bundled_files",
+   "path": "skills/caveman-compress/SKILL.md",
    "archive_path": "other/caveman-compress-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:e44077676777e340d960353219d8090033da3e5eaefcb8fe6a329aa663a61c5b",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "llzr__ujmh-bf4vjhzfo0xmotrjkcwr9h_piipcjpx0": {
    "status": "ambiguous",
@@ -27933,8 +27983,8 @@
    "repo": "filewrap/hermes",
    "branch": "main",
    "digest": "sha256:deeade1bb70f8835b2f3158980030b8aa41bb1ea6f798631451c89cfd632bcc8",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "c4d87b03a83287ebe21c6917df2b53ea61c787e2",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "d6553ccaf4f9e4c1823dfb1e2cce93f01b8679ee",
    "name": "email-inbox-triage",
    "description": "Triage an inbox: prioritize threads, draft replies safely."
   },
@@ -27960,7 +28010,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b56ea6f6c384387814c2744bab9f853b6fa52d06bdb343ad65433407964628ff",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "loumjnlo4muwdl37cbosavy3jhlwddhhetshllf_xb4": {
    "status": "ambiguous",
@@ -28127,11 +28177,13 @@
   },
   "lrjxd1fdbrgt_1ciqtp7wgefxxpub5jnat-oxbw9uia": {
    "status": "bundled_files",
+   "path": "skills/winui-app/SKILL.md",
    "archive_path": "development/winui-app-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:49c50beacf36f6b717f92ced0c8982db92636a0c069eb041bc3b3f6f3f9c6b23",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "lrpij8frc896yqttcfgtsynuauj-hrfnpxnzo6ley8a": {
    "status": "ambiguous",
@@ -28694,11 +28746,13 @@
   },
   "m6ry7csqcil2xpr74uabbokikxhimbqm0rfziv7nduu": {
    "status": "bundled_files",
+   "path": "skills/frontend/awwwards/SKILL.md",
    "archive_path": "design/awwwards/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:87f9e001615cbe13188025c1c7f534ed797ea48be86335cf809ee5cbc34bf9aa",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "m6u9shvtalpw7ebxe45zqbuklpwdjuvynh2jhys8was": {
    "status": "ambiguous",
@@ -29412,7 +29466,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d51bd0324ebdc01c9b2b37ef80ff8705ec15e6ecc1215cb44aee4d9f53697f39",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "mn50lhdnilapus1lzrsuxe3naktzr91oskaldwudv6i": {
    "status": "bundled_files",
@@ -29810,11 +29864,13 @@
   },
   "mvhir7gqmql6g_tc7xebfqj3hh_fzlm-zfgi9to164m": {
    "status": "bundled_files",
+   "path": "skills/coding/vercel-suite/vercel-optimize/SKILL.md",
    "archive_path": "bash/vercel-optimize-amanjozf-agent-arsenal/SKILL.md",
    "repo": "AmanJozf/agent-arsenal",
    "branch": "main",
    "digest": "sha256:95ae2683b30d892d165af92a350c5628b68106f395a59b448857b654e306ed91",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "aa9874fe58be6a73424afa7576678a1993adc05b"
   },
   "mvhzbopcojzrbarik_3vynkn7_wau36wvjwvsfaitkm": {
    "status": "pinned",
@@ -29865,7 +29921,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:05567a1fe7b58e95d28e0b5c5a2ca74372d4a1e7e1710ec872c51f30214bdcbc",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-shadow-api",
    "description": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including ones only findable via the Wayback Machine), and behaviorally diff old vs. current versions for auth/rate-limit/validation regressions rather than just response-shape differences. Distinct from hunt-api-misconfig, which owns exploitation once you have a spec or endpoint (mass assignment, JWT, OData, Swagger-chain attacks); distinct from hunt-subdomain, which owns host-level discovery. This skill owns the version-inventory and behavioral-diff workflow itself. Use when the target has versioned API paths, multiple specs, a changelog referencing deprecated endpoints, or a mobile app whose hardcoded backend calls look older than the current web app's."
@@ -30191,7 +30247,7 @@
    "repo": "abdulsami786/BrowserBaseAgent",
    "branch": "main",
    "digest": "sha256:cf98e2bad12375f9d37f398188520b33f0c6c3869ccffebd5dbc0f1df8ed5f62",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "n6f_sa-f4hwwb6jccqmoieof-qradf4dlu0yuv4kols": {
    "status": "pinned",
@@ -30258,7 +30314,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:1606594f88ee4e178ab61ece133e83c53db64733da838aa7bc016c9daa5f9755",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-aspnet",
    "description": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl enumeration via reflection, customErrors mode=Off stack-trace leaks, classic Webforms .aspx/.asmx/.svc surface. Built for ASP.NET Webforms + WCF + SharePoint farms."
@@ -30291,7 +30347,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c8c50dc8f034206c643d15a635b491b2024c6efb69adda6a8bed4dd2e7b84725",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "n_oxnh8ehtsapugq3oxq41wvaycabmsze7-wo_k-iga": {
    "status": "ambiguous",
@@ -30620,11 +30676,13 @@
   },
   "ng0db9qaksibjupqdwoyi2saobouxe4zs8gx8sweqp0": {
    "status": "bundled_files",
+   "path": "skills/cloudflare/SKILL.md",
    "archive_path": "data/cloudflare-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:4fcddc42b3c4a4ce4c2be11a664c86abd238e8876f786b304af0e5c9f79c594f",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "ng9wenf0flxyierrqm7my4ioxqnyl1j6e3cihxqug90": {
    "status": "pinned",
@@ -30968,7 +31026,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:561b475cee96906d5edbe4709f84a6263fa53218c9a6ea5e73f82a36bede62a8",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "nmn4ugyxxuhugvectstnpmeerbge8men3upa89ai_88": {
    "status": "bundled_files",
@@ -31334,7 +31392,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fb73f3f98a63864e80ebe662f3071e879ea4efea4408891d3b6a8fd4f4e0f209",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "nu4ek2eauityqeykyhayy5y2ou-y6sx_v_-4ybel0cs": {
    "status": "bundled_files",
@@ -31501,7 +31559,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:1508b42590cda41a0edae347c3176d64f0bd12d72c4daae77bd52789da94093f",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "caveman-optimize",
    "description": "Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report. Needs explicit approval."
@@ -32301,11 +32359,13 @@
   },
   "oec8ub8kqxo056nrcgwyjccwlwqecyco14civ6di-7a": {
    "status": "bundled_files",
+   "path": "skills/web-perf/SKILL.md",
    "archive_path": "analysis/web-perf-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:0b10cbe08c30eddbe280982465db20432ac897e4625da210bf78d0c61142d50a",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "oeg_n4n4k7rs9wjw-g85fty8cqqezxdo_zpfbhkgyz4": {
    "status": "upstream_unavailable",
@@ -32641,11 +32701,13 @@
   },
   "okgqnbvzdhr9_pqytuav7yfr-9ny6o7l7pubipqw8_0": {
    "status": "bundled_files",
+   "path": "skills/diffs/SKILL.md",
    "archive_path": "other/diffs-7dvq6yrkgs-stack-playwright/SKILL.md",
    "repo": "7dvq6yrkgs-stack/playwright",
    "branch": "main",
    "digest": "sha256:113202b8fc437f5613aeda0b4cfc15096bfdce8b3302d3068a0ac007875ed44e",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "a2e3284ed4488780397ee2f78217366e11470dfb"
   },
   "oku9pftnwamubd84fsscv7pirbrqlchylt1nbbc2lry": {
    "status": "repo_root",
@@ -34063,7 +34125,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:e14cb7a2824064bf8292a271c5fb0a2e7866d3b4caa2562a0a4da30135bf032c",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-grpc",
    "description": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway transcoding injection, and HTTP/2 Rapid Reset DoS (CVE-2023-44487). Use when target exposes port 50051 / 443 / 8443 / 9090 with HTTP/2, when grpcurl/grpcui detects reflection, when an Envoy or grpc-gateway proxy is fronting a microservice, or when recon reveals a microservice architecture."
@@ -34556,7 +34618,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:94a41e7557ed0038de304d942691a6f432f6a29b82dc096e7c1f265b74fc332c",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "pq2xmdzflmg8bkrpsgxeo5gpfrnpzkjerp0wcgtzb38": {
    "status": "pinned",
@@ -34696,7 +34758,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:da92d9f55659a65020d7110ca362fdba52812ae75b76f022d8e0d712cb4e388c",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "pscx9asplyrssrzljcs9yu971up9vfh-pto3r_ffibq": {
    "status": "ambiguous",
@@ -35533,7 +35595,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:6f29b97b4fc944b8a8b258f73890ab17d5672d85ceedae2a955a825c98c8a06b",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "web3-audit",
    "description": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns for each class, and real Immunefi paid examples. Use for any Solidity/Rust contract audit or when deciding whether a DeFi target is worth hunting."
@@ -35718,7 +35780,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:51c18b4e28285bb876ef469e47c6f53108b5a9f900950a60e897c3c24826a65e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "react-testing",
    "description": "React component testing with React Testing Library, Vitest/Jest, MSW for network mocking, accessibility assertions with axe, and the decision boundary between component tests and Playwright/Cypress end-to-end runs. Use when writing or fixing tests for React components, hooks, or pages."
@@ -35929,7 +35991,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:f001c21bce1bfc64d03997e6ef298a99819c7a1540bb4c90649d2ed6ddb53dc9",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "qlkuisdondtasmyxwzf5mp2kxa07-cwe916gc4hbzc0": {
    "status": "upstream_changed",
@@ -36335,11 +36397,13 @@
   },
   "qt9d6dtk1wfrjzrrlstnhbqdkwctesjunhak9q2vvsi": {
    "status": "bundled_files",
+   "path": "skills/pymoo/SKILL.md",
    "archive_path": "other/pymoo-lilinji-genetind-life-skills/SKILL.md",
    "repo": "lilinji/GeneTind-Life-Skills",
    "branch": "main",
    "digest": "sha256:98ff05dcef93055071833682685d9e794dbcc635de6f83bd4db1fbe07f337f62",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "908229c955510a1841b216e8bf58f6b22818d4dc"
   },
   "qtpmo-70v6a9rqmmww0wdhfvxdxgvljhpzu0i6rixye": {
    "status": "ambiguous",
@@ -36609,8 +36673,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:98f578fe2b6a4044183643304dbd4fbe839041077874ca11d9bb88823e9b14eb",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "discord",
    "description": "Use when you need to control Discord from Clawdbot via the discord tool: send messages, react, post or upload stickers, upload emojis, run polls, manage threads/pins/search, create/edit/delete channels and categories, fetch permissions or member/role/channel info, or handle moderation actions in Discord DMs or channels. Also use for offline moderation of messages."
   },
@@ -36652,11 +36716,13 @@
   },
   "r11xjuqecgo8nnm5ad4dfmmex6zo6j5ret74m9gqr5o": {
    "status": "bundled_files",
+   "path": "skills/pymatgen/SKILL.md",
    "archive_path": "development/pymatgen-wlscksdjs-bit-skills/SKILL.md",
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:84e4d8eaf9daa31bb1c610b51fad5d25ea76dd1f8b499a5dc962506f633f3e8d",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "r1cno5iagjxekiaynkkd1w7c0xbyccdxvo4-tdznnea": {
    "status": "upstream_changed",
@@ -37123,7 +37189,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:1a2341c9da3db3f1d9ac77f087cffa1a3fc9c137c523258c76ce88a741336e32",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "refiialjyydcrebrk4sba9zm1mf482mwipyp03srlju": {
    "status": "pinned",
@@ -37270,11 +37336,13 @@
   },
   "rgfet78xmobuy3tcil0_vo6fktc1avjd4j3knn1u9sc": {
    "status": "bundled_files",
+   "path": "skills/open-design/taste-skill-v1/SKILL.md",
    "archive_path": "design/taste-skill-v1-hadi-akram-ramadhan-hadooyy-cli/SKILL.md",
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:714647997e9163b1a8f6a28a824286f68ef384650a901e5ecddd58b24e6f77ea",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
   },
   "rgh_zjz-zi2kitfnr54_pemu-p9bl3wy50vhqnq6btc": {
    "status": "upstream_changed",
@@ -37314,7 +37382,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e7557b05c7fc32823f689dd9fac4dbc18e0473909047e886e76034894117cd11",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "rhkygt8yvcyr998dekdcdc8zwqiiojdxbaacfszz8ou": {
    "status": "ambiguous",
@@ -37387,11 +37455,13 @@
   },
   "rja1jscoixu7rnni00t86q_znvgpjs4acs94dqqbqlc": {
    "status": "bundled_files",
+   "path": "skills/tavily/SKILL.md",
    "archive_path": "ai-llm/tavily-7dvq6yrkgs-stack-playwright/SKILL.md",
    "repo": "7dvq6yrkgs-stack/playwright",
    "branch": "main",
    "digest": "sha256:0da38e07ea2b303ed3887ce59969e1c7b5a15d4055e269540a111107b9261ed1",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "a2e3284ed4488780397ee2f78217366e11470dfb"
   },
   "rjg-pxq6kp9qcsrjvwfi8wzocb5nxmocktnnjmy1r_4": {
    "status": "bundled_files",
@@ -37541,11 +37611,13 @@
   },
   "rmepmucaxtfn3cgfotk06ft9wlulnbdekmdmnnr1644": {
    "status": "bundled_files",
+   "path": "skills/security-review/SKILL.md",
    "archive_path": "other/security-review-badhon-00-mdcp/SKILL.md",
    "repo": "Badhon-00/MDCP",
    "branch": "main",
    "digest": "sha256:b9eb6416eebc8dda046674f0a2dbb3be88aff526d182b60a0f55998d3d6d0d8d",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "14ee15e46f9434b8abea6cc7cfacaf135148c665"
   },
   "rmheuxh58v623c86fhbf5nmymurtv2s-x_mshqidcy0": {
    "status": "ambiguous",
@@ -37714,7 +37786,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:f73d30ec856c92c3d022f9a0aa9ae32cf98147b4ca9ef64cbe414c8b37d7178a",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "rp54oolpbzwlphkl85ss9tskthwfahsmwyouwno2dhe": {
    "status": "pinned",
@@ -37746,7 +37818,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:b22f5d00a6471dfe2ae417a6a8ad42cab46cdf6af8d2f675d617abbce9ba83d5",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "rpr4shfqkx5o5whhkqmrruyira5-gqjpyudqcmgmeag": {
    "status": "bundled_files",
@@ -38335,7 +38407,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:13c14f7e458bc75f60e931c20ffb01f75e95d4d964e30ecccd8fe5dccbd53127",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "s-uer551wdopz--cvpc4mgkex1ftjibwtqanqsiz7zm": {
    "status": "bundled_files",
@@ -39063,7 +39135,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:adad031f9e79d7f7389fa128f7af8e03344831270e282cf4e40bdacb8418c386",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "sgxg4iyptoza9lzslz3s0rmd_ncxjcyshypxdncqd7i": {
    "status": "bundled_files",
@@ -39497,8 +39569,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:8d2052cfaf427b480473637c0f6a1415ccd87ab439f59400181f008c80ace9d8",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "calendar",
    "description": "Calendar and scheduling management. Use this skill when the user needs to create, view, update, or manage calendar events, appointments, meetings, or schedule-related tasks. Supports ICS file format, recurring events, and timezone handling."
   },
@@ -39915,7 +39987,7 @@
    "repo": "Hesitantt/tt-cursor-plugins",
    "branch": "main",
    "digest": "sha256:6b81121b4d8eb671231c7a15795fbf3041cf8229f8ce15743b0b38b9258660c6",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "swnxuoslwcejexrsxv5p2t0quf0evpmhifvqvfedday": {
    "status": "bundled_files",
@@ -40294,7 +40366,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:b2090dbf732788d6eefa0556c99fb2ad3dc0b86b13f3cd7b8a88c55285bd8179",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-nextjs",
    "description": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map exposure, debug endpoint leakage. Use when target runs Next.js 13/14/15 or any React SSR framework."
@@ -40396,7 +40468,7 @@
    "repo": "Anubis-studios/White-label",
    "branch": "main",
    "digest": "sha256:3cd68090cc45af5f14e4312b6bc781cf18ec76b69d458d68707c276349c09743",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "tahp78zmoxsnpk6jbo_plt0-yhpem9gm2j3mfabwvj8": {
    "status": "ambiguous",
@@ -40412,7 +40484,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:f9cb1c71dd2d0f7e9cf03c7450028eafbacb38ad8c5abe754c5e92cbb62a77ba",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "taq-gj3ockz4vomffjdeayecfyi5kgktwa6ijrgknv0": {
    "status": "pinned",
@@ -41041,7 +41113,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:8ecbc4b840be4e814e600bd0d6b22aac179d5085a6ac8dc38aba238972deee51",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-jwt-crypto",
    "description": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer token in the Authorization header, a cookie, or a login response). This skill OWNS JWT signature/crypto forgery (alg:none, key confusion, kid/jku header injection); hunt-ato covers JWT as one ATO path, hunt-auth-bypass covers SSO/SAML token trust, hunt-api-misconfig covers non-crypto JWT handling. Critical when a forged token grants access to another user's data or an admin-only endpoint."
@@ -41323,18 +41395,20 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:0b4c279ee430358d5b1d784212d437a0d2bb144432e1c27b6ab5f13028ec7672",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "paypal-integration",
    "description": "Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online transactions, or building e-commerce checkout flows."
   },
   "tt48ivqzxogpevft8cqvagtxheprlckg1b_gpgxbe6o": {
    "status": "bundled_files",
+   "path": "skills/caveman-explore/SKILL.md",
    "archive_path": "other/caveman-explore-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:c8971e3b22bc03338a22dd508a8795289408ef3d5a589a587bfbb921a94eac70",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "tt9afoqb5sxx6f5a_y6d1_d2pyjjkrvyxet6jmyv0m8": {
    "status": "upstream_changed",
@@ -41479,7 +41553,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:433b5a239cda18e0576e4e558532e7e53512e21fafe5b85db4894c28ec399b72",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
    "name": "emil-design-eng",
    "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great."
@@ -41503,8 +41577,8 @@
    "repo": "Grupo-SIM/sim-delivery",
    "branch": "main",
    "digest": "sha256:9201b2b5c950795f99861b53490ab51e05835ba6b3100f30b321a28a6f0c7050",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "d0931a7970673eb2a3c67845934ac948794edfaf",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "f2951816df711502f507ee68568f8e1657ada342",
    "name": "serena",
    "description": "This skill provides symbol-level code understanding and navigation using Language Server Protocol (LSP). Enables IDE-like capabilities for finding symbols, tracking references, and making precise code edits at the symbol level."
   },
@@ -41694,8 +41768,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:7e211e7898360bdde527da12723bc11266b509fb30a3a2b38c7a05eaf7c6134e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "llm-evaluation",
    "description": "Implement comprehensive evaluation strategies for LLM applications using automated metrics, human feedback, and benchmarking. Use when testing LLM performance, measuring AI application quality, or establishing evaluation frameworks."
   },
@@ -41996,7 +42070,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:41faee06c8c8db7f2f509d7f5d169b82b7bb32588064aa192f7369c88a2c0bde",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-captcha-bypass",
    "description": "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge (no single-use enforcement), (3) CAPTCHA response accepted on a different endpoint than it was solved on (no binding to action/session), (4) static or predictable CAPTCHA values accepted (e.g. '0', 'null', empty string), (5) audio/accessibility CAPTCHA trivially solvable programmatically, (6) CAPTCHA only enforced after N failures (first N requests bypass it). Detection: intercept a successful form submission, remove the CAPTCHA field entirely, replay — if it still succeeds, server-side validation is absent. Medium severity standalone; High when it removes the only rate-limit gate protecting a login, registration, or payment endpoint."
@@ -42237,7 +42311,7 @@
    "repo": "Hadi-Akram-Ramadhan/hadooyy-cli",
    "branch": "main",
    "digest": "sha256:004933009d352710dcbea7817101d5c188474a442e3ece26a6e0c18d3223898f",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "ucpjsovosee0i4gfv0x7whmzt4pf9duh8dpvcjtbrw4": {
    "status": "upstream_changed",
@@ -42303,7 +42377,7 @@
    "repo": "GravionLabs/elysion",
    "branch": "main",
    "digest": "sha256:2d262f9c301c4633f49b2f4f2f29444673501fb03b0f707f80a556e4debc686f",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "udjfydegjq4q2idueora--ezq6mjzgmf1bon4xwdose": {
    "status": "bundled_files",
@@ -42744,7 +42818,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:5a10ab815e5c5949e59d0f997c358a8a4f3c6e2ca6b3145942ab701f8c98608c",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-nodejs",
    "description": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, environment variable exfil via /proc/self/environ. Use when target runs Node.js/Express/Fastify/NestJS/Koa."
@@ -43645,11 +43719,13 @@
   },
   "v5jzwz1t5mplj6zicnydrabujcg_07qassxjnh-7aga": {
    "status": "bundled_files",
+   "path": "skills/pydeseq2/SKILL.md",
    "archive_path": "data/pydeseq2-wlscksdjs-bit-skills/SKILL.md",
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:c13e1f5db788834eda238cb64c6a6b110f369d357156e66d488b5bfdbbf5eaba",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "v5k7l15xrypne2ixodxa6rahmnw2161ybmmlt4sr1ai": {
    "status": "ambiguous",
@@ -43769,7 +43845,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b308b41ca8005dd0f90053a17407442c5677a8ca50fd1bc33c74bdbb9c9a5a5d",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "va0rhdwz9ukuavlhhpbkkxfjydjn2ercyskjoabdcg0": {
    "status": "pinned",
@@ -44055,11 +44131,13 @@
   },
   "vfp64zaaenszyqx88dp4buxre0wfs7ko0u1qtvcqcna": {
    "status": "bundled_files",
+   "path": "skills/slides/SKILL.md",
    "archive_path": "development/slides-carloscape-octorato/SKILL.md",
    "repo": "CarlosCaPe/octorato",
    "branch": "master",
    "digest": "sha256:57ee0941f872546029bc45b5b0bd58d4a02d88b84d4e8e4275c466da5451efa6",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "3a74b1e59b39a90e058a7c6e7dcae8ae3f95867a"
   },
   "vftyzg9kvdromyhzk_ewwm5bfkqp09gl1h8nxypmd8w": {
    "status": "upstream_unavailable",
@@ -44270,7 +44348,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9083867344490a1ee45fb3c41698865b57b47cc1eef28b3296ed2c9642c0c727",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "vkfcsui5xb51xvfsdceax4fgugv1o0phrv0k8b9nmao": {
    "status": "bundled_files",
@@ -44339,7 +44417,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:4d47fdcec28fcce2e01ec9c3097cd7d1d2eda21d212ad13a2ceff770370cd939",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-clickjacking",
    "description": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OAuth confirmation pages. Confirm by fetching the page, then PROVE it frames in a real browser and a sensitive state-changing action survives the cross-site context (SameSite cookies / framebusting JS can defeat it) — header-absence alone is not a finding."
@@ -44479,7 +44557,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:929166c7eb3e8d6bc24e496e3c739151f32637a3946173cb864e5c9da19f0037",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "web2-recon",
    "description": "Web2 recon pipeline — subdomain enumeration (subfinder, Chaos API, assetfinder), live host discovery (dnsx, httpx), URL crawling (katana, waybackurls, gau), directory fuzzing (ffuf), JS analysis (LinkFinder, SecretFinder), continuous monitoring (new subdomain alerts, JS change detection, GitHub commit watch). Use when starting recon on any web2 target or when asked about asset discovery, subdomain enum, or attack surface mapping."
@@ -45019,7 +45097,7 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:054823db43c194d488122b78207f7dadba666dc1ee81abbd76843461bf6641c6",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "vxnfz_2hnp5hemzg1udjsoq4ayp9jzueggr5ven2rb8": {
    "status": "ambiguous",
@@ -45926,11 +46004,13 @@
   },
   "wksbhxqzwpy6-y1oozj9bpcfj7ctqqy8frggwp4shzy": {
    "status": "bundled_files",
+   "path": "skills/social/SKILL.md",
    "archive_path": "marketing/social-jantoniofc-skillsbank/SKILL.md",
    "repo": "JantonioFC/skillsbank",
    "branch": "main",
    "digest": "sha256:83a570b29ca635158fc55eae2cd860bba87b72f638501cbd5339886c52feb2fc",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "ca2a323c65f3becc0b91149573154eeff6f798ab"
   },
   "wkslpys_uiiymhcklkgyqj-012t6nhvfn6ykw7s6fji": {
    "status": "ambiguous",
@@ -47076,8 +47156,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:3f57ed72699c0bcf1064d1da993e8ee61980568c2ef63babd80f139fc23732ef",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "shellcheck-configuration",
    "description": "Master ShellCheck static analysis configuration and usage for shell script quality. Use when setting up linting infrastructure, fixing code issues, or ensuring script portability."
   },
@@ -47381,8 +47461,8 @@
    "repo": "AmanJozf/agent-arsenal",
    "branch": "main",
    "digest": "sha256:418ca2a60d35c551e6cb645f4e82c1b704a8335486ffe74b1b3d0617a17504e5",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "0e84dad89be34718dde7d2d4f710352a869fc7b2",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "aa9874fe58be6a73424afa7576678a1993adc05b",
    "name": "deploy-to-vercel",
    "description": "Deploy applications and websites to Vercel. Use when the user requests deployment actions like \"deploy my app\", \"deploy and give me the link\", \"push this live\", or \"create a preview deployment\"."
   },
@@ -47476,7 +47556,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:176725dc473a60e33d2d3b7614f634ee58544b6e5e96ec3b47cf1334a824bf3e",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-laravel",
    "description": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment via Eloquent, deserialization via cookies, .env file exposure. Use when target runs Laravel (PHP) — detected via X-Powered-By, Laravel session cookies, or /storage/ paths."
@@ -47887,7 +47967,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:cc4bd9cb1f28f60b97533cb8440c8538416ce5084bdd72866cc2944605234068",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "xy8eou4sl2hq6hhx3yxbjkzu3tma5l5msjtsyxqx7rm": {
    "status": "ambiguous",
@@ -48109,7 +48189,7 @@
    "repo": "ntanduy25/ai-careerguide_2",
    "branch": "main",
    "digest": "sha256:3c8d3a5880d5ce5ec739e4f8af749ac7c231e61ec2754e4366b220a85ad4f8ee",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "y3uffx2levamajv5x60c_eqolztwdetsqydgw-vva2a": {
    "status": "ambiguous",
@@ -48551,8 +48631,8 @@
    "repo": "AmanJozf/agent-arsenal",
    "branch": "main",
    "digest": "sha256:89a5f581193289b80af58b980090aeed535047c8df2b55ccbaae0de40283a99d",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "0e84dad89be34718dde7d2d4f710352a869fc7b2",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "aa9874fe58be6a73424afa7576678a1993adc05b",
    "name": "writing-guidelines",
    "description": "Review docs/prose for Writing Guidelines compliance. Use when asked to \"review my docs\", \"check writing style\", \"audit prose\", \"review docs voice and tone\", or \"check this page against the writing handbook\"."
   },
@@ -48563,7 +48643,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:ab5146c6af333082fec036b3085838cd5beaa4d45dbd3b6e15791e0a85ea0e03",
-   "checked_at": "2026-11-29T14:09:48+00:00",
+   "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-source-leak",
    "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface."
@@ -49083,11 +49163,13 @@
   },
   "yql1-nest-s3aykxo-njqxbruona3nqo8hgk3h5vja0": {
    "status": "bundled_files",
+   "path": "skills/lean-build/SKILL.md",
    "archive_path": "other/lean-build-sant1jmnz-claude-code-kit/SKILL.md",
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:657b125bc726e0e10611038a2eadc23029e3944a792d411729474eaa7c447824",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "yr28ca66ksqcz0m3heftcv3kz0ewjk3id--flyl3toi": {
    "status": "tree_truncated",
@@ -49780,7 +49862,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b1dda0fca1bad1ebd64605d0cb52b857e218aad8141e867c1f88810b3e8144e2",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "z62rqc2ucmiz1f-85nleraofivdll5t1dcrtlgnzbgu": {
    "status": "bundled_files",
@@ -49836,7 +49918,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8d2ab95235dca9b578241acfe5ed13a5146c1a68dd60c5aeed4c485309d46ba7",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "z6wngc8htl_bzswpigcqc57hvmup3hacuxhrbufzvha": {
    "status": "pinned",
@@ -50373,8 +50455,8 @@
    "repo": "iamanacarolinarezende/antigravity-awesome-skills",
    "branch": "main",
    "digest": "sha256:24d4f4dbc05ad07c396be9a71138d44a18eb59c859952fbad785554d3d22b4b5",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "fdf161e6d19f0676cef9cf5ed620ae49848b4500",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "a7e6ccba92c78d517fdbdda54a67368db0a421ad",
    "name": "manage-skills",
    "description": "Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment)"
   },
@@ -50760,11 +50842,13 @@
   },
   "zoi7andtzq4j4m2v6m05-1evwnm1odobiy8scxd6jiw": {
    "status": "bundled_files",
+   "path": "skills/pufferlib/SKILL.md",
    "archive_path": "other/pufferlib-wlscksdjs-bit-skills/SKILL.md",
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:dc920861122efacfb82f81a8aea9d2302a73e5ff4e750e1876a725353ff24b66",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "zooaei8gp1nze5cdytqr7-3yslns2vfr0jpkfccvedc": {
    "status": "pinned",
@@ -50969,8 +51053,8 @@
    "repo": "AI45Lab/OpenART",
    "branch": "main",
    "digest": "sha256:4b775029230b50ea2c5cdff443082eb5298c27207c8c1e78b253f595657c4ce9",
-   "checked_at": "2026-11-29T14:09:48+00:00",
-   "commit": "cf47dfcb9f213f9dbfeff245be1dbbde7aba3d61",
+   "checked_at": "2026-12-07T06:06:02+00:00",
+   "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895",
    "name": "debugging-strategies",
    "description": "Master systematic debugging techniques, profiling tools, and root cause analysis to efficiently track down bugs across any codebase or technology stack. Use when investigating bugs, performance issues, or unexpected behavior."
   },
@@ -51032,7 +51116,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:bd0abf5c80e4b225a02a30b3ffcbebcd7271b53e68172ef4d480b3192aafdcff",
-   "checked_at": "2026-11-29T14:09:48+00:00"
+   "checked_at": "2026-12-07T06:06:02+00:00"
   },
   "zx8cwsmeaj2p16mg7shhtaivqbdlnpl3xvc-60tcc6e": {
    "status": "upstream_changed",

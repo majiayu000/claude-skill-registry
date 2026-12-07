@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T14:32:49.398932Z",
+  "updated_at": "2026-12-07T06:35:51.401021Z",
   "archive_skill_md_count_raw": 89570,
   "archive_metadata_count_raw": 404192,
-  "indexed_skill_count_scan_shape": 360715,
-  "registry_skill_count_dedup": 360285,
+  "indexed_skill_count_scan_shape": 360716,
+  "registry_skill_count_dedup": 360286,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -61,7 +61,7 @@
     {
       "name": "creative",
       "code": "creative",
-      "count": 864
+      "count": 865
     },
     {
       "name": "data",
@@ -209,7 +209,7 @@
       "count": 2443
     }
   ],
-  "unique_repo_count": 16489,
+  "unique_repo_count": 16490,
   "official_skill_count": 35,
   "top_repositories": [
     {
@@ -254,7 +254,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 227932,
+  "independent_skill_count": 227933,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 170
@@ -272,13 +272,13 @@
   "search_largest_shard_gzip_bytes": 1949915,
   "category_shard_count": 71,
   "category_largest_part_bytes": 8388705,
-  "category_largest_part_gzip_bytes": 1974641,
-  "lite_index_count": 360715,
+  "category_largest_part_gzip_bytes": 1974642,
+  "lite_index_count": 360716,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4292884,
   "lite_index_gzip_size_bytes": 817829,
   "quality_index_size_bytes": 364,
-  "quality_index_gzip_size_bytes": 237,
+  "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 13,
   "quality_largest_shard_bytes": 8388720,
   "quality_largest_shard_gzip_bytes": 1544729,
@@ -286,12 +286,12 @@
   "security_index_gzip_size_bytes": 237,
   "security_shard_count": 19,
   "security_largest_shard_bytes": 8388689,
-  "security_largest_shard_gzip_bytes": 1957565,
+  "security_largest_shard_gzip_bytes": 1957566,
   "ranking_index_size_bytes": 364,
   "ranking_index_gzip_size_bytes": 238,
   "ranking_shard_count": 11,
   "ranking_largest_shard_bytes": 8388701,
-  "ranking_largest_shard_gzip_bytes": 1757141,
+  "ranking_largest_shard_gzip_bytes": 1757129,
   "largest_generated_file_bytes": 11267833,
   "security_scan": {
     "total": 89568,

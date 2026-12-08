@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T06:56:18.445365Z",
+  "updated_at": "2026-12-08T11:46:43.801101Z",
   "total_count": 1861,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
@@ -9445,7 +9445,8 @@
       "repo": "display-dev/skill",
       "branch": "main",
       "relative_path": "skills/display-dev/SKILL.md",
-      "updated_at": "2026-06-17T04:47:27.671078Z"
+      "commit_sha": "a6b1b22dc0de04355991f5071aa17904f06cf089",
+      "updated_at": "2026-12-08T11:46:35.238646Z"
     },
     "majiayu000/claude-skill-registry:skills/development/team-topologies/SKILL.md": {
       "repo": "majiayu000/claude-skill-registry",
@@ -10909,308 +10910,264 @@
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-early-buyers/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:09.570783Z"
     },
     "tuantqse90/chordsi:skills/bsc-movers": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-movers/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:09.584638Z"
     },
     "tuantqse90/chordsi:skills/bsc-winning-tokens": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-winning-tokens/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:09.603317Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-transcript-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-transcript-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.607462Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-content-change-report": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-content-change-report/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.611297Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-faq-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-faq-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.615884Z"
     },
     "aistudio12/socialmediascraper-skills:skills/facebook-ad-creative-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/facebook-ad-creative-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.621116Z"
     },
     "aistudio12/socialmediascraper-skills:skills/pinterest-board-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/pinterest-board-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.624768Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-campaign-report": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-campaign-report/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.629181Z"
     },
     "aistudio12/socialmediascraper-skills:skills/instagram-reels-audit": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/instagram-reels-audit/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.632820Z"
     },
     "aistudio12/socialmediascraper-skills:skills/reddit-product-feedback": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/reddit-product-feedback/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:09.636578Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-root-skill-packs": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-root-skill-packs/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.034522Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-same-origin-activation": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-same-origin-activation/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.036899Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/xuanhuan-worldbuilding": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/xuanhuan-worldbuilding/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.039350Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/restaurant-ops-advisor": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/restaurant-ops-advisor/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.041622Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-meta-steady": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-meta-steady/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.045923Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-experience-distillation": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-experience-distillation/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.048277Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-lesson-pipeline": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-lesson-pipeline/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.050623Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-operator-receipt": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-operator-receipt/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.052946Z"
     },
     "aistudio12/socialmediascraper-skills:skills/socialmediascraper-api": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/socialmediascraper-api/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.061773Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-competitor-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-competitor-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.065437Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-comment-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-comment-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.081061Z"
     },
     "aistudio12/socialmediascraper-skills:skills/youtube-sponsor-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/youtube-sponsor-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.087608Z"
     },
     "aistudio12/socialmediascraper-skills:skills/tiktok-creator-shortlist": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/tiktok-creator-shortlist/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.093703Z"
     },
     "aistudio12/socialmediascraper-skills:skills/threads-topic-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/threads-topic-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.099338Z"
     },
     "aistudio12/socialmediascraper-skills:skills/linkedin-company-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/linkedin-company-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.105975Z"
     },
     "aistudio12/socialmediascraper-skills:skills/tiktok-shop-product-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/tiktok-shop-product-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.113384Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-creator-discovery": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-creator-discovery/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.117048Z"
     },
     "aistudio12/socialmediascraper-skills:skills/x-brand-conversation-research": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/x-brand-conversation-research/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.121018Z"
     },
     "aistudio12/socialmediascraper-skills:skills/youtube-video-evidence-brief": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/youtube-video-evidence-brief/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.125065Z"
     },
     "aistudio12/socialmediascraper-skills:skills/social-media-content-brief": {
       "repo": "aistudio12/socialmediascraper-skills",
       "branch": "main",
       "relative_path": "skills/social-media-content-brief/SKILL.md",
-      "commit_sha": "e42723077247538117c5dd5c92c65c65d85ba50a",
       "updated_at": "2026-12-05T06:56:10.129715Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-lessons-avoidance": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-lessons-avoidance/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.192520Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-federation-sync": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-federation-sync/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.196584Z"
     },
     "tanbopiao/zongyuan-root-skill-packs:.agents/skills/zongyuan-archive-spec": {
       "repo": "tanbopiao/zongyuan-root-skill-packs",
       "branch": "main",
       "relative_path": ".agents/skills/zongyuan-archive-spec/SKILL.md",
-      "commit_sha": "5bb66fa414b43de21d12ed7d798ea07c6bf7490e",
       "updated_at": "2026-12-05T06:56:10.202673Z"
     },
     "tuantqse90/chordsi:skills/bsc-smart-buys": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-smart-buys/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.218732Z"
     },
     "tuantqse90/chordsi:skills/bsc-pulse": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-pulse/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.234389Z"
     },
     "tuantqse90/chordsi:skills/sign-check": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/sign-check/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.247843Z"
     },
     "tuantqse90/chordsi:skills/bsc-trader-score": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-trader-score/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.271568Z"
     },
     "tuantqse90/chordsi:skills/bsc-top-traders": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-top-traders/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.353442Z"
     },
     "tuantqse90/chordsi:skills/approval-check": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/approval-check/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.370632Z"
     },
     "tuantqse90/chordsi:skills/scam-check": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/scam-check/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.384784Z"
     },
     "tuantqse90/chordsi:skills/bsc-big-trades": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-big-trades/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.400101Z"
     },
     "tuantqse90/chordsi:skills/bsc-token-pnl": {
       "repo": "tuantqse90/chordsi",
       "branch": "main",
       "relative_path": "skills/bsc-token-pnl/SKILL.md",
-      "commit_sha": "23567599492b892750adc2c58624f6586bc2a3d0",
       "updated_at": "2026-12-05T06:56:10.418433Z"
     },
     "mintdotgg/mint-api-skill:skills/mint-api": {
       "repo": "mintdotgg/mint-api-skill",
       "branch": "main",
       "relative_path": "skills/mint-api/SKILL.md",
-      "commit_sha": "71acc070b757449fd367b2e6e568927efab38717",
       "updated_at": "2026-12-05T06:56:10.460982Z"
     }
   }

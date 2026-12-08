@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-07T19:35:21.826684Z",
+  "updated_at": "2026-12-08T13:23:54.859299Z",
   "count": 100,
   "skills": [
     {
@@ -2115,7 +2115,7 @@
         "Claude Code"
       ],
       "canonical_id": "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g",
-      "copies": 113,
+      "copies": 114,
       "is_canonical": true,
       "u": "skills/pdf-46fd5befeeda/"
     },

@@ -186,14 +186,6 @@
    "name": "railway-service",
    "description": "Check service status, rename services, change service icons, link services, or create services with Docker images. For creating services with local code, prefer railway-new skill. For GitHub repo sources, use railway-new skill to create empty service then railway-environment skill to configure source."
   },
-  "-b-i_wrkqhmn7p3cpujs4ev3x8f-3vvbmhs6chgztl4": {
-   "status": "ambiguous",
-   "archive_path": "other/building-threat-feed-aggregation-with-misp-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:6326b37fa0bab7dc8ef49be8720cadcbd69bf7c528016ac36a5d3bb49600e42e",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "-begxiznhkyyzisdf4ibxwfnwyzlq8fhida__hng720": {
    "status": "ambiguous",
    "archive_path": "other/ruby-pro-popey-claude-code-skills/SKILL.md",
@@ -1833,14 +1825,6 @@
    "digest": "sha256:aad13ea7d74dc80c99b31fdd3d7f937b27f67d91d413941e8c28bb6c2504754c",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
-  },
-  "19m5cq4b7ycow-5df8s_fqim4twendjfhfv6ardt-zu": {
-   "status": "ambiguous",
-   "archive_path": "security/building-vulnerability-aging-and-sla-tracking-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:e95dfcc0ae8d492ffa35d1920890d44e4548e9af5d4a43f9249cde6447b181a8",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "1_pl9d8q98tc68hpcczkely008a6jyi6plcgxcun5zo": {
    "status": "bundled_files",
@@ -4168,14 +4152,6 @@
    "digest": "sha256:a23a9e4e74a87e3f458d53cbff60adbc666e7a1e8633d43f9e213111e48f69b0",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "4ap8m2qq55lafznxjfhoul5tncjeiyi-e0xovf7c_cw": {
-   "status": "ambiguous",
-   "archive_path": "security/building-vulnerability-exception-tracking-system-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:0674372cd5c4ab2b93c30fb957f45e55ffe2b2d39ac1524e7b383de94ae04f6b",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "4bgndofhiow5jhly1r_nmlogee0ovyrcfpyrtiq_r2s": {
    "status": "bundled_files",
    "archive_path": "design/improve-animations-sant1jmnz-claude-code-kit/SKILL.md",
@@ -4322,6 +4298,18 @@
    "branch": "main",
    "digest": "sha256:30babb24c918be7dc21947997f61b58089311425d0c06c432221b5bbdeb9006e",
    "checked_at": "2026-12-06T07:04:44+00:00"
+  },
+  "4idd1dgdqvkhj2277sxzytp8ppymou3awdn-ddc7lgq": {
+   "status": "pinned",
+   "path": ".agents/skills/fix-ci/SKILL.md",
+   "archive_path": "other/fix-ci-cryptus-neoxys-whipet/SKILL.md",
+   "repo": "cryptus-neoxys/whipet",
+   "branch": "main",
+   "digest": "sha256:925f8c3e11de8bcc0cd015ec907f4d00b12cde6714246554ed3a52e096536522",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "4599906d528ba18d5780200bd09bc42ec379b81f",
+   "name": "fix-ci",
+   "description": "Find failing PR checks, inspect logs or external check links, and apply focused fixes"
   },
   "4ihnb1ujzgacohbdy9ti8milfgatu5kg25x_cfnp5d4": {
    "status": "ambiguous",
@@ -5367,6 +5355,16 @@
    "digest": "sha256:95e004637956ea4861d5bc5e1127cf99af5dad4118b98db501d9d932e4ec8006",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
+  "5q8hbf9utqmog-ggr18rccwdx5t2hbkexwrnwacj1xe": {
+   "status": "bundled_files",
+   "path": ".claude/skills/seo-image-gen/SKILL.md",
+   "archive_path": "other/seo-image-gen-edheltzel-do-skills/SKILL.md",
+   "repo": "edheltzel/Do-Skills",
+   "branch": "master",
+   "digest": "sha256:bbd0d24f5263158b9a33c4fcdf13a4b7e49f018fd634462d2684a7698cab3a73",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
+  },
   "5r-5sefnvihl6l4vthdmrvjzbz3-mbxdvd692numinw": {
    "status": "pinned",
    "path": "skills/backend-patterns/SKILL.md",
@@ -5877,6 +5875,16 @@
    "digest": "sha256:493b5ab18bf4cbd0e51828b99ad571079dedf61f22c9672326b74984cb8f7f4f",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
+  "6jinpkj_7yotjd4mchfcef3dzzi7ivoh3r6r7vrrge4": {
+   "status": "bundled_files",
+   "path": "skills/aeo/SKILL.md",
+   "archive_path": "other/aeo-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:fd317f375fd18411444217eeef4b430731c67fc6eeccbf5b64f331078071d8fe",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+  },
   "6juyfeo1bqrowuk87sidi3xonnrujlqymugtirztqq8": {
    "status": "ambiguous",
    "archive_path": "forensics/analyzing-network-packets-with-scapy-yanacuti1121-yana-ai-2/SKILL.md",
@@ -6297,14 +6305,6 @@
    "digest": "sha256:940992fe1fa8fa660d9108752378d6ada7f4261edc9600aab85291c26c9cc997",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "0f1a3e8f3e729c5ee8d88c56a04708e496e1d21b"
-  },
-  "7-we4dz6smytfmwevttydgoxxjtf3x4vfkzmqimaxtw": {
-   "status": "ambiguous",
-   "archive_path": "other/building-vulnerability-dashboard-with-defectdojo-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:9e021227b67ff742b03a1e4b166359a5cf31f013e2c41cc44e6a57bc26676263",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "71pyg-ub1zfp1ihskylvrpun4xnupcgk-icoypdhtls": {
    "status": "upstream_changed",
@@ -7643,14 +7643,6 @@
    "branch": "main",
    "digest": "sha256:11985714e207c39386df4deef7fc86a40bc05b5287c833877e4e03cfcb1ea14f",
    "checked_at": "2026-12-04T03:33:40+00:00"
-  },
-  "8okkqommbreo0ycftrcmr1kkil_o0-ko3abhujlrob4": {
-   "status": "tree_truncated",
-   "archive_path": "bash/bulkrna-enrichment-maybebio-daily-code-agent-vir/SKILL.md",
-   "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
-   "branch": "main",
-   "digest": "sha256:0c972010a38dc15f7d2404a1bb8aa19d15d9ec1d9ee4e3725e51c265143701dd",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "8okoiz-mk4uqbljutuuik56rm4_63-ecv3rnazsilci": {
    "status": "ambiguous",
@@ -9128,6 +9120,16 @@
    "name": "pptx-generator",
    "description": "Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline."
   },
+  "_jgnoslz5ksh0ejaz4kznkffnjqoqytqw5cvfo-zfyq": {
+   "status": "bundled_files",
+   "path": ".claude/skills/seo-flow/SKILL.md",
+   "archive_path": "other/seo-flow-edheltzel-do-skills/SKILL.md",
+   "repo": "edheltzel/Do-Skills",
+   "branch": "master",
+   "digest": "sha256:1c9203b8d83750fbc221f8cbf45fbb077efbc5d50dc2d30a0f826269868ce109",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
+  },
   "_k7dxs3qdo5ljwedhctufyq9ba26kf0pi6qknhawvv8": {
    "status": "pinned",
    "path": "skills/mysql/SKILL.md",
@@ -9155,18 +9157,6 @@
    "branch": "main",
    "digest": "sha256:11bac1f85a8e33104c80cdf34168cc881f6d59cce2a6a8c19103d47ebcd4a885",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "_lud0y_5dtouoswg86i3vqehu_x99j2mo8zp6x1ywkg": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-update-change/SKILL.md",
-   "archive_path": "other/openspec-update-change-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:80c7e03c79c206ebf3d8190793226b3bdfe035a7ca15014acfed0d9d4e702c60",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-update-change",
-   "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
   },
   "_mdqmgbici2u8kgxjnyd5ikldc38fp6wkk4sf4lapuy": {
    "status": "upstream_changed",
@@ -9679,6 +9669,18 @@
    "commit": "92b2495d39f45c9ddab6b2286b9aa244b4f1ad30",
    "name": "aidlc-reverse-engineering",
    "description": "Run the AI-DLC `reverse-engineering` stage (inception phase) in isolation, without advancing the main workflow. Packages `/aidlc --stage reverse-engineering --single`: the engine emits one run-stage directive for reverse-engineering and its gate, the conductor runs it, then the single-stage run commits a synthetic-id pair and stops. The main workflow's Current Stage is never touched."
+  },
+  "a7vmg-knmubiy7cwcuoevbtzyrfeeoaw7pb9bwqakeg": {
+   "status": "pinned",
+   "path": "agent/skills/ketchup/SKILL.md",
+   "archive_path": "development/ketchup-cryptus-neoxys-whipet/SKILL.md",
+   "repo": "cryptus-neoxys/whipet",
+   "branch": "main",
+   "digest": "sha256:b457041c7b8f67be5c602febc7d8a5960f62950675c40afc194b05352bb1081a",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "4599906d528ba18d5780200bd09bc42ec379b81f",
+   "name": "ketchup",
+   "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
   },
   "a8bknwxxjhafsxt_wi7ui0wt3pwg5bq8uyxs3ykzo-u": {
    "status": "upstream_unavailable",
@@ -10754,18 +10756,6 @@
    "branch": "main",
    "digest": "sha256:d2e0cb94c0c49b0d8f686e5fc759b64cca658d07bad84829c5318125b886e99a",
    "checked_at": "2026-12-06T07:04:44+00:00"
-  },
-  "atgu3-jfl29g6nenffzbcitiqy9x9nfezhg9awyqtea": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-sync-specs/SKILL.md",
-   "archive_path": "other/openspec-sync-specs-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-sync-specs",
-   "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\"."
   },
   "atyexlfhi0ohgf4_wm69oneyy4vkwmzmojtwfxmfvsg": {
    "status": "upstream_changed",
@@ -12152,14 +12142,6 @@
    "branch": "main",
    "digest": "sha256:662aa73e5b2b309a2fb8436d718ce0d7b65bba1046b4bf5abccc436659a0142b",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "bkuk2i_3zl-mj8lqq9f1wbkhl_q7agx0fltuu31tlzs": {
-   "status": "upstream_changed",
-   "archive_path": "other/form-cro-alirezarezvani-claude-skills/SKILL.md",
-   "repo": "alirezarezvani/claude-skills",
-   "branch": "main",
-   "digest": "sha256:613b78af57e61291c106c34115b6f0da1618a644c1918d158bc66320a90c62d4",
-   "checked_at": "2026-12-06T07:04:44+00:00"
   },
   "bl14aetfkd8dt2jw0-qyhmz4xxde5jjqhehvxm8muv0": {
    "status": "upstream_changed",
@@ -14350,14 +14332,6 @@
    "digest": "sha256:d5331644b4a45112473e400687ba55e4b3c6069ecb92c974e2e6a9d95a8e20db",
    "checked_at": "2026-12-06T13:50:23+00:00"
   },
-  "d-rtbjwk3k-e1uoe62_6-oayyqbls0sroaqvz-3zzqw": {
-   "status": "ambiguous",
-   "archive_path": "workflow/building-threat-intelligence-feed-integration-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:6496e9cd41873bf30fa54a4cedabc06eef74ae21815507e5da6374f0d70a21df",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "d1s7pddabyyvictdlpp44txqflnmj2hres1-xmhj024": {
    "status": "pinned",
    "path": ".claude/skills/openspec-onboard/SKILL.md",
@@ -14456,6 +14430,16 @@
    "digest": "sha256:0d914b28f57068d694d86cdc168a9da1c8441fcaf42c3a1afb105ffb325afa46",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "b0fc9e2358eda206570a01f4e016e0ead277233e"
+  },
+  "d5gxmfyij7292ua_htv0vu-mtkmf-_gg15enqivobz4": {
+   "status": "bundled_files",
+   "path": "skills/landing/SKILL.md",
+   "archive_path": "design/landing-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:a419adc48bb4b8f5b4488eea14bf97e949edca0f30112789a4e2e49d9909fb83",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "d5nm5mekxi9uicsv8reslhwywh4a1jpg_ozsal2z8li": {
    "status": "ambiguous",
@@ -15208,6 +15192,14 @@
    "digest": "sha256:6c66e7f923c1eebc7eb7b94971af2e8016d3b5316e14bb1ad4b15ed3522084ce",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
+  "dmq6hvm7yyn7gji1noly8in6vpj3adumb4vfjzg7yrc": {
+   "status": "ambiguous",
+   "archive_path": "other/drive-motivation-tdryhf-oo/SKILL.md",
+   "repo": "tdryhf/oo",
+   "branch": "main",
+   "digest": "sha256:f4683c7ab6846f168272a6905cea24ebfa56218c07f1168230f0991ae3eb6c5b",
+   "checked_at": "2026-12-08T13:21:45+00:00"
+  },
   "dmt42d4t_uv-e4fmdoycsfibiaewcut_rouxfyjhsog": {
    "status": "pinned",
    "path": ".opencode/skills/agents-md/SKILL.md",
@@ -15515,6 +15507,18 @@
    "digest": "sha256:ce19de416afa03a0e6a764c9cb8b8ba9a0b94812b9de1ad5a0c2cb2932009f28",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+  },
+  "drmp8wluovbghjqhj_o0zxswn2bpnbkanzgygp_4zgo": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-explore/SKILL.md",
+   "archive_path": "bash/openspec-explore-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-explore",
+   "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
   },
   "drsuc8lc6l5v5pwysvgsq1n-rc-za5p1qwu6sfl5wlm": {
    "status": "bundled_files",
@@ -16647,14 +16651,6 @@
    "digest": "sha256:4de2f41ee65ec0cb3c1b42eee1135a62253957078ab4b17f8edb582259457c75",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
-  "ejikqmfaveunl9odmvwgpwy2ecrphs9yroykhvjtbnu": {
-   "status": "tree_truncated",
-   "archive_path": "bash/bulkrna-splicing-maybebio-daily-code-agent-vir/SKILL.md",
-   "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
-   "branch": "main",
-   "digest": "sha256:07fcaacc302df4551a761590244c75b415916bce81a6c179f185d5345b097172",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "ejqmday8osw1izt0kodcz6qxsvwem2mpzzeolkcoqoe": {
    "status": "pinned",
    "path": "skills/community/autoresearch/SKILL.md",
@@ -16900,14 +16896,6 @@
    "branch": "main",
    "digest": "sha256:c7ed8576c2064a88411e4714327d602e3b45b04e4e1c8f4ed865f2b460817c41",
    "checked_at": "2026-12-06T07:04:44+00:00"
-  },
-  "ep14_wlhy8dv9xmptyoywzhj-ecs_pq00obtlxk8ehg": {
-   "status": "ambiguous",
-   "archive_path": "other/building-threat-actor-profile-from-osint-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:a4e551bee3a3bc04077bd2c32c9091f34db5501e8e85dc4fde69d08461d8d80d",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "epdpiinxd0s2bfllovjeypcexjatztg-veuopli33y4": {
    "status": "upstream_changed",
@@ -18877,6 +18865,16 @@
    "digest": "sha256:82dec36c7294674f33d9b6003e523d1dc4da33ed1c7427dc4e53731119fc5f74",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
+  "fxqj7y9k0gub4glaftauoevml5yxuu6guojduytytz8": {
+   "status": "bundled_files",
+   "path": "skills/form-cro/SKILL.md",
+   "archive_path": "other/form-cro-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:76052ad312ea12009a19e496cce919781c4cadac5f951f10cf5ab5d9bfa05412",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+  },
   "fxugyv-tns4z9q9rnxld0g6bwn8_i1w1krm97xuxv4u": {
    "status": "bundled_files",
    "path": ".claude/skills/political-scientist-analyst/SKILL.md",
@@ -20355,6 +20353,18 @@
    "archive_path": "data/document-processor/SKILL.md",
    "digest": "sha256:9ad162b28477dea6b3237e26ef58acaf8fcd02daa2a4e7ce01d27cd8fc073136",
    "checked_at": "2026-12-06T07:04:44+00:00"
+  },
+  "gth5yt5hvm0v1b8fgmjm5lmgg-sxm1u2nvqvn9bauno": {
+   "status": "pinned",
+   "path": ".claude/skills/runpod/SKILL.md",
+   "archive_path": "other/runpod-digitalsamba-claude-code-video-to/SKILL.md",
+   "repo": "digitalsamba/claude-code-video-toolkit",
+   "branch": "main",
+   "digest": "sha256:a61ea498acd0f2c88a709dbeecbde64a29f6a3a605e88451d969189318d3c9aa",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "ced15c00efb8e896ac4bc3be2cec56bb3d2d0e27",
+   "name": "runpod",
+   "description": "Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint issues, or understanding costs. Covers all 5 toolkit images (qwen-edit, realesrgan, propainter, sadtalker, qwen3-tts)."
   },
   "gtqis4qumarx9thyezgxwp4baxwgwhndfjo1vbm3wrg": {
    "status": "upstream_changed",
@@ -21854,6 +21864,18 @@
    "digest": "sha256:b249aaad42738161927048c0fc24aa9e6750cdea56157416fcf46c83b0790174",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
+  "hnpg0dr5n2auz7irmpdwgzinrjm3zgdhqvna26i1exg": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-apply-change/SKILL.md",
+   "archive_path": "other/openspec-apply-change-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:02e0e203f76635d6bd382b6500908ab5ab319eac08dd55c1b5892c58278be5f8",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-apply-change",
+   "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\"."
+  },
   "ho1oo386k8c_s9vstjcdwfxa5v2pqwlgdnmwcq_1z6q": {
    "status": "pinned",
    "path": "plugins/mobile/skills/flutter-expert/SKILL.md",
@@ -22746,14 +22768,6 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
-  "i9iolujvwyf5aaqlnykm_agq57vpu5fkw99mjhc6gaq": {
-   "status": "ambiguous",
-   "archive_path": "productivity/building-ransomware-playbook-with-cisa-framework-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:90d0e190681deef94adddbc5754ccdacdf5a5a5c4e2f0d9ca920cdb782b4de9a",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "i_mckxsf8vmcrsq77xcl7zolh-ovmiynetaimbad-cg": {
    "status": "upstream_changed",
    "archive_path": "data/ai-product-strategy-refoundai-lenny-skills/SKILL.md",
@@ -23426,14 +23440,6 @@
    "name": "acceptance-design",
    "description": "Define executable acceptance for a bounded task before work or dispatch. Use when writing a worker brief, selecting success checks, or repairing an acceptance contract that cannot test the intended outcome."
   },
-  "ijywcwqamyauinyyhm-mt82mfsoxgaplawhvuln7v6i": {
-   "status": "ambiguous",
-   "archive_path": "workflow/building-phishing-reporting-button-workflow-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:775a83f25eb6cb95aed5947fbe59609e06866e17d88b978f37041389af4b131a",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "ik8lgmt9rlckuic9ckfyyf9kjjvnn7kpamy6yjgspy4": {
    "status": "upstream_changed",
    "archive_path": "development/tanstack-start-jezweb-claude-skills/SKILL.md",
@@ -23572,14 +23578,6 @@
    "digest": "sha256:1283c0dd62a8104d9edda4583569b5d8510b4ddaa45120687c999250fd96bad2",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "6626a706d9d413029d6e30cb3a3d6a7f9d0feeac"
-  },
-  "ina8jfmfn41ujahpuwcdlyprlx8vgcsgyyljxmtshpm": {
-   "status": "upstream_changed",
-   "archive_path": "security/red-team-alirezarezvani-claude-skills-2/SKILL.md",
-   "repo": "alirezarezvani/claude-skills",
-   "branch": "main",
-   "digest": "sha256:86c488d786387de64bb99036ba6091a1179c73258997093e2fede45abd5bb292",
-   "checked_at": "2026-12-06T07:04:44+00:00"
   },
   "inam67h9jyh_gedy4hd2so1s90q1rf50vaxzng4z6tk": {
    "status": "ambiguous",
@@ -24499,14 +24497,6 @@
    "digest": "sha256:a67d04fc9f1dde4a249bf19a1ecb064f048410083d7dd232e7c2b733db43407a",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "j6y8tkgbl92pflf5rkhwqdu9osv0pochk3jjpkeacnc": {
-   "status": "ambiguous",
-   "archive_path": "forensics/building-threat-intelligence-platform-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:d139d873acc4b659deedf05d4ec6885caf9a59b8825d866bd97e5859da9af853",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "j6ywwwfb1c-1chevfv9bwwf_uj5stzlc3zmu_polv3y": {
    "status": "upstream_changed",
    "archive_path": "security/claude-agent-sdk/SKILL.md",
@@ -24684,6 +24674,18 @@
    "branch": "main",
    "digest": "sha256:05f7eee0d78735f3076fc02c732e4c660f55e2f058922e1ef46280a414294fa5",
    "checked_at": "2026-12-06T07:04:44+00:00"
+  },
+  "jbrvnan92ylhg9jlx_1sztsxc3k5jjjk9uqobd0vrui": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-update-change/SKILL.md",
+   "archive_path": "other/openspec-update-change-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:80c7e03c79c206ebf3d8190793226b3bdfe035a7ca15014acfed0d9d4e702c60",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-update-change",
+   "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
   },
   "jchy30zdes8vv7hprni0nz6yn3by9z1_m0ggazmbsxq": {
    "status": "upstream_unavailable",
@@ -25780,6 +25782,18 @@
    "digest": "sha256:6cb043c0570e1a9c5a952b7c1b70529e248317bb11e886995363d84b9a541fa8",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
+  "k0k6z5z9o5qx3ja5zrkph7hufjyazf3q51q8cj9_7ui": {
+   "status": "pinned",
+   "path": ".claude/skills/speckit-converge/SKILL.md",
+   "archive_path": "other/speckit-converge-risingfish-myjobbot/SKILL.md",
+   "repo": "risingfish/myjobbot",
+   "branch": "main",
+   "digest": "sha256:9f93c1d573592f146670202210128ed24a9d75c92133951b19a2bb0e34eac13b",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "aab7ef87cecedc66b7ed21a5b31577cddd3594f7",
+   "name": "speckit-converge",
+   "description": "Assess the current codebase against the feature's spec, plan, and tasks, then append any remaining unbuilt work as new tasks to tasks.md so implement can complete it."
+  },
   "k0lttoa4lbfbspodfsdcsg5fkziuavzfjtvu9bgw188": {
    "status": "bundled_files",
    "path": "cli-tool/components/skills/scientific/scikit-bio/SKILL.md",
@@ -25947,14 +25961,6 @@
    "repo": "emilkowalski/skills",
    "branch": "main",
    "digest": "sha256:b14d6fec27af1ce59e48c5444520c08abc3ae90e93e1843e19ca382512ac6233",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "k4xfbkqzzwyyky_b3puqz8zmbq7cxpo910-athu1oqe": {
-   "status": "ambiguous",
-   "archive_path": "other/building-role-mining-for-rbac-optimization-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:236f17b3864ddd7df0ecb93a42923ab1700ad146dee7296fb728fb4cb39c545f",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "k54l3e7pv6v_qew_dvbk_beiiy8528hfcrbxe1b_h3k": {
@@ -26821,6 +26827,16 @@
    "digest": "sha256:4012750a5ccbe064ca04af3835d5d1b011979d2d09d9b6df1c8128fac58e0a66",
    "checked_at": "2026-12-06T07:04:44+00:00",
    "commit": "e500297b7ab6a4538db5c89b3d8248d1954755c5"
+  },
+  "kq_rk91vbxzl5okol6zxcm7kkiwvebjqijnjn-5iopg": {
+   "status": "bundled_files",
+   "path": "skills/sms/SKILL.md",
+   "archive_path": "marketing/sms-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:1fd7d9cb070269fee1b8d433adb64189e45267147b864dd021dab9de5fa7db1a",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "kqea-owk7-mzv6gnprp3ycypw8jzbsi--kmprle8o9i": {
    "status": "ambiguous",
@@ -28196,14 +28212,6 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
-  "ljvxiqdxvx-4yzniykacw9neldizkogwlcmkw8-_-tc": {
-   "status": "upstream_changed",
-   "archive_path": "other/aeo-alirezarezvani-claude-skills/SKILL.md",
-   "repo": "alirezarezvani/claude-skills",
-   "branch": "main",
-   "digest": "sha256:c2b1fe51416b7e4e951ce55072d937c4c5783b92573c88714c58e27cefa862fe",
-   "checked_at": "2026-12-06T07:04:44+00:00"
-  },
   "ljw93eelpvbunjxwvs-51v-ibamfcds9nbs8cbt82rg": {
    "status": "upstream_changed",
    "archive_path": "marketing/reddit-ads-alinaqi-claude-bootstrap-3/SKILL.md",
@@ -28259,6 +28267,16 @@
    "digest": "sha256:1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
    "checked_at": "2026-12-07T06:06:02+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
+  },
+  "ll3g0j4jr_kspl_oleciitc1u9j6eqpkwkym8ui4bsi": {
+   "status": "bundled_files",
+   "path": "skills/red-team/SKILL.md",
+   "archive_path": "security/red-team-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:3b008c143f0fae0a801a40fd9350a4cca7d5ccd405d233b84fb2c3998600b7cc",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "ll7eu6hchxth1boofqitunjw_fdvvrsjenniuurm07c": {
    "status": "ambiguous",
@@ -28764,14 +28782,6 @@
    "digest": "sha256:024cfa7bd18213bffa5f57ff3b7f2568fcc6be112e4a718027f236982471188c",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
-  "lujlfdfhg0b9s9pgigfc6_a5bsd7opwb1ocgmrqj5lm": {
-   "status": "upstream_changed",
-   "archive_path": "other/page-cro-alirezarezvani-claude-skills/SKILL.md",
-   "repo": "alirezarezvani/claude-skills",
-   "branch": "main",
-   "digest": "sha256:5017f078d779365a6f6b7326804270857475a24535f278eb1b1dc436ef5a343a",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "lunwidy9zcsb0fiywysrmiduqdcbfz1ndpat9ssm4kw": {
    "status": "pinned",
    "path": "skills/leonxlnx_taste-skill/skills/brutalist-skill/SKILL.md",
@@ -28825,14 +28835,6 @@
    "branch": "main",
    "digest": "sha256:e9f3586cde45da282f23b5fcfe7ae46afde6bc5d83af05bc1403417d3d9db37a",
    "checked_at": "2026-12-06T07:04:44+00:00"
-  },
-  "lvfuvimqjcrsb6osur1lsvsitc8392t2vhd0exi4fpg": {
-   "status": "ambiguous",
-   "archive_path": "other/building-red-team-c2-infrastructure-with-havoc-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:c1f7e8364183718f5f47df1f065f041aeb876419ffc24410581c2fc881d9defc",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "lvnoz3lboh3iwbkzz8ikynxmxyne9d78s3qv37uttnu": {
    "status": "ambiguous",
@@ -28937,14 +28939,6 @@
    "branch": "main",
    "digest": "sha256:3fad3305d53efbe62daf1f3b53492c56df801bdf331163bcc211f3e7e93c246c",
    "checked_at": "2026-12-06T07:04:44+00:00"
-  },
-  "lyq-refabg8nzlfgpw5rh6tt1rmu4mvkwv6aue4ln1u": {
-   "status": "tree_truncated",
-   "archive_path": "other/bulkrna-read-qc-maybebio-daily-code-agent-vir/SKILL.md",
-   "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
-   "branch": "main",
-   "digest": "sha256:5534afd73462065ad74aa66dccbb8ace504f8d5bed26f9ba6a2addb8297a4572",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "lyt5vs2lev3e7vzizq4cnuile7oo3xiwawyku6eclmu": {
    "status": "upstream_changed",
@@ -29235,18 +29229,6 @@
    "commit": "69f15883f73694b7506282e4662cc071b6923b45",
    "name": "design-review",
    "description": "Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shipped UI before launch."
-  },
-  "m7t5183ohurc8vpv-p7gvno9qlfu8hruqazstasl9f4": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-archive-change/SKILL.md",
-   "archive_path": "bash/openspec-archive-change-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:53731ec8352481a6a5173d5fb5d65f11eaf21185a65db69eed01ab095881ed55",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-archive-change",
-   "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\"."
   },
   "m8b2ypmb7e0a1fooiqtxxwqr3l28sou8gy0xwecx_1u": {
    "status": "ambiguous",
@@ -29688,6 +29670,14 @@
    "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
    "name": "vexor",
    "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill"
+  },
+  "mhiky7igrehykmbaxyu10ahw37nigpcjw4_--9k2ace": {
+   "status": "tree_truncated",
+   "archive_path": "development/nuxt-gabrielmoreira-agent-skills-mirror/SKILL.md",
+   "repo": "gabrielmoreira/agent-skills-mirror",
+   "branch": "main",
+   "digest": "sha256:02d2bf98ac194ace290600e25fc6135bdb405dacf257f5a147312d90d16da8c2",
+   "checked_at": "2026-12-08T13:21:45+00:00"
   },
   "mhohd2hv8w-u-gq_zzb4heakyaqrvb7as1f3ysjak6g": {
    "status": "upstream_changed",
@@ -30580,6 +30570,18 @@
    "digest": "sha256:55afa206d2802222b92d4ac8313c2d9632bb96b44c9f05ae687e3b5a48e3db91",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "b0fc9e2358eda206570a01f4e016e0ead277233e"
+  },
+  "n-m-kdgvftonawsnd3fjo1splixbcsq13vor-3y-oba": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-archive-change/SKILL.md",
+   "archive_path": "bash/openspec-archive-change-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:53731ec8352481a6a5173d5fb5d65f11eaf21185a65db69eed01ab095881ed55",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-archive-change",
+   "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\"."
   },
   "n0gnfg8ruq6y4lkk4umeduqhoqi_uemyjinbbdhxis8": {
    "status": "ambiguous",
@@ -31550,18 +31552,6 @@
    "digest": "sha256:561b475cee96906d5edbe4709f84a6263fa53218c9a6ea5e73f82a36bede62a8",
    "checked_at": "2026-12-07T06:06:02+00:00"
   },
-  "nmlldv5mvg35p9lxym6l5syyfkwkevp13jjqmh2kx-w": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-apply-change/SKILL.md",
-   "archive_path": "other/openspec-apply-change-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:02e0e203f76635d6bd382b6500908ab5ab319eac08dd55c1b5892c58278be5f8",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-apply-change",
-   "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\"."
-  },
   "nmn4ugyxxuhugvectstnpmeerbge8men3upa89ai_88": {
    "status": "bundled_files",
    "path": "skills/code/SKILL.md",
@@ -31978,18 +31968,6 @@
    "digest": "sha256:40bc86347a19464d6f8259401c1dbeb70878f1936bc390e3d5c333b5997d1194",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
-  "nuh3kc7gd8qwjubq8p67ikv8dp2cbqhvksjsy3i7u58": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-explore/SKILL.md",
-   "archive_path": "bash/openspec-explore-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-explore",
-   "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
-  },
   "nuiqafupru08ufuyfa1-2ipklgtdxfbi8aanbmc-njs": {
    "status": "ambiguous",
    "archive_path": "security/lex-popey-claude-code-skills/SKILL.md",
@@ -32216,6 +32194,16 @@
    "digest": "sha256:7032773bcd09d04f5d4038b707362c52699265fb5527765daefb8ed950528efd",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "nz8u9bjepggzor-zahxjzhsxmknq-avtrxt08vdh9gq": {
+   "status": "bundled_files",
+   "path": "skills/global/personal/anatomy/SKILL.md",
+   "archive_path": "development/anatomy-edheltzel-do-skills/SKILL.md",
+   "repo": "edheltzel/Do-Skills",
+   "branch": "master",
+   "digest": "sha256:4e7fa2def3faa7c00bab20cfca49fa0bc66fd74e0febba8cd51037c5da98cbfa",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
+  },
   "nzfnyxenhdwcasi5t2ineewvlfngrvgcwehphusvfiq": {
    "status": "bundled_files",
    "path": ".claude/skills/indigenous-leader-analyst/SKILL.md",
@@ -32272,6 +32260,18 @@
    "commit": "b1a08f39e53eba45efa83f1ad8c98cb976f67a64",
    "name": "sdlc-review",
    "description": "Review Kanban handoffs and route verified outcomes."
+  },
+  "o-it1jhkcf2qkakwrerjv8wo8uartwr5r8bdhrgia6u": {
+   "status": "pinned",
+   "path": "skills/why/SKILL.md",
+   "archive_path": "other/why-huajar-huajar-stack/SKILL.md",
+   "repo": "huajar/huajar-stack",
+   "branch": "main",
+   "digest": "sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "1ef38f07cf28c3eb34ae2863263c04619abbcc4d",
+   "name": "why",
+   "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
   },
   "o-odzedt0dpkqfbfyjtbqsx_xde1-dlfz4yrh8_j2s0": {
    "status": "pinned",
@@ -32591,6 +32591,18 @@
    "name": "animation-motion",
    "description": "Use when designing or reviewing UI animations, transitions, and motion interactions. Triggers for animation decisions, performance optimization, accessibility compliance, and gesture handling."
   },
+  "o7jpygsshe4f5cwxqo1bnfhqapr-ynlwjxof5gygcma": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-propose/SKILL.md",
+   "archive_path": "productivity/openspec-propose-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:87666f864531a9d4d4bbc8c9aebb76e0f474176c8f5ddacd47ece5ac1137db3b",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-propose",
+   "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
+  },
   "o7mqdrasxodktndvfrdf0fgea-zjb-n_auk2-f_nzza": {
    "status": "ambiguous",
    "archive_path": "ai-llm/mmx-cli-m155k4r4-skill-workbench/SKILL.md",
@@ -32650,6 +32662,18 @@
    "branch": "main",
    "digest": "sha256:77fdab8c68355cf218c6c16798f6d9fafc0de6b9c7719c3e598382e88215c0d9",
    "checked_at": "2026-12-04T03:33:40+00:00"
+  },
+  "o9uf6am5eujeeppxbggvsotvrhygg6jeucont_jsl6o": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-sync-specs/SKILL.md",
+   "archive_path": "other/openspec-sync-specs-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
+   "name": "openspec-sync-specs",
+   "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\"."
   },
   "o9uru8uxtbmdhthear5--zlds_ih8yqbxl7vlbgz780": {
    "status": "upstream_changed",
@@ -34366,6 +34390,16 @@
    "digest": "sha256:d062c03f6b99e76ffaa367a1494ba80098b2033d4d74609b895373a024a8eac1",
    "checked_at": "2026-12-04T03:33:40+00:00"
   },
+  "p9xtgsya4ojebeyoy7kc7uafjhoy9zxdimi3b-xuc4c": {
+   "status": "bundled_files",
+   "path": "skills/ai-seo/SKILL.md",
+   "archive_path": "marketing/ai-seo-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+  },
   "p_qucu2gxtthhwtusz9tmrd12dc6xnjft4ocn8vqivu": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
@@ -34486,6 +34520,16 @@
    "branch": "main",
    "digest": "sha256:79357a18425d66d4c24048bedf83dceb79d3bba356f38014950f764a7fab4026",
    "checked_at": "2026-12-02T23:36:56+00:00"
+  },
+  "pcj9ewtxiikpkwpbiuuaxmbxemmbh1fevmgs4-hybs4": {
+   "status": "bundled_files",
+   "path": "skills/chdb-sql/SKILL.md",
+   "archive_path": "data/chdb-sql-fahadaldoseri-mda-marine-system/SKILL.md",
+   "repo": "fahadaldoseri/mda-marine-system",
+   "branch": "main",
+   "digest": "sha256:a123aff5731f1e22a8951273f5089782fb58b03c52a2ad18b77d3296fb45d997",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "59b1439ee19a73871655ea4151e35f6ecc5153f9"
   },
   "pcotecgygkicoje1gcf0cdpl-_m7-wsvr9uhev8uaaq": {
    "status": "upstream_changed",
@@ -35580,6 +35624,18 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "622303566a013e35565bc3a3f100a8b11180c722"
   },
+  "pxtjscheihnxv2slk-1ssbsazvmxyops6brskjtj45w": {
+   "status": "pinned",
+   "path": "skills/sharpen/SKILL.md",
+   "archive_path": "other/sharpen-huajar-huajar-stack/SKILL.md",
+   "repo": "huajar/huajar-stack",
+   "branch": "main",
+   "digest": "sha256:19ca50020d0b7a92a78e0cb12626bef0d485a2fabe5d2a8bb69356764df97ad4",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "1ef38f07cf28c3eb34ae2863263c04619abbcc4d",
+   "name": "sharpen",
+   "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /huajar-stack:sharpen."
+  },
   "py4rszl2lcojicfjbu6pxu1-7pmsx2usv069ntykisw": {
    "status": "upstream_changed",
    "archive_path": "data/marketplace-liquidity-refoundai-lenny-skills/SKILL.md",
@@ -35617,6 +35673,16 @@
    "commit": "d5501643793f184fda2ee949a23ddc0226ae98c1",
    "name": "openspec-archive-change",
    "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\"."
+  },
+  "pyrkbjeoqcdmdin4_uu6hj7xyba9ggy-anb8iwm6utm": {
+   "status": "bundled_files",
+   "path": "skills/video/SKILL.md",
+   "archive_path": "design/video-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:cbc6483db9cd316dc49166c8ab03340c1a1fbac5ff0101b61bd2131f91aaebdd",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "pywhq-4kplqxujpg5_veib2igu951ii9jafp0eklznw": {
    "status": "upstream_changed",
@@ -36655,6 +36721,16 @@
    "digest": "sha256:51bc8f728de1f4cf83ee58d0ada662ffd6350d161084febc3c16ecc3b95cfcbf",
    "checked_at": "2026-12-06T07:04:44+00:00",
    "commit": "e7e336ac628c3e3bd771aff1aaa469c93778f94a"
+  },
+  "qni7hpvhl23h5buaitot1-zb5hcdsjk7tmbpe__vbse": {
+   "status": "bundled_files",
+   "path": "skills/aso/SKILL.md",
+   "archive_path": "other/aso-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:30ced5720993da542560b72d97f4a9874bb1a615e3fc2e8cbdb3bcd3d5fda039",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "qni8pzc7hojzbvz4cm4de_m4btbi4xvrmkmcnpj1-6q": {
    "status": "bundled_files",
@@ -38036,14 +38112,6 @@
    "name": "project-bootstrapper",
    "description": "Sets up new projects or improves existing projects with development best practices, tooling, documentation, and workflow automation. Use when user wants to start a new project, improve project structure, add development tooling, or establish professional workflows."
   },
-  "rityim562wsnumuklsbdhomjthofmrjsslcheru1xco": {
-   "status": "ambiguous",
-   "archive_path": "other/building-threat-hunt-hypothesis-framework-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:ccdb9d8865e88d1addc24d93f38c49a80cb0beb93bf71f0e1cc53e3904de5bf4",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "rj15mubjnnrtppzbqvkpa8zz3_p3i-ijcjw2_f8kiya": {
    "status": "bundled_files",
    "archive_path": "product/ab-testing-toanpham2111-kio-agent-system/SKILL.md",
@@ -38257,6 +38325,18 @@
    "commit": "92b2495d39f45c9ddab6b2286b9aa244b4f1ad30",
    "name": "aidlc-security-patch",
    "description": "Run the AI-DLC workflow with the security-patch scope baked in — no scope detection. CVE response. Packaging over `/aidlc --scope security-patch`, which works without this skill."
+  },
+  "rmz6k93j8vg_v-nxtpy4tejspeqx4jw2gax16wgv23i": {
+   "status": "pinned",
+   "path": ".agents/skills/control-cli/SKILL.md",
+   "archive_path": "bash/control-cli-cryptus-neoxys-whipet/SKILL.md",
+   "repo": "cryptus-neoxys/whipet",
+   "branch": "main",
+   "digest": "sha256:13ac93e595bbda2000849bdb815d5f2ca03f7c2ca63788c8335f9212b9b422a2",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "4599906d528ba18d5780200bd09bc42ec379b81f",
+   "name": "control-cli",
+   "description": "Build or adapt a local harness to drive, inspect, and profile an interactive CLI or TUI without external services. Use for CLI UX checks, startup regressions, memory leaks, hangs, prompt flows, or terminal demos."
   },
   "rn4v0pyeim6zxdpneeygrj61xit9uqkgaafpcrhz3fi": {
    "status": "upstream_changed",
@@ -39326,18 +39406,6 @@
    "branch": "main",
    "digest": "sha256:344ee5a895878611f0241ad36352d3331871dc204bc6c5efce527927266bf8bc",
    "checked_at": "2026-12-01T17:35:38+00:00"
-  },
-  "s9jon8a7fuycbrb7rawbv6y0oe4wdar8cq1ntvcwaji": {
-   "status": "pinned",
-   "path": ".claude/skills/openspec-propose/SKILL.md",
-   "archive_path": "productivity/openspec-propose-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:87666f864531a9d4d4bbc8c9aebb76e0f474176c8f5ddacd47ece5ac1137db3b",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3",
-   "name": "openspec-propose",
-   "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
   },
   "s9vizq5n64gzjy972bf0pz06bupand1tyul28ku5fey": {
    "status": "pinned",
@@ -41498,6 +41566,16 @@
    "digest": "sha256:96e30c6501a388c1626b53c059817374e038e70b4b0ac34b2be3d4b874084782",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
+  "thusrlkzgxmxlpql_xnztvhgipyonrjvjqqzdytqg90": {
+   "status": "bundled_files",
+   "path": ".claude/skills/openspec/SKILL.md",
+   "archive_path": "development/openspec-esscott1-job-search-assistant/SKILL.md",
+   "repo": "esscott1/job-search-assistant",
+   "branch": "main",
+   "digest": "sha256:1a4ca74d2376103246dfedab0cfa0d852a59d1a9a62d8964c75a59301fbbc4ac",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000"
+  },
   "tia3xhmrjrsefveskv8q-wz9xy7gdd8mlq7ylyfgb0c": {
    "status": "tree_truncated",
    "archive_path": "ai-llm/model-usage/SKILL.md",
@@ -41692,18 +41770,6 @@
    "branch": "main",
    "digest": "sha256:85bcc8d4b336bb70c3a0d5b37fc9799d357ec439c87b8a23d6da26a54d5bd34c",
    "checked_at": "2026-12-06T07:04:44+00:00"
-  },
-  "tmpnycq74k3oorjvlbs3btwdfrfwvna1tobtuhm78ve": {
-   "status": "pinned",
-   "path": "vendor/pstack/skills/fix-ci/SKILL.md",
-   "archive_path": "other/fix-ci-geiserx-sstack/SKILL.md",
-   "repo": "GeiserX/sstack",
-   "branch": "main",
-   "digest": "sha256:925f8c3e11de8bcc0cd015ec907f4d00b12cde6714246554ed3a52e096536522",
-   "checked_at": "2026-12-07T19:06:58+00:00",
-   "commit": "0a3c6e1b8482efc3e3b41d46976dad90a7c305c5",
-   "name": "fix-ci",
-   "description": "Find failing PR checks, inspect logs or external check links, and apply focused fixes"
   },
   "tmubt610uqrjuwgneqjig19jxdveiglgxmklghm4sda": {
    "status": "pinned",
@@ -45039,16 +45105,6 @@
    "digest": "sha256:9083867344490a1ee45fb3c41698865b57b47cc1eef28b3296ed2c9642c0c727",
    "checked_at": "2026-12-07T06:06:02+00:00"
   },
-  "vkbefs1d4zvmhonbp73vfrycnrn_-patxn28-qq6hno": {
-   "status": "bundled_files",
-   "path": ".claude/skills/openspec/SKILL.md",
-   "archive_path": "development/openspec-afri-bit-candb-studio/SKILL.md",
-   "repo": "afri-bit/candb-studio",
-   "branch": "main",
-   "digest": "sha256:1a4ca74d2376103246dfedab0cfa0d852a59d1a9a62d8964c75a59301fbbc4ac",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9cd63b3e3381326203fec1efabf56d365a9669c3"
-  },
   "vkfcsui5xb51xvfsdceax4fgugv1o0phrv0k8b9nmao": {
    "status": "bundled_files",
    "archive_path": "other/principle-type-system-discipline-lengjingxu-pstack-for-codex/SKILL.md",
@@ -45780,14 +45836,6 @@
    "digest": "sha256:afde8a69eb5735ef5250d21bcc2d6aafc8ac9f203e84d2d7f2e8fcbcdc0c1abe",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "vwtfnzvzerwi0u5mjyz-xflrh-uy6tvmarpim67bi_s": {
-   "status": "ambiguous",
-   "archive_path": "forensics/building-soc-playbook-for-ransomware-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:c6e1efb7339ad9277d7ef72b124bcf250d3a3ea75ed51a69282d071e9156e193",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "vwuoqrd24inwqheruokgax7asntzcdqswjtzjudxkpc": {
    "status": "bundled_files",
    "path": "skills/create-slash-commands/SKILL.md",
@@ -45825,14 +45873,6 @@
    "branch": "main",
    "digest": "sha256:054823db43c194d488122b78207f7dadba666dc1ee81abbd76843461bf6641c6",
    "checked_at": "2026-12-07T06:06:02+00:00"
-  },
-  "vxnfz_2hnp5hemzg1udjsoq4ayp9jzueggr5ven2rb8": {
-   "status": "ambiguous",
-   "archive_path": "security/building-vulnerability-scanning-workflow-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:3b4e275a42e30052f89031584e67c0c8fe9057bf19b011b4914400d8922354a0",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "vxonf1gxufojbben0jrim0eowfog9lznqhfwn7kxpw8": {
    "status": "ambiguous",
@@ -46163,14 +46203,6 @@
    "commit": "c7c37896b7fc03d8ed3c9aa2b6df5117b8f3f870",
    "name": "principle-encode-lessons-in-structure",
    "description": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text."
-  },
-  "w78nk0r_ay9-kpm8_319k989wgjo_bah0cyrmv-fvaq": {
-   "status": "tree_truncated",
-   "archive_path": "bash/bulkrna-qc-maybebio-daily-code-agent-vir/SKILL.md",
-   "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
-   "branch": "main",
-   "digest": "sha256:77037162cdb9c88de8b9800af5877064af9746a5e2b26c172aa15a398a36cefa",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "w7iucuzot2ig5vtiibkjpi8isirhiqrnfzquokcnepg": {
    "status": "pinned",
@@ -47757,14 +47789,6 @@
    "name": "agy-auto",
    "description": "Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls instead of --dangerously-skip-permissions."
   },
-  "xd1s1vuanrrmfrwzn91l77-908kk7mlegkbz_cqw7dy": {
-   "status": "tree_truncated",
-   "archive_path": "bash/bulkrna-de-maybebio-daily-code-agent-vir/SKILL.md",
-   "repo": "MaybeBio/Daily-Code-Agent-VirtualCell",
-   "branch": "main",
-   "digest": "sha256:3e579f0357149ce6ad526f90e917ccb509c752875e55dc6d171b5741df0ab7cf",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "xd3svpmoi0vzpnbullejj_hbdy6juioj32lpaui5ygk": {
    "status": "upstream_changed",
    "archive_path": "development/analyze-yeachan-heo-oh-my-claudecode/SKILL.md",
@@ -47886,6 +47910,16 @@
    "commit": "eabf4db2b55538bda05ff8b220c4ae14971bdf4e",
    "name": "stitch",
    "description": "Clean, high-contrast enterprise design for data-driven workflows with intuitive drag-and-drop patterns and structured layouts."
+  },
+  "xghgspnmunhr9ezzwuapg4vehc3vvsvpeo6dpfshdnw": {
+   "status": "bundled_files",
+   "path": "plugins/qa-testing/skills/vitest/SKILL.md",
+   "archive_path": "testing/vitest-hackernoon-cuttlefish-agent-ski/SKILL.md",
+   "repo": "hackernoon/cuttlefish-agent-skills",
+   "branch": "main",
+   "digest": "sha256:01c2da913702dcc3f944b93fe92cdc67d594c9126a6c919653d3fb353a5b8e48",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
   },
   "xglw_ghiy_fbyheorrsfgn4rvq9fwkoj9ud34siktc8": {
    "status": "pinned",
@@ -49913,6 +49947,16 @@
    "checked_at": "2026-12-06T13:50:23+00:00",
    "commit": "1c942c41b6d8bd38d0b2eb81e13b74d9daad93d5"
   },
+  "ypt1gfrafgbgoa3fc_zndmqq0itgtefoopwcz3l5dc8": {
+   "status": "bundled_files",
+   "path": "skills/image/SKILL.md",
+   "archive_path": "marketing/image-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:6150a2c22b84b04903dabe1fa87d308936e41621a101fc33b4240e5181371ac0",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+  },
   "yq_1vudvgw2p7wpid6tprxcctzn2nrs_rnhf_rblnk4": {
    "status": "bundled_files",
    "path": "connectors/apollo/SKILL.md",
@@ -50286,6 +50330,16 @@
    "branch": "main",
    "digest": "sha256:9184e19661c5c1bca7fab28594c4b596aceae80a18b328604f661cb82c1fb85f",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "yvyx4ekym1kn7hm0veap4kmprit6jmzxa-524ynfjqu": {
+   "status": "bundled_files",
+   "path": "skills/supabase/SKILL.md",
+   "archive_path": "other/supabase-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "yw19tl5tthkkencniwizl5m9vvtjkwjj5pxkhrzdkv8": {
    "status": "upstream_changed",
@@ -51150,14 +51204,6 @@
    "digest": "sha256:9701d58eaaf142da38a27ccf9b52e635452dcceff6be14c1b09a7b2478f45551",
    "checked_at": "2026-12-06T07:04:44+00:00"
   },
-  "zgpuya8cyjscoxv5eocyfhv_ycfkmdnuerio8tsot5q": {
-   "status": "ambiguous",
-   "archive_path": "other/building-threat-intelligence-enrichment-in-splunk-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:046cb4f99433071b53d0a5fc89b07f8f72b4ba795bbc7bc856de33bf2d6c62bf",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "zgv6lb54gwjtgx96xsxxdxth7jwknnla8xlok57ew9u": {
    "status": "pinned",
    "path": ".claude/skills/pywf-oss-add-community-skill/SKILL.md",
@@ -51271,6 +51317,16 @@
    "commit": "a7e6ccba92c78d517fdbdda54a67368db0a421ad",
    "name": "manage-skills",
    "description": "Discover, list, create, edit, toggle, copy, move, and delete AI agent skills across 11 tools (Cursor, Claude, Agents, Windsurf, Copilot, Codex, Cline, Aider, Continue, Roo Code, Augment)"
+  },
+  "zih1_8g3u7heu-z4gxw5fgduepcngpmdcosdebpyv1m": {
+   "status": "bundled_files",
+   "path": "skills/page-cro/SKILL.md",
+   "archive_path": "other/page-cro-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:bf036390651f5958d0a757e6bf83fce94400519557c32d46b7ad137de1f47447",
+   "checked_at": "2026-12-08T13:21:45+00:00",
+   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
   },
   "zihx6-beqrc1hqwhngkpaj5mblpbq5pb1lbntpmqq9c": {
    "status": "upstream_changed",

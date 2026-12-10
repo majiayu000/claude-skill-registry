@@ -173,28 +173,30 @@ def skill_page_slug(record: dict[str, Any]) -> str:
     return f"{base[:90]}-{suffix}"
 
 
+def _skill_directory(path: str) -> str:
+    """The CLI takes a folder; catalog paths can be folders or SKILL.md files."""
+    path = path.strip("/")
+    parent, _, name = path.rpartition("/")
+    return parent if name.casefold() == "skill.md" else path
+
+
 def _source_url(record: dict[str, Any], *, directory: bool = False) -> str:
     repo = quote(str(record.get("repo") or ""), safe="/")
     branch = quote(str(record.get("branch") or "main"), safe="")
-    source_path = str(record.get("path") or "").strip("/")
-    if source_path.casefold() == "skill.md":
-        source_path = ""
-    elif source_path.casefold().endswith("/skill.md"):
-        source_path = source_path.rsplit("/", 1)[0]
-    path = quote(source_path, safe="/")
+    path = quote(_skill_directory(str(record.get("path") or "")), safe="/")
     base = f"https://github.com/{repo}/{'tree' if directory else 'blob'}/{branch}"
     if directory:
         return f"{base}/{path}" if path else base
     return f"{base}/{path + '/' if path else ''}SKILL.md"
 
 
-def _install_source(record: dict[str, Any], ref: str | None = None) -> str:
+def _install_source(record: dict[str, Any]) -> str:
     repo = str(record.get("repo") or "")
-    path = str(record.get("path") or "").strip("/")
+    path = _skill_directory(str(record.get("path") or ""))
     # These delimiters cannot be represented as subpaths by the skills CLI.
     if not repo or repo.startswith("local/") or any(char in path for char in "#:"):
         return ""
-    branch = quote(ref or str(record.get("branch") or "main"), safe="")
+    branch = quote(str(record.get("branch") or "main"), safe="")
     return f"{repo}{'/' + path if path else ''}#{branch}"
 
 
@@ -214,6 +216,8 @@ def _current_install_pin(record, pin, archive_source):
         return None
     if pin.get("archive_path") != archive_path or pin.get("repo") != record.get("repo"):
         return None
+    if pin["status"] == "bundled_files" and not _skill_directory(str(pin.get("path") or "")):
+        return None  # A missing or repository-root path cannot identify a bundle directory.
     root = Path(archive_source).resolve()
     source = (root / archive_path).resolve()
     if not source.is_relative_to(root) or not source.is_file():
@@ -533,8 +537,13 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
         license_name = "Not declared in registry metadata"
     license_notice = "Check the original repository for permission and license terms before reuse. Registry metadata does not grant a license."
     scan_details = _render_security_scan(record, slug)
-    source_commit = pin["commit"] if pin and not verified else None
-    install_source = _install_source(record, source_commit)
+    source_record = record
+    source_commit = None
+    if pin and pin["status"] == "bundled_files":
+        # The resolver can match the archived bytes after the skill moved upstream.
+        source_commit = pin["commit"]
+        source_record = {**pin, "branch": source_commit}
+    install_source = _install_source(source_record)
     source = shlex.quote(install_source)
     command = f"npx skills add {source}"
     runtime_commands = "\n".join(
@@ -594,7 +603,7 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     <p class="kicker">{esc(category_name)} · Found in {repository_count} {repository_word}</p>
     <h1>{name}</h1><p class="intro">{description}</p>
     <div class="tags">{tags}</div>
-    <div class="hero-actions"><a class="button primary" href="#install">{install_heading}</a><a class="source" href="{esc(_source_url(record))}">View source: {repo} ↗</a></div>
+    <div class="hero-actions"><a class="button primary" href="#install">{install_heading}</a><a class="source" href="{esc(_source_url(source_record))}">View source: {repo} ↗</a></div>
   </section>
   <div class="layout">
     <article>

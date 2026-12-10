@@ -673,17 +673,19 @@ def test_archive_readme_links_category_hub_and_guide_pages(tmp_path):
     assert "removal-request.yml" in readme
 
 
-def test_bundled_file_guides_pin_the_source_install_to_the_matched_commit(tmp_path):
+@pytest.mark.parametrize("catalog_path", ["plugins/pdf tools", "old/pdf", "old/pdf/SKILL.md"])
+def test_bundled_file_guides_install_from_the_matched_directory_and_commit(tmp_path, catalog_path):
     import hashlib
     import html
+    import shlex
 
-    record = skill("pdf", archive_path="data/pdf/SKILL.md")
+    record = skill("pdf", path=catalog_path, archive_path="data/pdf/SKILL.md")
     archive = tmp_path / "archive"
     source = archive / record["archive_path"]
     source.parent.mkdir(parents=True)
     source.write_bytes(b"current scanned content")
     digest = "sha256:" + hashlib.sha256(source.read_bytes()).hexdigest()
-    pin = {"status": "bundled_files", "repo": "acme/skills", "commit": "c" * 40, "path": "skills/pdf/SKILL.md",
+    pin = {"status": "bundled_files", "repo": "acme/skills", "commit": "c" * 40, "path": "plugins/pdf tools/SKILL.md",
            "archive_path": record["archive_path"], "digest": digest}
     summary = build_static_skill_pages([record], tmp_path, install_pins={record["id"]: pin}, archive_source=archive)
     slug = skill_page_slug(record)
@@ -692,6 +694,36 @@ def test_bundled_file_guides_pin_the_source_install_to_the_matched_commit(tmp_pa
     assert summary["pinned_count"] == 0
     assert not (tmp_path / "skills" / slug / ".well-known").exists()
     assert "Verified install" not in detail
-    assert "npx skills add 'acme/skills/skills/pdf#" + "c" * 40 + "'" in detail
+    expected = ["npx", "skills", "add", f"acme/skills/plugins/pdf tools#{pin['commit']}"]
+    commands = [shlex.split(line) for line in re.findall(r"(?:<code>|\n)(npx skills add [^<\n]+)", detail)]
+    assert commands == [expected, *(expected + ["-g", "-a", agent] for agent in ("claude-code", "codex", "cursor"))]
+    assert f'href="https://github.com/acme/skills/blob/{pin["commit"]}/plugins/pdf%20tools/SKILL.md">View source' in detail
     assert "#main'" not in detail
     assert "at commit cccccccccccc, where SKILL.md matches" in detail
+
+
+@pytest.mark.parametrize(("status", "path", "stale"), [
+    ("repo_root", "SKILL.md", False),
+    ("bundled_files", "moved/pdf/SKILL.md", True),
+    ("bundled_files", "SKILL.md", False),
+    ("bundled_files", "", False),
+])
+def test_unusable_pin_falls_back_to_catalog_directory_and_branch(tmp_path, status, path, stale):
+    import hashlib
+    import html
+
+    archive = tmp_path / "archive"
+    archive.mkdir()
+    source = archive / "SKILL.md"
+    source.write_bytes(b"current scanned content")
+    record = skill("pdf", path="skills/pdf/SKILL.md", branch="feature/docs", archive_path=source.name)
+    digest = hashlib.sha256(b"previous content" if stale else source.read_bytes()).hexdigest()
+    pin = pinned(status=status, path=path, archive_path=source.name, digest="sha256:" + digest)
+    build_static_skill_pages([record], tmp_path, install_pins={record["id"]: pin}, archive_source=archive)
+    guide = tmp_path / "skills" / skill_page_slug(record)
+    detail = html.unescape((guide / "index.html").read_text())
+
+    assert detail.count("npx skills add 'acme/skills/skills/pdf#feature%2Fdocs'") == 4
+    assert 'href="https://github.com/acme/skills/blob/feature%2Fdocs/skills/pdf/SKILL.md">View source' in detail
+    assert pin["commit"] not in detail
+    assert not (guide / ".well-known").exists()

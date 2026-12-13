@@ -470,6 +470,16 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
   },
+  "-m5nt7cpa4_puf8-48mcsg6xtb6etklbxqlod2sk4jo": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-reports/SKILL.md",
+   "archive_path": "other/frappe-syntax-reports-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:6607df8d84eda53fb7633030ee51f5064759d1f77dec6d8a92581aed39df1cc1",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "-mlnpz0d1h-l0rtd_d11bjoanrsl15hkcfhtesy3sxm": {
    "status": "bundled_files",
    "path": "13-mlops/weights-and-biases/SKILL.md",
@@ -479,6 +489,16 @@
    "digest": "sha256:3cd5daa7cad70d97c96b2d6fdf8d0fc1ed8a97b1750c4e013e2405389baed3b6",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+  },
+  "-mptf6fugqqm69c26wrbc1owsf-frpyt0migk3kysqk": {
+   "status": "bundled_files",
+   "path": "skills/source/ops/frappe-ops-deployment/SKILL.md",
+   "archive_path": "devops/frappe-ops-deployment-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:6fd60959ee5fd6bfa4c9e437b03bb4998387bdbf7342f9fb787bda893b69372c",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "-mx0ph1h3hekpn751fmtwec0ashl7ithxqfdye5wt9s": {
    "status": "upstream_changed",
@@ -1027,14 +1047,6 @@
    "checked_at": "2026-12-10T16:59:06+00:00",
    "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
   },
-  "0billgv79iznk5kuppmsn_xzox1jolzxk7mllowjlr4": {
-   "status": "upstream_changed",
-   "archive_path": "devops/apollo-ci-integration/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:6c37deee3597b31e664830bbdf30007626fa26a02bcb87538b9aa46683ab9ccc",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "0bkqjflsucfubp-u21vb4ebzcneczvgwt9mkympsums": {
    "status": "upstream_changed",
    "archive_path": "ai-ml/deepchem-raktim-mondol-academic-harness/SKILL.md",
@@ -1240,6 +1252,14 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "622303566a013e35565bc3a3f100a8b11180c722"
   },
+  "0jftwr9ivdmv5ays4lbusqtme5bejgka0jgtpewjewy": {
+   "status": "repo_root",
+   "archive_path": "context-management/cook/SKILL.md",
+   "repo": "Leonxlnx/cook",
+   "branch": "main",
+   "digest": "sha256:110a9fe3a94c8d0b52c32ee3ed526d0ed4ea16d73ef9dd0c0d129dbbacf29585",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "0jjwdfmxafdlfdzgjczbah0wtowkjqsycygjra5yyvo": {
    "status": "bundled_files",
    "path": "skills/requesting-code-review/SKILL.md",
@@ -1247,7 +1267,7 @@
    "repo": "Badhon-00/MDCP",
    "branch": "main",
    "digest": "sha256:2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "14ee15e46f9434b8abea6cc7cfacaf135148c665"
   },
   "0kh6pp06b1wqae-j8do5qqrlbosp64glfflpvyscc7o": {
@@ -1514,6 +1534,16 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
   },
+  "0v1iog3nuhhgpykoe5pulp3zflhpjf7pvtpu4l6dbn8": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-serverscripts/SKILL.md",
+   "archive_path": "other/frappe-syntax-serverscripts-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:91e4a399fac8e295796e1815cab367f0c4bb8e07b6eab40315a07038e29e56f2",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "0v4lmi--i0cvmy0--anompnkggrtas2cnksu-vxvfa4": {
    "status": "bundled_files",
    "path": "skills/markdown-to-html/SKILL.md",
@@ -1605,6 +1635,16 @@
    "commit": "1eed070e64abf3365aa48109f477a1b2b1a3039a",
    "name": "trellis-update-spec",
    "description": "Captures executable contracts and coding conventions into .trellis/spec/ documents. Use when learning something valuable from debugging, implementing, or discussion that should be preserved for future sessions."
+  },
+  "0xgojxkhehg0g5rktu3pauchtyt5w58_oqdrf4uc1ba": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-scheduler/SKILL.md",
+   "archive_path": "other/frappe-impl-scheduler-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:254718d50c23ffa2741326b3d774241681fc2586020fb68bfc47c41cb6f8398e",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "0xzb4fypy0xws1mhfi040v_btfe_cmlmf-tir4wpygu": {
    "status": "bundled_files",
@@ -2189,12 +2229,12 @@
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "1omvoq9ravw4agjnjjn0uwbrzpfsged1jlgxa9pruee": {
-   "status": "ambiguous",
+   "status": "tree_truncated",
    "archive_path": "testing/e2e-sickn33-agentic-awesome-skil/SKILL.md",
    "repo": "sickn33/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:9030b30c5746c79522f957b2d5badfd907b2171e09420455bb8dc2f4959c90cb",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "1ovkrd6lgtn9juewq0obmnfgdaftmo-dnob1idzsnb8": {
    "status": "pinned",
@@ -2433,6 +2473,16 @@
    "digest": "sha256:6f892388318135c660a74643be7cc87198dfd521fba71e93429c0448acc02b3e",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "1yjjxc90xzbvrl3xoikbtm3b2_bclq8_mkixwes_2fe": {
+   "status": "bundled_files",
+   "path": "skills/source/core/frappe-core-workflow/SKILL.md",
+   "archive_path": "other/frappe-core-workflow-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:2413d08490298f8db352a567352dba392dd7f6ec13668cb199b897a7d5eb8f17",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "1yrtefezkglze5ah8qeply3_mkzwuac18k5ksznyhpo": {
    "status": "tree_truncated",
    "archive_path": "generation/gifgrep/SKILL.md",
@@ -2441,17 +2491,15 @@
    "digest": "sha256:3445f7eeed1bd08f396f08af458055d451b9cac99104e1b208ffe50e71997914",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "1zmk5rbgcl5oh9mwnxwzovwsyhyj-42tcvajytizm6o": {
-   "status": "pinned",
-   "path": "templates/backend/api-endpoint-generator/SKILL.md",
-   "archive_path": "development/api-endpoint-generator/SKILL.md",
-   "repo": "patricio0312rev/skillset",
+  "1z5xafbyhws5iu8zlgdfrocnaodl0zrhmr3rvdu7_bg": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-query-builder/SKILL.md",
+   "archive_path": "data/frappe-syntax-query-builder-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
    "branch": "main",
-   "digest": "sha256:533ab46f67792ab23c67798f0d1b53e2c1b0b99a1701443372973d01ccb60a8f",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "49ab171bdf44f8dae0a1c9812f5f703c6183ea0b",
-   "name": "api-contract-normalizer",
-   "description": "Unifies API response patterns across endpoints including pagination format, error structure, status codes, response envelopes, and versioning strategy. Provides contract documentation, shared TypeScript types, middleware utilities, and migration plan. Use when standardizing \"API contracts\", \"response formats\", \"API conventions\", or \"API consistency\"."
+   "digest": "sha256:598c702e558edec8b1468eb58c079bebdaae45dafa9048b7e8bea9881f72811e",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "2-9pjycjc5ini88fgu-oedjnadfbkktlkedvguaeklu": {
    "status": "bundled_files",
@@ -3384,7 +3432,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:16bf473c012b9876b77df11ce30300f8e919b8abdb70d4287454a62ba53fc5e3",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "3-el4uxp2qnjvw5gope80wlvfpr1i4arlqr-x2murie": {
    "status": "ambiguous",
@@ -3439,14 +3487,6 @@
    "commit": "f3f9b58f3f9a1c9879bd297bac33888d4d8b801f",
    "name": "daily",
    "description": "Documentation and capabilities reference for Daily"
-  },
-  "35ohht-xsp7vdyn9qoiqdht-fvcvp2p6qkmpp-ipmsy": {
-   "status": "tree_truncated",
-   "archive_path": "other/app-builder-seaxen-agentskills/SKILL.md",
-   "repo": "SeaXen/agentskills",
-   "branch": "main",
-   "digest": "sha256:3783217f216cabc3c2ceacc8d555fa6e9f798547a25e58c4716f19d49c129161",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "37dxtkplz8cvagjgfedx0njmgdas179f4z_ugbxfchy": {
    "status": "bundled_files",
@@ -3792,6 +3832,14 @@
    "branch": "main",
    "digest": "sha256:a9583a290a3b29a78342d2f2b46d1951eb8b57d57b2934bb3f1d7a2e59b2d7da",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "3ohvppw8vkslvl8zwsyo7vudtsfygzkggchhh5job48": {
+   "status": "ambiguous",
+   "archive_path": "other/skill-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:3171ffa47caf8494b2764965214959057c1e52ca55193d9f06a388f0377f56f3",
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "3p_ijm3tvlz4_pgqppmrwhbzmhmgquhc7wgy4cf1klw": {
    "status": "bundled_files",
@@ -4653,6 +4701,16 @@
    "digest": "sha256:d550a0a98786e681472af36821c9e443658cb741bf3fa5b03105cad6b0e7bbe7",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "4x63lji8m5umaokzcqa90jzczx8gatzz1t_nssepcjo": {
+   "status": "bundled_files",
+   "path": "skills/source/core/frappe-core-search/SKILL.md",
+   "archive_path": "other/frappe-core-search-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:3024d6a1fd750d6d637f9b2d35681a057d2b2d637243ad7015364873cf789a0c",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "4xbirfqnwmqyxhxkde4wiy3ext7v7hxafsil_d1rdyc": {
    "status": "ambiguous",
    "archive_path": "data/cloudflare-solizardking-skillhub-main/SKILL.md",
@@ -4742,6 +4800,16 @@
    "commit": "2fca246d93eb2b643eb88fb2a91a1d3b0071ae02",
    "name": "clerk-rate-limits",
    "description": "Understand and manage Clerk rate limits and quotas.\nUse when hitting rate limits, optimizing API usage,\nor planning for high-traffic scenarios.\nTrigger with phrases like \"clerk rate limit\", \"clerk quota\",\n\"clerk API limits\", \"clerk throttling\"."
+  },
+  "4yginrnfnfjk8zwmoqotpxxvpqkqf8smgsohqtjtrna": {
+   "status": "bundled_files",
+   "path": "skills/source/ops/frappe-ops-app-lifecycle/SKILL.md",
+   "archive_path": "development/frappe-ops-app-lifecycle-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:2ef34155a3ac10b30fa7e86d4cab9c45e8e0f00b53943db2ce8674c109685c82",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "4ywcr4fwomp-1zaehpi9hfgxqj-wjkwqbmpfnhdjqy4": {
    "status": "pinned",
@@ -4882,6 +4950,16 @@
    "branch": "main",
    "digest": "sha256:cac5c16bf558ec8144d833178d2245fd1407a3ab6225d587b9db034111bf0030",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "544gydxclmkfp9psnxgezn8ec2cg_vtgkibhaocnqia": {
+   "status": "bundled_files",
+   "path": "skills/source/core/frappe-core-translation/SKILL.md",
+   "archive_path": "language/frappe-core-translation-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:1a98874f3452dc917566af1f93a8105851a3b1b85203e1cb4f95c51dc00f8405",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "55uotb7om764qlqsuon2zokwycxqz5wycjqtnxyjxce": {
    "status": "pinned",
@@ -5451,6 +5529,14 @@
    "checked_at": "2026-12-09T13:23:55+00:00",
    "commit": "93b73029677611d2d5437f3a6b79602d7ebcb101"
   },
+  "5ru09f6ado0ndmqkwsillygk5lvg4-xpfev3noqyanm": {
+   "status": "ambiguous",
+   "archive_path": "design/tailwindcss-development-plin-code-laravelday-runner-he/SKILL.md",
+   "repo": "plin-code/laravelday-runner-hexagonal-example",
+   "branch": "main",
+   "digest": "sha256:011d387c014f69bbf5ad932bce1cfdb9f02425de4f51a322f487a40992585db3",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "5skosa8uwzsj9egkzypa5vqd6afqq-ejprukvua9a0w": {
    "status": "pinned",
    "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
@@ -5536,6 +5622,18 @@
    "branch": "main",
    "digest": "sha256:ef69b5d9e4ada9c4c8d66b320b3a0e05d9273506402f70f29a7fd6a33bddf061",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "5xzjluxxl7qt7e597tvz9jv6irfvqjqg0ccdmbzaow8": {
+   "status": "pinned",
+   "path": "skills/atlas-ledger/SKILL.md",
+   "archive_path": "other/atlas-ledger-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:9f3f7dd857e3064b92c47ed55eb689bbad46e586c422beb39ad82fa922cf22f3",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "a3072641b750a1fb2f6ce695a5f984ea3d4c3ec1",
+   "name": "atlas-ledger",
+   "description": "Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mistake. Distills drift into WHEN/DON'T/INSTEAD clauses, writes to Atlas.md after confirmation."
   },
   "5yqsawh_piz6jauk7wftuibtrii_rfc9lcvlap11j_c": {
    "status": "bundled_files",
@@ -6042,14 +6140,6 @@
    "digest": "sha256:896e8997b8ec159d6c0a7799fbb0d3127ff5611d43ab5ae9cbb2c8093ca59812",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "6mwi3h3hn-0qjqguexteejyfiyl5hda2nhheu70pzb4": {
-   "status": "upstream_changed",
-   "archive_path": "integration/apify-danielmiessler-personal-ai-infrastr/SKILL.md",
-   "repo": "danielmiessler/Personal_AI_Infrastructure",
-   "branch": "main",
-   "digest": "sha256:07f9adc89e274910d41274061ec0a0c4862d89effee45c5443ec78f9c233c81d",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "6ngrdohcfrrw_kjzatmpufddlhmoh4upln1gbquxj7k": {
    "status": "upstream_changed",
    "archive_path": "data/agent-validate-config/SKILL.md",
@@ -6352,14 +6442,6 @@
    "digest": "sha256:c66ce431d5cb54b74b26beae36ae9ebe873cf15aca11de8b408999b931b93c85",
    "checked_at": "2026-12-07T06:06:02+00:00"
   },
-  "6z9-8gtjto292uqbg3eiatfnliv0au0r0vsbsxk_t6e": {
-   "status": "upstream_changed",
-   "archive_path": "development/angular-tooling/SKILL.md",
-   "repo": "analogjs/angular-skills",
-   "branch": "main",
-   "digest": "sha256:556edc71bab2d5038bc4e704f470925f3f312e94c5b833f6a0fd6817f2dc98cf",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "6zrr4mzwtg7pyhtg9i35lz3l3apja9uutmcclgj86o4": {
    "status": "upstream_changed",
    "archive_path": "development/angular-migration-yunaamelia-vps-rdp-workstation/SKILL.md",
@@ -6478,7 +6560,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:3e58196d4a586cdeb7aaf8e956b3c82702c7eaf1d1bb4848f0c68990681bc1cd",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "76nzfcmboimwaadfeqqk6gpyjp6effl3lm3ifdrlrqy": {
    "status": "pinned",
@@ -7239,7 +7321,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:5737462e949564a060147d520fbb26c97f0f236d01f7473cc84dc54b0fe9777a",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "lemmaly",
    "description": "Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults."
@@ -7499,6 +7581,14 @@
    "commit": "510a0744aebe2e40e8a6a5fb606a3965b5b929fe",
    "name": "okr",
    "description": "Generate OKR cascades from company strategy to team objectives. Usage: /okr generate <strategy>"
+  },
+  "8deg_wbzl_tw8zzmc-cxjnrq17jezxrubehvmebb6n4": {
+   "status": "ambiguous",
+   "archive_path": "other/quit-sponsor-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:ad8a3ccf7fe0b0a1d8f5a7e42eb48073123d1e7c441d54497c17607f2e799284",
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "8dnc_quivd2yvqdkdse1gbo69ombggpzo4rt4hyud9c": {
    "status": "pinned",
@@ -8714,7 +8804,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:37070e08eb1d451408420c76a35cec184b4e9387a404dd512a8a0b7557641f32",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-saml",
    "description": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com → some parsers see admin@target.com), signature stripping (remove Signature element entirely, server should reject but doesn't), key confusion (signed by attacker's IdP, accepted by SP), audience-restriction not validated, replay attack (same Assertion accepted twice within validity window). Tools: SAML Raider Burp extension, samlmagic, manual XML manipulation. Detection: any /saml endpoint, /Shibboleth.sso, /sso/saml/, Microsoft ADFS endpoints. Validate: account takeover via altered NameID, admin role injection via altered AttributeStatement. Use when hunting SSO flows, when SAML AssertionConsumerService is reachable, when chaining IdP-trust to SP-impersonation."
@@ -9098,12 +9188,12 @@
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "_7x1kno3qvuyye74g4bczwur7isbaanklxq-fxchs50": {
-   "status": "ambiguous",
+   "status": "tree_truncated",
    "archive_path": "marketing/renhua/SKILL.md",
    "repo": "sickn33/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:eb1288644704acfa4153d46a8b8fefc9c9e646cef66d5c1124ac9fff2969d746",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "_afkmvz2s0mm7fr6p9mos977cgyttedbxjgxyqeq7ey": {
    "status": "pinned",
@@ -10196,8 +10286,8 @@
    "repo": "huytran1120/vie-agentic-skills",
    "branch": "main",
    "digest": "sha256:fc89f7847479308cf9e18eba7272d2c1c8c81683bebecd290109d662b783eae4",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "dfc8334fe1ed745968da29c137dabbf1b9780699",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "16fa5d1883bea7369863ed700d74288bce0df561",
    "name": "ux-flow",
    "description": "Design user flows and navigation structure following proven UX patterns"
   },
@@ -11013,6 +11103,16 @@
    "digest": "sha256:da7d2493bb95b3689462e21f9ed8b0e2c95b358a72c0a75788929c766dce3711",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "aujpkzov3ic_pppp_df4dfnzevnewihox7uwu_ofsds": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-hooks/SKILL.md",
+   "archive_path": "api/frappe-impl-hooks-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:63926f5fb5fb9b2ffea1e12f5188294ccbf83eb00345c86f372901aededda8e6",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "aulugaplyajtcjhtgp1msgww4oqydr8l1fwewm90gik": {
    "status": "pinned",
    "path": ".opencode/skills/fp-async/SKILL.md",
@@ -11473,7 +11573,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:fc5627c37b1028172413285c322c76d1105ebffbbb5af4e0ca0eaa81811fd7c0",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-sqli",
    "description": "Hunting skill for sqli vulnerabilities. Built from 12 public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw), second-order SOQL injection (HackerOne Salesforce), time-based blind SQLi in GraphQL resolvers, and SQLi on OIDC-proxy backends. Use when hunting SQLi on any target. Dedicated NoSQL operator injection (MongoDB/CouchDB $where/$regex/$ne) is owned by hunt-nosqli — NoSQL appears here only as adjacent ORM/WAF context."
@@ -11548,7 +11648,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:723c95dabd1de1192123cb47b185eaaad6423a8e1aec252ede2486f737745d42",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "vizcom",
    "description": "AI-powered product design tool for transforming sketches into full-fidelity 3D renders."
@@ -11634,6 +11734,16 @@
    "branch": "master",
    "digest": "sha256:782b95b0a4d5a5d91edbad2e850e7dd6c84c6f86fc70725f8c7e0c9cc387720f",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "b993vag24pgyqgcs62suwb8hfdvckil_vjukq6behlc": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-reports/SKILL.md",
+   "archive_path": "development/frappe-impl-reports-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:06439da32251438791e500c696ac19fa6f0ae39f59c795dec0a07cef17b8838b",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "b_3js1iwdlwk_bapmw5gebmid_1gvv8pnvhydq0monw": {
    "status": "tree_truncated",
@@ -11854,18 +11964,6 @@
    "branch": "main",
    "digest": "sha256:54b44dc9539df865fbb060f62fb062e8232e765852a0cf14c38301fe0c1eb264",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "bdnjkafadxvtalkvibvycba3qnicnzldm7rrtopuyhu": {
-   "status": "pinned",
-   "path": "skills/library/apk-redteam-pipeline/SKILL.md",
-   "archive_path": "other/apk-redteam-pipeline/SKILL.md",
-   "repo": "HSigei/forgeCLI",
-   "branch": "main",
-   "digest": "sha256:402c191f641f4ba06cdc05201ee9df49d329b259e547b038a25ce3bbeafc862b",
-   "checked_at": "2026-12-07T06:06:02+00:00",
-   "commit": "7127cb7c92117f392428d4b003d01818622284c3",
-   "name": "apk-redteam-pipeline",
-   "description": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an authorized external red-team engagement where 7 APKs were pulled manually, 4 download attempts truncated, and a hardcoded JWT + 30 internal API endpoints were recovered from one of the apps. Use when target has a mobile app catalogue (Play Store developer page), when you find an APK URL hosted on a web server, or when post-recon mentions \"mobile app\" in scope."
   },
   "bdqeqwrkfavedbbcciog6lgopkvndefdx1ohdd1n9zw": {
    "status": "bundled_files",
@@ -12620,6 +12718,18 @@
    "branch": "main",
    "digest": "sha256:2de42d0beb1616d0f79dbec96fe38d639c724c6477931fca8d9d74d1eb73c186",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "bqwwclwozhldfj9mw467osyap_mh8tdx9wvyuvfcm54": {
+   "status": "pinned",
+   "path": "library/google__skills/gcloud/SKILL.md",
+   "archive_path": "other/gcloud-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:d5ccde0cd0193c28002dc92e68ae85260a1992b32449e3688a93d43df4cbe23e",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "cfa99770bbfac860ec7f825b5eaa69dfa4e72b0a",
+   "name": "gcloud",
+   "description": "Provides safety-critical validation, guardrails, and data reduction for gcloud CLI operations across Google Cloud Platform (GCP) services and infrastructure. Use when planning, generating, constructing, proposing, describing, or executing any gcloud CLI commands - including when answering questions about gcloud syntax, or formatting flags. Don't use when writing Google Cloud client library code or raw REST/gRPC API requests."
   },
   "br81ihula3-vykamxxnidz4uhonazmnzrdnokjnmgli": {
    "status": "upstream_changed",
@@ -13472,6 +13582,16 @@
    "name": "hunt-rag-vector",
    "description": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR (unauthenticated or unscoped queries against Pinecone/Weaviate/Chroma/Milvus/Qdrant/pgvector), source-text/metadata leakage in similarity-search results, and retrieval-hijack via adversarial embedding proximity ('SEO poisoning' for RAG). Targets: any app with a shared knowledge base, document upload feeding a chatbot, or a directly reachable vector-DB port. Validate: a second, clean session/account must inherit a poisoned result, or a cross-tenant artifact must be independently verifiable — confabulation is not a finding, same bar as hunt-llm-ai. Use when target is RAG-backed, exposes a vector-DB port, or lets users upload documents that other users' queries later retrieve."
   },
+  "ce6v7i-ho4zsk3tgwrdzwhbe8vwk4nkqcgblqkihiks": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-scheduler/SKILL.md",
+   "archive_path": "other/frappe-syntax-scheduler-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:d779f9bd0b3a6425d67096e124e9c0e31a439b3905d281cf1f02410ed1dd8246",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "cejblchvbv6--efhnx_foumq648nszogdccve2lnfbo": {
    "status": "ambiguous",
    "archive_path": "other/exploiting-excessive-data-exposure-in-api-yanacuti1121-yana-ai-2/SKILL.md",
@@ -13545,13 +13665,6 @@
    "digest": "sha256:f2cc909204ffacbe20d9d71a7b3fb9ca1dbc7d031169021b1bd52d394b425af5",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
-  },
-  "cfox-op8wjziekuwfdzyxdlqew8yvn5qnlfrj7x1juy": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "data/anthropic/SKILL.md",
-   "digest": "sha256:e92dde0232227275f82ef9c3ac3edec17649dcee5c3e7202268cbf836be5968c",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "cfrnfqohjyxwqtesz08_lq0o7hbxvj7ondikctbnz-u": {
    "status": "upstream_changed",
@@ -14270,7 +14383,7 @@
    "repo": "saurabhchandanshive05/Aurax-frontend-app",
    "branch": "main",
    "digest": "sha256:ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
   },
   "cvurferxkb2p3dth795buhsjktiiydxq7gdszu8_lma": {
@@ -14489,7 +14602,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:d5331644b4a45112473e400687ba55e4b3c6069ecb92c974e2e6a9d95a8e20db",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "d-gigintrowghpmwlfpbn88eas_xxzw7krt1gmbmtim": {
    "status": "ambiguous",
@@ -15587,16 +15700,6 @@
    "digest": "sha256:7a4c668bb9c1a239f6b5072d533ca3b11adad8bdbe3cef4fee97e0940651b4cc",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "dq-dcvlghvb17saqibju4sooi32tjrdeoizav9nyokm": {
-   "status": "bundled_files",
-   "path": "skills/animated-infographic/SKILL.md",
-   "archive_path": "design/animated-infographic/SKILL.md",
-   "repo": "iart-ai/motion-skills",
-   "branch": "master",
-   "digest": "sha256:154afc178c2ecdcb7f4359cea2a06b8f48615347328b909ed117bbe4c1f0e17b",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1"
-  },
   "dq4dlbixxf3zlt0at5ef4ynrhqc5k9txh9rk3cmfyko": {
    "status": "upstream_changed",
    "archive_path": "development/typescript-best-practices-ptc-au-the-one-app/SKILL.md",
@@ -16218,6 +16321,16 @@
    "digest": "sha256:b4d8ec757315875d7bac6dcaa3a6b4061e9805ef145dabf00835ee97bc7f727c",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "e3kvexf7otijqrbcvrm416mctg9bk4u5wkqxivrau08": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-controllers/SKILL.md",
+   "archive_path": "other/frappe-syntax-controllers-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:7377b2a0a23d45c0e2e627d8f585dfa3e558b8ed86a4ea19aeb6321f6975dd91",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "e3q1jams6-rlgue_adfyrrlza1funvmb8orbtldm1hm": {
    "status": "upstream_changed",
    "archive_path": "documents/brainstorm-haidonglethqb-oldschool-2/SKILL.md",
@@ -16519,8 +16632,8 @@
    "repo": "huytran1120/vie-agentic-skills",
    "branch": "main",
    "digest": "sha256:044c9a2f12ee8ee30ab5f9b00edbe1c0ca88a74f1ad6f6aa1e4480d680806936",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "dfc8334fe1ed745968da29c137dabbf1b9780699",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "16fa5d1883bea7369863ed700d74288bce0df561",
    "name": "ui-a11y",
    "description": "Audit a component or page for accessibility issues and fix them"
   },
@@ -16736,7 +16849,7 @@
    "repo": "KhaledSaeed18/dotclaude",
    "branch": "main",
    "digest": "sha256:b6caf6ae9c0c13c4cd824bf2fb541aa193c46424ce661f3cc7cfc688e8c3c64e",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "egzrqpjlu2bbflnxn0gnmjhto-v2hxiuwzizpdkepp4": {
    "status": "ambiguous",
@@ -17269,14 +17382,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "0d65bade6250de32d3a82f922532fd87825fe8f1"
   },
-  "er75cqyi2pdpckrlv8r0gmqpcopdapkroqa4q7ypfoe": {
-   "status": "upstream_changed",
-   "archive_path": "marketing/apex-olehsvyrydov-selfemploy-uk/SKILL.md",
-   "repo": "olehsvyrydov/selfemploy-uk",
-   "branch": "main",
-   "digest": "sha256:e0e6aa44585ec5c91c3aabd382e882ad3acba7c2ea8c977257ecf3ab3605eceb",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "erpzyxh2-_slycbwbcxctqppsnfrcpjjak8ttf6dvti": {
    "status": "bundled_files",
    "path": "library/design/templates/invoice/SKILL.md",
@@ -17318,6 +17423,16 @@
    "commit": "9a628f4917581c2e234f1f5893c609c8ce28a151",
    "name": "file-organizer",
    "description": "Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures. Use when user wants to clean up directories, organize downloads, remove duplicates, or restructure projects."
+  },
+  "esdvvf85x4nkmjidfhgltgdux5v4oaj_qr1rspydoqc": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-jinja/SKILL.md",
+   "archive_path": "development/frappe-impl-jinja-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:e6cd3768846f383393a7a33e5958cccdad682ac65d2abf67bd1a1ad078d23823",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "esefdrknoue1g1jd0jhjiw_lf22mw0vrygehj5w1ecw": {
    "status": "bundled_files",
@@ -17637,15 +17752,15 @@
    "name": "crewai",
    "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies."
   },
-  "ez0rfyewp2sar2lc7doh9ryyfdnudiafd-vhpxfpunq": {
+  "ez61y16e2pk9lqo5armzguqejxjfztuooxtjpz7kp1g": {
    "status": "bundled_files",
-   "path": ".claude/skills/bento/SKILL.md",
-   "archive_path": "design/bento-mrwyvernnn-project-morro/SKILL.md",
-   "repo": "MrWyvernnn/Project-Morro",
+   "path": "skills/source/syntax/frappe-syntax-print/SKILL.md",
+   "archive_path": "design/frappe-syntax-print-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
    "branch": "main",
-   "digest": "sha256:953e989d76ad3054cc84967bd18bf12a126d895c9d792baa611df691f792e11b",
-   "checked_at": "2026-12-07T19:06:58+00:00",
-   "commit": "0f1a3e8f3e729c5ee8d88c56a04708e496e1d21b"
+   "digest": "sha256:c3d192e032315f58d778ee6c7b891bacb34ecfeb0bffb340885ea4aabc8981f5",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "ez6ecjwpbbuvm-lkudiikmqibnjxpuakltz6o8vhpfi": {
    "status": "ambiguous",
@@ -18012,6 +18127,14 @@
    "digest": "sha256:e60ca21ba240a53097b2225da192dd90bbe3571d0f0ae578288f7eae2f1a337b",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "fc6uvh4sugehuyjatspccuaekh0ueqciu5kvlji-4ao": {
+   "status": "ambiguous",
+   "archive_path": "development/pua-en-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:9ac522d2f80655853a4445a5ef0824ffdc139d737030494beb16ccbc1104f98a",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "fcccujn2tvqjoxv1tvn9qd-7lrahsshsyeypbxybpce": {
    "status": "ambiguous",
    "archive_path": "other/addyosmani-documentation-and-adrs-yanacuti1121-yana-ai/SKILL.md",
@@ -18360,6 +18483,16 @@
    "digest": "sha256:52d54fbcabd2713d0a71eda571e1f29a20c24dc1bba9fe3e1e9b9dffea287bca",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "firygguso3v82lk1xqpskizin8q18lh2tkdl-gn0ul0": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-customapp/SKILL.md",
+   "archive_path": "other/frappe-impl-customapp-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:df6bb49533bae093d0d8df89d2c73bb1b8a6f52b5592128c8d8b806a5592ee1b",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "fishbowjjfogvp-hmislysdwtl0vv6jxixg5msthika": {
    "status": "upstream_changed",
    "archive_path": "data/conducting-interviews-refoundai-lenny-skills/SKILL.md",
@@ -18504,14 +18637,12 @@
    "commit": "9ff771a36ac37e53c41517d395b29eae64fe8fd8"
   },
   "fku6zwhxzlzu38jy85yzoxglqaffugct8l6ecv2apqs": {
-   "status": "bundled_files",
-   "path": "skills/remotion-video/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "other/remotion-video-iart-ai-motion-design-skills/SKILL.md",
    "repo": "iart-ai/motion-design-skills",
    "branch": "main",
    "digest": "sha256:93221d5e32d15ee0031e05226d65f56972e7cd75e9fda034265f8feb450c58fe",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "fkwus8bvcsz2xxb3ivq7zjhnnzbdgolxc4-mzgnozbo": {
    "status": "upstream_changed",
@@ -20287,13 +20418,6 @@
    "digest": "sha256:c7a2bca261edc021d0d3a264b3ab1cba7b567f9084f6ddea5af448077afc3843",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "glvqlb6ex2yc8hryhf-outue4b5hwuqgvt1xbmqacjs": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "data/api-design/SKILL.md",
-   "digest": "sha256:85575638c85dc5286e0698b0abe367610bebf20f7124b278904a8c909b7c47ec",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "glwijlh_gf8zu2chu-4wu4bqgfuveri0ttsly6nletc": {
    "status": "pinned",
    "path": "skills/algebraist/SKILL.md",
@@ -20587,18 +20711,6 @@
    "commit": "96a518cef6ba2d85fd64a46a86e26a412106b4fc",
    "name": "solublempnn",
    "description": "Solubility-optimized protein sequence design using SolubleMPNN. Use this skill when: (1) Designing for E. coli expression, (2) Optimizing solubility of designed proteins, (3) Reducing aggregation propensity, (4) Need high-yield expression, (5) Avoiding inclusion body formation.\nFor standard design, use proteinmpnn. For ligand-aware design, use ligandmpnn."
-  },
-  "grjpjyzxk77fia4tfh8b9nfxoolnfv-6fpgyi54ms3g": {
-   "status": "pinned",
-   "path": "skills/13-aws-skills/api-gateway-config/SKILL.md",
-   "archive_path": "development/api-gateway-config/SKILL.md",
-   "repo": "flight505/skill-forge",
-   "branch": "main",
-   "digest": "sha256:4a507c63e9c27866e58332cf5a3bbbfaaf5a73d306ef6032e74d9687f1c7594f",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "a8d8ca2cde01b847b6a98d74c2c5aebddca94c71",
-   "name": "api-gateway-config",
-   "description": "Configure api gateway config operations. Auto-activating skill for AWS Skills.\nTriggers on: api gateway config, api gateway config\nPart of the AWS Skills skill category. Use when working with APIs or building integrations. Trigger with phrases like \"api gateway config\", \"api config\", \"api\"."
   },
   "grpi5mhbrg8d6avu1uffvhsmlo9xkdcvgfsr4sumes4": {
    "status": "bundled_files",
@@ -21469,12 +21581,12 @@
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "h9mldfrttr0lfpd_ijpgx4qborahziwojnyavfzwxf8": {
-   "status": "ambiguous",
+   "status": "tree_truncated",
    "archive_path": "other/ponder-sickn33-agentic-awesome-skil/SKILL.md",
    "repo": "sickn33/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:3bf1ec732849c1c3b11b365bafaabd0e8c5a44578f7c44005af1f0bfe75f201a",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "h_aqdedyblktnxhk7oqdisvespoz5tkcmsaxgnpu9yk": {
    "status": "pinned",
@@ -21667,16 +21779,6 @@
    "branch": "main",
    "digest": "sha256:ab71ee37a1ff5f9b7f27908d33fc47f03e7897e6c87be3f8d7c0e4a8d73fefdd",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "hdxcvj_069twjqyew4miz2aqx_khxnmwhm2o8ua-snm": {
-   "status": "bundled_files",
-   "path": "skills/api-designer/SKILL.md",
-   "archive_path": "other/api-designer-fahadaldoseri-mda-marine-system/SKILL.md",
-   "repo": "fahadaldoseri/mda-marine-system",
-   "branch": "main",
-   "digest": "sha256:75a1d0df12641ef02803a1c8dba1e079f0b4cd7b238dd53ab4c257fad5b49e93",
-   "checked_at": "2026-12-09T13:23:55+00:00",
-   "commit": "e558fdaeafe123e46b06911fc57753d3251657ed"
   },
   "hdykafyls3rjggx1-zkgaaofnej4h3rtmasieofgz-o": {
    "status": "upstream_changed",
@@ -22162,6 +22264,18 @@
    "name": "flutter-expert",
    "description": "Master Flutter development with Dart 3, advanced widgets, and multi-platform deployment."
   },
+  "ho89yivc0usvi1pm8far4nd2fgtc51bq_uqcvg6kshm": {
+   "status": "pinned",
+   "path": "library/herdrdev__herdr/herdr/SKILL.md",
+   "archive_path": "bash/herdr-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:b16ba0d9a22adbaf259d2022cd323801f8e51d530c94cb0cd23a69069292506b",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "cfa99770bbfac860ec7f825b5eaa69dfa4e72b0a",
+   "name": "herdr",
+   "description": "Control Herdr, a terminal multiplexer for coding agents. Use only when the user explicitly mentions Herdr or asks to use Herdr to inspect or control panes, tabs, workspaces, commands, or another agent. Do not use merely because a task could benefit from a background terminal, delegation, or parallel work. Requires HERDR_ENV=1."
+  },
   "hohkzh1myqrakd4dp7m7rywdo6a3dweq07t8widg0sw": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -22482,14 +22596,6 @@
    "digest": "sha256:c8ca5603699011777eb483848c8fffb5a933620ac930c98b6eddd185e5f60c3d",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "htv9urtcmy6gk4twke40t3txged9xfcqmpmu2q612u8": {
-   "status": "ambiguous",
-   "archive_path": "design/angular-state-management-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:32ddc9343ed7e6416b2fb071a3267c590b820d00a03218bdaf797823d2032714",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "htxpamldibokevapdxytnmajmmxlfyicyycrerzt0mk": {
    "status": "bundled_files",
    "path": "skills/marketing-loops/SKILL.md",
@@ -22678,6 +22784,16 @@
    "branch": "main",
    "digest": "sha256:2d4c5fd3193047e735ad3fc48982b8b1934e1a47c2a30fc012770b5d5edfdefc",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "hxsl0qhfwiy9zvb3bmolwhd3pdszmqxivhrox_7qmla": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-workspace/SKILL.md",
+   "archive_path": "other/frappe-impl-workspace-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:c3bdcad5c2559c23abe34cdde28f1bf402969f040a5ed280d5e13c2d932a1482",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "hxwk09kuqtll7wy93eldphouuvayivmp5lpwbxpxyic": {
    "status": "pinned",
@@ -23451,14 +23567,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "709123ddbeed36a98d7fd579138be2004f888e09"
   },
-  "if41yryykqne0ahvipkzyndlm7moz9aug1wxn5c8eka": {
-   "status": "tree_truncated",
-   "archive_path": "security/api-patterns-seaxen-agentskills/SKILL.md",
-   "repo": "SeaXen/agentskills",
-   "branch": "main",
-   "digest": "sha256:0686e3030c9393f842bd1a5556070a81beda9721f3a63f7e243bab1758442f06",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "ifafmg6jmnrbivslrmmlt8mywfngd8wpy7tjt9oili8": {
    "status": "ambiguous",
    "archive_path": "development/hsb-app-themusebook-skills/SKILL.md",
@@ -23843,7 +23951,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:4645e37a7695a36610ae3e86d8fc3f57b45fb8a56832aac7006cece481931bc2",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-cicd",
    "description": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token registration, Terraform state file leakage, artifact/log secret leakage, pipeline env-var disclosure. Use when target has a public GitHub/GitLab org, exposed CI dashboards (Jenkins/TeamCity/Drone/Argo), or build artifacts/images are reachable."
@@ -25002,14 +25110,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "518d844842614ce6f033bceb02f78e29712a9b41"
   },
-  "jahcushg-tgfk0tbfdblfrbqlh_214p1zi3tknw5gbi": {
-   "status": "upstream_changed",
-   "archive_path": "security/annualreports-danielmiessler-personal-ai-infrastr/SKILL.md",
-   "repo": "danielmiessler/Personal_AI_Infrastructure",
-   "branch": "main",
-   "digest": "sha256:865c89cee39c42a7e11b7006b4592f495a7f5d534a2d5738f50db613a9c60264",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "jakki0owllplxbrq8exjl2mghpidvcr-9dvxpzjzyq8": {
    "status": "upstream_changed",
    "archive_path": "data/xlsx-guanyang-antigravity-skills/SKILL.md",
@@ -25622,6 +25722,14 @@
    "digest": "sha256:d5979643fb6235bec6353216f248220a64615d47e849b04890d1c58a88a4d574",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "jonkgxb9l2j0-iu9a5x_kdb98z3yspaqrtr-am5h8_4": {
+   "status": "ambiguous",
+   "archive_path": "other/plan-first/SKILL.md",
+   "repo": "yanacuti1121/Yana-AI",
+   "branch": "main",
+   "digest": "sha256:5928bd72bf738b67b2a384b45e47fbcd1c7c86decb65b86496596bba1fd1404f",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "jot3telks50oefe8qssn5voxtjibch4nlgjqqsr1xzg": {
    "status": "tree_truncated",
    "archive_path": "devops/docker-expert-seaxen-agentskills/SKILL.md",
@@ -25874,18 +25982,6 @@
    "digest": "sha256:5fe7c597f62b17f895125f919109944ce4bcc7a55417265b1c4edd3d6dcf6b56",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "b0fc9e2358eda206570a01f4e016e0ead277233e"
-  },
-  "jtca9ibokdxgq3rcrdqwyjozp3taiy1txvatgwoix2m": {
-   "status": "pinned",
-   "path": ".vendor/skills/antfu-antfu-query/SKILL.md",
-   "archive_path": "other/antfu-antfu-query/SKILL.md",
-   "repo": "h3y6e/agent-skills",
-   "branch": "main",
-   "digest": "sha256:7292d44c5a6ffb7372602b0ee9a70c782582fa4dbe1751d981aecf73b08e0767",
-   "checked_at": "2026-12-09T13:23:55+00:00",
-   "commit": "fc31cd382b31e8976121316ca7b5fd2b461c7b40",
-   "name": "antfu-query",
-   "description": "Interview the user relentlessly about a plan, decision, or idea until reaching a shared understanding, using the agent's interactive question tool (not plain text). Use when the user wants to stress-test their thinking, clarify requirements, or says \"grill me\" or \"query me\"."
   },
   "jtcy02fa34ldi9qeu1hgc5grcfy2jrkzdfq0glrqlqa": {
    "status": "bundled_files",
@@ -26850,8 +26946,8 @@
    "repo": "AntelopeJS/dms",
    "branch": "main",
    "digest": "sha256:3b1ebc6d952641b2a78dd1cdeeb4184758ea63a3c446be5f88f253af80172f08",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "5c6ffa586712d74078ec15425c25655db6621304",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "f32d20124549cd06c03f3833b142ae01c6aba8b4",
    "name": "unslop",
    "description": "Cut AI tells from any writing. Use when writing or editing prose: docs, comments, commit messages, PR descriptions."
   },
@@ -27290,6 +27386,16 @@
    "name": "create-pr",
    "description": "Create pull requests following Sentry conventions. Use when opening PRs, writing PR descriptions, or preparing changes for review. Follows Sentry's code review guidelines."
   },
+  "koh0tnxny_siudyzfr8k6eur44-mlosvtzefoatflme": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-clientscripts/SKILL.md",
+   "archive_path": "other/frappe-syntax-clientscripts-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:f4b31691c4dcf077c49d87f16085e9f59884581b416bcb115a0f43405c816de1",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "kowrsjbfd1o6dgpfg3w2orxyfuszyoa9fhogshlekd0": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-units-generation/SKILL.md",
@@ -27676,8 +27782,8 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:f8ae0fc6137448bce51f689a13513a0a8742b1cbffa1b9f32ac723b46309e6e0",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "ed3a045192679b24d32090ee7a983871311ababd"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "kw8vqhvqunsxb2mf7j0zqtzfvo4iaii9k3szw60gasg": {
    "status": "pinned",
@@ -28400,16 +28506,6 @@
    "branch": "main",
    "digest": "sha256:0cd36d7b34d5182bb663f68df421a51117355d438223a8eabd08043e59f9fe4c",
    "checked_at": "2026-12-10T16:59:06+00:00"
-  },
-  "leeho7fianl8wenyb7d_eyqd2axntnhn8swe2anq0rg": {
-   "status": "bundled_files",
-   "path": "app-ui-mockups/SKILL.md",
-   "archive_path": "development/app-ui-mockups/SKILL.md",
-   "repo": "vargHQ/skills",
-   "branch": "main",
-   "digest": "sha256:5aaab299913db7515dfb09ddfa67c8ad3a71f88bca8c6968dc1aa02dfd5cc00f",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "ea339bfc5daa15682ebc730130180c5384517992"
   },
   "lehi87oz2oj59dwqa2amyxf5sweqv8ce2n0tsdupznw": {
    "status": "bundled_files",
@@ -29518,14 +29614,6 @@
    "digest": "sha256:3fad3305d53efbe62daf1f3b53492c56df801bdf331163bcc211f3e7e93c246c",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "lyt5vs2lev3e7vzizq4cnuile7oo3xiwawyku6eclmu": {
-   "status": "upstream_changed",
-   "archive_path": "security/apollo-security-basics/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:6139664431306db1530ebfeaf1f62147db35850ce347af082bec649f370ff825",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "lyuy8dox-ohfszbekkr976fzoghkhcjedo_vyme6nmk": {
    "status": "pinned",
    "path": "skills/creative/claude-design/SKILL.md",
@@ -29622,16 +29710,6 @@
    "name": "marketing-strategy-pmm",
    "description": "Product marketing, positioning, GTM strategy, and competitive intelligence. Includes ICP definition, April Dunford positioning methodology, launch playbooks, competitive battlecards, and international market entry guides. Use when developing positioning, planning product launches, creating messaging, analyzing competitors, entering new markets, enabling sales, or when user mentions product marketing, positioning, GTM, go-to-market, competitive analysis, market entry, or sales enablement."
   },
-  "m-krkmwi7ydhuzebol95-acj7razu3w5yexvfly4aqi": {
-   "status": "bundled_files",
-   "path": "skills/api-contract-review/SKILL.md",
-   "archive_path": "api/api-contract-review-gatsby2008-sdd-plugin/SKILL.md",
-   "repo": "gatsby2008/sdd-plugin",
-   "branch": "main",
-   "digest": "sha256:73804eae183fc1ee5b586c5e52a7031c9572676abb1004daf74451c267148c5e",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "92302ffc2cd44ebe196d0012cede2f8a542df2f5"
-  },
   "m0-sns7trvatdmxyjlsoq4vmux6tp_c6cnlrgpvhpu8": {
    "status": "bundled_files",
    "path": "09-infrastructure/modal/SKILL.md",
@@ -29681,6 +29759,14 @@
    "commit": "0b1bc1773097f4cfa5c07bb52f5dbf6de6fd3703",
    "name": "seo",
    "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\"."
+  },
+  "m21qzlotis-0w3q8omdidgltdjpahzs_rmcpcryepdg": {
+   "status": "ambiguous",
+   "archive_path": "other/vitest-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:d0c470a07b90936ca77fea9fbe25ab657a5bc1f386eb45b18bb70899df7e6baf",
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "m22mqjxa-pwqslzybyngxedkvvn7omodqlbn-biirz4": {
    "status": "ambiguous",
@@ -30116,7 +30202,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:272ebd31955591bbd3834aa980456d1127c01f83f186f4d78e2769d98a3be0a6",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "mdsbdse7pyqkqupux03e9f3y-yszrupeo6878-jqj_k": {
    "status": "pinned",
@@ -30888,6 +30974,18 @@
    "digest": "sha256:d93aa0f847e7f3f25557181723255d94aa33d0f19c81a937ea5f75dbc1a7dc1a",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "0865c849befd2021490679f96a8dee58c84ac857"
+  },
+  "muzf0nkrbpb0pt1c64lhrwgaz6btp8ieoe7tyijpq88": {
+   "status": "pinned",
+   "path": "skills/community/remotion-docs/SKILL.md",
+   "archive_path": "documents/remotion-docs-orlandoneto-agent-skills/SKILL.md",
+   "repo": "orlandoneto/agent-skills",
+   "branch": "main",
+   "digest": "sha256:19cf65d2c5a173f863135d0c4d2f9b0f8b803d43938ddda35a2c562abac15e41",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "47ee447bb505f2c2bb274c230c0a56d497717476",
+   "name": "remotion-docs",
+   "description": "Search Remotion documentation Agent skill for remotion docs video production workflows with AI coding agents."
   },
   "mv-bbocffrmyikboy1yv5e-p5t1deay5aqnhw81cc5m": {
    "status": "invalid_frontmatter",
@@ -32283,18 +32381,6 @@
    "digest": "sha256:972ef07b09f3d50d945f52d816b6e77089795c3d017de8cdaae09094901f7cbe",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "no5gbook_ln2xv7h9gvxpy2_uvke8gkmukyc_x1vstq": {
-   "status": "pinned",
-   "path": "skills/animate/SKILL.md",
-   "archive_path": "design/animate-id-2-old-one/SKILL.md",
-   "repo": "id-2/old-one",
-   "branch": "main",
-   "digest": "sha256:e0b23aa19a268b55fb6cc90a8c58a7d348743ee15d4ed6a74fae0d3e454b63dd",
-   "checked_at": "2026-12-10T16:59:06+00:00",
-   "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
-   "name": "animate",
-   "description": "Add purposeful frontend animations and micro-interactions that improve feedback, transitions, hierarchy, and delight while respecting performance and prefers-reduced-motion."
-  },
   "no_7novp7dsauqdtv-f-tnyy_kgpbw-1hzm3d_a1tms": {
    "status": "bundled_files",
    "path": ".claude/skills/docusaurus-themes/SKILL.md",
@@ -32452,8 +32538,8 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:90e37f8f3d8c662515952de7a50c9130f5695d1a0cae1501115bd5d253c712c4",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "ed3a045192679b24d32090ee7a983871311ababd"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "nrduev4b8q0_frkskgfzam54zvmwfulai70hbugws9c": {
    "status": "upstream_changed",
@@ -32534,6 +32620,16 @@
    "branch": "main",
    "digest": "sha256:e40b1e6caa5d41a35abf7a718766bbb7186ca00b3dc8fb068a666b183acc3568",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "nt2rs-r-pib5v7crrennr86fbqiphtahuang09vo3lo": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-whitelisted/SKILL.md",
+   "archive_path": "other/frappe-impl-whitelisted-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:bd4ddc3ad8f8026e09af1ec14ab147ac47594472aa73de2651b0285da8939ad7",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "nt9emxwi_hrb6wusmzlu9yifrczkw2cniwzhaqw57xe": {
    "status": "bundled_files",
@@ -32774,7 +32870,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:6d19bcded950f5f17ea87cd263a98c446a04c78525a8d6334f6a8d203aaabeb4",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "cockney",
    "description": "Cheeky Cockney coding mode: terse replies, the smallest correct change, plain English for anything risky."
@@ -33148,16 +33244,6 @@
    "digest": "sha256:680e98af74f89c2f12d29a1c4f772f0e8dcc479e221665875c52d69eff4dfde5",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
-  "o46scg6unuvnjtckocgulp0l5rcczbl_wmzkgxaoqyi": {
-   "status": "bundled_files",
-   "path": ".claude/skills/anti-duplication/SKILL.md",
-   "archive_path": "data/anti-duplication/SKILL.md",
-   "repo": "Sjdjdiejdrirhdkjej/Claude-code-conductor",
-   "branch": "main",
-   "digest": "sha256:d5f82dc10cb6fc874ded1afad61d36867cb7411e4c92ea3a9ef7b96551c187f8",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "434ac5c60a4759b71b6e19546a43136de03ce054"
-  },
   "o4c0wrcn9qbw4bgusxviqnqf_rnko6aykigpv0lkyl0": {
    "status": "ambiguous",
    "archive_path": "other/firecrawl-scraper-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
@@ -33258,18 +33344,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "e500297b7ab6a4538db5c89b3d8248d1954755c5"
   },
-  "o7jleg1hsq7ojulw__w45jxjkmkhtug4q_3jsrijata": {
-   "status": "pinned",
-   "path": "plugins/ui-excellence/skills/foundations/animation-motion/SKILL.md",
-   "archive_path": "design/animation-motion-fernando-bertholdo-nbstack/SKILL.md",
-   "repo": "fernando-bertholdo/nbstack",
-   "branch": "main",
-   "digest": "sha256:a80496dabb2fe6c84727dd0f40af1b4a8f4955c7cee0a0979fb27582586f10a5",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "34e357fe61277c8bbe6cc2cc2b5a62dd5762c4f5",
-   "name": "animation-motion",
-   "description": "Use when designing or reviewing UI animations, transitions, and motion interactions. Triggers for animation decisions, performance optimization, accessibility compliance, and gesture handling."
-  },
   "o7jpygsshe4f5cwxqo1bnfhqapr-ynlwjxof5gygcma": {
    "status": "pinned",
    "path": ".claude/skills/openspec-propose/SKILL.md",
@@ -33324,7 +33398,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:47158bfd4fc9ac229c0faa8a3a5352597407404e7d645b9465bd73661f233e22",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "o9bvcejtzi6zkdtkufpsrrol8ioyb52ebquwqrh4mrw": {
    "status": "ambiguous",
@@ -33452,13 +33526,6 @@
    "digest": "sha256:c895b1311fa3a0974d10f50a3490e56f2ad2e45d73237631fe5afcfbdab0c749",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "293ce9f76e3abcd5ba18db284688bc0d9ac6691d"
-  },
-  "oc1tve5g3pgj8povpijcpzevmmrrgwuedu5fhybu9tq": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
-   "archive_path": "productivity/anylist/SKILL.md",
-   "digest": "sha256:6a14e19dc187f66eed11a2d300a6f9cd5643decd845ea8a1760f5e9c00c063f2",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "ocaltm5mku6i3_oh5rwzzt4zek3gpvi7_bkcx9rwi2e": {
    "status": "pinned",
@@ -33850,6 +33917,16 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
+  "ojbtuvwwqpnlgdrbexjmxytormwwqm0ognrcvkwymu4": {
+   "status": "bundled_files",
+   "path": "skills/source/agents/frappe-agent-migrator/SKILL.md",
+   "archive_path": "development/frappe-agent-migrator-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:77e427e7bff920efff7ea5d471b2fe3718732a7022729dad5029244685ffb52b",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "ojgjihhcelc3--5yqurlo-5qiuwar_vjvt4ctfjkeoe": {
    "status": "upstream_changed",
    "archive_path": "data/azure-cosmos-db-py/SKILL.md",
@@ -34162,7 +34239,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:3571f3d3fd4ada55bad954e759ecbf4f5f7afa3808dd729746b9e56040c35063",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "oo36qgr-vb0mqyf5evymhc3spr46pgj666nukzgfyuk": {
    "status": "bundled_files",
@@ -35211,14 +35288,6 @@
    "digest": "sha256:80ad1ba638bfe6664d3f378a8b75c986ad1af0cd329d99be98468b25cd34b060",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "pc0lr_yuvepupwweu2if99foayrdy3ifwhuz7c1hiwy": {
-   "status": "upstream_changed",
-   "archive_path": "api/api-key-auth-setup/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:07ac4efeb8fc2bfd105b1aacfe0bf0d08d85689737b1ab14d3dfe41608bd9d0f",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "pc4a3vljfajopaqzq_xsunjuwzpefbieqjkz_vmjbpy": {
    "status": "upstream_changed",
    "archive_path": "data/content-marketing-refoundai-lenny-skills/SKILL.md",
@@ -35999,6 +36068,14 @@
    "branch": "main",
    "digest": "sha256:6da1f37f63864f3dd9b66a3a18eded793f1bae3689305afaeed9d6ead04473d6",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "pqfpshz9zkv-qs6qbrbxljwquzygg7endj4pnavo6do": {
+   "status": "ambiguous",
+   "archive_path": "documents/b0-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:64a348f911a19decbd2d120977fc445cea30b670966db5c601556d77966f5a95",
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "pqgmwu0irbwrbg6_guzk8oiomponu56q5ps5wnjtxuq": {
    "status": "pinned",
@@ -36827,7 +36904,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:e9723e4a78a3a2113efd88b0d49df02f9dded113569964d5b1b6aa2f592df058",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-ssrf",
    "description": "Hunting skill for ssrf vulnerabilities. Built from 15 public bug bounty reports including AWS metadata SSRF (HackerOne $25k Analytics PDF, Shopify Exchange $25k, Capital One 106M-record breach, Dropbox/HelloSign $4,913), GCP metadata SSRF (Snapchat $4k), Azure IMDS SSRF (Azure DevOps $15k chain, ChatGPT Custom Actions MSRC), DNS rebinding SSRF (Concrete CMS, GitLab UrlBlocker), gopher-protocol-to-Redis-RCE (Yahoo Mail $15k), link-preview SSRF (Reddit Matrix $6k), and headless-browser PDF-generator SSRF chains. Use when hunting SSRF on any target — OOB Collaborator confirmation mandatory for blind cases."
@@ -36976,14 +37053,6 @@
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "web3-audit",
    "description": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns for each class, and real Immunefi paid examples. Use for any Solidity/Rust contract audit or when deciding whether a DeFi target is worth hunting."
-  },
-  "qe5smadr1ypbyl0ktcrsqxkac0vmhfp0bnrssumjwna": {
-   "status": "upstream_changed",
-   "archive_path": "data/angular-architect/SKILL.md",
-   "repo": "Jeffallan/claude-skills",
-   "branch": "main",
-   "digest": "sha256:34ebee9169c1590fc288589b14389fb77f3dcd9aa77a19fef9644db58ee86a73",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "qe_kkhz393o0rrg5uvyuocevr0na8lojobgsnkb5dku": {
    "status": "bundled_files",
@@ -37733,14 +37802,6 @@
    "name": "ascii-art",
    "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii."
   },
-  "qsfgyvrpattmz9ce6lj2ja3ugznskftmlbmefxhu-mo": {
-   "status": "upstream_changed",
-   "archive_path": "security/apollo-data-handling-jeremylongshore-claude-code-plugins-2/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:6595feee7d95694a7bc6ec0f1209d9a4a54e0248269059e367f7904ff2db37e4",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "qshgqw-g9__vj0z_hkj2sl9ct9sylzluyvxphxuvbv8": {
    "status": "tree_truncated",
    "archive_path": "development/paper-compile-lisresearchgroup-math-rsi-2/SKILL.md",
@@ -37771,14 +37832,6 @@
    "branch": "main",
    "digest": "sha256:7c4ecfcddf9d1e4afa5454bc46d86a8075228c29239c9ef2bc82832654f2a342",
    "checked_at": "2026-12-13T12:52:26+00:00"
-  },
-  "qsvecpj3nnxzo9ew878ov-nf_b98zzu256g7rolpklc": {
-   "status": "ambiguous",
-   "archive_path": "security/gw360-api-security-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:fd55c06d713f7f236d9934b378481b3b8248aec4cde9f7a982db2dd0602016e1",
-   "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "qsxdcweaxvnsw-jqbvhfjlvqnknoxeb_dv0d2agal2a": {
    "status": "bundled_files",
@@ -38848,7 +38901,7 @@
    "repo": "costrict-plugins-repo/sickn33-agentic-awesome-skills-agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:659cd96e5799790a19f047b79cd043d8cc9db5a254549bbeb03fa1665a2ab66a",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "2a0288ee48d8f6c0e4d9c0d378c6f78c511d4ebd"
   },
   "riho1albs7k7ajpqw5mpldve1j9hfuxdxagtciaheee": {
@@ -39044,7 +39097,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:bebc6ed9a5040d79075e3007d77cdee2c243cfcd8ae4357e05b62738dab8e977",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "rlng-9albc07oqgdryp7syyq4cfziyafbgvbrfsp1p0": {
    "status": "ambiguous",
@@ -39495,14 +39548,6 @@
    "name": "email-parser",
    "description": "Configure and manage - Parse email parser operations. Auto-activating skill for Business Automation.\nTriggers on: email parser, email parser\nPart of the Business Automation skill category. Use when working with email parser functionality. Trigger with phrases like \"email parser\", \"email parser\", \"email\"."
   },
-  "rtelw_lssnyszgnizmndnszxukougoiw_5lnemr3bpw": {
-   "status": "upstream_changed",
-   "archive_path": "writing/aphorisms-danielmiessler-personal-ai-infrastr-2/SKILL.md",
-   "repo": "danielmiessler/Personal_AI_Infrastructure",
-   "branch": "main",
-   "digest": "sha256:2db8ea69c39ca029dc1ec0c06b20f63e52b61b36d82d3989ce18f939c28746cb",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "rtk6fwa0bcdst3otv8pkpmwutomty-odnkv_afxmuro": {
    "status": "ambiguous",
    "archive_path": "devops/implementing-zero-trust-in-cloud-yanacuti1121-yana-ai-2/SKILL.md",
@@ -39542,6 +39587,16 @@
    "digest": "sha256:e6de27d7c037e2951c5684d976186f6772cc724279af4b3cac05e21c42156db5",
    "checked_at": "2026-12-09T13:23:55+00:00",
    "commit": "f3cfd077c1f561b457b04a91201a1c5619ca7ed6"
+  },
+  "rvbnrqv1o6sqmse9rwfpnbcucxtils6raw3wtwzsyli": {
+   "status": "bundled_files",
+   "path": "skills/source/ops/frappe-ops-performance/SKILL.md",
+   "archive_path": "other/frappe-ops-performance-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:760a2892014110e454af7c741227d72abafeecbc6c6d22d9b26d219103df9a2d",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "rvbpc-ikk4orba-fbrunrsbjqjkcai99qhfnqpmfce4": {
    "status": "tree_truncated",
@@ -39787,6 +39842,16 @@
    "branch": "main",
    "digest": "sha256:f50518c0399e03595ba7ba15384571a67c9c0d4279182de0f8ed7619491aeb7d",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "rzhetvlnopxrpaycyoa_n978rpqqhgbia0wmtt5an1o": {
+   "status": "bundled_files",
+   "path": "skills/source/errors/frappe-errors-api/SKILL.md",
+   "archive_path": "integration/frappe-errors-api-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:0b72b1fa1c85aff940f7f6940daa80f7c36e9515351b90a23b6cbe52b41612fc",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "rzx60_hdqs5zsvu-me47kryxoiarl1higsqu9jhpwp0": {
    "status": "pinned",
@@ -40427,8 +40492,8 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:c78826a8b4188052c0fb84c430af8fc6585ea027b14d14a80339aa843ed636b2",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "ed3a045192679b24d32090ee7a983871311ababd"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "sej8ttdliemfoue111b3art7iuavx57semo7lbaqru4": {
    "status": "ambiguous",
@@ -40780,14 +40845,6 @@
    "digest": "sha256:59926cf34596af39ee5a3eff739408d8d6dbc5c5bfcd37a355be86b719b438ec",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "skhhu43vhv8wl23hx9-kyct83zizs4xjbdziarzn70a": {
-   "status": "ambiguous",
-   "archive_path": "development/angular-best-practices-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:61b76f8df919177aa06d431c664f7170565d9f6da802a33331bb71667287f0a3",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
   "skt0_cokuod-kckzf7of3e4lld-dx8pcq0uyip4y3es": {
    "status": "upstream_changed",
    "archive_path": "ai-llm/hypogenic-raktim-mondol-academic-harness/SKILL.md",
@@ -41043,14 +41100,6 @@
    "digest": "sha256:358b5a5d64d20092e8631aeb8f4a06f11634a9fdeb8c594a93e6c1282b04b10b",
    "checked_at": "2026-12-11T16:52:15+00:00"
   },
-  "sqhgcyfqdxunqsuyegaszv86jfozrnaotozueumymnm": {
-   "status": "upstream_changed",
-   "archive_path": "integration/apollo-multi-env-setup/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:83bbb21ab8b56fe9ed381f9ab0959b955d6bbba6934657aacc58c4f540f04d82",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "sqnv4cfs0co8vreipxq_x_whoi0iqqmaydpkj3jn8sg": {
    "status": "ambiguous",
    "archive_path": "marketing/content-creator-correo940-organizador-app/SKILL.md",
@@ -41118,7 +41167,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:f2afcab5682c117c77259b1ead3eb746aeefaa70c07c019b581b79ede09c7596",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-ato",
    "description": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link CSRF, (4) MFA bypass (per hunt-mfa-bypass), (5) session fixation, (6) JWT manipulation (forge token to another identity; crypto details → hunt-jwt-crypto), (7) password change without step-up (chain with login timing/length oracle), (8) social-recovery / security-question brute-force, (9) SSO subdomain takeover at OAuth redirect_uri. Chains: cookie theft + password oracle + no step-up = persistent ATO; lax redirect_uri = auth-code theft; dangling-CNAME takeover at redirect_uri = ATO. Validate: demonstrate real takeover of test account B from attacker A's session; OOB/Collaborator confirm blind token-leak steps. Use when hunting ATO chains, testing password reset / email change / MFA / OAuth / session / JWT, or chaining primitives toward Critical."
@@ -41630,18 +41679,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
   },
-  "t39xoxhveh4pri6dutlavaodxeldoxkrsrinugvl2na": {
-   "status": "pinned",
-   "path": "skills/api-design-review/SKILL.md",
-   "archive_path": "api/api-design-review-voyager67-agent-workbench/SKILL.md",
-   "repo": "voyager67/Agent-Workbench",
-   "branch": "main",
-   "digest": "sha256:85baf387c1c5e4dc7576e91003dcfb51dbe52de2ea4f242ae419005f8a30cbb2",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "d4fcc4a3ea4d0aae08ad67249a83816e79a55905",
-   "name": "api-design-review",
-   "description": "Design or review HTTP, RPC, or library APIs for stable contracts and predictable behavior. Use when adding endpoints or changing public interfaces."
-  },
   "t3_ehovep2wih9czpqmoyb3eyaevwc3mg6xxreb36ic": {
    "status": "bundled_files",
    "path": ".claude/skills/om-qa-buddy/SKILL.md",
@@ -41794,7 +41831,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:ed263aad876f523b636acbb149bc6d999eaf18e0a39427a6897e05bc4753bad9",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "t7l4oddhvf-g6xyfqhg8tlec71ivpxeyuevmei8xoks": {
    "status": "pinned",
@@ -42441,6 +42478,14 @@
    "digest": "sha256:1312fe0046f4b52fc53695efa102da6f900688c32f839dbe154e803cb8cea1ad",
    "checked_at": "2026-12-07T09:37:04+00:00"
   },
+  "tj8kggvh-0h_rlkabvvutimjrfa6zqnr1ubeo0goocm": {
+   "status": "ambiguous",
+   "archive_path": "other/testing-best-practices-plin-code-laravelday-runner-he/SKILL.md",
+   "repo": "plin-code/laravelday-runner-hexagonal-example",
+   "branch": "main",
+   "digest": "sha256:cef2d38c3f898c064b95b25f1f36e52341e2d56ced318d34503ce757b5de519c",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "tjafee1bra-l0dhfyjwoo73xtu9esf3bzxgwf8po_fi": {
    "status": "bundled_files",
    "path": ".claude/skills/om-mockup-prototype/SKILL.md",
@@ -42615,7 +42660,7 @@
    "repo": "wasdqwerty81972/Stai-Project",
    "branch": "main",
    "digest": "sha256:9d78bcd2c3b52abdb6fb29162f289b9c709547de264ad064b12e00bedb031907",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "top7_37frdgnh-m9r3k8vnpdmk0qafxaoba9gjouema": {
    "status": "bundled_files",
@@ -43119,14 +43164,6 @@
    "archive_path": "integration/atxp-moltbot-skills/SKILL.md",
    "digest": "sha256:3d32c12cf0af71b9bf0e612e59077c5becf7e1b58af3e72e4d683c7f554ad6a5",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "tvygtd_utwcaj7s4nopfhbgfon2n2epjlwun50421be": {
-   "status": "upstream_changed",
-   "archive_path": "devops/apollo-incident-runbook/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:2f7af2a18bdb2739bf7c80adf25ba34c556eda33eaba3c31fe7ec882fd1da44f",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "tw1hb0yypgmb4bc2mpqxlns6c4qojosso1s0_wlk3rw": {
    "status": "bundled_files",
@@ -43806,7 +43843,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:05ef8cb632293ab8e0ae0399a7e5b08587e2645e778eb51377573cb4023de685",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-oauth",
    "description": "Hunting skill for oauth vulnerabilities. Built from 19 public bug bounty reports. Use when hunting oauth on any target."
@@ -43887,6 +43924,14 @@
    "digest": "sha256:920d37cf2afab5c9ebf6d010288e5eedc828f5c3a378912e6915f9efcfadd648",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "udc1ec188xmm6qqwikx1ejxksqbiu640zmndh0qhyta": {
+   "status": "ambiguous",
+   "archive_path": "other/graft-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:144077cd9f7a7bc25f2a04279f02e159ae40d6a9c5d8f7fb1d82d5ebd99ad3d7",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "udgpodiphhqk1edikwj7va4sdhhjskl4d7ctqxjawwi": {
    "status": "ambiguous",
    "archive_path": "other/nuget-trusted-publishing-gravionlabs-elysion/SKILL.md",
@@ -43931,8 +43976,8 @@
    "repo": "AEADataEditor/replication-template",
    "branch": "master",
    "digest": "sha256:0f8fc14bc6829804ff9815ab806d2db007f85ef07d5c759b0c20bc465a04cbaa",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "1c942c41b6d8bd38d0b2eb81e13b74d9daad93d5"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "834e699a2c8a281043d508458a28d3e4ea579eb7"
   },
   "udrw0_onfbpbko7npxceeqelq8zj2zoo9ly56nn-ipa": {
    "status": "upstream_changed",
@@ -44850,14 +44895,12 @@
    "commit": "16df02a4fd2916ebd862a1a151521245a2b64153"
   },
   "uuzpaa7yq-z-rshnu1o5whabot-0kqqqhzi6nwqvjus": {
-   "status": "bundled_files",
-   "path": ".claude/skills/aea-replication-run/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "workflow/aea-replication-run/SKILL.md",
    "repo": "AEADataEditor/replication-template",
    "branch": "master",
    "digest": "sha256:96e450f819fa419fb5b34952edd40485141ad6b7b8614bce066c63435eef1b37",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "1c942c41b6d8bd38d0b2eb81e13b74d9daad93d5"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "uv075hqt_hinz5dlahxv_hgbgpdn9bhx8cinrc3brjq": {
    "status": "tree_truncated",
@@ -45053,14 +45096,6 @@
    "digest": "sha256:3212bc3fbb6d1a1e117f469ecd3f34d350d3c8cc01d110c5a02ab9ac744cad79",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "uyfgm2mieyy089uill6ubuoo8hemgj48vtujqrydone": {
-   "status": "upstream_changed",
-   "archive_path": "api/api-design-patterns/SKILL.md",
-   "repo": "petekp/claude-code-setup",
-   "branch": "main",
-   "digest": "sha256:1d89932bee15231fbf357ebc3573ea3eb877b01aa926a53f5b9c5dd5b53b7725",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "uykigepiej1zn6edtxvvja0gnyjd6ywhzcakpqn_ja4": {
    "status": "pinned",
    "path": ".kilocode/skills/dispatching-parallel-agents/SKILL.md",
@@ -45212,16 +45247,6 @@
    "commit": "672902569fc7a13d69622f5cc0fe582675009c94",
    "name": "aws-ec2",
    "description": "Manage EC2 instances, AMIs, and auto-scaling groups. Configure security groups, key pairs, and instance types. Use when deploying compute resources on AWS."
-  },
-  "v2gtjxobwdvrcwxlee0n7813hhbvhfyctce-t87pzpo": {
-   "status": "bundled_files",
-   "path": "plugins/backend/skills/api-patterns/SKILL.md",
-   "archive_path": "security/api-patterns-errorproofdev-skills/SKILL.md",
-   "repo": "errorproofdev/skills",
-   "branch": "main",
-   "digest": "sha256:9a4e4a23faf780f684e58f3d7cc5f086fb855ecac999947e7dede2d31f925af9",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "2498b64acce470c3ba754b621556f39e7ef27c08"
   },
   "v2knhlzu9rz4fosfp0pin_o4oc9yef505okc0inomqs": {
    "status": "ambiguous",
@@ -45570,6 +45595,16 @@
    "digest": "sha256:b42232726ed1e9b3012b37f6b500dd9d462a78c01a0596c5628b9d066f95e5e7",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "9bc6fc1eb7bc62f66838812f8e02ef241a1698d5"
+  },
+  "vchhry6pjdws0nk3v5kvpkz9voxm-bc8j9kz7rkywpw": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-doctypes/SKILL.md",
+   "archive_path": "other/frappe-syntax-doctypes-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:aef8134921efb1e6cef5eaf3cbac54b8ce631d44e9152eccb5d8118d4a7f4d54",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "vcjkqgh1irm0p7evppnrqyuruv0phi15vldogqz-3uy": {
    "status": "invalid_frontmatter",
@@ -46947,14 +46982,6 @@
    "digest": "sha256:7191bd68e5d5c4f9ec2ba02726ea05a1d4a90afaa242ab6c2d09d419b29c689d",
    "checked_at": "2026-12-11T16:52:15+00:00"
   },
-  "w3rfcgr6lnvqfkz0jp90mgugu0okqktn3fz862dkd7e": {
-   "status": "upstream_changed",
-   "archive_path": "devops/apollo-prod-checklist/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:d87b3278494f187583c13d7882767e09438444d0a44e5a0c6695c6a8b1d5a3d2",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "w3z_hke-hm4w2vqd_wkezny-_hjqj0wksohjrdhxbqs": {
    "status": "ambiguous",
    "archive_path": "bash/mattpocock-setup-pre-commit-yanacuti1121-yana-ai/SKILL.md",
@@ -47712,6 +47739,16 @@
    "digest": "sha256:250a46ebe34c22746c3f67f1f67be1627bcf9da3ccb470e080a6d33b551a4351",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "wmgtptln8u0amkwesirg0uzfpppvyq_j0juwb7gjjhq": {
+   "status": "bundled_files",
+   "path": "skills/source/agents/frappe-agent-debugger/SKILL.md",
+   "archive_path": "other/frappe-agent-debugger-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:c5078a947471a5f9e9376dbf92792980b851b5a6ae196a1af6d4196fc46ab0c3",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
   "wmv9lsmqyv9mqjsglvcrhiscmwjnamlps4qq_gsr52k": {
    "status": "bundled_files",
    "path": ".agent/dbos-python/SKILL.md",
@@ -47784,7 +47821,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:b3e9b84416d0e1638b85deb451cb576c2e9416f399f89e718c34695b33ec51ec",
-   "checked_at": "2026-12-06T13:50:23+00:00"
+   "checked_at": "2026-12-13T19:40:01+00:00"
   },
   "wo3o5ohlz4iqyyfnowmis4iqa5ox6_teovgbpwfrc-4": {
    "status": "ambiguous",
@@ -48270,6 +48307,16 @@
    "branch": "main",
    "digest": "sha256:60277deafa8e97df1d8ec571eab94e752dba768e70aee6d994c87a25a4a09521",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "wzk4ug0ckuf_3hfpv3v8gcqgeum9_ioy3qscfa_x_hs": {
+   "status": "bundled_files",
+   "path": "skills/source/impl/frappe-impl-controllers/SKILL.md",
+   "archive_path": "development/frappe-impl-controllers-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:ed07824554094bae101677dd7d9a394614aab718615f6c25268d698af17af0e3",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "wzqzvauv2gj5rgxfu8xpzxrwh6vienruavew7gwwbpm": {
    "status": "ambiguous",
@@ -49096,6 +49143,14 @@
    "digest": "sha256:cbde44a04cf1668bca99580eb34a20afb466d7dc0bca39d4b8fd87b63495dd7f",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "xkqhabwqiigjnbz010wshedgvcx1bmjd-fxhrjs7bb8": {
+   "status": "ambiguous",
+   "archive_path": "other/pua-ja-8eeth0ven-skillfit/SKILL.md",
+   "repo": "8eeth0ven/skillfit",
+   "branch": "main",
+   "digest": "sha256:11916d92382f164006514a2a25e187b940f24c516f8501e28f903facbc856939",
+   "checked_at": "2026-12-13T19:40:01+00:00"
+  },
   "xkzkjqrwltpgfrtnmi6uilyovgzptdtc77f2jruj6go": {
    "status": "ambiguous",
    "archive_path": "other/onboarding-psychologist-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
@@ -49447,6 +49502,16 @@
    "branch": "main",
    "digest": "sha256:0d28d9cf41dc7c3af9e57ec9681a333dccc79e8c682944c6c06019434c45ad4f",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "xsilfy2-slyz2k103guitwodid-yoo5jilzn05huo50": {
+   "status": "bundled_files",
+   "path": "skills/source/syntax/frappe-syntax-customapp/SKILL.md",
+   "archive_path": "development/frappe-syntax-customapp-freekheijting-frappe-claude-skill-/SKILL.md",
+   "repo": "FreekHeijting/Frappe_Claude_Skill_Package",
+   "branch": "main",
+   "digest": "sha256:fbad2afe5cc495650240245515a4462321cca651ff6990e00c6b61b260ecc053",
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
   },
   "xsomvqjgkb6doljxuaqfeqyzypti1nsz747s57rcama": {
    "status": "upstream_changed",
@@ -50296,14 +50361,6 @@
    "name": "x-api",
    "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically."
   },
-  "ycg-f58mdxveo9osfhezgzglxpcyzwu2_pkejt9ql4c": {
-   "status": "upstream_changed",
-   "archive_path": "api/api-contract-reviewer-ralvarez-ai-ralvaskills/SKILL.md",
-   "repo": "ralvarez-ai/ralvaskills",
-   "branch": "main",
-   "digest": "sha256:9d69af0d7af2d838c04bc452dc007e92fa5aba3f45d673b27904419442f7d6a6",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "ycvsqqgc85hooqjldqirppoofc6irbmov141gtkbbxo": {
    "status": "ambiguous",
    "archive_path": "other/analyzing-malicious-pdf-with-peepdf-yanacuti1121-yana-ai-2/SKILL.md",
@@ -50595,14 +50652,6 @@
    "branch": "main",
    "digest": "sha256:09259ab8f1f88965c301a5d19e625a216cf924bfadb4af807ad9e39bd48b6120",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "yjb30z1nhw09gupe_nhzu2s4eoixov_invb1kqfiewm": {
-   "status": "upstream_changed",
-   "archive_path": "integration/apollo-core-workflow-a/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:8d5c9690f52980c6df47778d7d9fd5ecb86b21f55e67139d2bb425d1402ab0b6",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "yjuijrork0pl9iv2pqn6miqwlaxgibmmrl4xtumfgey": {
    "status": "upstream_changed",
@@ -50954,18 +51003,8 @@
    "repo": "AEADataEditor/replication-template",
    "branch": "master",
    "digest": "sha256:caa89502aa1987ddcb7a5396aae0975f92aefa04efe82155c59c79793af6853c",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "1c942c41b6d8bd38d0b2eb81e13b74d9daad93d5"
-  },
-  "yq_1vudvgw2p7wpid6tprxcctzn2nrs_rnhf_rblnk4": {
-   "status": "bundled_files",
-   "path": "connectors/apollo/SKILL.md",
-   "archive_path": "other/apollo-tannhatcms-jarvis/SKILL.md",
-   "repo": "TanNhatCMS/jarvis",
-   "branch": "main",
-   "digest": "sha256:ad3185f2c1fbc31145a254f8698c854c8a91c38539222cebf5d1c6cac376ff8e",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "3a54debd78ae6ce5b231e1274c1ca619f285b586"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "834e699a2c8a281043d508458a28d3e4ea579eb7"
   },
   "yql1-nest-s3aykxo-njqxbruona3nqo8hgk3h5vja0": {
    "status": "bundled_files",
@@ -51200,18 +51239,6 @@
    "digest": "sha256:42fe15866b7a354bf612648d06a78d0255124b33ba76e88abee769feaf225829",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "0f1a3e8f3e729c5ee8d88c56a04708e496e1d21b"
-  },
-  "yuijed1n_idj3tzzy0jqzssenh6xf3igug_xialwjye": {
-   "status": "pinned",
-   "path": "templates/backend/api-contract-normalizer/SKILL.md",
-   "archive_path": "development/api-contract-normalizer/SKILL.md",
-   "repo": "patricio0312rev/skillset",
-   "branch": "main",
-   "digest": "sha256:9355e50c168d30413aaf8fe1fe1e6ab893212cb24d34e77dc12015bf726c9a29",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "49ab171bdf44f8dae0a1c9812f5f703c6183ea0b",
-   "name": "api-endpoint-generator",
-   "description": "Generates CRUD REST API endpoints with request validation, TypeScript types, consistent response formats, error handling, and documentation. Includes route handlers, validation schemas (Zod/Joi), typed responses, and usage examples. Use when building \"REST API\", \"CRUD endpoints\", \"API routes\", or \"backend endpoints\"."
   },
   "yuj_b8hm9o8w4vjtnxy7eeehgdxu5mls_xjiiirh0e4": {
    "status": "upstream_changed",
@@ -51482,18 +51509,8 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:661240900f170e695faf52adf3bbbcd2686121172e6caac8e67e64298eff6868",
-   "checked_at": "2026-12-06T13:50:23+00:00",
-   "commit": "ed3a045192679b24d32090ee7a983871311ababd"
-  },
-  "yyxtsdo2sq2xlyozwu0ri-9ttf6tdpsay7uopsulq3w": {
-   "status": "bundled_files",
-   "path": "testland-api/skills/api-chaos-runner/SKILL.md",
-   "archive_path": "devops/api-chaos-runner/SKILL.md",
-   "repo": "testland/qa-skills",
-   "branch": "main",
-   "digest": "sha256:e13ed21befa330a53d787ca53636b02327ecfabc6f20395d34811a8048ffd467",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "b2b63effa085ce6b93cbb39d6721b9385d8e5cdd"
+   "checked_at": "2026-12-13T19:40:01+00:00",
+   "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "yz8rlayw8dmijfli4qdz7judtuacpuhz0nt5o4ylmyy": {
    "status": "upstream_changed",
@@ -52756,7 +52773,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:d311dce06a0715587abb25f7a28d946111b55d8439697d75e047f8a5a3cd3e79",
-   "checked_at": "2026-12-06T13:50:23+00:00",
+   "checked_at": "2026-12-13T19:40:01+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-csrf",
    "description": "Hunting skill for csrf vulnerabilities. Built from 15 public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled (Stripe Dashboard $5,000), path-traversal CSRF-token bypass (GitHub Enterprise CVE-2022-23732 $10k), Origin-omission bypass (TikTok $2,500), OAuth-state null-byte (Streamlabs), WebSocket CSRF / CSWSH (Coda), default-SameSite email-change → ATO (YoYo Games $400), social-account-link CSRF (HackerOne), JSON-CSRF via text/plain on email-change (TikTok $500). Use when hunting modern CSRF — heavy emphasis on chain-to-ATO patterns."

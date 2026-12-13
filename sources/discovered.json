@@ -1,7 +1,7 @@
 {
-  "discovered_at": "2026-12-12T14:27:48.844870Z",
+  "discovered_at": "2026-12-13T12:31:13.799386Z",
   "total_repos": 300,
-  "total_skills": 64,
+  "total_skills": 80,
   "scanned_repos": 300,
   "limits": {
     "max_repos": 300,
@@ -74,6 +74,7 @@
     "REMvisual/claude-handoff",
     "Ryze-AI-Adgent/marketing-engineering-skills",
     "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "SamurAIGPT/Generative-Media-Skills",
     "ScrapeCreators/social-media-research-skills",
     "SeamanSpiral/crash-plan",
     "ShadowSwaps/REA-Reconstruction-Companion",
@@ -84,7 +85,7 @@
     "VikashLoomba/copilot-mcp",
     "Vincentwei1021/video-shotcraft",
     "Vitorlindo201/Themata-Claude-Scribe",
-    "VoltAgent/awesome-agent-skills",
+    "VoltAgent/claude-code-skills",
     "Weizhena/Deep-Research-skills",
     "WenyuChiou/awesome-agentic-ai-zh",
     "XiaoMaColtAI/math-modeling-skill",
@@ -92,7 +93,6 @@
     "aaddrick/attention-control",
     "aaddrick/building-with-typesafe-jev",
     "actionow-ai/c2c_img",
-    "activeloopai/hivemind",
     "adamentwistle/fable-skills",
     "addyosmani/web-quality-skills",
     "adityaarsharma/youtube-marketing-skills",
@@ -184,6 +184,7 @@
     "glitternetwork/pinme",
     "google/elephant-goldfish-model",
     "gosom/google-maps-scraper",
+    "gulucaptain/Best-Paper-Writing-Skill",
     "haddock-development/claude-reflect-system",
     "haidrrrry/claude-remotion-skill",
     "hqhq1025/skill-optimizer",
@@ -221,7 +222,6 @@
     "lufox-digital/claude-code-marketplace",
     "majiayu000/spellbook",
     "marketingjuliancongdanh79-pixel/skill-generator",
-    "matteotitta/repo-structure-in-house",
     "mattgierhart/PRD-driven-context-engineering",
     "me2resh/apexyard",
     "meshy-dev/meshy-3d-agent",
@@ -272,12 +272,12 @@
     "shifulegend/claude-ready",
     "sickn33/agentic-awesome-skills",
     "slimeglitch/gryffin-calorai-ventus",
+    "sno-ai/agent-skills",
     "sno-ai/sno-station",
-    "sno-ai/sno-station-skills",
     "soyenriquerocha/skill-vault",
     "specstoryai/getspecstory",
     "sunchaokun/PPT-Design-Skill",
-    "syahiidkamil/Software-Engineer-AI-Agent-Atlas",
+    "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
     "tamtom/play-console-cli",
     "tance-mang/chinese-webnovel-skills",
     "taxueseek/argo",
@@ -314,260 +314,324 @@
   ],
   "skills": [
     {
-      "repo": "EL4CTEO/blender-skills",
-      "path": "skills/blender-compositing/SKILL.md"
+      "repo": "kjagsadvisors/keeran.ai",
+      "path": "cut-notes/SKILL.md"
     },
     {
-      "repo": "EL4CTEO/blender-skills",
-      "path": "skills/blender-interchange-qa/SKILL.md"
+      "repo": "kjagsadvisors/keeran.ai",
+      "path": "screen-hop/SKILL.md"
     },
     {
-      "repo": "EL4CTEO/blender-skills",
-      "path": "skills/blender-camera-framing/SKILL.md"
+      "repo": "kjagsadvisors/keeran.ai",
+      "path": "flight-year/SKILL.md"
     },
     {
-      "repo": "EL4CTEO/blender-skills",
-      "path": "skills/blender-gaussian-splats/SKILL.md"
+      "repo": "paperclipai/paperclip",
+      "path": ".agents/skills/paperclip-records/SKILL.md"
     },
     {
-      "repo": "JasonColapietro/suede-creator-skills",
-      "path": "skills/suede-v2-simplifier/SKILL.md"
+      "repo": "paperclipai/paperclip",
+      "path": ".agents/skills/paperclip-model-records-interview/SKILL.md"
     },
     {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-retail/skills/cre-retail/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-development/skills/cre-development/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-office-industrial/skills/cre-office/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-capital-markets/skills/cre-brokerage/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-acquisitions/skills/cre-underwriting/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-acquisitions/skills/cre-due-diligence/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-lender-credit/skills/cre-lender-credit/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-office-industrial/skills/cre-industrial/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-financing-legal-closing/skills/cre-legal/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-capital-markets/skills/cre-capital-markets/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-acquisitions/skills/cre-document-ingestion/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-financing-legal-closing/skills/cre-closing/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-asset-management/skills/cre-asset-management/SKILL.md"
-    },
-    {
-      "repo": "ahacker-1/cre-agent-skills",
-      "path": "plugins/aicn-cre-financing-legal-closing/skills/cre-financing/SKILL.md"
-    },
-    {
-      "repo": "amElnagdy/delegate-skills",
-      "path": "skills/trae-delegate/SKILL.md"
-    },
-    {
-      "repo": "arjun988/blender-skills",
-      "path": ".cursor/skills/meshy-3d/SKILL.md"
-    },
-    {
-      "repo": "arjun988/blender-skills",
-      "path": ".claude/skills/meshy-3d/SKILL.md"
-    },
-    {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "path": "skills/competitive-matrix/SKILL.md"
-    },
-    {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "path": "skills/now-next-later-roadmap/SKILL.md"
-    },
-    {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "path": "plugins/storymap/skills/storyboard/SKILL.md"
-    },
-    {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "path": "plugins/storymap/skills/user-story/SKILL.md"
-    },
-    {
-      "repo": "deanpeters/Product-Manager-Skills",
-      "path": "plugins/storymap/skills/proto-persona/SKILL.md"
-    },
-    {
-      "repo": "existential-birds/beagle",
-      "path": "skills/review-evals/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/firecrawl-claude-plugin",
-      "path": "skills/shopping/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/skills",
-      "path": "skills/alexandria/fresh-job-search/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/skills",
-      "path": "skills/alexandria/national-park-trip-plan/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/skills",
-      "path": "skills/alexandria/creator-outlier-research/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/skills",
-      "path": "skills/alexandria/website-seo-health-check/SKILL.md"
-    },
-    {
-      "repo": "firecrawl/skills",
-      "path": "skills/alexandria/music-discovery-from-charts/SKILL.md"
-    },
-    {
-      "repo": "google/elephant-goldfish-model",
-      "path": "skills/egm/SKILL.md"
-    },
-    {
-      "repo": "majiayu000/spellbook",
-      "path": "skills/weekly/SKILL.md"
-    },
-    {
-      "repo": "majiayu000/spellbook",
-      "path": "skills/push-all/SKILL.md"
-    },
-    {
-      "repo": "majiayu000/spellbook",
-      "path": "skills/brainstorming/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "skills/moai/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-seo/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-secops/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-meta-harness/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-foundation-cc/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-workflow-loop/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-ui-polish/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-domain-backend/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-harness-learner/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-domain-humanize/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-domain-frontend/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-supply-chain/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-llm-security/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-api-patterns/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-git-workflow/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-domain-design-dna/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-react-patterns/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-owasp-checklist/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-ref-cross-model-audit/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-domain-svg-infographic/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "templates/bundle-packs/.claude/skills/moai-workflow-docs-claim-check/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "tests/fixtures/skills/no-license/SKILL.md"
-    },
-    {
-      "repo": "modu-ai/moai-adk",
-      "path": "tests/fixtures/skills/with-license/SKILL.md"
+      "repo": "rohitg00/pro-workflow",
+      "path": "skills/module-map/SKILL.md"
     },
     {
       "repo": "sickn33/agentic-awesome-skills",
-      "path": "skills/trtc/SKILL.md"
+      "path": "skills/rpg/SKILL.md"
     },
     {
-      "repo": "sno-ai/sno-station-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "path": "skills/manim/SKILL.md"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "path": "skills/puzzle/SKILL.md"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "path": "skills/sculta/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/medic/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/sno-cli/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/ts-coder/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/rust-coder/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/python-coder/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/reach/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/handoff/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/peer-review/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/less-is-more/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/deliver/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/charter/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/tag-team/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/join-talk/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/H-reporting-and-visibility/away-brief/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/charter/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/shellscript-coder/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/heartbeat/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/cos/skills/cos/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/ts-coder/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/codex-coder/overlay/codex/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/H-reporting-and-visibility/catch-report/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl-env/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/rotate-agent/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/rust-coder/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/R-recursive-self-improvement/rem-reflect/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/M-build-and-rollout/codex-coder/overlay/claude/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl-audit/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
       "path": "skills/T-delegation-and-work-orders/think-deeper/skill/SKILL.md"
     },
     {
-      "repo": "wshobson/agents",
-      "path": "plugins/motion-design/skills/shot-sheet-qc/SKILL.md"
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl-watch/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/owner-intent-audit/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/python-coder/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/less-is-more/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/cos/skills/cos-watch/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/agentic-walkthrough/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/e2e/skills/e2e-red-triage/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl-analyze/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/e2e-red-triage/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/cos/skills/cos-review/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/cos/skills/cos-evolve/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/T-delegation-and-work-orders/pl/skills/pl-dispatch/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/shellscript-coder/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/first-principles-review/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/owner-intent-audit/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/H-reporting-and-visibility/agentic-time-estimate/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/agentic-walkthrough/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/cross-vendor-security-audit/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/S-communication-and-handoff/subscription-quota-check/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/first-principles-review/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/e2e/skills/e2e-environment-preflight/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/e2e-environment-preflight/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "skills/J-peer-review-and-audit/test-writer/skill/SKILL.md"
+    },
+    {
+      "repo": "sno-ai/agent-skills",
+      "path": "plugins/sno-agent-skills-standalone/skills/test-writer/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/deploy/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/shadcn/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/grill-me/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/free-will/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/cross-model/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/find-skills/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/human-writing/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/skill-creator/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/playwright-cli/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/frontend-design/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/abstraction-power/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/adversarial-review/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/super-ui-ux-design/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/super-product-owner/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/learning-from-mistakes/SKILL.md"
+    },
+    {
+      "repo": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+      "path": ".claude/skills/supabase-postgres-best-practices/SKILL.md"
+    },
+    {
+      "repo": "thedotmack/claude-mem",
+      "path": "plugin/skills/codex-setup/SKILL.md"
     }
   ]
 }

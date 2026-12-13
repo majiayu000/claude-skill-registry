@@ -22,6 +22,7 @@ import urllib.request
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from listed_skills import source_identity  # noqa: E402
 from utils import classify_license, normalize_repo  # noqa: E402
 
 COMMUNITY = Path(__file__).resolve().parent.parent / "sources" / "community.json"
@@ -181,8 +182,15 @@ def build_rows(form: dict[str, str]) -> tuple[list[dict], list[str]]:
 def append_rows(rows: list[dict]) -> list[dict]:
     """Append rows, one JSON object per line like the existing file; skip known repo+path."""
     text = COMMUNITY.read_text()
-    existing = {(s["repo"].lower(), s.get("path", "")) for s in json.loads(text)["skills"]}
-    fresh = [r for r in rows if (r["repo"].lower(), r["path"]) not in existing]
+    # Intake keys on repo and path, not a branch or revision. Match the catalog's
+    # root and directory/SKILL.md aliases without rewriting reviewed rows.
+    existing = {source_identity(s)[:2] for s in json.loads(text)["skills"]}
+    fresh = []
+    for row in rows:
+        key = source_identity(row)[:2]
+        if key not in existing:
+            existing.add(key)
+            fresh.append(row)
     if not fresh:
         return []
     tail = "\n  ]\n}"
@@ -209,7 +217,7 @@ def main() -> int:
     if skipped:
         notes.append(f"{skipped} row(s) already in community.json were skipped.")
     if not added:
-        print("Nothing to add: every submitted skill is already listed.")
+        print("Nothing to add: every submitted source is already in community.json.")
         return 3
     listing = "\n".join(f"- `{r['name']}` ({r['path']})" for r in added)
     args.body_out.write_text(
@@ -217,7 +225,9 @@ def main() -> int:
         "descriptions come from the issue (multi-skill submissions add each SKILL.md's first sentence), "
         "and `tags` are left empty for the reviewer.\n\n"
         + "\n".join(f"- {n}" for n in notes)
-        + f"\n\n{listing}\n\nCloses #{args.issue}\n"
+        + f"\n\n{listing}\n\n"
+        + f"Keep #{args.issue} open after merge. Verify the archive and public catalog "
+        "against the reviewed commit before closing the issue.\n"
     )
     print("\n".join(notes))
     return 0

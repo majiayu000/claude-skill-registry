@@ -1,5 +1,6 @@
 import base64
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -108,5 +109,56 @@ def test_main_appends_new_rows_once(monkeypatch, tmp_path):
     assert intake.main() == 0
     skills = json.loads(community.read_text())["skills"]
     assert [s["name"] for s in skills] == ["old", "alpha", "b"]
-    assert "Closes #7" in body.read_text()
+    report = body.read_text()
+    assert not re.search(r"(?i)\b(?:close[sd]?|fix(?:es|ed)?|resolve[sd]?):?\s+#\d+\b", report)
+    assert "Keep #7 open after merge." in report
+    assert "Verify the archive and public catalog" in report
+    assert f"Pinned `owner/repo` at `{SHA}`" in report
     assert intake.main() == 3
+
+
+def test_main_skips_file_aliases_without_replacing_reviewed_pins(monkeypatch, tmp_path, capsys):
+    community = tmp_path / "community.json"
+    old = {
+        "name": "alpha", "repo": "Owner/Repo", "path": "skills/a/SKILL.md",
+        "source_url": f"https://github.com/Owner/Repo/blob/{'b' * 40}/skills/a/SKILL.md",
+    }
+    community.write_text(json.dumps({"skills": [old]}, indent=2) + "\n")
+    monkeypatch.setattr(intake, "COMMUNITY", community)
+    monkeypatch.setattr(intake, "api", fake_api(["skills/a/SKILL.md", "skills/b/SKILL.md"]))
+    body = tmp_path / "pr.md"
+    argv = ["intake_from_issue.py", "--repo", "reg/core", "--issue", "7", "--body-out", str(body)]
+    monkeypatch.setattr(intake.sys, "argv", argv)
+
+    assert intake.main() == 0
+    saved = community.read_text()
+    reviewed, added = json.loads(saved)["skills"]
+    assert reviewed == old
+    assert added["path"] == "skills/b"
+    assert "1 row(s) already in community.json were skipped." in body.read_text()
+    assert "- `alpha`" not in body.read_text()
+    assert "- `b` (skills/b)" in body.read_text()
+
+    assert intake.main() == 3
+    assert community.read_text() == saved
+    assert "every submitted source is already in community.json" in capsys.readouterr().out
+
+
+def test_append_rows_matches_root_aliases_and_keeps_distinct_sources(monkeypatch, tmp_path):
+    community = tmp_path / "community.json"
+    original = [
+        {"repo": "owner/root", "path": ""},
+        {"repo": "owner/other", "path": "."},
+        {"repo": "owner/repo", "path": "skills/Example"},
+    ]
+    community.write_text(json.dumps({"skills": original}, indent=2) + "\n")
+    monkeypatch.setattr(intake, "COMMUNITY", community)
+    fresh = [{"repo": "owner/repo", "path": "skills/example"}, {"repo": "owner/new", "path": "SKILL.md"}]
+    submitted = [
+        {"repo": "Owner/Root", "path": "SKILL.md"},
+        {"repo": "owner/other", "path": "SKILL.md"},
+        *fresh,
+        {"repo": "owner/repo", "path": "skills/example/SKILL.md"},
+    ]
+    assert intake.append_rows(submitted) == fresh
+    assert json.loads(community.read_text())["skills"] == original + fresh

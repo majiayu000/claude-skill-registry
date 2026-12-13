@@ -113,6 +113,23 @@ intake with the redistribution and security requirements below. Changes to the
 listed catalog require maintainer review; the existing community append-only
 and retirement policy continues to apply to `sources/community.json`.
 
+## Linking an intake issue
+
+Link each submission with `Refs #NUMBER`, replacing `NUMBER` with the issue
+number. Avoid closing keywords in the PR description and commit messages:
+merging source rows does not publish them.
+
+Before closing an issue as published, link to the public result and verify
+each accepted entry:
+
+- `sources/community.json`: compare the archive metadata and public catalog
+  entry with the reviewed repository, path and any pinned revision.
+- `sources/listed.json`: check the **Listed only** label and upstream link
+  in the public catalog. A listing does not require an archive.
+
+For a partial intake, list the outstanding entries and keep the issue open
+while they are under review.
+
 ## How to Correct an Existing Archived Skill
 
 The public `claude-skill-registry` repository is the browsing and compatibility

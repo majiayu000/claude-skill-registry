@@ -3705,6 +3705,18 @@
    "checked_at": "2026-12-14T09:22:05+00:00",
    "commit": "9339634d2decf8ac11d5c23866e0a9b05110d895"
   },
+  "3iyz0e2oylbcvrsei1m-fgvkwirhfwjwlecopyzwamk": {
+   "status": "pinned",
+   "path": ".claude/skills/ilspy-decompile/SKILL.md",
+   "archive_path": "development/ilspy-decompile-miloszkrajewski-k4os-orleans-nats/SKILL.md",
+   "repo": "MiloszKrajewski/K4os.Orleans.NATS",
+   "branch": "main",
+   "digest": "sha256:aed579dde8ab8bcfe151983ce66100d39f146061c653148fc7bb237a6a20db21",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "e2c2fe343b931cb4b172d93b180d9efc90478751",
+   "name": "ilspy-decompile",
+   "description": "Understand implementation details of .NET code by decompiling assemblies. Use when you want to see how a .NET API works internally, inspect NuGet package source, view framework implementation, or understand compiled .NET binaries."
+  },
   "3izg-d3cxx4b8rqyah80joebbwadwwd84u7sjhlynoa": {
    "status": "bundled_files",
    "path": ".agents/skills/teach/SKILL.md",
@@ -5328,18 +5340,6 @@
    "digest": "sha256:4f57bee039da76c70ad742f1510f6a0ca313939475e317f2b719a47f891af1a4",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
-  "5kswzpftzssn-akn8crc7pnrgb4wswknuccue-nc1wk": {
-   "status": "pinned",
-   "path": ".agents/skills/android-kotlin/SKILL.md",
-   "archive_path": "data/android-kotlin/SKILL.md",
-   "repo": "pythoninthegrasses/lunchjs",
-   "branch": "main",
-   "digest": "sha256:493ec1c27caed122871f389802935ab99fcab24eecbfb088e34edc3feda16a3a",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "784520b63af301a40707663a9e2ab44c81a3271f",
-   "name": "android-kotlin",
-   "description": "Android Kotlin development with Coroutines, Jetpack Compose, Hilt, and MockK testing"
-  },
   "5kvaqwuwknmx6r-zjbi3zzodqw_wk-gle6huefen-su": {
    "status": "ambiguous",
    "archive_path": "ai-ml/llm-prompt-optimizer-yanacuti1121-yana-ai-2/SKILL.md",
@@ -5622,18 +5622,6 @@
    "branch": "main",
    "digest": "sha256:ef69b5d9e4ada9c4c8d66b320b3a0e05d9273506402f70f29a7fd6a33bddf061",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "5xzjluxxl7qt7e597tvz9jv6irfvqjqg0ccdmbzaow8": {
-   "status": "pinned",
-   "path": "skills/atlas-ledger/SKILL.md",
-   "archive_path": "other/atlas-ledger-anubis-studios-white-label/SKILL.md",
-   "repo": "Anubis-studios/White-label",
-   "branch": "main",
-   "digest": "sha256:9f3f7dd857e3064b92c47ed55eb689bbad46e586c422beb39ad82fa922cf22f3",
-   "checked_at": "2026-12-13T19:40:01+00:00",
-   "commit": "a3072641b750a1fb2f6ce695a5f984ea3d4c3ec1",
-   "name": "atlas-ledger",
-   "description": "Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mistake. Distills drift into WHEN/DON'T/INSTEAD clauses, writes to Atlas.md after confirmation."
   },
   "5yqsawh_piz6jauk7wftuibtrii_rfc9lcvlap11j_c": {
    "status": "bundled_files",
@@ -12771,6 +12759,18 @@
    "name": "threejs-loaders",
    "description": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL."
   },
+  "brtknezvtm9-r_djzx78byc4gumqnwfyojuyh1w2vxg": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-apply-change/SKILL.md",
+   "archive_path": "productivity/openspec-apply-change-robincodes-sandbox-liminal-advent-calen/SKILL.md",
+   "repo": "Robincodes-Sandbox/liminal-advent-calendar",
+   "branch": "master",
+   "digest": "sha256:d988fc94a0b5272f283fad6a4b5b8c32dd242f39185a1463c2e36618357e7593",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "ccf3d943754b6f68d061323c0e27b8e664ea883a",
+   "name": "openspec-apply-change",
+   "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks."
+  },
   "bs7xgg2qkz_pl1wdffbk8jr6utnwhqqhsltqc5ilazu": {
    "status": "bundled_files",
    "path": ".claude/skills/seo-local/SKILL.md",
@@ -13340,6 +13340,16 @@
    "digest": "sha256:0e0786fe996fa78083facfa45d501c3914ce4eaea37c8e7ce15e398095ba2d90",
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "e71c2b6c21e99085bcd6e338b6f3af7a5b37a18c"
+  },
+  "c9ssirk85ee8bef_ejllnj8e3jijqq19yc8kzb6ijaw": {
+   "status": "bundled_files",
+   "path": "skills/crisanmm/dupe/SKILL.md",
+   "archive_path": "other/dupe-trompetilla-skills/SKILL.md",
+   "repo": "Trompetilla/Skills",
+   "branch": "main",
+   "digest": "sha256:a115ed8edd86ef0a17c872ade663e8bc96a111c2ea7b72d0fa90a6cd1c2e9290",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
   "c9yfehrlsf-f4qyufn987ncvswbk4x16zx_kpy_4jkw": {
    "status": "ambiguous",
@@ -16563,14 +16573,6 @@
    "digest": "sha256:2d1c74dc57b664c5786b8fd8ff157085945de957c778235f0f33317e43c754fc",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "ecd11wfv47b9ecyylt7o5po4pgb8oih87ncrgx7nwcq": {
-   "status": "upstream_changed",
-   "archive_path": "data/analyzing-nft-rarity/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:fbbabf93783625baee1843756b85f9e925aba0ce0916829e0969cf0d5d8877b0",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "ecfadw1pm4aafcbtqujahhz9pjfiadxqxsqujzqfotk": {
    "status": "ambiguous",
    "archive_path": "devops/deploying-cloud-k8s-abdullahmalik17-hacathan-2-2/SKILL.md",
@@ -16670,16 +16672,6 @@
    "branch": "main",
    "digest": "sha256:2c8a7b1110a7c8d9f659a26f34db3cb774c592ca89c928df6d71255aa3eaafc6",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "ee4c9ltzgs8adda8fm86kj5ifqgc4obr7zkbspyr4zi": {
-   "status": "bundled_files",
-   "path": ".claude/skills/android-design-guidelines/SKILL.md",
-   "archive_path": "other/android-design-guidelines/SKILL.md",
-   "repo": "MrWyvernnn/Project-Morro",
-   "branch": "main",
-   "digest": "sha256:403458e7700c7aabf5f7096151065de38619ec58648a011dc6a9c7900f7f02e3",
-   "checked_at": "2026-12-07T19:06:58+00:00",
-   "commit": "0f1a3e8f3e729c5ee8d88c56a04708e496e1d21b"
   },
   "eeafl-9mkiqyg-i8h1av2x4myluv1-abybeyqpisvlk": {
    "status": "bundled_files",
@@ -20006,6 +19998,16 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
   },
+  "gd6qn_ndde_kaynks29wf3lzec8u4a_ejzvkin6h-5i": {
+   "status": "bundled_files",
+   "path": "packages/plugins/figma/skills/figma-code-connect/SKILL.md",
+   "archive_path": "design/figma-code-connect-danie2022157-ui-onethy-code/SKILL.md",
+   "repo": "danie2022157-ui/onethy-code",
+   "branch": "main",
+   "digest": "sha256:87af3996edb167d6aa3c044cb1bbb6a0d8e2d631c731bb896b1e1e8669640415",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "87b9c3a046faaf35796ff3b6b2e0dc9555221e37"
+  },
   "gdez4lg6wmpur3-ekwabnn25mewndcjrdnjvsvh4ls0": {
    "status": "upstream_changed",
    "archive_path": "development/gui-tools/SKILL.md",
@@ -21497,18 +21499,6 @@
    "branch": "main",
    "digest": "sha256:11cde65d1586a68256ed97011a69970b72ce4d170a9ba09669305883f914c16f",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "h6kijlk6phacomqfhxdcho1xklxdbonsdfsorabvxi8": {
-   "status": "pinned",
-   "path": "skills/analyze/SKILL.md",
-   "archive_path": "other/analyze-id-2-old-one/SKILL.md",
-   "repo": "id-2/old-one",
-   "branch": "main",
-   "digest": "sha256:3f64b3f5b888a75e9d6d043b3b87b6961cc780a997ee22f44d77dbb1716dcae5",
-   "checked_at": "2026-12-10T16:59:06+00:00",
-   "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
-   "name": "analyze",
-   "description": "Run read-only deep repository analysis and return a ranked synthesis with explicit confidence, concrete file references, and clear evidence-vs-inference boundaries. Use when a user says 'analyze', 'investigate', 'why does', 'what's causing', or needs grounded cross-file explanation before any changes are proposed."
   },
   "h7efbs0wv9kq0yf_t3bcywgrdd5qzybmdki8kwmewvc": {
    "status": "pinned",
@@ -25052,6 +25042,14 @@
    "checked_at": "2026-12-14T09:22:05+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3"
   },
+  "j_dutnmvzv6wiaegnda2y1shukrisx1r2f7gjajtubm": {
+   "status": "ambiguous",
+   "archive_path": "other/create-site-shaz-norc-aem-eds-2/SKILL.md",
+   "repo": "shaz-norc/aem-eds",
+   "branch": "main",
+   "digest": "sha256:2c4ac57294e9177aaee1512603100b1dc6fb250d019ea21dc52950f95c964685",
+   "checked_at": "2026-12-14T15:38:47+00:00"
+  },
   "j_lkscvz2ihesafvmj6lyl8aigqixudkit661kxlkiy": {
    "status": "bundled_files",
    "path": ".claude/skills/om-auto-update-changelog/SKILL.md",
@@ -25244,6 +25242,18 @@
    "digest": "sha256:b00cf8d94271015ef0ed4673465a3b8fde41f27c9e1e2c1046c18267293c5cfe",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "b0fc9e2358eda206570a01f4e016e0ead277233e"
+  },
+  "jcy6dcpoovzz2nz_tbhw-60gkskxdk-su8io7obrwto": {
+   "status": "pinned",
+   "path": "skills/atlas-ledger/SKILL.md",
+   "archive_path": "other/atlas-ledger-prasanth595-agentic-awesome-skil/SKILL.md",
+   "repo": "Prasanth595/agentic-awesome-skills",
+   "branch": "main",
+   "digest": "sha256:9f3f7dd857e3064b92c47ed55eb689bbad46e586c422beb39ad82fa922cf22f3",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "bbc23d18a5d4a680c3017fc9eed88d5e0dcd040e",
+   "name": "atlas-ledger",
+   "description": "Companion to atlas-contract. Auto-invoked by its Final Audit on caught drift; also use after Post Reviews or user requests to record a mistake. Distills drift into WHEN/DON'T/INSTEAD clauses, writes to Atlas.md after confirmation."
   },
   "jdgcahsfdwfp6leo0ifmwwnbs0jobga7ywixckvybsq": {
    "status": "ambiguous",
@@ -28599,6 +28609,16 @@
    "name": "flux-2-klein",
    "description": "Generate images with Flux 2 Klein (Black Forest Labs' distilled fast variant of Flux 2) on RunComfy — bundled with the model's documented prompting patterns so the skill gets sharper output than naive prompting against the same model. Documents Flux 2 Klein's strengths (sub-second latency, multi-reference brand styling, declarative subject-first prompts), the step-count strategy (4–8 for fast iteration, ~25 for polish), the 9B vs 4B variant trade-off, and when to route to Flux 2 Pro / Seedream 5 / GPT Image 2 instead. Calls `runcomfy run blackforestlabs/flux-2-klein/9b/text-to-image` (or `/4b/`) through the local RunComfy CLI. Triggers on \"flux 2 klein\", \"flux-2-klein\", \"flux klein\", \"BFL flux 2\", or any explicit ask to generate with this model."
   },
+  "lg3mqw9en_aph3nklbuokzhq3zecp9uehryy3pe4vos": {
+   "status": "bundled_files",
+   "path": "skills/jeffaf/spacex/SKILL.md",
+   "archive_path": "bash/spacex/SKILL.md",
+   "repo": "Trompetilla/Skills",
+   "branch": "main",
+   "digest": "sha256:040fa79f1a1c47dd414bf9cc311a99e2c87f1193da86605b102b511e4645e611",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "a4277979986e03177b86838f836c5d69c11e8052"
+  },
   "lg9um35kuiidfjaooqsr7m63ugpw1lnjxvtvbuokwl0": {
    "status": "pinned",
    "path": ".claude/skills/tldr-deep/SKILL.md",
@@ -29206,14 +29226,6 @@
    "commit": "e71c2b6c21e99085bcd6e338b6f3af7a5b37a18c",
    "name": "apple-hig",
    "description": "Apple Human Interface Guidelines as 14 agent skills covering platforms, foundations, components, patterns, inputs, and technologies for iOS, macOS, visionOS, watchOS, and tvOS."
-  },
-  "lqfgfqjqfep9zvrssazwuje1wwlfocx2-_h-nkagp4o": {
-   "status": "invalid_frontmatter",
-   "archive_path": "analysis/analyzing-deeply-rysweet-azurehaymaker/SKILL.md",
-   "repo": "rysweet/AzureHayMaker",
-   "branch": "main",
-   "digest": "sha256:471c7a3052a3e32251d0598b5a35a31a634a1c0dccc6a8ba2d7ffcf2cb9423e9",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "lqjs8cnxxguyemfifymm9rhltxgmmplw9i1gdbiw5ge": {
    "status": "upstream_changed",
@@ -29910,6 +29922,14 @@
    "name": "design-review",
    "description": "Designer Who Codes: visual audit then fixes with atomic commits and before/after screenshots. Useful for tightening shipped UI before launch."
   },
+  "m8ajesj8u3ig0sxwntkadlf3mevibsqikhs0bqhhuym": {
+   "status": "ambiguous",
+   "archive_path": "other/time-ledger-prasanth595-agentic-awesome-skil/SKILL.md",
+   "repo": "Prasanth595/agentic-awesome-skills",
+   "branch": "main",
+   "digest": "sha256:96aef97e35d1becb1c669baa842ac8dd3d6c4ca598304331d6a65a5faa89db13",
+   "checked_at": "2026-12-14T15:38:47+00:00"
+  },
   "m8b2ypmb7e0a1fooiqtxxwqr3l28sou8gy0xwecx_1u": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -30303,6 +30323,16 @@
    "branch": "main",
    "digest": "sha256:98977ec8976857ca1eff7f5542a47cfe6eccde69668d15de28031047f6b4f389",
    "checked_at": "2026-12-07T19:06:58+00:00"
+  },
+  "mgriegzgt_wnizxqrmaf4aygklkufl5cs19dx3tc8s8": {
+   "status": "bundled_files",
+   "path": ".claude/skills/improve-ui/SKILL.md",
+   "archive_path": "design/improve-ui-royincog-prism/SKILL.md",
+   "repo": "Royincog/prism",
+   "branch": "main",
+   "digest": "sha256:fa2ac808f6d9dab7bb3620880b014d2c18e227e5b006102856038096e573e69a",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "b869b42eada803fd4fbe016912613fcda8cd9313"
   },
   "mgtekkvryca7uotvkvv1n9mzt3ebmatfrak9ll34vpi": {
    "status": "pinned",
@@ -30710,6 +30740,14 @@
    "commit": "615d69ab2dbb42c5921eaf62198dea8876f031af",
    "name": "asset-spec",
    "description": "Per-asset visual specs plus AI generation prompts from GDDs and character profiles. After the art bible."
+  },
+  "mokgarulcpwv-jty1jxnc9eojxj2na6km-gsnlrfsoc": {
+   "status": "ambiguous",
+   "archive_path": "quality/code-review-shaz-norc-aem-eds/SKILL.md",
+   "repo": "shaz-norc/aem-eds",
+   "branch": "main",
+   "digest": "sha256:0c74e18475e55a271a839648b1543c4beb053a4928dd88e6fabe92764bf5ed8f",
+   "checked_at": "2026-12-14T15:38:47+00:00"
   },
   "moq7vvytbglgvk7dthj2natefnggjfg-mz6iezatyce": {
    "status": "pinned",
@@ -32421,14 +32459,6 @@
    "digest": "sha256:28af0856bb45c86b3ac4f82777ad97bd7f71d2f63871f005d9f05cb50dc4f35d",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "npbfvwp7poqzxmp33bwirxap8sy0dnqj8wz6ioisgui": {
-   "status": "ambiguous",
-   "archive_path": "forensics/analyzing-bootkit-and-rootkit-samples-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:a5552b1eeb43406f0f45a2aaebfb3d606aa09e15534fcc89908989b140ff36b0",
-   "checked_at": "2026-12-10T16:59:06+00:00"
-  },
   "npbo64uajeupsvct5fw7zscq-nmfcg03reuvxdiy_lc": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-deployment-execution/SKILL.md",
@@ -32938,16 +32968,6 @@
    "branch": "main",
    "digest": "sha256:7032773bcd09d04f5d4038b707362c52699265fb5527765daefb8ed950528efd",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "nz8u9bjepggzor-zahxjzhsxmknq-avtrxt08vdh9gq": {
-   "status": "bundled_files",
-   "path": "skills/global/personal/anatomy/SKILL.md",
-   "archive_path": "development/anatomy-edheltzel-do-skills/SKILL.md",
-   "repo": "edheltzel/Do-Skills",
-   "branch": "master",
-   "digest": "sha256:4e7fa2def3faa7c00bab20cfca49fa0bc66fd74e0febba8cd51037c5da98cbfa",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
   },
   "nzfnyxenhdwcasi5t2ineewvlfngrvgcwehphusvfiq": {
    "status": "bundled_files",
@@ -35977,6 +35997,14 @@
    "name": "meta",
    "description": "Execute Claude Code commands in the telegram_agent project directory. Use when the user wants to work on the telegram agent itself, fix bugs, add features, or modify the bot code. This is a COMMAND HANDLER, not a script executor."
   },
+  "pp-sedkqybvh0s3bmt0qz2vc2mvbbpr_hlg8fcvinvg": {
+   "status": "ambiguous",
+   "archive_path": "other/brand-setup-shaz-norc-aem-eds-2/SKILL.md",
+   "repo": "shaz-norc/aem-eds",
+   "branch": "main",
+   "digest": "sha256:4974def043363df052b53c6a949795aafec4f343e0f92a1a0079cb16e7a5be1f",
+   "checked_at": "2026-12-14T15:38:47+00:00"
+  },
   "ppazfoxvgvj44cbwwqzthkrhavpb595xgul2jo-grg4": {
    "status": "tree_truncated",
    "archive_path": "integration/goplaces/SKILL.md",
@@ -36080,14 +36108,6 @@
    "commit": "980611782994e23720a1fbe233541a72c2fde19a",
    "name": "debugging-and-error-recovery",
    "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing."
-  },
-  "pqou40iozktijsh7bg9dqqtggg5bn3vipzeqdxki7oe": {
-   "status": "upstream_changed",
-   "archive_path": "data/analyze-equations/SKILL.md",
-   "repo": "mvillmow/ProjectOdyssey",
-   "branch": "main",
-   "digest": "sha256:b158cf8dac11ba9a84dffc777a8198f79fec2c1c50f23d0b7ce105c5f84138af",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "pqvxupyo1sdyelprieoycgv6ilv_junuwet7hnsr-nk": {
    "status": "bundled_files",
@@ -37719,14 +37739,6 @@
    "repo": "microsoft/agent-skills",
    "branch": "main",
    "digest": "sha256:4e5672726beb052246400f84c92ca82e4f1aa7cb10a5f33926c9dc62612004a5",
-   "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "qrcwatpzi-1phzdljg_wptdyzcbqw663goikxq5r4yq": {
-   "status": "ambiguous",
-   "archive_path": "design/android-clean-architecture-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:b3f84e98979fb517a4ba6e2ee44d5dd6045133285a51bbc2c892f165fb492563",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
   "qrjgtwx3xrgdxlehrlaifxfzreljjycyjthg_ptsu8u": {
@@ -39864,16 +39876,6 @@
    "branch": "main",
    "digest": "sha256:6e424b8daba26c92a8283cd3e5b35c7b2bc78a0a9fc07821a5939027090b8e43",
    "checked_at": "2026-12-07T19:06:58+00:00"
-  },
-  "s-a__6nmbjqt44eoimgmorpnfwkihv3nlafqrxl5xum": {
-   "status": "bundled_files",
-   "path": "skills/analytics/SKILL.md",
-   "archive_path": "data/analytics/SKILL.md",
-   "repo": "omer-metin/skills-for-antigravity",
-   "branch": "main",
-   "digest": "sha256:ef21caae4349ef42f7452ed11c4366f2bbb9022604874fb03cf76222a739df20",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "e8dcf4e8737921a10088bd5c9eb65e81f74c051f"
   },
   "s-mgqxkswwbonnazpygvlecjowqodm_ayhpowjwymbu": {
    "status": "bundled_files",
@@ -42109,6 +42111,18 @@
    "digest": "sha256:67fec9ca048af1c0780d7c816449b241faa4da68472f25837eb8c4eff51606f7",
    "checked_at": "2026-12-07T19:06:58+00:00"
   },
+  "tdjp8cyittdhzglgzh5dkdklo-plwamhqi1vnetd6yq": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-update-change/SKILL.md",
+   "archive_path": "productivity/openspec-update-change-robincodes-sandbox-liminal-advent-calen/SKILL.md",
+   "repo": "Robincodes-Sandbox/liminal-advent-calendar",
+   "branch": "master",
+   "digest": "sha256:0c76a8e951d64bd9084349b75fd2f1a706f84e88779d3488637c6c0c71960039",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "ccf3d943754b6f68d061323c0e27b8e664ea883a",
+   "name": "openspec-update-change",
+   "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Never edits code."
+  },
   "tdl-pgfj08ljolppiowm5rncvf3k-nblxeflpnchbpq": {
    "status": "pinned",
    "path": ".claude/skills/commit/SKILL.md",
@@ -42391,18 +42405,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
   },
-  "tilmw6dwc827zn6hysipavcvfsmyrsgktikktbt4fn4": {
-   "status": "pinned",
-   "path": ".claude/skills/ux-ui/behavioral-effects/anchoring-effect/SKILL.md",
-   "archive_path": "design/anchoring-effect-vjrivmon-setup-software-ia/SKILL.md",
-   "repo": "vjrivmon/Setup-Software-IA",
-   "branch": "main",
-   "digest": "sha256:92cba604feff9c686dd88342e407a34010663fec63186fdaf7090e41b204e453",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "b5c895079bd4577e4bdd0d9b81565b53090be50d",
-   "name": "anchoring-effect",
-   "description": "La primera información recibida influye en juicios posteriores. Use cuando diseñe pricing, comparaciones, o cualquier contexto donde el orden de información importa."
-  },
   "tilnshjtouw-my4rmsx9vp9_vietv2jq5waarzeagiw": {
    "status": "upstream_changed",
    "archive_path": "devops/gcp-cloud-run/SKILL.md",
@@ -42487,14 +42489,6 @@
    "digest": "sha256:c9312749a57d7f1dcb28d1919dbfce6426c5184d1b6063a649a7f5ddccbeb329",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4c699a67b804da8208fee5c75a6c52aff122c01a"
-  },
-  "tjbwjjbiitf3gzh_dk87fnwdqgkp9jw7dggt13_8ov0": {
-   "status": "upstream_changed",
-   "archive_path": "data/analyzing-user-feedback-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:b6b5243653d841ee7d6772fc6e86e3947cd3d04b13aef48eae24cefd25486c19",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "tjcqbztmdw81ovwmypm-i4hua2xxsy_t2_0iccmkml0": {
    "status": "pinned",
@@ -49220,14 +49214,6 @@
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "9a628f4917581c2e234f1f5893c609c8ce28a151"
   },
-  "xmdynkz2vi78tx5r1m3-nay7yaplv1k4wecbdn-3g94": {
-   "status": "upstream_changed",
-   "archive_path": "data/analyze-code-structure/SKILL.md",
-   "repo": "mvillmow/ProjectOdyssey",
-   "branch": "main",
-   "digest": "sha256:f13554de30dca6939c41f6e8df27be55a6709bd171cf5b3bd94a27351e0deb43",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "xmfgfm3n6cxiuv9vzyky7kp-oe-cffcsxgyhci7r5s8": {
    "status": "pinned",
    "path": "skills/coding/vercel-suite/deploy-to-vercel/SKILL.md",
@@ -50771,14 +50757,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "e71c2b6c21e99085bcd6e338b6f3af7a5b37a18c"
   },
-  "ylpjjyceknroiij460lsmjwpvedyaoihnucw-z5c8kq": {
-   "status": "upstream_changed",
-   "archive_path": "product/ancplua-docs/SKILL.md",
-   "repo": "ANcpLua/ancplua-claude-plugins",
-   "branch": "main",
-   "digest": "sha256:f23f375dbe25e860ac5c45dbc21c52abea54b318bd4c23a574a3e1df7b06e03d",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "yltatp-kfpkvpalxgn6jhqopp31xf48xailckdghkvi": {
    "status": "pinned",
    "path": ".claude/skills/rag-implementation/SKILL.md",
@@ -51267,6 +51245,18 @@
    "digest": "sha256:45c3f62c29eac3de57a93200ea1955555d427ba09a32e92150796faefe5e7785",
    "checked_at": "2026-12-07T19:06:58+00:00",
    "commit": "9a628f4917581c2e234f1f5893c609c8ce28a151"
+  },
+  "yuuiunfyxyj31l2g5b9va_tw2dewhavanqzjzmdfzuu": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-archive-change/SKILL.md",
+   "archive_path": "other/openspec-archive-change-robincodes-sandbox-liminal-advent-calen/SKILL.md",
+   "repo": "Robincodes-Sandbox/liminal-advent-calendar",
+   "branch": "master",
+   "digest": "sha256:3ead2658603c3f703d8368c3a67103198d3a0271b916775a5c0ccb437353f3b1",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "ccf3d943754b6f68d061323c0e27b8e664ea883a",
+   "name": "openspec-archive-change",
+   "description": "Archive a completed change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete."
   },
   "yuv3gg1y9eixylxzcayythis_ysrampgimi8sepexrm": {
    "status": "bundled_files",
@@ -52048,6 +52038,26 @@
    "branch": "main",
    "digest": "sha256:af87c679d04646816dda7e1c238db83ab1979e22508a8c8ecd9b999908485777",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "zdkc4rd64kvp3rwl5jxcjyc1red-n_no_0ybjbzinpo": {
+   "status": "ambiguous",
+   "archive_path": "documents/docs-search-shaz-norc-aem-eds/SKILL.md",
+   "repo": "shaz-norc/aem-eds",
+   "branch": "main",
+   "digest": "sha256:53b87a206b46cc001825cd880b951e0226586bb5caf372f4838943740b45e684",
+   "checked_at": "2026-12-14T15:38:47+00:00"
+  },
+  "zdqooowejhcbfqhbdbsf0rsieof21f2acmdzrmcxnng": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-sync-specs/SKILL.md",
+   "archive_path": "other/openspec-sync-specs-robincodes-sandbox-liminal-advent-calen/SKILL.md",
+   "repo": "Robincodes-Sandbox/liminal-advent-calendar",
+   "branch": "master",
+   "digest": "sha256:ad132986ec76ddf9341f52c693e6b91e0de352e1f4bd47b8050f9c2553505abd",
+   "checked_at": "2026-12-14T15:38:47+00:00",
+   "commit": "ccf3d943754b6f68d061323c0e27b8e664ea883a",
+   "name": "openspec-sync-specs",
+   "description": "Sync delta specs from a change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change."
   },
   "zduubqv5kxrscevi17v0-s-ftfcrneugs1qtbiynhb8": {
    "status": "tree_truncated",

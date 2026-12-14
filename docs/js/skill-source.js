@@ -20,6 +20,15 @@ function parseSkillSource(install, branch = 'main') {
     };
 }
 
+// A copy can have a different publisher from its group's primary source.
+function skillSourceKind(skill, officialOwners, featured = false) {
+    const install = featured ? skill.install : skill.i;
+    if (!officialOwners || skill.missingInstall || typeof install !== 'string') return null;
+    const match = /^([a-z0-9]+(?:-[a-z0-9]+)*)\/([a-z0-9._-]+)(?:\/|$)/i.exec(install);
+    if (!match || /^local$/i.test(match[1]) || match[2] === '.' || match[2] === '..') return null;
+    return officialOwners.has(match[1].toLowerCase()) ? 'official' : 'community';
+}
+
 // Generate proper GitHub URL from install path and branch
 function getGitHubUrl(install, branch = 'main') {
     if (install && install.startsWith('local/')) {

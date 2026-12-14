@@ -10,6 +10,7 @@ if str(SCRIPTS_DIR) not in sys.path:
 
 from build_search_index import build_search_index  # noqa: E402
 from category_taxonomy import get_taxonomy  # noqa: E402
+from official_sources import load_official_owners  # noqa: E402
 
 
 def run_node_harness(script: str, *args: str) -> dict:
@@ -242,6 +243,21 @@ responses.set('search-index-lite.json', {
   assert.strictEqual(delayedElements.leaderboardList.innerHTML, 'Fast category');
   assert.strictEqual(delayedElements.leaderboardStatus.textContent, currentStatus);
 
+  // Reopening the tab calls showLeaderboard() without a new change event.
+  delayedElements.leaderboardCategory = { value: 'dev' };
+  const selected = delayedRunner('dev');
+  const originalRelease = releaseSlow;
+  const reopened = delayedRunner();
+  assert.strictEqual(delayedElements.leaderboardList.innerHTML, '');
+  assert.strictEqual(releaseSlow, originalRelease, 'do not start a duplicate download');
+  releaseSlow([{ n: 'Selected category', r: 10, i: 'dev/skill', b: 'main' }]);
+  await Promise.all([selected, reopened]);
+  assert.strictEqual(delayedElements.leaderboardList.innerHTML, 'Selected category');
+  assert.match(delayedElements.leaderboardStatus.textContent, /category part/);
+  delayedElements.leaderboardCategory.value = '';
+  await delayedRunner();
+  assert.strictEqual(delayedElements.leaderboardList.innerHTML, 'Featured AFeatured B');
+
   responses.set('search-index.json', {
     schema_version: 1, total_count: 4, t: 4, v: 'full', deprecated_full_payload: true,
     message: 'Full search payload moved to shards', manifest: 'search-index-manifest.json',
@@ -388,6 +404,8 @@ def test_generated_full_index_uses_lite_stable_key_winners(tmp_path):
     ]
 
     stats = build_search_index(duplicate_skills, output_dir)
+    published = json.loads((output_dir / "stats.json").read_text())
+    assert published["official_source_owners"] == sorted(load_official_owners())
     manifest = json.loads((output_dir / "search-index-manifest.json").read_text())
     full_records = []
     for shard in manifest["shards"]:
@@ -662,6 +680,7 @@ function extract(source, name) {
 }
 
 eval(extract(skillSource, 'parseSkillSource'));
+eval(extract(skillSource, 'skillSourceKind'));
 eval(extract(skillSource, 'getGitHubUrl'));
 eval(extract(skillSource, 'shellQuote'));
 eval(extract(skillSource, 'getInstallCommand'));

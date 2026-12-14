@@ -129,15 +129,13 @@ const controls = {
 controls['result-count'].textContent = '42 results';
 
 const documentHandlers = {};
-let openedInstall = '';
+let modalCopyButton = null;
 const fakeDocument = {
   activeElement: { id: '' },
   getElementById: id => controls[id] || null,
   querySelector(selector) {
     if (selector === '.nav-tab.active') return { dataset: { view: 'featured' } };
-    if (selector === '#modal-body .install-cmd .copy-btn' && openedInstall) {
-      return { getAttribute: name => (name === 'data-install' ? openedInstall : null) };
-    }
+    if (selector === '#modal-body .install-cmd .copy-btn') return modalCopyButton;
     return null;
   },
   addEventListener(type, handler) {
@@ -185,7 +183,12 @@ function flushTimers() {
 
 const study = require('./docs/js/study-mode.js');
 fakeWindow.showSkillDetail = card => {
-  if (card.dataset.install !== 'owner/unavailable') openedInstall = card.dataset.install;
+  const { install, branch } = card.dataset;
+  // A successful render replaces the modal contents. A lookup miss keeps the old nodes.
+  if (install === 'owner/unavailable' || branch === 'missing') return;
+  modalCopyButton = card.noCommand ? null : {
+    getAttribute: name => (name === 'data-install' ? install : null)
+  };
 };
 documentHandlers.DOMContentLoaded();
 
@@ -217,7 +220,7 @@ flushTimers();
 documentHandlers.click({ target: randomTarget });
 fakeWindow.showSkillDetail({ dataset: { install: 'owner/random-skill' } });
 flushTimers();
-assert.strictEqual(openedInstall, 'owner/random-skill');
+assert.strictEqual(modalCopyButton.getAttribute('data-install'), 'owner/random-skill');
 
 const modalCopyTarget = {
   closest(selector) {
@@ -297,6 +300,29 @@ documentHandlers.click({ target: pluginCopyTarget });
   flushTimers();
   await Promise.resolve();
   assert.strictEqual(study.recorder.summary().events.length, 1, 'failed or abandoned loads are not successful search outcomes');
+  // Reopening a real detail creates a new button, even for the same install.
+  const first = study.recorder.summary().events.length;
+  const normal = { dataset: { install: 'owner/normal' } };
+  fakeWindow.showSkillDetail(normal);
+  fakeWindow.showSkillDetail(normal);
+  fakeWindow.showSkillDetail({ dataset: { ...normal.dataset, branch: 'missing' } });
+  documentHandlers.click({ target: modalGitHubTarget });
+  fakeWindow.showSkillDetail({ dataset: { install: 'owner/listed' }, noCommand: true });
+  documentHandlers.click({ target: modalGitHubTarget });
+  fakeWindow.showSkillDetail({ dataset: { install: 'owner/manual' }, noCommand: true });
+  documentHandlers.click({ target: modalGitHubTarget });
+  fakeWindow.showSkillDetail(normal);
+  documentHandlers.click({ target: modalGitHubTarget });
+  const transitions = study.recorder.summary().events.slice(first);
+  assert.deepStrictEqual(transitions.map(e => [e.name, e.details.skill_install]), [
+    ['skill_detail_opened', 'owner/normal'],
+    ['skill_detail_opened', 'owner/normal'],
+    ['github_opened', 'owner/normal'],
+    ['github_opened', ''],
+    ['github_opened', ''],
+    ['skill_detail_opened', 'owner/normal'],
+    ['github_opened', 'owner/normal']
+  ]);
   console.log(JSON.stringify(summary));
 })().catch(error => {
   console.error(error);

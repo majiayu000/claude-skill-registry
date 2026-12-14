@@ -32,7 +32,7 @@ from build_static_skill_pages import (
 from category_taxonomy import get_category_code, get_taxonomy, resolve_category
 from index_artifacts import write_category_artifacts, write_search_artifacts, write_signal_artifacts
 from listed_skills import load_listed_skills, merge_listed_skills
-from official_sources import is_official_repo
+from official_sources import is_official_repo, load_official_owners
 from plugin_index import build_plugins_index, load_plugins_with_fallback
 from rebuild_registry import safe_write_gzip_json, safe_write_json
 from search_sources import (
@@ -748,6 +748,7 @@ def build_search_index(
         "category_counts": category_counts,
         "unique_repo_count": len(repo_counts),
         "official_skill_count": official_skill_count,
+        "official_source_owners": sorted(load_official_owners()),
         "top_repositories": [
             {"repo": repo, "count": count} for repo, count in repo_counts.most_common(10)
         ],

@@ -7,13 +7,16 @@ import argparse
 import hashlib
 import html
 import json
+import os
 import re
 import shlex
 import shutil
+import tempfile
 from collections import defaultdict
+from contextlib import ExitStack, contextmanager
 from datetime import date
 from pathlib import Path
-from typing import Any, Iterable
+from typing import Any, Callable, Iterable, Iterator
 from urllib.parse import quote
 
 from official_sources import is_official_repo
@@ -426,7 +429,7 @@ def _render_archive_readme(directory_name: str, records: list[dict[str, Any]], c
     if slug in category_slugs:
         lines.append(f"- **[{label} skill guides]({_category_page_url(slug)})**")
     else:
-        lines.append(f"- **[Browse skill guides]({PUBLIC_SITE}skills/#{quote(directory_name)})**")
+        lines.append(f"- **[Browse skill guides]({PUBLIC_SITE}skills/)**")
     lines.append(f"- **[Star the registry on GitHub]({REGISTRY_REPO_URL})**")
     lines.append("")
     shown = records[:README_GUIDE_LIMIT]
@@ -435,10 +438,15 @@ def _render_archive_readme(directory_name: str, records: list[dict[str, Any]], c
         lines.append("")
         for record in shown:
             lines.append(f"- [{_md_text(record.get('name') or 'skill')}]({PUBLIC_SITE}skills/{skill_page_slug(record)}/)")
-        remaining = len(records) - len(shown)
+        remaining = records[README_GUIDE_LIMIT:]
         if remaining:
-            target = _category_page_url(slug) if slug in category_slugs else f"{PUBLIC_SITE}skills/"
-            lines.extend(["", f"{remaining} more guides are listed on the [category page]({target})."])
+            # An archive path can match even when a guide's category has changed.
+            on_hub = slug in category_slugs and all(
+                _category_slug(str(item.get("category") or "other")) == slug for item in remaining
+            )
+            target = f"[category page]({_category_page_url(slug)})" if on_hub else f"[guide index]({PUBLIC_SITE}skills/)"
+            more = "1 more guide is" if len(remaining) == 1 else f"{len(remaining)} more guides are"
+            lines.extend(["", f"{more} listed on the {target}."])
         lines.append("")
     lines.append("Archived files retain their original ownership and license terms. " f"[Request removal]({REMOVAL_URL}).")
     lines.append("")
@@ -652,18 +660,19 @@ def _render_homepage_links(records: list[dict[str, Any]]) -> str:
 {FEATURED_END}'''
 
 
-def _update_homepage(output_dir: Path, records: list[dict[str, Any]]) -> None:
+def _update_homepage(output_dir: Path, records: list[dict[str, Any]], stage: Callable[[Path], Path]) -> None:
     homepage_path = output_dir / "index.html"
+    _check_output(homepage_path, directory=False)
     if not homepage_path.exists():
         return
     homepage = homepage_path.read_text(encoding="utf-8")
     start, end = homepage.find(FEATURED_START), homepage.find(FEATURED_END)
     if start < 0 or end < 0 or end < start:
         raise ValueError("docs/index.html is missing a valid static featured block")
-    homepage_path.write_text(homepage[:start] + _render_homepage_links(records) + homepage[end + len(FEATURED_END):], encoding="utf-8")
+    stage(homepage_path).write_text(homepage[:start] + _render_homepage_links(records) + homepage[end + len(FEATURED_END):], encoding="utf-8")
 
 
-def _write_sitemap(output_dir: Path, entries: list[tuple[str, str | None]]) -> None:
+def _write_sitemap(output_dir: Path, entries: list[tuple[str, str | None]], stage: Callable[[Path], Path]) -> None:
     if (output_dir / "guides" / "code-review.html").is_file():
         entries.append((f"{PUBLIC_SITE}guides/code-review.html", None))
     entries.extend((f"{PUBLIC_SITE}{path.parent.relative_to(output_dir).as_posix()}/", None)
@@ -672,22 +681,77 @@ def _write_sitemap(output_dir: Path, entries: list[tuple[str, str | None]]) -> N
     for url, lastmod in entries:
         extra = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
         rows.append(f"  <url><loc>{html.escape(url)}</loc>{extra}</url>")
-    (output_dir / "sitemap.xml").write_text(
+    stage(output_dir / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "\n".join(rows) + "\n</urlset>\n",
         encoding="utf-8",
     )
 
 
-def _prepare_generated_root(output_dir: Path) -> Path:
-    generated_root = output_dir / "skills"
-    if generated_root.exists():
-        if any(generated_root.iterdir()) and not (generated_root / GENERATED_MARKER).is_file():
-            raise ValueError(f"Refusing to replace {generated_root}: directory is not marked as generated")
-        shutil.rmtree(generated_root)
-    generated_root.mkdir()
-    (generated_root / GENERATED_MARKER).write_text("generated\n", encoding="utf-8")
-    return generated_root
+def _check_output(target: Path, *, directory: bool) -> None:
+    if target.is_symlink():
+        raise ValueError(f"Refusing to replace symbolic link: {target}")
+    if not target.exists():
+        return
+    if directory:
+        marker = target / GENERATED_MARKER
+        if not target.is_dir() or (any(target.iterdir()) and (marker.is_symlink() or not marker.is_file())):
+            raise ValueError(f"Refusing to replace {target}: directory is not marked as generated")
+    elif not target.is_file():
+        raise ValueError(f"Expected a regular file: {target}")
+    elif not os.access(target, os.W_OK):
+        raise PermissionError(f"Cannot update read-only output: {target}")
+
+
+def _restore_output(backup: Path, target: Path) -> None:
+    try:
+        backup.replace(target)
+    except OSError as exc:
+        raise RuntimeError(f"Could not restore {target}; previous output retained at {backup}") from exc
+
+
+@contextmanager
+def _staged_outputs() -> Iterator[Callable[[Path], Path]]:
+    """Finish rendering before replacing any output. Assumes a single writer."""
+    pending: dict[Path, Path] = {}
+    committed = False
+
+    def stage(target: Path) -> Path:
+        # Each rename must stay on one filesystem, including optional archive READMEs.
+        folder = Path(tempfile.mkdtemp(prefix=".skill-pages-", dir=target.parent))
+        pending[target] = folder / target.name
+        return pending[target]
+
+    try:
+        yield stage
+        seen_files: set[tuple[int, int]] = set()
+        for target, candidate in pending.items():
+            _check_output(target, directory=candidate.is_dir())
+            if target.is_file():
+                info = target.stat()
+                key = (info.st_dev, info.st_ino)
+                if key in seen_files:
+                    raise ValueError(f"Multiple outputs alias the same file: {target}")
+                seen_files.add(key)
+                shutil.copymode(target, candidate)
+
+        # A directory and several individual files cannot be swapped atomically
+        # as a group. Reverse every completed move if a later one fails.
+        with ExitStack() as rollback:
+            for target, candidate in pending.items():
+                if target.exists():
+                    backup = candidate.with_name("previous")
+                    target.replace(backup)
+                    rollback.callback(_restore_output, backup, target)
+                candidate.replace(target)
+                rollback.callback(target.replace, candidate)
+            rollback.pop_all()
+            committed = True
+    finally:
+        for candidate in pending.values():
+            # Never delete the last good copy if restoring it also failed.
+            if committed or not candidate.with_name("previous").exists():
+                shutil.rmtree(candidate.parent)
 
 
 def build_static_skill_pages(
@@ -698,14 +762,42 @@ def build_static_skill_pages(
     archive_source: Path | None = None,
     content_history: dict[str, list[dict[str, Any]]] | None = None,
 ) -> dict[str, Any]:
-    """Write guides, browse links, category archive entrypoints, and sitemap."""
+    """Stage and publish guides and navigation; archive outputs must be outside the docs tree."""
     output_dir = Path(output_dir)
+    docs = output_dir.resolve()
+    if archive_dir is not None:
+        archive = Path(archive_dir).resolve()
+        if docs.is_relative_to(archive) or archive.is_relative_to(docs):
+            raise ValueError("Archive and docs outputs must not overlap")
+    if archive_source is not None:
+        source = Path(archive_source).resolve()
+        if source.is_relative_to(docs / "skills") or docs.is_relative_to(source):
+            raise ValueError("Archive source must not overlap generated pages")
     output_dir.mkdir(parents=True, exist_ok=True)
     records = select_featured_skills(catalog_records)
     slugs = [skill_page_slug(record) for record in records]
     if len(slugs) != len(set(slugs)):
         raise ValueError("Duplicate generated skill page slug")
-    generated_root = _prepare_generated_root(output_dir)
+    _check_output(output_dir / "skills", directory=True)
+    with _staged_outputs() as stage:
+        return _write_pages(
+            records, slugs, output_dir, archive_dir, install_pins, archive_source, content_history, stage
+        )
+
+
+def _write_pages(
+    records: list[dict[str, Any]],
+    slugs: list[str],
+    output_dir: Path,
+    archive_dir: Path | None,
+    install_pins: dict[str, dict[str, Any]] | None,
+    archive_source: Path | None,
+    content_history: dict[str, list[dict[str, Any]]] | None,
+    stage: Callable[[Path], Path],
+) -> dict[str, Any]:
+    generated_root = stage(output_dir / "skills")
+    generated_root.mkdir()
+    (generated_root / GENERATED_MARKER).write_text("generated\n", encoding="utf-8")
     categories: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for record in records:
         categories[str(record.get("category") or "other")].append(record)
@@ -786,11 +878,13 @@ def build_static_skill_pages(
     if archive_dir is not None:
         for directory in sorted(Path(archive_dir).iterdir()):
             if directory.is_dir() and not directory.name.startswith('.'):
+                if directory.is_symlink():
+                    raise ValueError(f"Refusing to write through an archive directory link: {directory}")
                 matched = _matching_archive_records(directory.name, records)
-                (directory / "README.md").write_text(
+                stage(directory / "README.md").write_text(
                     _render_archive_readme(directory.name, matched, set(hub_items)), encoding="utf-8"
                 )
-    _update_homepage(output_dir, records)
+    _update_homepage(output_dir, records, stage)
     sitemap_entries: list[tuple[str, str | None]] = [
         (PUBLIC_SITE, None),
         (f"{PUBLIC_SITE}choose-a-skill.html", None),
@@ -798,7 +892,7 @@ def build_static_skill_pages(
         *[( _category_page_url(hub_slug), category_lastmod[hub_slug]) for hub_slug in sorted(hub_items)],
         *[(f"{PUBLIC_SITE}skills/{slug}/", lastmods.get(slug)) for slug in slugs],
     ]
-    _write_sitemap(output_dir, sitemap_entries)
+    _write_sitemap(output_dir, sitemap_entries, stage)
     return {"generated_count": len(records), "slugs": slugs, "pinned_count": pinned_count, "history_count": history_count}
 
 

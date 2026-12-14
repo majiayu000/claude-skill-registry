@@ -277,6 +277,7 @@ input, select, textarea {
 
 .study-actions button:disabled,
 .search-all-btn:disabled,
+.quick-tags .tag:disabled,
 .submit-comment-btn:disabled {
     opacity: 0.45;
     cursor: not-allowed;
@@ -831,6 +832,7 @@ input, select, textarea {
 }
 
 .quick-tags .tag {
+    background: transparent;
     font-family: var(--font-mono);
     font-size: 12.5px;
     padding: 6px 12px;
@@ -841,7 +843,7 @@ input, select, textarea {
     transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
 }
 
-.quick-tags .tag:hover {
+.quick-tags .tag:hover:not(:disabled) {
     border-color: var(--border-3);
     color: var(--text);
     background: var(--surface-2);

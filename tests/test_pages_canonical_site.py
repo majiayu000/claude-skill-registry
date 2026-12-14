@@ -1,3 +1,4 @@
+from html.parser import HTMLParser
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -67,3 +68,35 @@ def test_core_build_generates_artifacts_without_deploying_duplicate_pages():
     assert not any("configure-pages" in use for use in step_uses)
     assert not any("upload-pages-artifact" in use for use in step_uses)
     assert not any("deploy-pages" in use for use in step_uses)
+
+
+def test_plugin_submission_guide_is_visible_with_or_without_plugins():
+    links = []
+    divs = []
+
+    class PluginLinks(HTMLParser):
+        def handle_starttag(self, tag, attrs):
+            attrs = dict(attrs)
+            if tag == "div":
+                divs.append(attrs.get("id"))
+            if tag == "a" and "href" in attrs and "plugins-section" in divs:
+                links.append((attrs, tuple(divs)))
+
+        def handle_endtag(self, tag):
+            if tag == "div":
+                divs.pop()
+
+    page = PluginLinks()
+    page.feed(read_repo_file("docs/index.html"))
+    core = "https://github.com/majiayu000/claude-skill-registry-core"
+    url = f"{core}/blob/main/docs/CONTRIBUTION_GUIDE.md#plugin-submissions"
+    assert not any("/issues" in attrs["href"] for attrs, _ in links)
+    [(link, parents)] = [(attrs, path) for attrs, path in links if attrs["href"] == url]
+    assert {"plugins-empty", "plugins-list"}.isdisjoint(parents)
+    assert {"noopener", "noreferrer"}.issubset(link["rel"].split())
+
+    guide = read_repo_file("docs/CONTRIBUTION_GUIDE.md")
+    section = guide.split("### Plugin submissions\n", 1)[1].split("\n#", 1)[0]
+    assert f"({core}/issues/new?template=add-skill.yml)" in section
+    assert "[Plugin]" in section
+    assert "manual review" in section

@@ -2,6 +2,7 @@ import gzip
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -585,12 +586,14 @@ run_step() {
         assert len(list((docs / "skills").glob("*/index.html"))) == 1
         assert (docs / "sitemap.xml").is_file()
         if mirror_skills:
-            for category in ("development", "design"):
+            for category, target in (("development", "skills/category/development"), ("design", "skills")):
                 readme = (archive / category / "README.md").read_text()
                 assert "Search and install skills" in readme
                 assert "Star the registry on GitHub" in readme
-            assert "skills/category/development/" in (archive / "development" / "README.md").read_text()
-            assert "skills/#design" in (archive / "design" / "README.md").read_text()
+                page = (docs / target / "index.html").read_text()
+                canonical = re.search(r'<link rel="canonical" href="([^"]+)">', page)
+                assert canonical and f"]({canonical.group(1)})" in readme
+            assert 'id="design"' not in (docs / "skills/index.html").read_text()
         else:
             assert not (main / "skills").exists()
 

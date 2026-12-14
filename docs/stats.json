@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T20:31:41.743332Z",
+  "updated_at": "2026-12-14T09:32:38.432485Z",
   "archive_skill_md_count_raw": 103532,
   "archive_metadata_count_raw": 420587,
-  "indexed_skill_count_scan_shape": 377110,
-  "registry_skill_count_dedup": 376680,
+  "indexed_skill_count_scan_shape": 377117,
+  "registry_skill_count_dedup": 376687,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -66,7 +66,7 @@
     {
       "name": "data",
       "code": "dat",
-      "count": 36857
+      "count": 36859
     },
     {
       "name": "design",
@@ -76,7 +76,7 @@
     {
       "name": "development",
       "code": "dev",
-      "count": 56405
+      "count": 56406
     },
     {
       "name": "devops",
@@ -116,7 +116,7 @@
     {
       "name": "integration",
       "code": "integration",
-      "count": 6731
+      "count": 6732
     },
     {
       "name": "language",
@@ -131,7 +131,7 @@
     {
       "name": "marketing",
       "code": "mkt",
-      "count": 8764
+      "count": 8765
     },
     {
       "name": "orchestration",
@@ -156,7 +156,7 @@
     {
       "name": "planning",
       "code": "planning",
-      "count": 2327
+      "count": 2328
     },
     {
       "name": "platform",
@@ -176,7 +176,7 @@
     {
       "name": "quality",
       "code": "quality",
-      "count": 7210
+      "count": 7211
     },
     {
       "name": "security",
@@ -209,8 +209,11 @@
       "count": 2541
     }
   ],
-  "unique_repo_count": 16731,
+  "unique_repo_count": 16733,
   "official_skill_count": 35,
+  "official_source_owners": [
+    "anthropics"
+  ],
   "top_repositories": [
     {
       "repo": "sebastian93921/ARTIFEX",
@@ -254,7 +257,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 240686,
+  "independent_skill_count": 240693,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 171
@@ -268,12 +271,12 @@
   "index_size_bytes": 324,
   "index_size_gzip_bytes": 211,
   "search_shard_count": 16,
-  "search_largest_shard_bytes": 8388687,
-  "search_largest_shard_gzip_bytes": 1947063,
+  "search_largest_shard_bytes": 8388690,
+  "search_largest_shard_gzip_bytes": 1946967,
   "category_shard_count": 72,
   "category_largest_part_bytes": 8388671,
   "category_largest_part_gzip_bytes": 1968318,
-  "lite_index_count": 377110,
+  "lite_index_count": 377117,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4291288,
   "lite_index_gzip_size_bytes": 819756,
@@ -286,12 +289,12 @@
   "security_index_gzip_size_bytes": 238,
   "security_shard_count": 21,
   "security_largest_shard_bytes": 8388692,
-  "security_largest_shard_gzip_bytes": 1974973,
+  "security_largest_shard_gzip_bytes": 1974974,
   "ranking_index_size_bytes": 364,
-  "ranking_index_gzip_size_bytes": 237,
+  "ranking_index_gzip_size_bytes": 238,
   "ranking_shard_count": 12,
-  "ranking_largest_shard_bytes": 8388703,
-  "ranking_largest_shard_gzip_bytes": 1757888,
+  "ranking_largest_shard_bytes": 8388707,
+  "ranking_largest_shard_gzip_bytes": 1757854,
   "largest_generated_file_bytes": 11801807,
   "security_scan": {
     "total": 103530,

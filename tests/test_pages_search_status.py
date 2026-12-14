@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class SearchStatusTests(unittest.TestCase):
-    def test_status_containers_exist_before_updates(self):
+    def test_initial_status_and_quick_search_markup(self):
         class Elements(HTMLParser):
             def __init__(self):
                 super().__init__()
@@ -27,6 +27,17 @@ class SearchStatusTests(unittest.TestCase):
             attrs for _, attrs in parsed.elements if attrs.get("class") == "search-scope-row"
         )
         self.assertEqual(scope.get("aria-live"), "polite")
+        search = next(a for _, a in parsed.elements if a.get("id") == "search-input")
+        self.assertIn("search-scope", search.get("aria-describedby", "").split())
+        self.assertTrue(any(a.get("id") == "search-scope" for _, a in parsed.elements))
+        shortcuts = [(tag, attrs) for tag, attrs in parsed.elements if "data-query" in attrs]
+        self.assertTrue(shortcuts)
+        for tag, attrs in shortcuts:
+            self.assertEqual(tag, "button")
+            self.assertEqual(attrs.get("type"), "button")
+            self.assertIn("tag", attrs.get("class", "").split())
+            self.assertIn("disabled", attrs)
+            self.assertNotIn("tabindex", attrs)
         # Announce the summary, not every result card or the elapsed milliseconds.
         for element_id in ("search-results", "search-time", "empty-state", "loading"):
             attrs = next(a for _, a in parsed.elements if a.get("id") == element_id)
@@ -49,7 +60,8 @@ function element() {
             contains: name => classes.has(name),
             toggle: (name, force) => force ? classes.add(name) : classes.delete(name)
         },
-        addEventListener() {}, setAttribute() {}, removeAttribute() {},
+        listeners: {}, addEventListener(type, handler) { this.listeners[type] = handler; },
+        setAttribute() {}, removeAttribute() {},
         appendChild() {}, querySelector: () => element(),
         insertAdjacentHTML(_, html) { this.innerHTML += html; }
     };
@@ -58,9 +70,15 @@ const node = id => {
     if (!nodes.has(id)) nodes.set(id, element());
     return nodes.get(id);
 };
+const shortcut = element();
+shortcut.classList.add('tag');
+shortcut.dataset.query = 'python';
+shortcut.disabled = true;
 const context = {
+    URLSearchParams,
     document: {
-        getElementById: node, querySelector: () => element(), querySelectorAll: () => [],
+        getElementById: node, querySelector: () => element(),
+        querySelectorAll: selector => selector === '#quick-tags button[data-query]' ? [shortcut] : [],
         addEventListener() {}, createElement: () => element(), documentElement: element()
     },
     localStorage: { getItem: () => null },
@@ -70,6 +88,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(fs.readFileSync('docs/js/skill-source.js', 'utf8'), context);
 vm.runInContext(fs.readFileSync('docs/js/app-render.js', 'utf8'), context);
+vm.runInContext(fs.readFileSync('docs/js/artifact-api.js', 'utf8'), context);
 const app = fs.readFileSync('docs/js/app.js', 'utf8');
 // Load the real functions/listeners, but control when initialization completes.
 vm.runInContext(app.replace(/\ninit\(\);\s*$/, ''), context);
@@ -99,6 +118,7 @@ assert(node('empty-state').classList.contains('hidden'));
     assert(!node('empty-state').classList.contains('hidden'));
     context.fetchJson = async () => { throw Error('offline'); };
     await context.init();
+    assert.strictEqual(shortcut.disabled, true);
     assert.strictEqual(node('search-scope').textContent,
         'Failed to load skills index. Reload the page to try again.');
 
@@ -116,6 +136,22 @@ assert(node('empty-state').classList.contains('hidden'));
     assert.strictEqual(node('search-scope').textContent, 'Searching all 10 source entries');
     assert.strictEqual(node('result-count').textContent, '0 results');
     assert.strictEqual(node('search-all-btn').disabled, true);
+
+    // A native button supplies a single click for pointer or keyboard activation.
+    const queries = [];
+    context.Fuse = function () { this.search = query => { queries.push(query); return []; }; };
+    context.fetchJson = async url => url === 'category-taxonomy.json' ? {
+        schema_version: 1, taxonomy_schema_version: 2, updated_at: '2026-01-01',
+        default_category: 'other', default_code: 'oth', category_count: 1,
+        categories: [{ slug: 'other', code: 'oth', display_name: 'Other', parent: '' }]
+    } : { v: '1', t: 0, s: [] };
+    const loading = context.init();
+    assert.strictEqual(shortcut.disabled, true);
+    await loading;
+    assert.strictEqual(shortcut.disabled, false);
+    node('quick-tags').listeners.click({ target: shortcut });
+    assert.strictEqual(node('search-input').value, 'python');
+    assert.deepStrictEqual(queries, ['python']);
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """],
             cwd=ROOT,

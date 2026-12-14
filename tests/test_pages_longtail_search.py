@@ -11,6 +11,7 @@ const fs = require('fs');
 const vm = require('vm');
 const assert = require('assert');
 const nodes = new Map();
+const keyHandlers = [];
 function element() {
     const classes = new Set();
     return {
@@ -34,8 +35,10 @@ const node = id => {
 const context = {
     document: {
         getElementById: node, querySelector: () => element(), querySelectorAll: () => [],
-        addEventListener() {}, createElement: () => element(), documentElement: element()
+        addEventListener(name, handler) { if (name === 'keydown') keyHandlers.push(handler); },
+        createElement: () => element(), documentElement: element()
     },
+    window: {},
     localStorage: { getItem: () => null },
     performance: { now: () => 0 }, console: { error() {} }, setTimeout, clearTimeout,
     fetch: async () => ({ ok: true, json: async () => ({}) })
@@ -67,7 +70,52 @@ function reset() {
     loads = 0;
     context.loadFullSearchIndex = () => { loads++; return new Promise(resolve => { finish = resolve; }); };
 }
+function checkKeyboardShortcuts() {
+    const page = element(), modal = node('skill-modal'), search = node('search-input');
+    const tags = node('tag-filter'), comment = node('comment-content'), category = node('category-filter');
+    tags.tagName = search.tagName = 'INPUT';
+    comment.tagName = 'TEXTAREA';
+    category.tagName = 'SELECT';
+    search.focus = () => { context.document.activeElement = search; };
+    function press(target, key, flags = {}) {
+        context.document.activeElement = target;
+        const event = { target, key, preventDefault() { this.defaultPrevented = true; }, ...flags };
+        target.listeners.keydown?.(event);
+        keyHandlers.forEach(handle => handle(event));
+        return !!event.defaultPrevented;
+    }
+
+    modal.classList.add('hidden');
+    press(page, 'r'); // Before the initial index is ready.
+    vm.runInContext('state.index = { s: [] }', context);
+    node('random-btn').listeners.click();
+    assert(modal.classList.contains('hidden'));
+
+    reset();
+    for (const field of [tags, category, search, comment, { ...element(), isContentEditable: true }]) {
+        press(field, 'r');
+        assert(modal.classList.contains('hidden'), 'typing r must not open a random skill');
+        assert(!press(field, '/'));
+        assert.strictEqual(context.document.activeElement, field);
+    }
+    for (const flag of ['defaultPrevented', 'isComposing', 'ctrlKey', 'metaKey', 'altKey']) {
+        press(page, 'r', { [flag]: true });
+        assert(modal.classList.contains('hidden'), flag);
+    }
+    press(page, 'r');
+    assert(!modal.classList.contains('hidden'));
+    assert(node('modal-body').innerHTML.includes('acme/highlighted'));
+    assert(!press(comment, '/'));
+    assert(!press(node('modal-close'), '/'), 'shortcuts must not move focus behind the modal');
+    press(comment, 'Escape', { isComposing: true });
+    assert(!modal.classList.contains('hidden'));
+    press(comment, 'Escape');
+    assert(modal.classList.contains('hidden'));
+    assert(press(page, '/'));
+    assert.strictEqual(context.document.activeElement, search);
+}
 (async () => {
+    checkKeyboardShortcuts();
     reset();
     context.search('highlighted');
     assert.strictEqual(loads, 0, 'a highlighted match should not download the full catalog');
@@ -94,6 +142,38 @@ function reset() {
     assert.strictEqual(loads, 1, 'a full-index miss must not reload');
     assert(!node('empty-state').classList.contains('hidden'));
 
+    // Candidate confirmation belongs to the IME, not the tag filter.
+    reset();
+    vm.runInContext("state.index.s[0].g = ['数据库']", context);
+    const tagInput = node('tag-filter');
+    function pressTagKey(key, flags = {}) {
+        let prevented = false;
+        tagInput.listeners.keydown({ key, target: tagInput, ...flags, preventDefault() { prevented = true; } });
+        return prevented;
+    }
+    for (const [value, flags] of [
+        ['shuju', { isComposing: true, keyCode: 13 }],
+        ['数据', { isComposing: false, keyCode: 229 }]
+    ]) {
+        tagInput.value = value;
+        assert(!pressTagKey('Enter', flags));
+        assert.strictEqual(tagInput.value, value);
+        assert.strictEqual(vm.runInContext('state.currentTagFilters.length', context), 0);
+    }
+    tagInput.value = '数据';
+    assert(pressTagKey('Enter', { isComposing: false, keyCode: 13 }));
+    await new Promise(resolve => setImmediate(resolve));
+    assert.strictEqual(tagInput.value, '');
+    assert.strictEqual(vm.runInContext('state.results[0].item.n', context), 'highlighted');
+    tagInput.value = ' 数据 ';
+    assert(!pressTagKey('Backspace') && !pressTagKey('Delete'));
+    assert.strictEqual(tagInput.value, ' 数据 ');
+    assert(pressTagKey('Enter'));
+    assert.strictEqual(tagInput.value, '');
+    assert(!pressTagKey('Enter'));
+    assert.strictEqual(vm.runInContext("state.currentTagFilters.join(',')", context), '数据');
+    assert.strictEqual(loads, 0);
+
     reset();
     context.search('falsify');
     const cleared = context.activateFullSearch();
@@ -102,6 +182,50 @@ function reset() {
     await cleared;
     assert.strictEqual(vm.runInContext('state.currentQuery', context), '');
     assert(node('search-results').classList.contains('hidden'), 'clearing the query must not reopen old results');
+
+    // Saved paths can outlive a full search. Reuse loaded records, but
+    // leave the full download up to the visitor.
+    reset();
+    const saved = vm.runInContext('state', context);
+    const favorites = node('favorites-list');
+    const missing = 'acme/review&docs';
+    saved.favorites = ['acme/second', missing];
+    context.switchView('favorites');
+    assert(favorites.innerHTML.includes('acme/second'));
+    assert(favorites.innerHTML.includes('acme/review&amp;docs'));
+    assert(favorites.innerHTML.includes('Search all'));
+    assert(!favorites.innerHTML.includes('copyInstall'));
+    assert.strictEqual(loads, 0);
+
+    const listed = { i: 'acme/listed', n: 'Category entry', b: 'release', c: 'dev', tier: 'listed' };
+    saved.categoryCache = { dev: [listed] };
+    saved.featured = [{ name: 'Featured entry', install: 'acme/extra', tier: 'listed' }];
+    saved.favorites.push('acme/listed', 'acme/extra');
+    context.showFavorites();
+    assert(favorites.innerHTML.includes('Category entry'));
+    assert(favorites.innerHTML.includes('data-branch="release"'));
+    assert(favorites.innerHTML.includes('Featured entry'));
+    assert(!favorites.innerHTML.includes('copyInstall'));
+    assert.strictEqual(loads, 0);
+
+    const resolving = node('search-all-btn').listeners.click();
+    finish({ ...full, s: [...full.s, { ...listed, n: 'Indexed entry' }], t: 3 });
+    await resolving;
+    assert.strictEqual(loads, 1);
+    assert(favorites.innerHTML.includes('class="skill-card" data-install="acme/second"'));
+    assert(favorites.innerHTML.includes('Indexed entry'), 'the index takes precedence');
+    assert(favorites.innerHTML.includes('not in the current catalog'));
+    assert(!favorites.innerHTML.includes('Search all'));
+    let persisted;
+    context.localStorage.setItem = (key, value) => { persisted = JSON.parse(value); };
+    const button = element();
+    button.getAttribute = () => missing;
+    context.toggleFavorite({ currentTarget: button, stopPropagation() {} });
+    assert.deepStrictEqual(persisted, ['acme/second', 'acme/listed', 'acme/extra']);
+    assert(!favorites.innerHTML.includes('acme/review&amp;docs'));
+    saved.favorites = [];
+    saved.featured = [];
+    saved.categoryCache = {};
 
     reset();
     vm.runInContext("state.currentCategory = 'dev'", context);
@@ -141,6 +265,62 @@ function reset() {
     finish(full);
     await submitted;
     assert.strictEqual(vm.runInContext('state.results[0].item.n', context), 'falsify');
+
+    // Blank text with active filters is a search. Removing the last filter
+    // must restore Featured, without fetching shards or reviving stale cards.
+    reset();
+    const guides = element();
+    context.document.querySelectorAll = selector => selector === '.featured-static' ? [guides] : [];
+    const change = (id, value) => {
+        const target = node(id);
+        target.value = value;
+        target.listeners.change({ target });
+    };
+    const settle = () => new Promise(resolve => setImmediate(resolve));
+    const clear = () => node('clear-filters').listeners.click();
+    const assertFeatured = () => {
+        assert.strictEqual(vm.runInContext('state.currentView', context), 'featured');
+        assert.strictEqual(vm.runInContext('state.results.length', context), 0);
+        assert.strictEqual(node('result-count').textContent, '');
+        assert.strictEqual(node('search-time').textContent, '');
+        assert(node('search-results').classList.contains('hidden'));
+        assert(node('empty-state').classList.contains('hidden'));
+        assert(node('load-more').classList.contains('hidden'));
+        assert(!guides.hidden);
+    };
+    change('category-filter', 'dev');
+    await settle();
+    assert.strictEqual(node('result-count').textContent, '1 results in highlighted index');
+    clear();
+    await settle();
+    assertFeatured();
+    change('stars-filter', '1000+');
+    await settle();
+    assert(!node('empty-state').classList.contains('hidden'));
+    change('stars-filter', '');
+    await settle();
+    assertFeatured();
+    change('category-filter', 'dev');
+    context.search('highlighted');
+    context.search('  ');
+    await settle();
+    assert.strictEqual(vm.runInContext('state.currentView', context), 'search');
+    assert.strictEqual(vm.runInContext('state.currentCategory', context), 'dev');
+    assert.strictEqual(node('result-count').textContent, '1 results in highlighted index');
+    assert(!node('search-results').classList.contains('hidden'));
+    assert(guides.hidden);
+    change('category-filter', 'dev');
+    clear();
+    await settle();
+    assertFeatured();
+    change('category-filter', 'dev');
+    node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view: 'favorites' } }) } });
+    await settle();
+    clear();
+    assert.strictEqual(vm.runInContext('state.currentView', context), 'favorites');
+    assert(!node('favorites-section').classList.contains('hidden'));
+    assert(node('search-results').classList.contains('hidden'));
+    assert.strictEqual(loads, 0, 'filter transitions should stay on the highlighted index');
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """], cwd=ROOT, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

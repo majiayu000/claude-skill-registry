@@ -243,18 +243,22 @@
             const original = globalScope.showSkillDetail;
             if (typeof original !== 'function' || original.__registryStudyWrapped) return;
 
+            const copySelector = '#modal-body .install-cmd .copy-btn';
             function trackedShowSkillDetail(card) {
                 const install = card?.dataset?.install || '';
+                const previousCopy = globalScope.document.querySelector(copySelector);
                 const result = original.apply(this, arguments);
-                const displayedInstall = globalScope.document.querySelector(
-                    '#modal-body .install-cmd .copy-btn'
-                )?.getAttribute('data-install') || '';
-                if (install && displayedInstall === install) {
-                    lastSkillInstall = install;
-                    recorder.track('skill_detail_opened', {
-                        skill_install: install,
-                        source_view: pendingDetailSource || currentSourceView()
-                    });
+                const currentCopy = globalScope.document.querySelector(copySelector);
+                // A failed lookup leaves the old modal intact. Listed and manual
+                // details replace it without a copy button: drop the old attribution.
+                if (currentCopy !== previousCopy) {
+                    lastSkillInstall = currentCopy?.getAttribute('data-install') === install ? install : '';
+                    if (lastSkillInstall) {
+                        recorder.track('skill_detail_opened', {
+                            skill_install: install,
+                            source_view: pendingDetailSource || currentSourceView()
+                        });
+                    }
                 }
                 pendingDetailSource = '';
                 return result;

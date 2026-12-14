@@ -91,6 +91,12 @@ python scripts/security_scanner.py /path/to/skill-directory
 
 Plugin 是 Claude Code 的打包扩展，包含多个 skills、commands、hooks 等。
 
+### Plugin submissions
+
+Plugin packs require manual review. An automated pull request may propose individual skills, but it does not add a plugin to the catalog.
+
+In the [Add Skill form](https://github.com/majiayu000/claude-skill-registry-core/issues/new?template=add-skill.yml), replace `[Skill]` with `[Plugin]` in the title to flag the request for maintainers. In **Setup and operations**, include the install command, bundled skills, any commands and tags alongside the required disclosures.
+
 ### 判断标准：何时用 Plugin 而非多个 Skill
 
 | 信号 | → 收录为 |
@@ -103,7 +109,8 @@ Plugin 是 Claude Code 的打包扩展，包含多个 skills、commands、hooks 
 
 ### 提交要求
 
-同样通过 core 的 Add Skill 表单提交，并注明为 Plugin；除上述许可和依赖披露外，需包含：
+通过 core 的 Add Skill 表单提交，建议把标题前缀 `[Skill]` 改为 `[Plugin]`，方便维护者识别。系统仍可能为单个 Skill 创建候选 PR，插件收录需单独人工审核。
+除上述许可和依赖披露外，需包含：
 - 仓库 URL
 - 安装命令
 - 包含的 skills 列表

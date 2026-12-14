@@ -101,6 +101,14 @@ of repeating the list on every copy.
 Use `stats.json.independent_skill_count` for the public skill total. Search
 results, category counts and repository counts still describe source entries.
 
+When present, `stats.json.official_source_owners` is the sorted, lowercase
+GitHub owner list from `policy/official-sources.json`. Match the displayed
+source's install owner, not its category or its group's primary copy. This is
+publisher metadata, not an installation or safety check. Without a usable
+list, leave all sources visible and disable publisher filtering. Unidentified
+sources (including local paths) have no publisher badge and do not match
+Community.
+
 ## Compatibility Pointers
 
 Large historical full-payload files are now small pointer files. A pointer

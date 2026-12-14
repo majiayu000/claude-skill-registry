@@ -136,6 +136,7 @@
                     placeholder="Search skills… Press Enter to search the full catalog"
                     autocomplete="off"
                     aria-label="Search Claude Code skills"
+                    aria-describedby="search-scope"
                     autofocus
                 >
                 <kbd class="search-hint">Enter</kbd>
@@ -201,14 +202,14 @@
         <!-- Quick Tags -->
         <div class="quick-tags" id="quick-tags">
             <span class="quick-tags-label">Try</span>
-            <span class="tag" data-query="typescript">typescript</span>
-            <span class="tag" data-query="react">react</span>
-            <span class="tag" data-query="python">python</span>
-            <span class="tag" data-query="testing">testing</span>
-            <span class="tag" data-query="api">api</span>
-            <span class="tag" data-query="database">database</span>
-            <span class="tag" data-query="security">security</span>
-            <span class="tag" data-query="docker">docker</span>
+            <button class="tag" type="button" data-query="typescript" disabled>typescript</button>
+            <button class="tag" type="button" data-query="react" disabled>react</button>
+            <button class="tag" type="button" data-query="python" disabled>python</button>
+            <button class="tag" type="button" data-query="testing" disabled>testing</button>
+            <button class="tag" type="button" data-query="api" disabled>api</button>
+            <button class="tag" type="button" data-query="database" disabled>database</button>
+            <button class="tag" type="button" data-query="security" disabled>security</button>
+            <button class="tag" type="button" data-query="docker" disabled>docker</button>
             <button class="random-btn" id="random-btn" type="button" title="Open a random skill"><svg class="ic" aria-hidden="true"><use href="#i-dice"/></svg><span>Random skill</span></button>
         </div>
 
@@ -263,7 +264,7 @@
             <button class="nav-tab" data-view="leaderboard" type="button">
                 <span class="tab-label">Leaderboard</span>
             </button>
-            <button class="nav-tab" data-view="stats" type="button">
+            <button class="nav-tab" data-view="stats" type="button" id="stats-tab" disabled>
                 <span class="tab-label">Stats</span>
             </button>
             <button class="nav-tab" data-view="plugins" type="button">
@@ -320,7 +321,7 @@
                     </div>
                     <div class="stat-card">
                         <div class="stat-number" id="stat-repos">0</div>
-                        <div class="stat-label">Repositories</div>
+                        <div class="stat-label" id="stat-repos-label">Repositories</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-number" id="stat-plugins">0</div>
@@ -337,7 +338,7 @@
                         <div id="category-chart" class="chart"></div>
                     </div>
                     <div class="chart-container">
-                        <h3>Top repositories</h3>
+                        <h3 id="repos-chart-title">Top repositories</h3>
                         <div id="repos-chart" class="chart"></div>
                     </div>
                 </div>
@@ -346,13 +347,15 @@
             <div id="plugins-section" class="plugins-section hidden">
                 <div class="section-head">
                     <h2>Claude Code plugins</h2>
-                    <p class="plugins-hint section-note">Curated plugin packs — bundled skills, commands, and hooks in one install.</p>
+                    <p class="plugins-hint section-note">
+                        Curated plugin packs — bundled skills, commands, and hooks in one install.
+                        <a href="https://github.com/majiayu000/claude-skill-registry-core/blob/main/docs/CONTRIBUTION_GUIDE.md#plugin-submissions" target="_blank" rel="noopener noreferrer">How to submit a plugin for manual review →</a>
+                    </p>
                 </div>
                 <div id="plugins-list" class="plugins-grid"></div>
                 <div id="plugins-empty" class="empty-state hidden">
                     <span class="empty-icon" aria-hidden="true"><svg class="ic"><use href="#i-box"/></svg></span>
-                    <h3>No plugins yet</h3>
-                    <p>Submit yours via <a href="https://github.com/majiayu000/claude-skill-registry/issues" target="_blank" rel="noopener noreferrer">GitHub Issues</a></p>
+                    <h3>No plugins to display</h3>
                 </div>
             </div>
 

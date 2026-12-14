@@ -81,16 +81,19 @@ The earlier `sk` CLI is maintained separately without new features.
 The public JSON surface is versioned in
 [docs/artifact-api-contract.md](docs/artifact-api-contract.md). Use that
 contract when integrating with pointer files, manifests, shards, gzip variants,
-and deprecation markers.
+and deprecation markers. These are separate examples, not a script to run in full.
+See [Search Index Schema](#search-index-schema) for which file to read.
 
 ```bash
-# Startup search index and bounded full-search shards
+# Startup search: a bounded selection with quality, security and install signals
+curl https://majiayu000.github.io/claude-skill-registry/search-index-lite.json
+
+# Full search: the pointer, its manifest and one example shard
 curl https://majiayu000.github.io/claude-skill-registry/search-index.json
 curl https://majiayu000.github.io/claude-skill-registry/search-index-manifest.json
 curl https://majiayu000.github.io/claude-skill-registry/search-shards/part-000.json
 
-# Deduplicated catalog index with quality/security/install signals
-curl https://majiayu000.github.io/claude-skill-registry/search-index-lite.json
+# Optional signal overlays
 curl https://majiayu000.github.io/claude-skill-registry/quality-index.json
 curl https://majiayu000.github.io/claude-skill-registry/quality-index-manifest.json
 curl https://majiayu000.github.io/claude-skill-registry/quality-shards/part-000.json
@@ -152,12 +155,22 @@ curl https://majiayu000.github.io/claude-skill-registry/categories/development.j
 
 ### Search Index Schema
 
+These are static JSON files. For a quick preview, read
+`search-index-lite.json` from Pages. Its `skills` array contains
+`included_count` entries, which can be fewer than `total_count`. The lite
+file is built for Pages and is not included in a checkout of this mirror.
+
+For a complete search, follow `manifest` in `search-index.json` and read
+each `shards[].path` relative to the Pages base URL. The pointer has no `s`
+array. Its `total_count` (legacy alias `t`) counts source entries. For the
+number of independent skills, use `independent_skill_count` in `stats.json`.
+
 ```typescript
-// Lightweight index for fast search
-interface SearchIndex {
-  v: string;           // Version (date)
-  t: number;           // Indexed skill count (always s.length)
-  s: SkillMini[];      // Skills array
+// Selected fields in one search shard, not the pointer or the lite file
+interface SearchShard {
+  v: string;           // Build date
+  count: number;       // Number of records in this shard (s.length)
+  s: SkillMini[];
 }
 
 interface SkillMini {
@@ -270,7 +283,7 @@ Common category codes include:
 
 ### Current Status
 
-- [x] **Index count** tracked by the badge (core `registry.json`)
+- [x] **Independent skills:** tracked by badge (`independent_skill_count` from `stats.json`)
 - [x] **Archive size:** tracked by badge (raw `SKILL.md` count from `stats.json`)
 - [x] **Daily auto-update** via GitHub Actions
 - [x] **Security scanning** for all skills

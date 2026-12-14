@@ -1,0 +1,93 @@
+"""Check startup query precedence with delayed index data and a controlled timer."""
+
+import subprocess
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_search_url_does_not_replace_input_while_loading():
+    result = subprocess.run(["node", "-e", r"""
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const app = ['skill-source', 'artifact-api', 'app-render', 'app']
+    .map(name => fs.readFileSync('docs/js/' + name + '.js', 'utf8')).join('\n');
+const ok = data => ({ ok: true, json: async () => data });
+const taxonomy = {
+    schema_version: 1, taxonomy_schema_version: 2, updated_at: 'today',
+    default_category: 'other', default_code: 'oth', category_count: 1,
+    categories: [{ slug: 'other', code: 'oth', parent: '', display_name: 'Other' }]
+};
+const lite = {
+    schema_version: 1, version: '1', updated_at: 'today', total_count: 42,
+    raw_count: 42, included_count: 1, limit: 1, dedupe_key: 'install|branch',
+    skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
+};
+
+async function check({ url, edits = [], restored = '', slow = false, expected, expand = false }) {
+    const nodes = new Map(), requests = [], queries = [];
+    function node(id) {
+        if (!nodes.has(id)) nodes.set(id, {
+            value: '', listeners: {}, querySelector: node,
+            addEventListener(name, handler) { this.listeners[name] = handler; },
+            classList: { add() {}, remove() {}, toggle() {} },
+            setAttribute() {}, removeAttribute() {}
+        });
+        return nodes.get(id);
+    }
+    let finish, timer;
+    function flush() { const fn = timer; timer = undefined; fn?.(); }
+    const input = node('search-input');
+    input.value = restored;
+    const loaded = vm.runInNewContext(app, {
+        document: { documentElement: node('root'), getElementById: node, querySelector: node,
+            querySelectorAll: () => [], addEventListener() {} },
+        localStorage: { getItem: () => null }, location: { search: url }, URLSearchParams,
+        performance: { now: () => 0 },
+        setTimeout(callback, delay) { assert.equal(delay, 300); timer = callback; return 1; },
+        clearTimeout() { timer = undefined; },
+        fetch: async url => {
+            requests.push(url);
+            if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
+            return ok(url === 'category-taxonomy.json' ? taxonomy : {});
+        },
+        Fuse: function(items) {
+            this.search = query => {
+                queries.push(query);
+                return query === 'stale' ? [] : items.map(item => ({ item }));
+            };
+        }
+    });
+    for (const value of edits) {
+        input.value = value;
+        input.listeners.input({ target: input });
+    }
+    if (slow) flush();
+    assert.deepEqual(queries, []);
+    finish(ok(lite));
+    await loaded;
+    assert.equal(input.value, expected);
+    if (edits.length && !slow) assert.deepEqual(queries, [], 'respect the typing delay');
+    flush();
+    const shouldSearch = edits.length > 0 || new URLSearchParams(url).get('q');
+    assert.deepEqual(queries, shouldSearch && expected.trim() ? [expected.trim().toLowerCase()] : []);
+    assert.equal(requests.length, expand ? 7 : 6);
+    if (expand) assert.equal(requests[6], 'search-index.json');
+}
+
+(async () => {
+    const url = '?q=stale';
+    for (const slow of [false, true]) {
+        await check({ url, edits: ['data', '数据库'], slow, expected: '数据库' });
+        await check({ url, edits: ['data', ''], slow, expected: '' });
+        await check({ url: '', edits: ['Review'], slow, expected: 'Review' });
+    }
+    await check({ url, restored: 'Restored', expected: 'Restored' });
+    await check({ url: '', restored: 'Restored', expected: 'Restored' });
+    await check({ url: '?q=Code+Review', expected: 'Code Review' });
+    await check({ url, expected: 'stale', expand: true });
+    await check({ url: '', expected: '' });
+})().catch(error => { console.error(error); process.exitCode = 1; });
+"""], cwd=ROOT, capture_output=True, text=True, check=False)
+    assert result.returncode == 0, result.stderr

@@ -85,6 +85,7 @@ let state = {
     results: [],
     displayedCount: 0,
     currentQuery: '',
+    startupInput: 'untouched',
     currentCategory: '',
     currentSort: 'relevance',
     currentView: 'featured',
@@ -361,10 +362,15 @@ async function init() {
             showFavorites();
         } else {
             showFeatured();
+            // Treat ?q= as a default, not permission to replace a restored value
+            // or text the visitor has edited (including an intentional clear).
             const initialQuery = new URLSearchParams(globalThis.location?.search || '').get('q');
-            if (initialQuery) {
-                elements.searchInput.value = initialQuery;
-                search(initialQuery);
+            const input = elements.searchInput;
+            if (state.startupInput === 'untouched' && initialQuery) {
+                if (!input.value) input.value = initialQuery;
+                search(input.value);
+            } else if (state.startupInput === 'elapsed' && input.value) {
+                search(input.value);
             }
         }
 
@@ -649,9 +655,18 @@ function search(query) {
 // A later navigation or explicit query supersedes the pending keystroke.
 // Keep controls usable if a cached app-render.js predates cancel().
 const searchAfterTyping = debounce((e) => {
+    // If the timer wins the race, init will search the field once it is ready.
+    if (!state.fuse) {
+        state.startupInput = 'elapsed';
+        return;
+    }
     search(e.target.value);
 }, CONFIG.DEBOUNCE_MS);
-elements.searchInput.addEventListener('input', searchAfterTyping);
+
+elements.searchInput.addEventListener('input', (e) => {
+    if (!state.fuse) state.startupInput = 'debouncing';
+    searchAfterTyping(e);
+});
 
 elements.searchInput.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {

@@ -3264,7 +3264,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:eeb1d2f6521e337dd5a5f0743ba00c00dd81f6e22b22a6f26c5d77fc44f16be4",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "2svsjitwcopmdg3l1bheplkdwr0q1qinzq-glpq6oqi": {
@@ -4408,7 +4408,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:0adbe1e149e4747beb86196e834e3d97fd570f600ad0beaeb18f0f70e0d42c83",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "4iwrgtmjrrw9nmrluulac4s4zr4ap0lrqz8ex63dzyw": {
    "status": "bundled_files",
@@ -4883,7 +4883,7 @@
    "repo": "SriramGandhiS/Skills",
    "branch": "master",
    "digest": "sha256:12b07e5b883c72f01e6f103a353f00fba8b512e71ccc29af33ddf1f6aae311ae",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "51exmqj3v2jq2qe0bh8kpjh7un3kgwu6ibdkr5lrytg": {
    "status": "pinned",
@@ -5130,7 +5130,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:ec9ab0ede3f5fbf7815b344b4efa32498e545350c64946bf40e951a2ac13aa48",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "5funlyylov9snsjzq7fzx5mkc_oaybpc2dr16h07rio": {
    "status": "bundled_files",
@@ -9719,16 +9719,12 @@
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "_zucauokrlgdafm7dsrksfblgltrgdec-fykewiqjoy": {
-   "status": "pinned",
-   "path": ".claude/skills/speckit-git-remote/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "other/speckit-git-remote-pathableai-org-pre-ets-2/SKILL.md",
    "repo": "PathableAI-org/Pre-ETS",
    "branch": "main",
    "digest": "sha256:533b18675d7a06f4bd16b72eebb7d00fce0bde70bf0a7d4aa7b0af9c89f16217",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9e58280b5e707152ce8d18d9d0e2dfe01cda4563",
-   "name": "speckit-git-remote",
-   "description": "Detect Git remote URL for GitHub integration"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "a-p0q3j56ijgbcertd7mmmbfmzyk5bsmkk0rzrqsmz4": {
    "status": "upstream_changed",
@@ -11425,7 +11421,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:30e71c286da3e34fcdb0c079ba1ca4f8b469534c78ea716d16e945cc36b4b72b",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "azg3cxkulfc4x8ad76eph-hnnw-vryi-z3ncaqx8bkk": {
    "status": "pinned",
@@ -11434,7 +11430,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:dce06487831bdcea7f62ead4f47de38c6b6acd877fb047655bf82ed28cfcfb36",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df",
    "name": "team-ui",
    "description": "Orchestrate the UI team through the UX pipeline — authoring, visual design, implementation, review, polish. Uses /ux-design, /ux-review, studio templates."
@@ -16069,7 +16065,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:80425da6d8cb18213f9ad37e4f6843fc322e89ef0c9babec03eea6a1e7f07f9b",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "dy-kqf5ntkannu1p8o6kfd2t0naixbb5lel2w35tw_a": {
    "status": "pinned",
@@ -17187,7 +17183,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:3f1b0f31190f78fb59d4b25af7676ae85be1b031a141c200efc0b2dcb319b092",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "eoj3dr8qbchc5ye7tvxysupkmvecs0ptbmhlv0ffgrk": {
    "status": "pinned",
@@ -22551,7 +22547,7 @@
    "repo": "Trompetilla/Skills",
    "branch": "main",
    "digest": "sha256:45fe0ccf64b0b8a93ff093d8188ccffbd6659df5fa5f428b27d21fadd55aebb0",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
   "hsjmjghrbv3um08ktrssol9qp8kvzerpdkb7vgmzgou": {
@@ -24305,7 +24301,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:eeacf653ac518fccf3102d85cffb4002ecc2b0b8a4238757b2945a354b9afea0",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "ir9whjn5oddcmmzw53_ribamcc7vdl8gitwblz9m9f8": {
@@ -24529,7 +24525,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:e2739e1f035f78aba3268ff2ce2a5b0b13fa33422781071f94c22e87a58de912",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "iuwxaq7kj1zdnynh9vldwl91pcr7havkqijczaxhlqi": {
@@ -24913,7 +24909,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:ef23a6440743b3583d1072c92f6b0b45f3d11df33b3b77db53bce8b82c2f8940",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "j5hkifwaaoflk0plcnn4llemnck9z8pelu0twc-jxi0": {
@@ -25889,16 +25885,12 @@
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
   "jrhv0bs8986w_6s_wrwppagoeo71uyvoxzl9pcz8xsq": {
-   "status": "pinned",
-   "path": ".agents/skills/speckit-git-remote/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "other/speckit-git-remote-pathableai-org-pre-ets/SKILL.md",
    "repo": "PathableAI-org/Pre-ETS",
    "branch": "main",
    "digest": "sha256:4f96efff62ab7c802febb7d2b90fd28a24a32b063a99b25b35d1feddc9b679a6",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "9e58280b5e707152ce8d18d9d0e2dfe01cda4563",
-   "name": "speckit-git-remote",
-   "description": "Detect Git remote URL for GitHub integration"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "jrm4w_zr2iysoujvu9u_-rpz7n_ms8dhsgm6yhyivf4": {
    "status": "pinned",
@@ -27040,8 +27032,8 @@
    "repo": "endlessm/prototyping-playground",
    "branch": "main",
    "digest": "sha256:cdbfe467e6c9a4940c3a19e795cecf1ba659378d7412e06c245c6ae49da47da6",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "11f0ada9d93b51da6df1d6cfdba89c15a3d6f3d4"
+   "checked_at": "2026-12-14T10:01:32+00:00",
+   "commit": "0e5ec4e009a151c6e56d3535b64e4aadb8237a19"
   },
   "kie_yp45lcu9y_hs5swbsbih39xucsuaiq19cz_s7l8": {
    "status": "upstream_changed",
@@ -27677,8 +27669,8 @@
    "repo": "AmanJozf/agent-arsenal",
    "branch": "main",
    "digest": "sha256:14f43337edfbf7822e091428e4ae0c6f92f86e3353deda6a30f6613121e2cf2d",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "aa9874fe58be6a73424afa7576678a1993adc05b"
+   "checked_at": "2026-12-14T10:01:32+00:00",
+   "commit": "98362ac5c8cb5b5e30ac0f5183add67b7c68e9d9"
   },
   "ku0bjqswyjkjl6unywrxtm2dtsqham3zegmcpgp59yi": {
    "status": "bundled_files",
@@ -27981,7 +27973,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:649a44ad0183de7a60c2887efefc18e4cb0da465be4065a08630aa00965a1be0",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "l-na3pcq7hb2eukkzlkuszxvti3xzgs8xcnzbkqk3im": {
    "status": "pinned",
@@ -28288,7 +28280,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:3cd68090cc45af5f14e4312b6bc781cf18ec76b69d458d68707c276349c09743",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "la5lcz6r2p8saodx7yaixqvs1ntonvvhx8hvlcq-56c": {
    "status": "upstream_changed",
@@ -30924,8 +30916,8 @@
    "repo": "gamedev-skills/awesome-gamedev-agent-skills",
    "branch": "main",
    "digest": "sha256:210b192c944357ca24dcc6ca8054a1138f1f60667d0d8a256d26f51fe1873294",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "523eb36dee00ab9c4c1d7a5eff1406e49ea5bc10"
+   "checked_at": "2026-12-14T10:01:32+00:00",
+   "commit": "88cd631ecabee53d1a5d0bdb3e05bfab095249a8"
   },
   "mtxg79fspywib1zs5fuzwelo2jdyfk3_bxpe1gpx880": {
    "status": "pinned",
@@ -31715,7 +31707,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:a1da82c5e0262d568f6948582d9cef61d49cca0a3c59c9476b7d83f682790dcb",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "ndfdmvsvychabrzs132x6efbquzknowqzg33fczmtls": {
    "status": "ambiguous",
@@ -34972,8 +34964,8 @@
    "repo": "huajar/huajar-stack",
    "branch": "main",
    "digest": "sha256:4248d03e22365207d2e5f90c9542720f80a88a6b42fd542ef88dde3cf9f9223f",
-   "checked_at": "2026-12-07T09:37:04+00:00",
-   "commit": "1ef38f07cf28c3eb34ae2863263c04619abbcc4d",
+   "checked_at": "2026-12-14T10:01:32+00:00",
+   "commit": "3b4839e09faca89a3051da58d7c78a3b260e0e4f",
    "name": "blast-radius",
    "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
   },
@@ -36707,7 +36699,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:327e576abe1137eef72f6a42c4e30324ca78429fa89a7f60e9ee906dae993aa3",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "q4m-pd46wjsjqc7wysduumfs6kezygbdcqxkoekvcna": {
    "status": "upstream_changed",
@@ -38101,7 +38093,7 @@
    "repo": "SriramGandhiS/Skills",
    "branch": "master",
    "digest": "sha256:2dc7af875dd93f42364091cf6e3dc16a0e55a48dc9312db295db3279d7754c28",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "d6ca01da0f24a3b0e26e4a8b7b66cbd25d429f5d"
   },
   "qzhwmafz4om2cpcffkil8xxbdg_7l2nepuwouc_9vko": {
@@ -42476,7 +42468,7 @@
    "repo": "SriramGandhiS/Skills",
    "branch": "master",
    "digest": "sha256:1312fe0046f4b52fc53695efa102da6f900688c32f839dbe154e803cb8cea1ad",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "tj8kggvh-0h_rlkabvvutimjrfa6zqnr1ubeo0goocm": {
    "status": "ambiguous",
@@ -42669,7 +42661,7 @@
    "repo": "Trompetilla/Skills",
    "branch": "main",
    "digest": "sha256:481871f1ef8bc2171b05b07b6f84b32ccdaae9190e9315bf143d6a590ab3b016",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
   "tp-3k6golfywrgaemnzgs9t5lntrslu2p35pdnfxrrw": {
@@ -44171,7 +44163,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:4afc2b07ed5c854906f6a6bebd06f7f10ddc174a80ce30d0df2beddb80cfe101",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "uhf1be1h8o4xz6fovomdforeaqjaf-nbmrrsbyscdie": {
@@ -47915,7 +47907,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:4f050b7495a5b19d05fb89736c6c61df4feacab07f23aae20cf8a8a79a53bbef",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "9a52bcabf8c90113be828c5432292c020aad62df"
   },
   "wq0yu1jhx-hdke9wpwdudqqoe7jsmm_ipzvjai0uq7w": {
@@ -48203,7 +48195,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:0643f18dbf5bc1513a7784738aa1183bad7b31d3d84386607294ee8cdd203606",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "bbc23d18a5d4a680c3017fc9eed88d5e0dcd040e",
    "name": "mercury-mcp",
    "description": "Cheatsheet for the Mercury (proton) MCP tools. Use when connected to the Mercury MCP server to look up which mercury_* tool to call for messaging teammates, threads, tasks, automations, or admin team-graph edits."
@@ -50123,7 +50115,7 @@
    "repo": "Prasanth595/agentic-awesome-skills",
    "branch": "main",
    "digest": "sha256:0a90f22a5ce3c9da93218b071f1fef3245b1cd1fd87ab2a39074a1c4d01795a5",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "y6amd4iyod0asok5qkclks7auiq3vx9lpkohhqvulqw": {
    "status": "pinned",
@@ -51283,7 +51275,7 @@
    "repo": "Trompetilla/Skills",
    "branch": "main",
    "digest": "sha256:1518ccb3f162b98305497601abf0e64073ca7095cc9e0163c5d9c42e64fdabc4",
-   "checked_at": "2026-12-07T09:37:04+00:00",
+   "checked_at": "2026-12-14T10:01:32+00:00",
    "commit": "a4277979986e03177b86838f836c5d69c11e8052"
   },
   "yva0m9jejmoybu92h5f1q25vd35hdwx_xrkgzutulli": {
@@ -53172,7 +53164,7 @@
    "repo": "SDF-01/GloriousAgentSkills",
    "branch": "main",
    "digest": "sha256:d2754b142e18ab5c51031fe6f1a4f807019b2e5346431a0c014baef22efd6aee",
-   "checked_at": "2026-12-07T09:37:04+00:00"
+   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "zyq2ingnfp2xboluzlbzcmw1bon72xmhrnbtcaqsi_w": {
    "status": "ambiguous",

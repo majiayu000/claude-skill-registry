@@ -286,7 +286,7 @@ Common category codes include:
 - [x] **Independent skills:** tracked by badge (`independent_skill_count` from `stats.json`)
 - [x] **Archive size:** tracked by badge (raw `SKILL.md` count from `stats.json`)
 - [x] **Daily auto-update** via GitHub Actions
-- [x] **Security scanning** for all skills
+- [x] **Security scanning** for archived skills. For [Listed only](CONTRIBUTING.md#upstream-only-listings) entries, the registry checks metadata but does not download, scan, or test the skill itself.
 - [x] **Skills CLI** installation guidance
 
 ### In Progress

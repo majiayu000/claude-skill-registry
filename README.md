@@ -427,3 +427,13 @@ Third-party skills under `skills/**` keep their original licenses and copyright 
 ### Author requests
 
 [Request removal or attribution corrections](https://github.com/majiayu000/claude-skill-registry-core/issues/new?template=removal-request.yml). [Read the removal procedure](REMOVAL.md). Skill guides use metadata and source links without reproducing instruction bodies.
+
+---
+
+## Related Tools from the Same Stack
+
+If you run coding agents every day, these companion tools are maintained in the same ecosystem:
+
+- **[Fibo](https://fibo.page/?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-registry)** — Native macOS workbench for running parallel Claude Code & Codex sessions without losing context.
+- **[Remem](https://github.com/majiayu000/remem?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-registry)** — Local-first encrypted persistent memory across Claude Code and Codex sessions.
+- **[ccstats](https://github.com/majiayu000/ccstats?utm_source=github&utm_medium=readme&utm_campaign=claude-skill-registry)** — Local-first CLI & desktop analytics for token usage and costs.

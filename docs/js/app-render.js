@@ -125,11 +125,9 @@ function showStats() {
     if (chartTitle) chartTitle.textContent = highlightsOnly && !hasRepositoryRanking()
         ? 'Top repositories in highlights' : 'Top repositories';
     const categoryCount = state.categories.length || getNumericStat('categories', 0);
-    const pluginCount = state.plugins.length || getNumericStat('total_plugins', 0);
 
     document.getElementById('stat-total').textContent = totalSkills === null ? '—' : totalSkills.toLocaleString();
     document.getElementById('stat-repos').textContent = uniqueRepos.toLocaleString();
-    document.getElementById('stat-plugins').textContent = pluginCount.toLocaleString();
     document.getElementById('stat-categories').textContent = categoryCount;
 
     renderCategoryChart();
@@ -256,15 +254,20 @@ function getTopRepositories() {
 function showPlugins() {
     elements.pluginsSection.classList.remove('hidden');
 
-    if (state.plugins.length === 0) {
-        elements.pluginsList.classList.add('hidden');
-        elements.pluginsEmpty.classList.remove('hidden');
-        return;
+    const empty = state.pluginStatus === 'ready' && state.plugins.length === 0;
+    elements.pluginsEmpty.classList.toggle('hidden', !empty);
+    elements.pluginsList.classList.toggle('hidden', empty);
+    if (state.pluginStatus === 'loading') {
+        elements.pluginsList.innerHTML = '<p class="section-note" role="status">Loading plugins…</p>';
+    } else if (state.pluginStatus === 'error') {
+        elements.pluginsList.innerHTML = `
+            <div>
+                <p class="section-note" role="status">Could not load the plugin catalog.</p>
+                <button type="button" class="search-all-btn" data-retry-plugins>Retry plugins</button>
+            </div>`;
+    } else {
+        elements.pluginsList.innerHTML = state.plugins.map(createPluginCard).join('');
     }
-
-    elements.pluginsEmpty.classList.add('hidden');
-    elements.pluginsList.classList.remove('hidden');
-    elements.pluginsList.innerHTML = state.plugins.map(createPluginCard).join('');
 }
 
 // Create plugin card HTML

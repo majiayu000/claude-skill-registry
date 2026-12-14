@@ -80,6 +80,7 @@ let state = {
     fuse: null,
     featured: [],
     plugins: [],
+    pluginStatus: 'loading',
     categories: [],
     stats: {},
     results: [],
@@ -253,11 +254,44 @@ function getDisplaySkillCount() {
     return readNumericStat('independent_skill_count', 0);
 }
 
+function updatePluginCounts() {
+    const count = state.pluginStatus === 'ready'
+        ? state.plugins.length
+        : readNumericStat('total_plugins', null);
+    for (const id of ['hero-stat-plugins', 'stat-plugins']) {
+        const node = document.getElementById(id);
+        if (node) node.textContent = count === null ? '—' : count.toLocaleString();
+    }
+}
+
+async function loadPluginCatalog() {
+    state.pluginStatus = 'loading';
+    if (state.currentView === 'plugins') showPlugins();
+    try {
+        const { plugins, count } = await fetchJson(CONFIG.PLUGINS_URL);
+        // The generator writes an explicit empty array for a healthy empty catalog.
+        if (!Array.isArray(plugins) || (count !== undefined && count !== plugins.length) ||
+            !plugins.every(plugin =>
+                typeof plugin?.name === 'string' && plugin.name.trim() &&
+                typeof plugin.repo === 'string' && plugin.repo.trim() &&
+                ['skills', 'commands', 'hooks', 'tags'].every(key =>
+                    plugin[key] == null || Array.isArray(plugin[key])))) {
+            throw new Error('Invalid plugin catalog');
+        }
+        state.plugins = plugins;
+        state.pluginStatus = 'ready';
+    } catch {
+        state.pluginStatus = 'error';
+    }
+    updatePluginCounts();
+    if (state.currentView === 'plugins') showPlugins();
+}
+
 function updateHeroStats() {
+    updatePluginCounts();
     const values = {
         'hero-stat-skills': getDisplaySkillCount(),
         'hero-stat-repos': readNumericStat('unique_repo_count', 0),
-        'hero-stat-plugins': state.plugins.length || readNumericStat('total_plugins', 0),
         'hero-stat-categories': state.categories.length || readNumericStat('categories', 0)
     };
     Object.entries(values).forEach(([id, value]) => {
@@ -330,13 +364,14 @@ function configureSourceFilter(stats) {
 async function init() {
     elements.sourceFilter.disabled = true;
     try {
-        const [rawIndex, taxonomyData, featuredData, categoriesData, statsData, pluginsData] = await Promise.all([
+        // The optional catalog must not hold up search when its response stalls.
+        void loadPluginCatalog();
+        const [rawIndex, taxonomyData, featuredData, categoriesData, statsData] = await Promise.all([
             fetchJson(CONFIG.INDEX_URL),
             fetchJson(CONFIG.TAXONOMY_URL),
             fetch(CONFIG.FEATURED_URL).then(r => r.json()).catch(() => ({ skills: [] })),
             fetch(CONFIG.CATEGORIES_URL).then(r => r.json()).catch(() => ({ categories: [] })),
-            fetchJson(CONFIG.STATS_URL).catch(() => ({})),
-            fetch(CONFIG.PLUGINS_URL).then(r => r.json()).catch(() => ({ plugins: [] }))
+            fetchJson(CONFIG.STATS_URL).catch(() => ({}))
         ]);
 
         validateCategoryTaxonomy(taxonomyData);
@@ -344,7 +379,6 @@ async function init() {
         state.index = normalizeSearchIndex(rawIndex);
         state.taxonomy = taxonomyData;
         state.featured = featuredData.skills || [];
-        state.plugins = pluginsData.plugins || [];
         state.categories = categoriesData.categories || [];
         state.stats = statsData || {};
         configureSourceFilter(state.stats);
@@ -360,6 +394,8 @@ async function init() {
 
         if (state.currentView === 'favorites') {
             showFavorites();
+        } else if (state.currentView === 'plugins') {
+            showPlugins();
         } else {
             showFeatured();
             // Treat ?q= as a default, not permission to replace a restored value
@@ -705,6 +741,12 @@ elements.navTabs.addEventListener('click', (e) => {
         switchView(view);
         elements.searchInput.value = '';
         state.currentQuery = '';
+    }
+});
+
+elements.pluginsList.addEventListener('click', event => {
+    if (state.pluginStatus === 'error' && event.target.closest('[data-retry-plugins]')) {
+        return loadPluginCatalog();
     }
 });
 

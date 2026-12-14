@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T11:46:43.801101Z",
-  "total_count": 1861,
+  "updated_at": "2026-12-14T14:28:59.052736Z",
+  "total_count": 1862,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -9445,7 +9445,6 @@
       "repo": "display-dev/skill",
       "branch": "main",
       "relative_path": "skills/display-dev/SKILL.md",
-      "commit_sha": "a6b1b22dc0de04355991f5071aa17904f06cf089",
       "updated_at": "2026-12-08T11:46:35.238646Z"
     },
     "majiayu000/claude-skill-registry:skills/development/team-topologies/SKILL.md": {
@@ -11169,6 +11168,13 @@
       "branch": "main",
       "relative_path": "skills/mint-api/SKILL.md",
       "updated_at": "2026-12-05T06:56:10.460982Z"
+    },
+    "lilcipherx/nonudge:skills/nonudge": {
+      "repo": "lilcipherx/nonudge",
+      "branch": "main",
+      "relative_path": "skills/nonudge/SKILL.md",
+      "commit_sha": "5aec361a9eeb42c10223fa1f632c805a081bdc18",
+      "updated_at": "2026-12-14T14:28:49.413475Z"
     }
   }
 }

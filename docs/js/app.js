@@ -410,6 +410,9 @@ async function init() {
                 search(input.value);
             } else if (['elapsed', 'submitted'].includes(state.startupInput) && input.value) {
                 runInputSearch(input.value, state.startupInput === 'submitted');
+            } else if (state.currentView === 'search' && hasActiveFilters()) {
+                // Apply any Stars or Tags choices made while the index was loading.
+                runFilterSearch();
             }
         }
 
@@ -893,6 +896,8 @@ async function searchWithFiltersOnly() {
     setCurrentView('search');
     state.displayedCount = 0;
 
+    // Keep the requested view for init(), without reading a missing index.
+    if (!state.index) return;
     const baseSkills = await getFilterBaseSkills();
     // The last filter may have been removed, or a later search or tab selected.
     if (state.currentView !== 'search' || state.currentQuery) return;

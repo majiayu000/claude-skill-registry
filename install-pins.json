@@ -5484,8 +5484,8 @@
    "repo": "edheltzel/Do-Skills",
    "branch": "master",
    "digest": "sha256:bbd0d24f5263158b9a33c4fcdf13a4b7e49f018fd634462d2684a7698cab3a73",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "2aa8728cc231b8c62832f7652b950c3dd3bf8a22"
   },
   "5r-5sefnvihl6l4vthdmrvjzbz3-mbxdvd692numinw": {
    "status": "pinned",
@@ -6038,8 +6038,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:fd317f375fd18411444217eeef4b430731c67fc6eeccbf5b64f331078071d8fe",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "6juyfeo1bqrowuk87sidi3xonnrujlqymugtirztqq8": {
    "status": "ambiguous",
@@ -9427,8 +9427,8 @@
    "repo": "edheltzel/Do-Skills",
    "branch": "master",
    "digest": "sha256:1c9203b8d83750fbc221f8cbf45fbb077efbc5d50dc2d30a0f826269868ce109",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "736268b44cacfd96b76da81a2be793f1bf30ec57"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "2aa8728cc231b8c62832f7652b950c3dd3bf8a22"
   },
   "_ky9jo2ig2zqqmyllzvtbmkpy4gv6b0vgu50s6ifcp4": {
    "status": "ambiguous",
@@ -14744,8 +14744,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:a419adc48bb4b8f5b4488eea14bf97e949edca0f30112789a4e2e49d9909fb83",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "d5nm5mekxi9uicsv8reslhwywh4a1jpg_ozsal2z8li": {
    "status": "ambiguous",
@@ -15504,7 +15504,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:f4683c7ab6846f168272a6905cea24ebfa56218c07f1168230f0991ae3eb6c5b",
-   "checked_at": "2026-12-08T13:21:45+00:00"
+   "checked_at": "2026-12-15T13:34:23+00:00"
   },
   "dmt42d4t_uv-e4fmdoycsfibiaewcut_rouxfyjhsog": {
    "status": "pinned",
@@ -15819,7 +15819,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-explore",
    "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
@@ -19236,8 +19236,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:76052ad312ea12009a19e496cce919781c4cadac5f951f10cf5ab5d9bfa05412",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "fxugyv-tns4z9q9rnxld0g6bwn8_i1w1krm97xuxv4u": {
    "status": "bundled_files",
@@ -20750,16 +20750,12 @@
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "gth5yt5hvm0v1b8fgmjm5lmgg-sxm1u2nvqvn9bauno": {
-   "status": "pinned",
-   "path": ".claude/skills/runpod/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "other/runpod-digitalsamba-claude-code-video-to/SKILL.md",
    "repo": "digitalsamba/claude-code-video-toolkit",
    "branch": "main",
    "digest": "sha256:a61ea498acd0f2c88a709dbeecbde64a29f6a3a605e88451d969189318d3c9aa",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "ced15c00efb8e896ac4bc3be2cec56bb3d2d0e27",
-   "name": "runpod",
-   "description": "Cloud GPU processing via RunPod serverless. Use when setting up RunPod endpoints, deploying Docker images, managing GPU resources, troubleshooting endpoint issues, or understanding costs. Covers all 5 toolkit images (qwen-edit, realesrgan, propainter, sadtalker, qwen3-tts)."
+   "checked_at": "2026-12-15T13:34:23+00:00"
   },
   "gtrllupehvlawd8cimsofakirdh5h8lka1q8c3sbgk0": {
    "status": "pinned",
@@ -22233,7 +22229,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:02e0e203f76635d6bd382b6500908ab5ab319eac08dd55c1b5892c58278be5f8",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-apply-change",
    "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\"."
@@ -25169,7 +25165,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:80c7e03c79c206ebf3d8190793226b3bdfe035a7ca15014acfed0d9d4e702c60",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-update-change",
    "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
@@ -26350,8 +26346,8 @@
    "repo": "risingfish/myjobbot",
    "branch": "main",
    "digest": "sha256:9f93c1d573592f146670202210128ed24a9d75c92133951b19a2bb0e34eac13b",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "aab7ef87cecedc66b7ed21a5b31577cddd3594f7",
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "965e0a2823956b4f047e1cb55e4472e1c6ec3a78",
    "name": "speckit-converge",
    "description": "Assess the current codebase against the feature's spec, plan, and tasks, then append any remaining unbuilt work as new tasks to tasks.md so implement can complete it."
   },
@@ -28933,8 +28929,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:3b008c143f0fae0a801a40fd9350a4cca7d5ccd405d233b84fb2c3998600b7cc",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "ll3hl0_p1e5qfbmrcuwkr2lfkb7ptjwqigbylrtld00": {
    "status": "bundled_files",
@@ -31283,7 +31279,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:53731ec8352481a6a5173d5fb5d65f11eaf21185a65db69eed01ab095881ed55",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-archive-change",
    "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\"."
@@ -33033,8 +33029,8 @@
    "repo": "huajar/huajar-stack",
    "branch": "main",
    "digest": "sha256:6b65b3180f1f1bd3b696d7933daf900747410c82931d220a3f57a98addb1c0fd",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "1ef38f07cf28c3eb34ae2863263c04619abbcc4d",
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "3b4839e09faca89a3051da58d7c78a3b260e0e4f",
    "name": "why",
    "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior."
   },
@@ -33363,7 +33359,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:87666f864531a9d4d4bbc8c9aebb76e0f474176c8f5ddacd47ece5ac1137db3b",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-propose",
    "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
@@ -33435,7 +33431,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-sync-specs",
    "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\"."
@@ -35216,14 +35212,12 @@
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
   },
   "p9xtgsya4ojebeyoy7kc7uafjhoy9zxdimi3b-xuc4c": {
-   "status": "bundled_files",
-   "path": "skills/ai-seo/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "marketing/ai-seo-beginwithu-agent-skills/SKILL.md",
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00"
   },
   "p_qucu2gxtthhwtusz9tmrd12dc6xnjft4ocn8vqivu": {
    "status": "upstream_unavailable",
@@ -35333,8 +35327,8 @@
    "repo": "fahadaldoseri/mda-marine-system",
    "branch": "main",
    "digest": "sha256:a123aff5731f1e22a8951273f5089782fb58b03c52a2ad18b77d3296fb45d997",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "59b1439ee19a73871655ea4151e35f6ecc5153f9"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "8b85f8e4c17b40ebf6704ea42c03eaf6b5688db3"
   },
   "pcotecgygkicoje1gcf0cdpl-_m7-wsvr9uhev8uaaq": {
    "status": "upstream_changed",
@@ -36460,8 +36454,8 @@
    "repo": "huajar/huajar-stack",
    "branch": "main",
    "digest": "sha256:19ca50020d0b7a92a78e0cb12626bef0d485a2fabe5d2a8bb69356764df97ad4",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "1ef38f07cf28c3eb34ae2863263c04619abbcc4d",
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "3b4839e09faca89a3051da58d7c78a3b260e0e4f",
    "name": "sharpen",
    "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /huajar-stack:sharpen."
   },
@@ -42366,7 +42360,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:1a4ca74d2376103246dfedab0cfa0d852a59d1a9a62d8964c75a59301fbbc4ac",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000"
   },
   "tia3xhmrjrsefveskv8q-wz9xy7gdd8mlq7ylyfgb0c": {
@@ -48882,7 +48876,7 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:01c2da913702dcc3f944b93fe92cdc67d594c9126a6c919653d3fb353a5b8e48",
-   "checked_at": "2026-12-08T13:21:45+00:00",
+   "checked_at": "2026-12-15T13:34:23+00:00",
    "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
   },
   "xglw_ghiy_fbyheorrsfgn4rvq9fwkoj9ud34siktc8": {
@@ -51311,8 +51305,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "yw19tl5tthkkencniwizl5m9vvtjkwjj5pxkhrzdkv8": {
    "status": "upstream_changed",
@@ -52341,8 +52335,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:bf036390651f5958d0a757e6bf83fce94400519557c32d46b7ad137de1f47447",
-   "checked_at": "2026-12-08T13:21:45+00:00",
-   "commit": "d86989a50a8e1fa4241e8329a1bda7072290988d"
+   "checked_at": "2026-12-15T13:34:23+00:00",
+   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
   },
   "zihx6-beqrc1hqwhngkpaj5mblpbq5pb1lbntpmqq9c": {
    "status": "upstream_changed",

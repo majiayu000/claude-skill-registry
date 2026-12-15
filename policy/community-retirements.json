@@ -23,5 +23,339 @@
     "reason": "Retire the unavailable galleonlabs/sell-unused-tokens GitHub source. On 2026-10-09 both GitHub web and repository API returned 404; the current tokensto.cash manifest advertises a hosted bundle outside this pipeline's GitHub source contract. This decision removes only the obsolete community source row, does not admit the hosted replacement, and retains historical archives.",
     "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/361",
     "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-web-frameworks",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/web-frameworks",
+      "description": "Build full-stack apps with Next.js, Turborepo, RemixIcon",
+      "category": "development",
+      "tags": [
+        "nextjs",
+        "turborepo",
+        "monorepo",
+        "fullstack"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/web-frameworks/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/web-frameworks/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-ui-styling",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/ui-styling",
+      "description": "Create accessible UIs with shadcn/ui, Tailwind CSS",
+      "category": "design",
+      "tags": [
+        "shadcn",
+        "tailwind",
+        "ui",
+        "accessibility"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/ui-styling/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/ui-styling/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-aesthetic",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/aesthetic",
+      "description": "Create aesthetically beautiful interfaces with visual hierarchy",
+      "category": "design",
+      "tags": [
+        "design",
+        "ui",
+        "aesthetics",
+        "visual"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/aesthetic/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/aesthetic/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-chrome-devtools",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/chrome-devtools",
+      "description": "Browser automation with Puppeteer for screenshots, network monitoring",
+      "category": "testing",
+      "tags": [
+        "puppeteer",
+        "automation",
+        "browser",
+        "devtools"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/chrome-devtools/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/chrome-devtools/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-mcp-management",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/mcp-management",
+      "description": "Manage MCP servers - discover, analyze, execute tools",
+      "category": "development",
+      "tags": [
+        "mcp",
+        "management",
+        "tools",
+        "servers"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/mcp-management/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/mcp-management/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-repomix",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/repomix",
+      "description": "Package repositories into single AI-friendly files",
+      "category": "productivity",
+      "tags": [
+        "repomix",
+        "packaging",
+        "ai",
+        "analysis"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/repomix/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/repomix/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-media-processing",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/media-processing",
+      "description": "Process multimedia with FFmpeg and ImageMagick",
+      "category": "productivity",
+      "tags": [
+        "ffmpeg",
+        "imagemagick",
+        "media",
+        "processing"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/media-processing/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/media-processing/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-docs-seeker",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/docs-seeker",
+      "description": "Intelligent documentation discovery using llms.txt standard",
+      "category": "productivity",
+      "tags": [
+        "documentation",
+        "discovery",
+        "llms-txt"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/docs-seeker/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/docs-seeker/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-shopify",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/shopify",
+      "description": "Build Shopify apps and themes with GraphQL/REST APIs",
+      "category": "development",
+      "tags": [
+        "shopify",
+        "ecommerce",
+        "graphql",
+        "liquid"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/shopify/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/shopify/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-inversion-exercise",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/problem-solving/inversion-exercise",
+      "description": "Flip core assumptions to reveal hidden constraints",
+      "category": "productivity",
+      "tags": [
+        "problem-solving",
+        "inversion",
+        "thinking"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/problem-solving/inversion-exercise/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/problem-solving/inversion-exercise/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-sequential-thinking",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/sequential-thinking",
+      "description": "Systematic step-by-step reasoning for complex problems",
+      "category": "productivity",
+      "tags": [
+        "reasoning",
+        "thinking",
+        "systematic"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/sequential-thinking/SKILL.md is absent. The same skill already appears in the public search index at .claude/skills/sequential-thinking/SKILL.md. Retire only the obsolete source row and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "typo3-testing",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/typo3-testing",
+      "description": "Manage TYPO3 extension tests",
+      "category": "testing",
+      "tags": [
+        "typo3",
+        "testing",
+        "cms"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/typo3-testing-skill at skills/typo3-testing/SKILL.md (verified at d122f3e0f9c6d460e6689f19dec771a7a6cfcbcd). The existing indexed path netresearch/typo3-testing-skill/skills/typo3-testing/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "typo3-extension-upgrade",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/typo3-extension-upgrade",
+      "description": "Systematic extension upgrades to newer TYPO3 LTS versions",
+      "category": "development",
+      "tags": [
+        "typo3",
+        "upgrade",
+        "lts"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/typo3-extension-upgrade-skill at skills/typo3-extension-upgrade/SKILL.md (verified at a9e6ee139e7b117ae338eb6d6c3405c8f3fba0f6). The existing indexed path netresearch/typo3-extension-upgrade-skill/skills/typo3-extension-upgrade/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "git-workflow",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/git-workflow",
+      "description": "Git branching strategies and Conventional Commits",
+      "category": "development",
+      "tags": [
+        "git",
+        "branching",
+        "conventional-commits"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/git-workflow-skill at skills/git-workflow/SKILL.md (verified at 713a175758fd8e1d383390a33d2eab6f37b0aa98). The existing indexed path netresearch/git-workflow-skill/skills/git-workflow/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "github-project",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/github-project",
+      "description": "GitHub repository setup and platform features",
+      "category": "development",
+      "tags": [
+        "github",
+        "repository",
+        "setup"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/github-project-skill at skills/github-project/SKILL.md (verified at 6a80895756f263bc55cad02aa339694b0ebe4676). The existing indexed path netresearch/github-project-skill/skills/github-project/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "enterprise-readiness",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/enterprise-readiness",
+      "description": "OpenSSF security assessment and compliance",
+      "category": "development",
+      "tags": [
+        "openssf",
+        "security",
+        "compliance",
+        "enterprise"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/enterprise-readiness-skill at skills/enterprise-readiness/SKILL.md (verified at cf3f701fd4ba9820180171cb087ad9379b609c1d). The existing indexed path netresearch/enterprise-readiness-skill/skills/enterprise-readiness/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "php-modernization",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/php-modernization",
+      "description": "PHP 8.x modernization and type safety",
+      "category": "development",
+      "tags": [
+        "php",
+        "modernization",
+        "php8",
+        "types"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/php-modernization-skill at skills/php-modernization/SKILL.md (verified at 7332de3fcc0f3d65234d6825dc1ad718b1b8263d). The existing indexed path netresearch/php-modernization-skill/skills/php-modernization/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "go-development",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/go-development",
+      "description": "Production-grade Go development patterns",
+      "category": "development",
+      "tags": [
+        "go",
+        "golang",
+        "patterns"
+      ],
+      "stars": 0
+    },
+    "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/go-development-skill at skills/go-development/SKILL.md (verified at a97f27a012383205a25c77ef3691a9e47f5e67b6). The existing indexed path netresearch/go-development-skill/skills/go-development/SKILL.md resolves to that repository. Retain the archive and the working listing.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
+    "archive_policy": "retain"
   }
 ]

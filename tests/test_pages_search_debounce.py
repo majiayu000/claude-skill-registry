@@ -46,7 +46,7 @@ const context = vm.createContext({
     setTimeout(fn) { timers.set(++nextId, fn); return nextId; },
     clearTimeout(id) { timers.delete(id); }
 });
-for (const file of ['skill-source', 'app-render', 'app']) {
+for (const file of ['skill-source', 'app-render', 'search-results', 'app']) {
     const source = fs.readFileSync('docs/js/' + file + '.js', 'utf8');
     vm.runInContext(source.replace(/\ninit\(\);\s*$/, ''), context);
 }

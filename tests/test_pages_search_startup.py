@@ -11,7 +11,7 @@ def test_search_url_does_not_replace_input_while_loading():
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const app = ['skill-source', 'artifact-api', 'app-render', 'app']
+const app = ['skill-source', 'artifact-api', 'app-render', 'search-results', 'app']
     .map(name => fs.readFileSync('docs/js/' + name + '.js', 'utf8')).join('\n');
 const ok = data => ({ ok: true, json: async () => data });
 const taxonomy = {

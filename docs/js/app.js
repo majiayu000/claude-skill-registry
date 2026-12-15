@@ -78,6 +78,9 @@ let state = {
     fullSearchPromise: null,
     fullSearchError: null,
     fuse: null,
+    searchBatches: [],
+    pendingSearch: null,
+    searchRevision: 0,
     featured: [],
     plugins: [],
     pluginStatus: 'loading',
@@ -529,7 +532,14 @@ async function activateFullSearch() {
     state.fullSearchPromise = (async () => {
         try {
             state.index = await loadFullSearchIndex();
-            state.fuse = new Fuse(state.index.s, CONFIG.FUSE_OPTIONS);
+            // Each Fuse instance owns a disjoint slice. Yield between slices so
+            // typing, clearing the field and switching tabs can interrupt a scan.
+            const batchSize = 512;
+            state.fuse = new Fuse(state.index.s.slice(0, batchSize), CONFIG.FUSE_OPTIONS);
+            state.searchBatches = [];
+            for (let i = batchSize; i < state.index.s.length; i += batchSize) {
+                state.searchBatches.push(new Fuse(state.index.s.slice(i, i + batchSize), CONFIG.FUSE_OPTIONS));
+            }
             updateSearchScopeDisplay();
             // Refresh index-derived repository counts and labels if Stats is still open.
             if (state.currentView === 'stats') showStats();
@@ -559,10 +569,13 @@ async function activateFullSearch() {
 
 async function waitForSearchCompletion() {
     const completed = await state.fullSearchPromise;
+    const pending = state.pendingSearch;
+    if (pending && !(await pending)) return false;
     return completed !== false && !state.fullSearchError && state.currentView === 'search';
 }
 
 function setCurrentView(view) {
+    state.pendingSearch = null;
     state.currentView = view;
     document.querySelectorAll('.featured-static').forEach(node => {
         node.hidden = view === 'search';
@@ -610,16 +623,6 @@ function switchView(view) {
     }
 }
 
-function uniqueSkillResults(results) {
-    const seen = new Set();
-    return results.filter(({ item }) => {
-        const key = item.canonical_id || `${item.i}|${item.b || 'main'}`;
-        if (seen.has(key)) return false;
-        seen.add(key);
-        return true;
-    });
-}
-
 function search(query) {
     const startTime = performance.now();
     if (state.fullSearchError) {
@@ -651,44 +654,11 @@ function search(query) {
 
     document.querySelectorAll('.nav-tab').forEach(tab => tab.classList.remove('active'));
 
-    const matches = state.fuse.search(state.currentQuery);
-    let results = applyAllFilters(matches);
-
-    if (state.currentSort === 'stars') {
-        results.sort((a, b) => (b.item.r || 0) - (a.item.r || 0));
-    } else if (state.currentSort === 'name') {
-        results.sort((a, b) => a.item.n.localeCompare(b.item.n));
+    if (state.searchBatches.length) {
+        state.pendingSearch = searchFullCatalog(state.currentQuery, startTime);
+        return;
     }
-
-    // Keep the first matching source after relevance/explicit sorting. A
-    // group's representative may not match the user's query or filters.
-    results = uniqueSkillResults(results);
-    state.results = results;
-
-    const endTime = performance.now();
-    const searchTimeMs = (endTime - startTime).toFixed(1);
-
-    elements.resultCount.textContent = formatResultCount(results.length);
-    elements.searchTime.textContent = `${searchTimeMs}ms`;
-
-    if (results.length === 0) {
-        elements.searchResults.classList.add('hidden');
-        elements.loadMore.classList.add('hidden');
-        // A source filter hiding highlighted hits is not a reason to download every
-        // shard. Enter and Search all still explicitly expand to all matching copies.
-        const sourceFilteredHits = state.index.isLite && state.currentSourceFilter === 'community' &&
-            matches.length > 0 && applyAllFilters(matches, false).length > 0;
-        if (!sourceFilteredHits && state.index.isLite &&
-            state.currentQuery.length >= CONFIG.FUSE_OPTIONS.minMatchCharLength) {
-            elements.emptyState.classList.add('hidden');
-            void activateFullSearch();
-        } else {
-            elements.emptyState.classList.remove('hidden');
-        }
-    } else {
-        elements.emptyState.classList.add('hidden');
-        displayResults();
-    }
+    showMatches(state.fuse.search(state.currentQuery), startTime);
 }
 
 // Replay the latest input after startup, preserving Enter's full-search intent.

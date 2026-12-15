@@ -11,7 +11,7 @@ def test_optional_favorites_storage_does_not_block_search_or_toggles():
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
-const scripts = ['skill-source', 'app-render', 'artifact-api', 'app'].map(file =>
+const scripts = ['skill-source', 'app-render', 'artifact-api', 'search-results', 'app'].map(file =>
     fs.readFileSync('docs/js/' + file + '.js', 'utf8'));
 const id = 'acme/demo/Review Kit';
 const skill = { name: 'Review', install: id, category: 'development', tier: 'listed' };

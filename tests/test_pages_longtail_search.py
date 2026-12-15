@@ -46,6 +46,7 @@ const context = {
 vm.createContext(context);
 vm.runInContext(fs.readFileSync('docs/js/skill-source.js', 'utf8'), context);
 vm.runInContext(fs.readFileSync('docs/js/app-render.js', 'utf8'), context);
+vm.runInContext(fs.readFileSync('docs/js/search-results.js', 'utf8'), context);
 const app = fs.readFileSync('docs/js/app.js', 'utf8');
 // Load the real functions/listeners, but control when initialization completes.
 vm.runInContext(app.replace(/\ninit\(\);\s*$/, ''), context);
@@ -321,6 +322,63 @@ function checkKeyboardShortcuts() {
     assert(!node('favorites-section').classList.contains('hidden'));
     assert(node('search-results').classList.contains('hidden'));
     assert.strictEqual(loads, 0, 'filter transitions should stay on the highlighted index');
+
+    // A full-catalog scan must yield before doing fuzzy work. Drive those
+    // yields explicitly so a stale scan can finish after its replacement.
+    const resumes = [];
+    context.scheduler = { postTask: () => new Promise(resolve => resumes.push(resolve)) };
+    const scanned = [];
+    context.Fuse = function (items) {
+        this.search = query => {
+            scanned.push(query);
+            return items.filter(item => item.n.includes(query) || item.d === query)
+                .map(item => ({ item, score: item.score }));
+        };
+    };
+    reset();
+    const skill = (n, score, extra = {}) => ({ n, i: 'owner/' + n, c: 'dev', g: [], score, ...extra });
+    const catalog = [skill('second', 0.2), ...Array.from({length: 511}, (_, i) => skill('unused' + i, 1)),
+        skill('best', 0.1, { d: 'second' }), skill('second-copy', 0.2)];
+    const loading = context.activateFullSearch();
+    finish({ s: catalog, isLite: false, t: catalog.length });
+    await loading;
+    const names = () => vm.runInContext('state.results.map(r => r.item.n).join(",")', context);
+    context.search('first');
+    const old = context.waitForSearchCompletion();
+    await settle();
+    context.search('second');
+    assert.strictEqual(names(), 'second,second-copy');
+    assert.match(node('result-count').textContent, /Searching/);
+    assert.deepStrictEqual(scanned, []);
+    assert.strictEqual(resumes.length, 2);
+    const resumeOld = resumes.shift();
+    const latest = context.waitForSearchCompletion();
+    while (resumes.length) { resumes.shift()(); await settle(); }
+    assert.strictEqual(await latest, true);
+    assert.strictEqual(names(), 'best,second,second-copy');
+    assert.strictEqual(node('result-count').textContent, '3 results');
+    resumeOld();
+    assert.strictEqual(await old, false);
+    assert(!scanned.includes('first'));
+    assert.strictEqual(names(), 'best,second,second-copy');
+    context.search('missing');
+    assert(node('empty-state').classList.contains('hidden'));
+    context.search('');
+    resumes.shift()();
+    await settle();
+    assertFeatured();
+    assert.strictEqual(names(), '');
+
+    // Browsers without the scheduling API still yield via a timer.
+    delete context.scheduler;
+    context.search('second');
+    change('sort-filter', 'name');
+    assert.strictEqual(await context.waitForSearchCompletion(), true);
+    assert.strictEqual(names(), 'best,second,second-copy');
+    context.search('missing');
+    assert.strictEqual(await context.waitForSearchCompletion(), true);
+    assert.strictEqual(node('result-count').textContent, '0 results');
+    assert(!node('empty-state').classList.contains('hidden'));
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """], cwd=ROOT, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

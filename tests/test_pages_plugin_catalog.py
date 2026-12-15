@@ -11,7 +11,7 @@ def test_plugin_catalog_states_and_explicit_retry():
 const assert = require('assert');
 const fs = require('fs');
 const vm = require('vm');
-const source = ['skill-source', 'artifact-api', 'app-render', 'app']
+const source = ['skill-source', 'artifact-api', 'app-render', 'search-results', 'app']
     .map(name => fs.readFileSync('docs/js/' + name + '.js', 'utf8')).join('\n')
     .replace(/\ninit\(\);\s*$/, '\n({ init, search })');
 const settle = () => new Promise(resolve => setImmediate(resolve));

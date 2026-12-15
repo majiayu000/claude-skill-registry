@@ -1,16 +1,16 @@
 # THIRD_PARTY_NOTICES
 
-_Generated at: 2026-12-15T17:01:33Z_
+_Generated at: 2026-12-15T21:48:17Z_
 
 This repository's code and pipeline are MIT-licensed, but each third-party skill keeps its original license.
 Do not assume a skill is MIT unless its metadata explicitly marks it as compatible.
 
 ## Summary
 
-- Metadata entries scanned: **422023**
-- Notice rows generated: **390283**
-- Compatible entries: **92522**
-- Restricted entries: **297761**
+- Metadata entries scanned: **423804**
+- Notice rows generated: **392062**
+- Compatible entries: **93877**
+- Restricted entries: **298185**
 
 ## Entries
 

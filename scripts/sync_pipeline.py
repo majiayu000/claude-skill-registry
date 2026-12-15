@@ -16,7 +16,7 @@ sys.path.insert(0, str(SCRIPT_DIR))
 from discover_by_topic import GitHubTopicDiscovery
 from sync_download import download_skills as download_skills
 from sync_pipeline_support import _source_count, logger
-from utils import build_skill_key, is_registry_repo, iter_source_skills
+from utils import build_skill_key, build_source_url, is_registry_repo, iter_source_skills
 
 from crawler.skillsmp_sync import SkillsMPSync
 
@@ -125,6 +125,14 @@ def build_unified_registry(
             path = skill.get("path", "")
             if isinstance(path, str) and path.strip().strip("/") == ".":
                 path = ""
+            # An explicit root file must precede guesses about nested skill folders.
+            if (
+                source_file.name == "community.json"
+                and not path
+                and repo
+                and skill.get("source_url") == build_source_url(repo, "SKILL.md")
+            ):
+                path = "SKILL.md"
             key = build_skill_key(
                 repo,
                 path,

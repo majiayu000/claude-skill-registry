@@ -405,8 +405,8 @@ async function init() {
             if (state.startupInput === 'untouched' && initialQuery) {
                 if (!input.value) input.value = initialQuery;
                 search(input.value);
-            } else if (state.startupInput === 'elapsed' && input.value) {
-                search(input.value);
+            } else if (['elapsed', 'submitted'].includes(state.startupInput) && input.value) {
+                runInputSearch(input.value, state.startupInput === 'submitted');
             }
         }
 
@@ -584,6 +584,11 @@ function switchView(view) {
     elements.searchResults.classList.add('hidden');
     elements.emptyState.classList.add('hidden');
     elements.loadMore.classList.add('hidden');
+    // Featured shares the search status bar, including on direct tab clicks.
+    if (view === 'featured') {
+        elements.resultCount.textContent = '';
+        elements.searchTime.textContent = '';
+    }
     elements.statsBar.classList.toggle('hidden', view !== 'featured');
 
     switch (view) {
@@ -632,8 +637,6 @@ function search(query) {
         }
         state.results = [];
         switchView('featured');
-        elements.resultCount.textContent = '';
-        elements.searchTime.textContent = '';
         return;
     }
 
@@ -688,31 +691,53 @@ function search(query) {
     }
 }
 
-// A later navigation or explicit query supersedes the pending keystroke.
-// Keep controls usable if a cached app-render.js predates cancel().
-const searchAfterTyping = debounce((e) => {
-    // If the timer wins the race, init will search the field once it is ready.
+// Replay the latest input after startup, preserving Enter's full-search intent.
+function runInputSearch(value, submitted = false) {
     if (!state.fuse) {
-        state.startupInput = 'elapsed';
+        state.startupInput = submitted ? 'submitted' : 'elapsed';
         return;
     }
-    search(e.target.value);
+    search(value);
+    if (submitted && state.index.isLite && state.currentQuery.length >= CONFIG.FUSE_OPTIONS.minMatchCharLength) {
+        void activateFullSearch();
+    }
+}
+
+let searchComposition = null;
+const searchAfterTyping = debounce(e => {
+    if (!searchComposition) runInputSearch(e.target.value);
 }, CONFIG.DEBOUNCE_MS);
+
+// The timer reads the live field, so suspend even a previously queued
+// search until the IME has committed (or cancelled) its candidate.
+elements.searchInput.addEventListener('compositionstart', (e) => {
+    const pending = searchAfterTyping.cancel?.();
+    searchComposition = {
+        initial: e.target.value,
+        pending: pending || (!state.fuse && ['elapsed', 'submitted'].includes(state.startupInput))
+    };
+    if (!state.fuse) state.startupInput = 'debouncing';
+});
+
+elements.searchInput.addEventListener('compositionend', (e) => {
+    const held = searchComposition;
+    searchComposition = null;
+    if (held && (held.pending || e.target.value !== held.initial)) searchAfterTyping(e);
+});
 
 elements.searchInput.addEventListener('input', (e) => {
     if (!state.fuse) state.startupInput = 'debouncing';
+    if (searchComposition || e.isComposing) {
+        searchAfterTyping.cancel?.();
+        return;
+    }
     searchAfterTyping(e);
 });
 
 elements.searchInput.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-        searchAfterTyping.cancel?.();
-        search(e.target.value);
-        // Fuzzy highlighted matches can hide an exact match elsewhere.
-        if (state.index.isLite && state.currentQuery.length >= CONFIG.FUSE_OPTIONS.minMatchCharLength) {
-            void activateFullSearch();
-        }
-    }
+    if (e.key !== 'Enter' || searchComposition || e.isComposing || e.keyCode === 229) return;
+    searchAfterTyping.cancel?.();
+    runInputSearch(e.target.value, true);
 });
 
 elements.categoryFilter.addEventListener('change', (e) => {
@@ -737,6 +762,7 @@ elements.navTabs.addEventListener('click', (e) => {
     const tab = e.target.closest('.nav-tab');
     if (tab) {
         searchAfterTyping.cancel?.();
+        searchComposition = null;
         const view = tab.dataset.view;
         switchView(view);
         elements.searchInput.value = '';
@@ -759,6 +785,7 @@ elements.randomBtn.addEventListener('click', showRandomSkill);
 elements.quickTags.addEventListener('click', (e) => {
     if (e.target.classList.contains('tag')) {
         searchAfterTyping.cancel?.();
+        searchComposition = null;
         const query = e.target.dataset.query;
         elements.searchInput.value = query;
         search(query);

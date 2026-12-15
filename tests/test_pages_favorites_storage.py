@@ -110,6 +110,28 @@ async function start(raw, fault = '') {
     assert.deepEqual(Array.from(saved.state.favorites), [id, 'local/other']);
     assert.match(saved.node('search-results').innerHTML, /favorite-btn active/);
 
+    // A modal covers existing cards; closing it does not render those cards again.
+    const modalCase = await start(null);
+    const { context, node } = modalCase;
+    context.window = {};
+    await context.showSkillDetail({ dataset: { install: id } });
+    assert.match(node('modal-body').innerHTML, /class="favorite-btn large [^"]*" data-install="acme\/demo\/Review Kit"/);
+    const modal = node('modal-heart'), card = node('result-heart'), other = node('other-heart');
+    other.getAttribute = () => id + ' Plus';
+    context.document.querySelectorAll = selector =>
+        selector === '.favorite-btn[data-install]' ? [card, modal, other] : [];
+    context.toggleFavorite({ currentTarget: modal, stopPropagation() {} });
+    node('modal-close').listeners.click();
+    assert(card.classList.contains('active'), 'the covered card must reflect the modal action');
+    assert.equal(card.title, 'Remove from favorites');
+    assert(!other.classList.contains('active'));
+    context.toggleFavorite({ currentTarget: card, stopPropagation() {} });
+    assert(!modal.classList.contains('active'));
+    assert.equal(modal.title, 'Add to favorites');
+    assert.deepEqual(modalCase.writes, [
+        ['skillFavorites', JSON.stringify([id])], ['skillFavorites', '[]']
+    ]);
+
     for (const fault of ['', 'access', 'read', 'write']) {
         const { context, node, state, writes } = await start(null, fault);
         const button = node('button');

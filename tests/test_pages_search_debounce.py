@@ -63,6 +63,56 @@ function type(value) {
 }
 
 (async () => {
+    // A pending timer reads the live field. Neither that timer, a pause while
+    // choosing an IME candidate nor confirmation Enter should expand the index.
+    type('prefix');
+    input.listeners.compositionstart?.({ target: input });
+    input.value = 'shuju';
+    flush();
+    await context.waitForSearchCompletion();
+    assert.deepEqual(queries, [], 'a queued search used preedit text');
+    input.listeners.input({ target: input, isComposing: true });
+    flush();
+    await context.waitForSearchCompletion();
+    input.listeners.keydown({ key: 'Enter', target: input, isComposing: true });
+    await context.waitForSearchCompletion();
+    input.value = '数据';
+    input.listeners.compositionend?.({ target: input });
+    input.listeners.keydown({ key: 'Enter', target: input, isComposing: false, keyCode: 229 });
+    await context.waitForSearchCompletion();
+    assert.deepEqual(queries, [], 'choosing a candidate should not submit a query');
+    assert.deepEqual(requests, []);
+    flush();
+    await context.waitForSearchCompletion();
+    assert.deepEqual(queries, ['数据']);
+    assert.deepEqual(requests, ['search-index.json'], 'a committed miss still expands once');
+
+    // A final input event can follow compositionend; a later click wins.
+    input.listeners.compositionstart({ target: input });
+    input.value = '検索';
+    input.listeners.compositionend({ target: input });
+    type('検索');
+    node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view: 'favorites' } }) } });
+    flush();
+    assert.equal(state.currentView, 'favorites');
+    assert.deepEqual(queries, ['数据']);
+    assert.deepEqual(requests, ['search-index.json']);
+
+    // A cancelled candidate should neither drop pending typing nor retry it.
+    type('pending');
+    for (let attempt = 0; attempt < 2; attempt++) {
+        input.listeners.compositionstart({ target: input });
+        type('pending-kana');
+        flush();
+        input.value = 'pending';
+        input.listeners.compositionend({ target: input });
+        flush();
+        await context.waitForSearchCompletion();
+        assert.deepEqual(queries, ['数据', 'pending']);
+    }
+    queries.length = 0;
+    requests.length = 0;
+
     for (const view of ['featured', 'leaderboard', 'stats', 'plugins', 'favorites']) {
         type('draft');
         node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view } }) } });

@@ -25,7 +25,7 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, edits = [], restored = '', slow = false, expected, expand = false }) {
+async function check({ url, edits = [], restored = '', enter = false, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     function node(id) {
         if (!nodes.has(id)) nodes.set(id, {
@@ -63,12 +63,13 @@ async function check({ url, edits = [], restored = '', slow = false, expected, e
         input.value = value;
         input.listeners.input({ target: input });
     }
+    if (enter) input.listeners.keydown({ key: 'Enter', target: input });
     if (slow) flush();
     assert.deepEqual(queries, []);
     finish(ok(lite));
     await loaded;
     assert.equal(input.value, expected);
-    if (edits.length && !slow) assert.deepEqual(queries, [], 'respect the typing delay');
+    if (edits.length && !slow && !enter) assert.deepEqual(queries, [], 'respect the typing delay');
     flush();
     const shouldSearch = edits.length > 0 || new URLSearchParams(url).get('q');
     assert.deepEqual(queries, shouldSearch && expected.trim() ? [expected.trim().toLowerCase()] : []);
@@ -83,6 +84,8 @@ async function check({ url, edits = [], restored = '', slow = false, expected, e
         await check({ url, edits: ['data', ''], slow, expected: '' });
         await check({ url: '', edits: ['Review'], slow, expected: 'Review' });
     }
+    await check({ url, edits: ['AutoCAD'], enter: true, expected: 'AutoCAD', expand: true });
+    await check({ url, edits: [''], enter: true, expected: '' });
     await check({ url, restored: 'Restored', expected: 'Restored' });
     await check({ url: '', restored: 'Restored', expected: 'Restored' });
     await check({ url: '?q=Code+Review', expected: 'Code Review' });

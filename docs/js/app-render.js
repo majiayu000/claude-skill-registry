@@ -453,11 +453,19 @@ function toggleFavorite(event, install) {
         }
     }
 
-    // Update button
-    const btn = event.currentTarget;
+    // The detail dialog covers existing cards without rerendering them on close.
+    // Match the stored path directly, never interpolate it into a CSS selector.
     const isFavorite = state.favorites.includes(install);
-    btn.classList.toggle('active', isFavorite);
-    btn.title = isFavorite ? 'Remove from favorites' : 'Add to favorites';
+    const updateButton = button => {
+        button.classList.toggle('active', isFavorite);
+        button.title = isFavorite ? 'Remove from favorites' : 'Add to favorites';
+    };
+    updateButton(event.currentTarget);
+    for (const button of document.querySelectorAll('.favorite-btn[data-install]')) {
+        if (button !== event.currentTarget && button.getAttribute('data-install') === install) {
+            updateButton(button);
+        }
+    }
 
     // Update favorites view if currently showing
     if (state.currentView === 'favorites') {
@@ -602,7 +610,7 @@ async function showSkillDetail(card) {
                 ${escapeHtml(skill.n)}
                 ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
             </h2>
-            <button class="favorite-btn large ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)">
+            <button class="favorite-btn large ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}">
                 <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
             </button>
         </div>

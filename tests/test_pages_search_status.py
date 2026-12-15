@@ -107,6 +107,20 @@ context.search('review');
 assert.strictEqual(node('result-count').textContent, '1 results in highlighted index');
 assert(node('search-results').innerHTML.includes('href="skills/review-example/"'));
 assert(node('empty-state').classList.contains('hidden'));
+// A tab click bypasses the empty-query path. Never label Featured with
+// the previous search's result count and elapsed time.
+function openTab(view) {
+    node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view } }) } });
+}
+function assertFeaturedStatus() {
+    assert(!node('featured-section').classList.contains('hidden'));
+    assert(!node('stats-bar').classList.contains('hidden'));
+    assert.strictEqual(node('result-count').textContent, '');
+    assert.strictEqual(node('search-time').textContent, '');
+}
+assert(node('search-time').textContent);
+openTab('featured');
+assertFeaturedStatus();
 vm.runInContext('state.fuse.search = () => []', context);
 context.loadFullSearchIndex = async () => { throw Error('offline'); };
 context.search('missing');
@@ -152,6 +166,11 @@ assert(node('empty-state').classList.contains('hidden'));
     node('quick-tags').listeners.click({ target: shortcut });
     assert.strictEqual(node('search-input').value, 'python');
     assert.deepStrictEqual(queries, ['python']);
+    assert.strictEqual(node('result-count').textContent, '0 results');
+    openTab('favorites');
+    assert(node('stats-bar').classList.contains('hidden'));
+    openTab('featured');
+    assertFeaturedStatus();
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """],
             cwd=ROOT,

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T01:54:23.067431Z",
-  "archive_skill_md_count_raw": 104304,
-  "archive_metadata_count_raw": 422021,
-  "indexed_skill_count_scan_shape": 378551,
-  "registry_skill_count_dedup": 378121,
+  "updated_at": "2026-12-15T05:05:23.020041Z",
+  "archive_skill_md_count_raw": 104306,
+  "archive_metadata_count_raw": 422023,
+  "indexed_skill_count_scan_shape": 378553,
+  "registry_skill_count_dedup": 378123,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -71,7 +71,7 @@
     {
       "name": "design",
       "code": "des",
-      "count": 23281
+      "count": 23282
     },
     {
       "name": "development",
@@ -171,7 +171,7 @@
     {
       "name": "productivity",
       "code": "pro",
-      "count": 8731
+      "count": 8732
     },
     {
       "name": "quality",
@@ -209,7 +209,7 @@
       "count": 2549
     }
   ],
-  "unique_repo_count": 16777,
+  "unique_repo_count": 16779,
   "official_skill_count": 35,
   "official_source_owners": [
     "anthropics"
@@ -257,10 +257,10 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 241612,
+  "independent_skill_count": 241614,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
-    "verified": 172
+    "verified": 174
   },
   "asset_liveness_counts": {
     "gone": 21,
@@ -269,36 +269,36 @@
     "partial": 1
   },
   "index_size_bytes": 324,
-  "index_size_gzip_bytes": 213,
+  "index_size_gzip_bytes": 212,
   "search_shard_count": 16,
   "search_largest_shard_bytes": 8388638,
-  "search_largest_shard_gzip_bytes": 1944479,
+  "search_largest_shard_gzip_bytes": 1944551,
   "category_shard_count": 72,
   "category_largest_part_bytes": 8388743,
-  "category_largest_part_gzip_bytes": 1968069,
-  "lite_index_count": 378551,
+  "category_largest_part_gzip_bytes": 1968070,
+  "lite_index_count": 378553,
   "lite_index_included_count": 5000,
-  "lite_index_size_bytes": 4291212,
-  "lite_index_gzip_size_bytes": 820015,
+  "lite_index_size_bytes": 4291779,
+  "lite_index_gzip_size_bytes": 820410,
   "quality_index_size_bytes": 364,
   "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 14,
-  "quality_largest_shard_bytes": 8388715,
-  "quality_largest_shard_gzip_bytes": 1534895,
+  "quality_largest_shard_bytes": 8388718,
+  "quality_largest_shard_gzip_bytes": 1534886,
   "security_index_size_bytes": 368,
   "security_index_gzip_size_bytes": 238,
   "security_shard_count": 21,
-  "security_largest_shard_bytes": 8388694,
-  "security_largest_shard_gzip_bytes": 1983583,
+  "security_largest_shard_bytes": 8388710,
+  "security_largest_shard_gzip_bytes": 1983647,
   "ranking_index_size_bytes": 364,
   "ranking_index_gzip_size_bytes": 238,
   "ranking_shard_count": 12,
-  "ranking_largest_shard_bytes": 8388718,
-  "ranking_largest_shard_gzip_bytes": 1759639,
+  "ranking_largest_shard_bytes": 8388708,
+  "ranking_largest_shard_gzip_bytes": 1759643,
   "largest_generated_file_bytes": 11839711,
   "security_scan": {
-    "total": 104302,
-    "passed": 104302,
+    "total": 104304,
+    "passed": 104304,
     "failed": 0
   }
 }

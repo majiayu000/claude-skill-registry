@@ -1,7 +1,7 @@
 {
   "version": 1,
   "runs": 241,
-  "updated_at": "2026-12-14T14:28:59.060243Z",
+  "updated_at": "2026-12-15T04:31:38.560119Z",
   "repo_priors": {
     "shanraisshan/claude-code-best-practice": {
       "seen_runs": 202,
@@ -78741,6 +78741,14 @@
       "cooldown_until": "2026-12-17T14:28:46.626873Z",
       "repo": "syahiidkamil/Software-Engineer-AI-Agent-Atlas",
       "path": "external_information/claude-plugins-official/plugins/plugin-dev/skills/skill-development/SKILL.md"
+    },
+    "aeonfun/aeon:name:aeon": {
+      "reason": "not_found",
+      "count": 1,
+      "last_seen_at": "2026-12-15T04:31:21.730998Z",
+      "cooldown_until": "2026-12-16T04:31:21.730998Z",
+      "repo": "aeonfun/aeon",
+      "path": ""
     }
   }
 }

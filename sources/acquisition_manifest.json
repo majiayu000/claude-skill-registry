@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T14:28:59.052736Z",
-  "total_count": 1862,
+  "updated_at": "2026-12-15T04:31:38.549582Z",
+  "total_count": 1864,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11173,8 +11173,21 @@
       "repo": "lilcipherx/nonudge",
       "branch": "main",
       "relative_path": "skills/nonudge/SKILL.md",
-      "commit_sha": "5aec361a9eeb42c10223fa1f632c805a081bdc18",
       "updated_at": "2026-12-14T14:28:49.413475Z"
+    },
+    "jackydushiyuan-cyber/autocad-drafting:name:autocad-drafting": {
+      "repo": "jackydushiyuan-cyber/autocad-drafting",
+      "branch": "main",
+      "relative_path": "SKILL.md",
+      "commit_sha": "87ee5bc699f27439509ee6d9d188dd1e3a402bb7",
+      "updated_at": "2026-12-15T04:31:26.099611Z"
+    },
+    "alfiezgx-dev/job-search-skills:skills/job-search/SKILL.md": {
+      "repo": "alfiezgx-dev/job-search-skills",
+      "branch": "main",
+      "relative_path": "skills/job-search/SKILL.md",
+      "commit_sha": "c89396e58362e62bcf50ef0619604b1789840faa",
+      "updated_at": "2026-12-15T04:31:28.540987Z"
     }
   }
 }

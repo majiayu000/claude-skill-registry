@@ -357,5 +357,358 @@
     "reason": "The old marketplace folder is absent at 2314b0f9a6ef68e19ae49055ff096ef7acb31ddc. The upstream marketplace now points to lufox-digital/go-development-skill at skills/go-development/SKILL.md (verified at a97f27a012383205a25c77ef3691a9e47f5e67b6). The existing indexed path netresearch/go-development-skill/skills/go-development/SKILL.md resolves to that repository. Retain the archive and the working listing.",
     "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/537",
     "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-backend-development",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/backend-development",
+      "description": "Build robust backend systems with Node.js, Python, Go, Rust",
+      "category": "development",
+      "tags": [
+        "backend",
+        "nodejs",
+        "python",
+        "go",
+        "rust"
+      ],
+      "stars": 0,
+      "featured": true
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/backend-development/SKILL.md is absent. The matching upstream file is .claude/skills/backend-development/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-frontend-development",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/frontend-development",
+      "description": "React/TypeScript patterns with Suspense, lazy loading, TanStack Router",
+      "category": "development",
+      "tags": [
+        "frontend",
+        "react",
+        "typescript",
+        "tanstack"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/frontend-development/SKILL.md is absent. The matching upstream file is .claude/skills/frontend-development/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-devops",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/devops",
+      "description": "Deploy on Cloudflare, Docker, GCP with serverless and CI/CD",
+      "category": "development",
+      "tags": [
+        "devops",
+        "cloudflare",
+        "docker",
+        "gcp",
+        "ci-cd"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/devops/SKILL.md is absent. The matching upstream file is .claude/skills/devops/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-databases",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/databases",
+      "description": "MongoDB and PostgreSQL - schema design, queries, migrations",
+      "category": "data",
+      "tags": [
+        "mongodb",
+        "postgresql",
+        "database",
+        "schema"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/databases/SKILL.md is absent. The matching upstream file is .claude/skills/databases/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-mcp-builder",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/mcp-builder",
+      "description": "Build MCP servers in Python (FastMCP) or TypeScript",
+      "category": "development",
+      "tags": [
+        "mcp",
+        "fastmcp",
+        "typescript",
+        "python"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/mcp-builder/SKILL.md is absent. The matching upstream file is .claude/skills/mcp-builder/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-code-review",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/code-review",
+      "description": "Review code feedback with verification before claims",
+      "category": "development",
+      "tags": [
+        "code-review",
+        "verification",
+        "quality"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/code-review/SKILL.md is absent. The matching upstream file is .claude/skills/code-review/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-defense-in-depth",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/debugging/defense-in-depth",
+      "description": "Validate at every data layer with entry validation",
+      "category": "development",
+      "tags": [
+        "debugging",
+        "validation",
+        "security"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/debugging/defense-in-depth/SKILL.md is absent. The matching upstream file is .claude/skills/debugging/defense-in-depth/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-root-cause-tracing",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/debugging/root-cause-tracing",
+      "description": "Trace bugs backward through call stacks to find triggers",
+      "category": "development",
+      "tags": [
+        "debugging",
+        "root-cause",
+        "tracing"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/debugging/root-cause-tracing/SKILL.md is absent. The matching upstream file is .claude/skills/debugging/root-cause-tracing/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-systematic-debugging",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/debugging/systematic-debugging",
+      "description": "Four-phase framework for root cause investigation",
+      "category": "development",
+      "tags": [
+        "debugging",
+        "systematic",
+        "methodology"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/debugging/systematic-debugging/SKILL.md is absent. The matching upstream file is .claude/skills/debugging/systematic-debugging/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-docx",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/document-skills/docx",
+      "description": "Create and edit Word documents with tracked changes",
+      "category": "documents",
+      "tags": [
+        "docx",
+        "word",
+        "documents"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/document-skills/docx/SKILL.md is absent. The matching upstream file is .claude/skills/document-skills/docx/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-pdf",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/document-skills/pdf",
+      "description": "Extract text/tables, create PDFs, merge/split documents",
+      "category": "documents",
+      "tags": [
+        "pdf",
+        "documents",
+        "extraction"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/document-skills/pdf/SKILL.md is absent. The matching upstream file is .claude/skills/document-skills/pdf/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-pptx",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/document-skills/pptx",
+      "description": "Create PowerPoint presentations with layouts and animations",
+      "category": "documents",
+      "tags": [
+        "pptx",
+        "powerpoint",
+        "presentations"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/document-skills/pptx/SKILL.md is absent. The matching upstream file is .claude/skills/document-skills/pptx/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-xlsx",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/document-skills/xlsx",
+      "description": "Build spreadsheets with formulas and financial modeling",
+      "category": "documents",
+      "tags": [
+        "xlsx",
+        "excel",
+        "spreadsheets"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/document-skills/xlsx/SKILL.md is absent. The matching upstream file is .claude/skills/document-skills/xlsx/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-collision-zone-thinking",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/problem-solving/collision-zone-thinking",
+      "description": "Force unrelated concepts together to discover emergent properties",
+      "category": "productivity",
+      "tags": [
+        "problem-solving",
+        "creativity",
+        "thinking"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/problem-solving/collision-zone-thinking/SKILL.md is absent. The matching upstream file is .claude/skills/problem-solving/collision-zone-thinking/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-meta-pattern-recognition",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/problem-solving/meta-pattern-recognition",
+      "description": "Spot patterns across 3+ domains to extract universal principles",
+      "category": "productivity",
+      "tags": [
+        "problem-solving",
+        "patterns",
+        "thinking"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/problem-solving/meta-pattern-recognition/SKILL.md is absent. The matching upstream file is .claude/skills/problem-solving/meta-pattern-recognition/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-skill-creator",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/skill-creator",
+      "description": "Guide for creating effective Claude Code skills",
+      "category": "development",
+      "tags": [
+        "skills",
+        "creation",
+        "meta"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/skill-creator/SKILL.md is absent. The matching upstream file is .claude/skills/skill-creator/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-better-auth",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/better-auth",
+      "description": "TypeScript auth framework with OAuth, 2FA, passkeys, multi-tenancy",
+      "category": "development",
+      "tags": [
+        "auth",
+        "oauth",
+        "2fa",
+        "passkeys"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/better-auth/SKILL.md is absent. The matching upstream file is .claude/skills/better-auth/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-google-adk-python",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/google-adk-python",
+      "description": "Google Agent Development Kit for AI agents with multi-agent orchestration",
+      "category": "data",
+      "tags": [
+        "google",
+        "adk",
+        "agents",
+        "ai"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/google-adk-python/SKILL.md is absent. The matching upstream file is .claude/skills/google-adk-python/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "claudekit-ai-multimodal",
+      "repo": "mrgoonie/claudekit-skills",
+      "path": "skills/ai-multimodal",
+      "description": "Process multimedia using Google Gemini API - audio, image, video",
+      "category": "data",
+      "tags": [
+        "gemini",
+        "multimodal",
+        "audio",
+        "video"
+      ],
+      "stars": 0
+    },
+    "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/ai-multimodal/SKILL.md is absent. The matching upstream file is .claude/skills/ai-multimodal/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
+    "archive_policy": "retain"
   }
 ]

@@ -9,6 +9,45 @@ function uniqueSkillResults(results) {
     });
 }
 
+// Fuse 7 accepts a hit in any 32-code-unit chunk, overlapping the last one.
+// Myers' bit-vector edit distance rules out impossible fields in one pass.
+// A free text prefix matches ignoreLocation. Fuse still scores every survivor.
+function longQueryCandidate(query) {
+    const chunks = [];
+    for (let offset = 0; offset < query.length; offset += 32) {
+        const start = Math.min(offset, Math.max(0, query.length - 32));
+        const part = query.slice(start, start + 32);
+        const masks = new Int32Array(65536);
+        for (let i = 0; i < part.length; i++) masks[part.charCodeAt(i)] |= 1 << i;
+        const limit = Math.floor(part.length * CONFIG.FUSE_OPTIONS.threshold);
+        const last = 1 << (part.length - 1);
+        chunks.push(text => {
+            let distance = part.length;
+            if (text.length < distance - limit) return false;
+            let positive = ~0, negative = 0;
+            for (let i = 0; i < text.length; i++) {
+                const equal = masks[text.charCodeAt(i)];
+                const vertical = equal | negative;
+                const horizontal = (((equal & positive) + positive) ^ positive) | equal;
+                const up = negative | ~(horizontal | positive);
+                const down = positive & horizontal;
+                if (up & last) distance++;
+                if (down & last) distance--;
+                if (distance <= limit) return true;
+                positive = (down << 1) | ~(vertical | (up << 1));
+                negative = (up << 1) & vertical;
+            }
+            return false;
+        });
+    }
+    function possible(text) {
+        if (!text) return false;
+        const lower = text.toLowerCase();
+        return chunks.some(matches => matches(lower));
+    }
+    return item => possible(item.n) || possible(item.d) || possible(item.c) || item.g?.some(possible);
+}
+
 async function searchFullCatalog(query, startTime) {
     const revision = ++state.searchRevision;
     // Show literal name hits while the more expensive fuzzy ranking runs.
@@ -23,14 +62,25 @@ async function searchFullCatalog(query, startTime) {
     showMatches(names, startTime, true);
 
     const matches = [];
-    for (const batch of [state.fuse, ...state.searchBatches]) {
+    // Limit scratch space to two masks. Short queries have many survivors.
+    const candidate = query.length >= 10 && query.length <= 64 ? longQueryCandidate(query) : null;
+    const batches = [state.fuse, ...state.searchBatches];
+    let offset = 0;
+    for (const batch of batches) {
         if (globalThis.scheduler?.postTask) {
             await globalThis.scheduler.postTask(() => {}, { priority: 'background' });
         } else {
             await new Promise(resolve => setTimeout(resolve, 0));
         }
         if (!state.pendingSearch || state.searchRevision !== revision) return false;
-        matches.push(...batch.search(query));
+        if (candidate) {
+            const end = offset + batch.getIndex().size();
+            const items = state.index.s.slice(offset, end).filter(candidate);
+            offset = end;
+            if (items.length) matches.push(...new Fuse(items, CONFIG.FUSE_OPTIONS).search(query));
+        } else {
+            matches.push(...batch.search(query));
+        }
     }
     // Stable sort retains original source order for equal scores across slices.
     matches.sort((a, b) => a.score - b.score);

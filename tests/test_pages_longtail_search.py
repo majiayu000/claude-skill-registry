@@ -329,6 +329,7 @@ function checkKeyboardShortcuts() {
     context.scheduler = { postTask: () => new Promise(resolve => resumes.push(resolve)) };
     const scanned = [];
     context.Fuse = function (items) {
+        this.getIndex = () => ({ size: () => items.length });
         this.search = query => {
             scanned.push(query);
             return items.filter(item => item.n.includes(query) || item.d === query)
@@ -338,7 +339,7 @@ function checkKeyboardShortcuts() {
     reset();
     const skill = (n, score, extra = {}) => ({ n, i: 'owner/' + n, c: 'dev', g: [], score, ...extra });
     const catalog = [skill('second', 0.2), ...Array.from({length: 511}, (_, i) => skill('unused' + i, 1)),
-        skill('best', 0.1, { d: 'second' }), skill('second-copy', 0.2)];
+        skill('best', 0.1, { d: 'second' }), skill('second-copy', 0.2), skill('long-query-match', 0.3)];
     const loading = context.activateFullSearch();
     finish({ s: catalog, isLite: false, t: catalog.length });
     await loading;
@@ -379,6 +380,28 @@ function checkKeyboardShortcuts() {
     assert.strictEqual(await context.waitForSearchCompletion(), true);
     assert.strictEqual(node('result-count').textContent, '0 results');
     assert(!node('empty-state').classList.contains('hidden'));
+
+    // Only the last batch has a viable field. Empty batches skip Fuse.
+    scanned.length = 0;
+    context.search('long-query-match');
+    assert.strictEqual(await context.waitForSearchCompletion(), true);
+    assert.deepStrictEqual(scanned, ['long-query-match']);
+    assert.strictEqual(names(), 'long-query-match');
+    const candidate = context.longQueryCandidate('abcdefghij');
+    assert(candidate({ d: 'prefix ABCDEF suffix' })); // four deletions at the threshold
+    assert(candidate({ g: ['unrelated', 'abc-de-fghij'] }));
+    assert(candidate({ c: 'abxxefghij' }));
+    assert(!candidate({ n: 'abcde' }));
+    const unicode = context.longQueryCandidate('数据分析📊结果测试');
+    assert(unicode({ n: '更多数据分析📊结果测试' }));
+    // Fuse accepts either 32-unit window, including an overlapping tail.
+    for (const length of [32, 33, 47, 63, 64]) {
+        const q = 'a'.repeat(length - 32) + 'b'.repeat(32);
+        const accepts = context.longQueryCandidate(q);
+        assert(accepts({ n: q.slice(0, 32) }));
+        assert(accepts({ d: q.slice(-32) }));
+        assert(!accepts({ n: 'unrelated' }));
+    }
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """], cwd=ROOT, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

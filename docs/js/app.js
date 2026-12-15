@@ -662,7 +662,12 @@ function search(query) {
 }
 
 // Replay the latest input after startup, preserving Enter's full-search intent.
+let pausedSubmission = null;
 function runInputSearch(value, submitted = false) {
+    // A cancelled IME session can resume via the typing timer, even if
+    // the index arrived while the candidate list was open.
+    submitted ||= pausedSubmission === value;
+    pausedSubmission = null;
     if (!state.fuse) {
         state.startupInput = submitted ? 'submitted' : 'elapsed';
         return;
@@ -678,10 +683,18 @@ const searchAfterTyping = debounce(e => {
     if (!searchComposition) runInputSearch(e.target.value);
 }, CONFIG.DEBOUNCE_MS);
 
+function queueSearchInput(e) {
+    // A genuine edit (including clearing and then retyping the same
+    // query) supersedes Enter. A trailing same-value IME input does not.
+    if (e.target.value !== pausedSubmission) pausedSubmission = null;
+    searchAfterTyping(e);
+}
+
 // The timer reads the live field, so suspend even a previously queued
 // search until the IME has committed (or cancelled) its candidate.
 elements.searchInput.addEventListener('compositionstart', (e) => {
     const pending = searchAfterTyping.cancel?.();
+    if (!state.fuse && state.startupInput === 'submitted') pausedSubmission = e.target.value;
     searchComposition = {
         initial: e.target.value,
         pending: pending || (!state.fuse && ['elapsed', 'submitted'].includes(state.startupInput))
@@ -692,7 +705,7 @@ elements.searchInput.addEventListener('compositionstart', (e) => {
 elements.searchInput.addEventListener('compositionend', (e) => {
     const held = searchComposition;
     searchComposition = null;
-    if (held && (held.pending || e.target.value !== held.initial)) searchAfterTyping(e);
+    if (held && (held.pending || e.target.value !== held.initial)) queueSearchInput(e);
 });
 
 elements.searchInput.addEventListener('input', (e) => {
@@ -701,7 +714,7 @@ elements.searchInput.addEventListener('input', (e) => {
         searchAfterTyping.cancel?.();
         return;
     }
-    searchAfterTyping(e);
+    queueSearchInput(e);
 });
 
 elements.searchInput.addEventListener('keydown', (e) => {
@@ -722,6 +735,7 @@ elements.sortFilter.addEventListener('change', (e) => {
 
 elements.loadMoreBtn.addEventListener('click', displayResults);
 elements.searchAllBtn.addEventListener('click', () => {
+    pausedSubmission = null;
     // Use any text still waiting on the debounce timer. A miss and this
     // explicit action share the same in-flight full-index request.
     if (searchAfterTyping.cancel?.()) search(elements.searchInput.value);
@@ -733,6 +747,7 @@ elements.navTabs.addEventListener('click', (e) => {
     if (tab) {
         searchAfterTyping.cancel?.();
         searchComposition = null;
+        pausedSubmission = null;
         const view = tab.dataset.view;
         switchView(view);
         elements.searchInput.value = '';
@@ -756,6 +771,7 @@ elements.quickTags.addEventListener('click', (e) => {
     if (e.target.classList.contains('tag')) {
         searchAfterTyping.cancel?.();
         searchComposition = null;
+        pausedSubmission = null;
         const query = e.target.dataset.query;
         elements.searchInput.value = query;
         search(query);

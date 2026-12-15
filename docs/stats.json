@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T11:25:06.942707Z",
+  "updated_at": "2026-12-15T13:38:25.297342Z",
   "archive_skill_md_count_raw": 104306,
   "archive_metadata_count_raw": 422023,
-  "indexed_skill_count_scan_shape": 378572,
-  "registry_skill_count_dedup": 378142,
+  "indexed_skill_count_scan_shape": 378574,
+  "registry_skill_count_dedup": 378144,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -76,7 +76,7 @@
     {
       "name": "development",
       "code": "dev",
-      "count": 56620
+      "count": 56621
     },
     {
       "name": "devops",
@@ -196,7 +196,7 @@
     {
       "name": "testing",
       "code": "tst",
-      "count": 12356
+      "count": 12357
     },
     {
       "name": "workflow",
@@ -209,7 +209,7 @@
       "count": 2549
     }
   ],
-  "unique_repo_count": 16779,
+  "unique_repo_count": 16781,
   "official_skill_count": 35,
   "official_source_owners": [
     "anthropics"
@@ -257,7 +257,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 241633,
+  "independent_skill_count": 241635,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 174
@@ -275,26 +275,26 @@
   "search_largest_shard_gzip_bytes": 1944551,
   "category_shard_count": 72,
   "category_largest_part_bytes": 8388743,
-  "category_largest_part_gzip_bytes": 1968127,
-  "lite_index_count": 378572,
+  "category_largest_part_gzip_bytes": 1968124,
+  "lite_index_count": 378574,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4291779,
-  "lite_index_gzip_size_bytes": 820408,
+  "lite_index_gzip_size_bytes": 820410,
   "quality_index_size_bytes": 364,
-  "quality_index_gzip_size_bytes": 236,
+  "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 14,
   "quality_largest_shard_bytes": 8388718,
-  "quality_largest_shard_gzip_bytes": 1534885,
+  "quality_largest_shard_gzip_bytes": 1534886,
   "security_index_size_bytes": 368,
-  "security_index_gzip_size_bytes": 238,
+  "security_index_gzip_size_bytes": 237,
   "security_shard_count": 21,
   "security_largest_shard_bytes": 8388710,
-  "security_largest_shard_gzip_bytes": 1983648,
+  "security_largest_shard_gzip_bytes": 1983647,
   "ranking_index_size_bytes": 364,
-  "ranking_index_gzip_size_bytes": 238,
+  "ranking_index_gzip_size_bytes": 237,
   "ranking_shard_count": 12,
-  "ranking_largest_shard_bytes": 8388720,
-  "ranking_largest_shard_gzip_bytes": 1759364,
+  "ranking_largest_shard_bytes": 8388704,
+  "ranking_largest_shard_gzip_bytes": 1759345,
   "largest_generated_file_bytes": 11839711,
   "security_scan": {
     "total": 104304,

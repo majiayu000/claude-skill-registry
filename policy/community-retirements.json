@@ -710,5 +710,41 @@
     "reason": "At mrgoonie/claudekit-skills@80113d86bc4407f105af40a2c4ea58194f7c370a, skills/ai-multimodal/SKILL.md is absent. The matching upstream file is .claude/skills/ai-multimodal/SKILL.md. Keep its upstream-only listing from #539 and retain all archives.",
     "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/539",
     "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "cli-tools-installer",
+      "repo": "netresearch/claude-code-marketplace",
+      "path": "skills/cli-tools",
+      "description": "Auto-install missing CLI tools as needed",
+      "category": "development",
+      "tags": [
+        "cli",
+        "tools",
+        "installer"
+      ],
+      "stars": 0
+    },
+    "reason": "The marketplace moved skills/cli-tools at 037c7e4019c01657460bb0bc104db4d795028ca1. Its current manifest and the archived cli-tools-skill README at 15692da931ad1bdf99632c03099d1fff894dbc28 identify coding_agent_cli_toolset/skills/cli-tools as the replacement. Retain all archives and the new upstream-only link.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/545",
+    "archive_policy": "retain"
+  },
+  {
+    "entry": {
+      "name": "ubrowser",
+      "repo": "Lulzx/ubrowser",
+      "path": "",
+      "description": "Browser automation optimized for speed and cost efficiency",
+      "category": "testing",
+      "tags": [
+        "browser",
+        "automation",
+        "speed"
+      ],
+      "stars": 0
+    },
+    "reason": "The ubrowser plugin manifest at ab354d9d7dd446a10f37a5d9b4ac3f900ec67635 explicitly points to skills/ubrowser. The repository root has no SKILL.md. Retain all archives and the new upstream-only link.",
+    "decision_url": "https://github.com/majiayu000/claude-skill-registry-core/pull/545",
+    "archive_policy": "retain"
   }
 ]

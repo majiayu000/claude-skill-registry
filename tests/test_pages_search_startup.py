@@ -25,7 +25,7 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, edits = [], restored = '', enter = false, slow = false, expected, expand = false }) {
+async function check({ url, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     function node(id) {
         if (!nodes.has(id)) nodes.set(id, {
@@ -64,10 +64,33 @@ async function check({ url, edits = [], restored = '', enter = false, slow = fal
         input.listeners.input({ target: input });
     }
     if (enter) input.listeners.keydown({ key: 'Enter', target: input });
+    function endComposition() {
+        input.value = ime.final;
+        input.listeners.compositionend({ target: input });
+        input.listeners.keydown({ key: 'Enter', keyCode: 229, target: input });
+        if (ime.trailing) input.listeners.input({ target: input });
+        for (const value of ime.edits || []) {
+            input.value = value;
+            input.listeners.input({ target: input });
+        }
+    }
+    if (ime) {
+        input.listeners.compositionstart({ target: input });
+        input.value = 'shuju';
+        input.listeners.input({ target: input, isComposing: true });
+        input.listeners.keydown({ key: 'Enter', isComposing: true, target: input });
+        flush();
+        if (!ime.duringLoad) endComposition();
+    }
     if (slow) flush();
     assert.deepEqual(queries, []);
     finish(ok(lite));
     await loaded;
+    if (ime?.duringLoad) {
+        assert.deepEqual(queries, []);
+        endComposition();
+    }
+    if (ime && !slow) assert.deepEqual(queries, [], 'wait after compositionend');
     assert.equal(input.value, expected);
     if (edits.length && !slow && !enter) assert.deepEqual(queries, [], 'respect the typing delay');
     flush();
@@ -86,6 +109,16 @@ async function check({ url, edits = [], restored = '', enter = false, slow = fal
     }
     await check({ url, edits: ['AutoCAD'], enter: true, expected: 'AutoCAD', expand: true });
     await check({ url, edits: [''], enter: true, expected: '' });
+    // Cancelling the candidate must replay the outstanding full search,
+    // even if the index arrived during composition. An edit supersedes it.
+    for (const timing of [{}, { slow: true }, { duringLoad: true }]) {
+        const base = { url, edits: ['AutoCAD'], enter: true, slow: timing.slow };
+        const ime = { final: 'AutoCAD', duringLoad: timing.duringLoad };
+        await check({ ...base, ime, expected: 'AutoCAD', expand: true });
+        await check({ ...base, ime: { ...ime, trailing: true }, expected: 'AutoCAD', expand: true });
+        await check({ ...base, ime: { ...ime, final: '数据' }, expected: '数据' });
+        await check({ ...base, ime: { ...ime, edits: ['', 'AutoCAD'] }, expected: 'AutoCAD' });
+    }
     await check({ url, restored: 'Restored', expected: 'Restored' });
     await check({ url: '', restored: 'Restored', expected: 'Restored' });
     await check({ url: '?q=Code+Review', expected: 'Code Review' });

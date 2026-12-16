@@ -1,0 +1,53 @@
+{
+  "query": "hvac",
+  "requirements": [
+    {
+      "id": "excitation-signal-design",
+      "original": "benchflow-ai/skillsbench/tasks/hvac-control/environment/skills/excitation-signal-design/SKILL.md|main",
+      "verifiedEquivalent": [
+        "ZionJura/SkillsPolisher/eval_pipeline/datasets/data/skillsbench/tasks/hvac-control/environment/skills/excitation-signal-design/SKILL.md|main"
+      ]
+    },
+    {
+      "id": "first-order-model-fitting",
+      "original": "benchflow-ai/skillsbench/tasks/hvac-control/environment/skills/first-order-model-fitting/SKILL.md|main",
+      "verifiedEquivalent": []
+    },
+    {
+      "id": "imc-tuning-rules",
+      "original": "benchflow-ai/skillsbench/tasks/hvac-control/environment/skills/imc-tuning-rules/SKILL.md|main",
+      "verifiedEquivalent": [
+        "ZionJura/SkillsPolisher/eval_pipeline/datasets/data/skillsbench/tasks/hvac-control/environment/skills/imc-tuning-rules/SKILL.md|main"
+      ]
+    },
+    {
+      "id": "safety-interlocks",
+      "original": "benchflow-ai/skillsbench/tasks/hvac-control/environment/skills/safety-interlocks/SKILL.md|main",
+      "verifiedEquivalent": [
+        "ZionJura/SkillsPolisher/eval_pipeline/datasets/data/skillsbench/tasks/hvac-control/environment/skills/safety-interlocks/SKILL.md|main"
+      ]
+    },
+    {
+      "id": "scipy-curve-fit",
+      "original": "benchflow-ai/skillsbench/tasks/hvac-control/environment/skills/scipy-curve-fit/SKILL.md|main",
+      "verifiedEquivalent": [
+        "ZionJura/SkillsPolisher/eval_pipeline/datasets/data/skillsbench/tasks/hvac-control/environment/skills/scipy-curve-fit/SKILL.md|main"
+      ]
+    }
+  ],
+  "notes": "One author-written query. Identifiers and paths only; no third-party skill bodies.",
+  "sha256": {
+    "full": "98846779b8b3fcbd24e96479c14b16b45dfc207cc8b2329b4155fa1398288958",
+    "lite": "77625923cde6d314ae034f4861cc219e1c960c764290c95583f89f82d65fd667",
+    "taxonomy": "9991b5bad67cd9ddfcce6d178bdb920942d4b2c12c3345dad55e0346f5ce58e1",
+    "fuse": "e3621b53cb77b4ec306dec41ed95511e6dd80d17fae5a04f3e346d214b9f8f92",
+    "provenance": "6d60ed105c56e234cbd91993646fc3563976e63931c788539a7ed728225cfcc4"
+  },
+  "snapshot": {
+    "mirror": "8672ab4fbb023570032692bf8a66457a730cb9de",
+    "core": "e864ae27e5b60d324124635a1e54d033c09f5f4e",
+    "data": "8e2ff955a114aa00fda43400585fac5519b6c031",
+    "dataset": "20a03920e7f08d76b67af367350d25ef4468198e",
+    "label_mode": "core_gt_ids"
+  }
+}

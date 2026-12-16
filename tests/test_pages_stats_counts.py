@@ -262,6 +262,16 @@ function check(count, countLabel, chartLabel, first) {
     check('7', 'Repositories', 'Top repositories', 'team/snapshot');
     context.countUniqueRepos = count;
 
+    // A partial ranking must not break the Stats tab or mask the loaded fallback.
+    state.stats = { top_repositories: [null, { repo: 'bad/row', count: 0 }] };
+    open('stats');
+    check('1', 'Repositories in highlights', 'Top repositories in highlights', 'team/a');
+    state.stats = { unique_repo_count: 7, top_repositories: [
+        null, { repo: '   ', count: 12 }, { repo: 'bad/count', count: true }, ...ranking
+    ] };
+    open('stats');
+    check('7', 'Repositories', 'Top repositories', 'team/snapshot');
+
     state.stats = {};
     state.index.t = highlights.length;
     open('stats');
@@ -272,6 +282,8 @@ function check(count, countLabel, chartLabel, first) {
     context.loadFullSearchIndex = () => new Promise(resolve => { finish = resolve; });
     const pending = node('search-all-btn').listeners.click();
     check('1', 'Repositories in highlights', 'Top repositories in highlights', 'team/a');
+    // A missing row is not a failure to download the full search index.
+    state.stats = { top_repositories: [null] };
     finish(full);
     assert.strictEqual(await pending, true);
     check('2', 'Repositories', 'Top repositories', 'team/b');

@@ -226,16 +226,25 @@ function renderReposChart() {
     }).join('');
 }
 
+function usableRepositoryRow(entry) {
+    if (typeof entry?.repo !== 'string' || !entry.repo.trim()) return false;
+    if (typeof entry.count !== 'number' && typeof entry.count !== 'string') return false;
+    const count = Number(entry.count);
+    return Number.isSafeInteger(count) && count > 0;
+}
+
 function hasRepositoryRanking() {
-    return Array.isArray(state.stats?.top_repositories) && state.stats.top_repositories.length > 0;
+    // The chart and its scope label must agree on whether any reported rows are usable.
+    const rows = state.stats?.top_repositories;
+    return Array.isArray(rows) && rows.some(usableRepositoryRow);
 }
 
 function getTopRepositories() {
     if (hasRepositoryRanking()) {
         return state.stats.top_repositories
-            .map(entry => [entry.repo, Number(entry.count || 0)])
-            .filter(([repo, count]) => repo && count > 0)
-            .slice(0, 10);
+            .filter(usableRepositoryRow)
+            .slice(0, 10)
+            .map(entry => [entry.repo, Number(entry.count)]);
     }
 
     const repoCounts = {};

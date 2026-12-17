@@ -524,14 +524,6 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "d9b448803d5cf58897822243b28660296c4c0144"
   },
-  "-p_8-vgcshs35af5onrfh5tfd-fkxhteqhlnb01kane": {
-   "status": "repo_root",
-   "archive_path": "testing/clerk-wrsmith108-clerk-claude-skill/SKILL.md",
-   "repo": "wrsmith108/clerk-claude-skill",
-   "branch": "main",
-   "digest": "sha256:fb014ce4213a1e1b35e7e92e927a05a2bd48ab0f6cf7c69eabd60a0a51f2b078",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "-pbgqbuv4_b6nnw42yewqwxj_0j32e_itfsa4uoh9lm": {
    "status": "tree_truncated",
    "archive_path": "development/skill-creator-clawdbot-clawdbot/SKILL.md",
@@ -739,6 +731,14 @@
    "digest": "sha256:47f4e52c21694def9c7c11cbfbf891ca35eac7a93e395797515be3c8a409ae50",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "099bded38b658bbf7dd5a6682ba34f2c33a9e675"
+  },
+  "-x5sayysg56byawey58hwty72ussole-fj6vtj7uuuu": {
+   "status": "ambiguous",
+   "archive_path": "design/form-cro/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:f176643bc6335572528610c4772eb495352c45552f3b2e3a3df5fa1a8c3c6206",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "-xfia_vdnp2xbm6di-zo9q8t-sqrvnuly1lg-lk9tmu": {
    "status": "upstream_changed",
@@ -963,6 +963,14 @@
    "archive_path": "product/idea-clawdbot-skills/SKILL.md",
    "digest": "sha256:a5221aafdb7fdf51578f08f4355f971c2169bb9bed36d1a5028cecb6a3953708",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "08p4zfho2vuohtspuygu0veljpusiglui6rzkzxxjlk": {
+   "status": "ambiguous",
+   "archive_path": "documents/create-branch-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:9117cf36425cd92381ddc8208e2863cb653c85170077f78ac8a8e11b730688d4",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "09r6tn5hyijesykbzdbymb4_mmat7zdpmreyvbakjgy": {
    "status": "bundled_files",
@@ -1428,14 +1436,6 @@
    "digest": "sha256:a8b8ca2c05e5bc6b988f5e447f0e4aa6b65c6bc132369d5e0927a3db63c0d8d0",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "0s1avcdym4mwwthdkrwsgrnclmtesbczu_4pmfpc3qq": {
-   "status": "upstream_changed",
-   "archive_path": "design/vibe-matcher/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:038db2c0186a9c94aea462bb1427339c991bb9aa0ee8c7d0d2359f27259ea8e1",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "0ska4okpijnzu_udjyymqq0zkonikekbqe331xn_coy": {
    "status": "pinned",
    "path": "skills/lingo/SKILL.md",
@@ -1776,6 +1776,14 @@
    "branch": "main",
    "digest": "sha256:fa228a401d679d902306e67b3377b232b159acd91825f27d8069edbaffb15461",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "15qodn46336vy7hbkqr9akzjydbcbvsfxuecg-j-pfy": {
+   "status": "ambiguous",
+   "archive_path": "other/wiki-qa-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:aa1b458f2614b4acd30c1747dc5ddc5ea5d5f50441e0ea1c2fcbaf2ff1320237",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "16ciicdhqrzmfaguaauqm50gkjgkphedvdjh9l7wdao": {
    "status": "pinned",
@@ -2766,18 +2774,6 @@
    "digest": "sha256:dc785e71742a9c215c0d70b2e7bfb1c4dd41553061663f7cf0a748018664b141",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "2dsq2kjyg6lwmrmls6xxwpuofh73lzpwyqhqcmtzvjs": {
-   "status": "pinned",
-   "path": ".agent/wiki-qa/SKILL.md",
-   "archive_path": "other/wiki-qa-rus-ticurtis-match-maker-renamher/SKILL.md",
-   "repo": "RUS-TICurtis/Match_Maker_RenamHer",
-   "branch": "main",
-   "digest": "sha256:aa1b458f2614b4acd30c1747dc5ddc5ea5d5f50441e0ea1c2fcbaf2ff1320237",
-   "checked_at": "2026-12-15T01:24:30+00:00",
-   "commit": "1b808c1e3ac8ba000c50d1b080c25cc15f2472c4",
-   "name": "wiki-qa",
-   "description": "Answers questions about a code repository using source file analysis. Use when the user asks a question about how something works, wants to understand a component, or needs help navigating the code..."
-  },
   "2e0crzp4b45cpsq_ypvzmnp3t0nlgdlmwcr43k67w5y": {
    "status": "pinned",
    "path": "skills/antigravity-awesome-skills/defuddle/SKILL.md",
@@ -2867,16 +2863,6 @@
    "commit": "d2c13f80e19f08da2805c5e3d26cbe9963adfdba",
    "name": "jev",
    "description": "Yes/no or named-option decision on text already saved. Run node .rulesync/scripts/jev.mjs --available first. On yes, one decision call. On no, decide yourself and do not mention Jev."
-  },
-  "2foeqgxinqdrya2zasx_gbejgcypnegwjhdjrotf99w": {
-   "status": "bundled_files",
-   "path": ".claude/skills/skill-forge/SKILL.md",
-   "archive_path": "development/skill-forge/SKILL.md",
-   "repo": "DNYoussef/ai-chrome-extension",
-   "branch": "main",
-   "digest": "sha256:c42b11d36724f0d6c7aef6101b8701787dc41f343d4c8f55017889c8f871bad6",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "a6c374009d5e0bb8650549060dfad84bfbe75293"
   },
   "2fudqyplilvxhx12qx_mwfz8kfvat9cprdw1rwhmgtu": {
    "status": "bundled_files",
@@ -3192,6 +3178,14 @@
    "digest": "sha256:020ccdb5932257b66c638ec1157ea248d57fa52c8c01f1f68b559b5970c7df35",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "6626a706d9d413029d6e30cb3a3d6a7f9d0feeac"
+  },
+  "2qdskjbck5wttgyii4_jr5aajz9gv5npqatooom026k": {
+   "status": "ambiguous",
+   "archive_path": "devops/github-automation-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:6ff88568553d05766d95391b5b1a1acdef637476cbca03d68c7d1052c6e7fa9a",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "2qxi2e9vg1fykskuvlskbg1idl6k1wsequ0urmmeatg": {
    "status": "upstream_changed",
@@ -3593,6 +3587,14 @@
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
   },
+  "3d9ypspafyt3p4nyujvbowjzlg61teyko72g7cnbg6q": {
+   "status": "ambiguous",
+   "archive_path": "ai-llm/daily-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:e11f7acc3353537af4229b3fe97f0de0cc27ef6fa299b356cac5ef727941d6df",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "3eu7ssoncmnakedus4ybzfrvgphtkoef8dhr41aii_k": {
    "status": "ambiguous",
    "archive_path": "other/pymatgen/SKILL.md",
@@ -3608,6 +3610,14 @@
    "branch": "main",
    "digest": "sha256:a7e01b41e646fe1d631644bb232c181d1931e164e87b775765791a4f278ed426",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "3f6mjfysjn4ixv6n5n7iowkf8xj58gtrj08spddij70": {
+   "status": "ambiguous",
+   "archive_path": "other/pptx-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:2a497fceda1315dbb5dd8dc6d8a97a4b291a17843311b90cfa39fff481e26016",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "3ffoewvhgaw-epg5ozwkw4ns1puaixbgbedig4rzptw": {
    "status": "ambiguous",
@@ -3872,6 +3882,14 @@
    "commit": "518d844842614ce6f033bceb02f78e29712a9b41",
    "name": "odw",
    "description": "Dynamic multi-agent workflows — plan first, then orchestrate parallel agents with adversarial verification via the local odw daemon. Use when the user asks for a \"workflow\", says \"ultracode\", or hands you a task spanning many files/items that benefits from parallel agents."
+  },
+  "3qfcaucryixztrb_m0txwww_phcz9ryecfinr5sxxxo": {
+   "status": "ambiguous",
+   "archive_path": "development/monorepo-management-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:f3cbbefdd794af7f2375151020c7487a111a2bc2dee8f0c1bed11e9c89d2f177",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "3r5qdwjmbqxosbvwfwuje9rjfmcyuvt5it0g-bljvey": {
    "status": "bundled_files",
@@ -4267,6 +4285,14 @@
    "digest": "sha256:ff5d6e691df90e2c90ee557dbf04d79e39b0c8c359b2f4b1cd2cba051aeddabb",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
+  "4bacgvs9shaok_x3flkecmlxmkylui1enhuwrdrbgce": {
+   "status": "ambiguous",
+   "archive_path": "design/imagen-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:2df938b0affb1193ae397f6714f153b221bea9930109ce9c10fd41785eb19447",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "4bgndofhiow5jhly1r_nmlogee0ovyrcfpyrtiq_r2s": {
    "status": "bundled_files",
    "path": "skills/improve-animations/SKILL.md",
@@ -4304,14 +4330,6 @@
    "branch": "main",
    "digest": "sha256:798a138612ba726c879545685e621488203e04d20d2c56d4ff654e7f46a470c7",
    "checked_at": "2026-12-10T16:59:06+00:00"
-  },
-  "4bxvlbd_druvy1ewqslprfv_iaaehiqgmvoora__mo4": {
-   "status": "ambiguous",
-   "archive_path": "design/use-dom-logos-42-code-skills-tools/SKILL.md",
-   "repo": "logos-42/code-skills-tools-",
-   "branch": "main",
-   "digest": "sha256:7041bb26db02e24c45eb6c4c4879138a0f52786dd928eefd66c90a35b0e3197d",
-   "checked_at": "2026-12-11T16:52:15+00:00"
   },
   "4c1u6svmqutitstpf-ogxhkg4ifsghaq5g1hk1b8zws": {
    "status": "tree_truncated",
@@ -4794,18 +4812,6 @@
    "commit": "aab7ef87cecedc66b7ed21a5b31577cddd3594f7",
    "name": "speckit-tasks",
    "description": "Generate an actionable, dependency-ordered tasks.md for the feature based on available design artifacts."
-  },
-  "4xublmn-53duqpzjcz56jnur7ciaenbizfdydvalhn0": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/langfuse/SKILL.md",
-   "archive_path": "product/langfuse-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:24bbd9dcb89c9395ce22dec89e2f6f965490947866fb0dfa6c2986c6e8d7235e",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "langfuse",
-   "description": "You are an expert in LLM observability and evaluation. You think in terms of traces, spans, and metrics. You know that LLM applications need monitoring just like traditional software - but with different dimensions (cost, quality, latency)."
   },
   "4xypri0fd9gfg7rx1w_roh4j9qcdcnyeffbabzwwyv4": {
    "status": "pinned",
@@ -5503,14 +5509,6 @@
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
-  "5oiy_yfpiqwpb0zefumldwmtu0dxjrc0hxaacbrfhas": {
-   "status": "upstream_changed",
-   "archive_path": "testing/skill-documentarian/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:cb2496e74e974a2165729ebc2cd60258379d69e37edfd2fa5421d9771fe9c1b5",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "5omx4pk_r8-fkyfxgp7j3ome7cp2mp7gewuph97dmc4": {
    "status": "ambiguous",
    "archive_path": "documents/technical-documentation-tdryhf-oo/SKILL.md",
@@ -5728,6 +5726,14 @@
    "commit": "eabf4db2b55538bda05ff8b220c4ae14971bdf4e",
    "name": "flat",
    "description": "Two-dimensional minimalist style with vibrant colors, clean typography, and no 3D effects for fast, user-friendly interfaces."
+  },
+  "60ufhs2ca-ls67so1evnhatmffvos26vlt4q93hzs8i": {
+   "status": "ambiguous",
+   "archive_path": "productivity/skill-creator-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:db7a625bae075928ea396d8c85dd3138a1a417982768b8dde6c46b580d1bcbf8",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "60xx_p8trjgwftoizgdm5hqnixzpq43xfdxe7wzlfgq": {
    "status": "upstream_changed",
@@ -5966,6 +5972,14 @@
    "branch": "main",
    "digest": "sha256:a1e1fd489d1286b95545a21dc544b10e9bb7a854f0c0839e228524f2470bc874",
    "checked_at": "2026-12-11T16:52:15+00:00"
+  },
+  "6el6lmsqig77ehyp6_-lutwfiizakxkhlsa_uydtppc": {
+   "status": "ambiguous",
+   "archive_path": "devops/gitlab-ci-patterns-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:5fc9acdd26cb5422c09fc802efc476e3950f678becf86d80ccaba1c0f6bee15f",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "6fuwapoz9e7efoke2tt0841kvprjxhjbkwcbja50qxy": {
    "status": "upstream_changed",
@@ -6396,6 +6410,14 @@
    "digest": "sha256:bf649cfac0e3851f28b4746dc0dccb51c7526935b64cae7dd237b1b948c58842",
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
+  },
+  "6wjnhsjbhxjjopiv66t3mc7gmlmjdzowjvjc9wuuu3q": {
+   "status": "ambiguous",
+   "archive_path": "other/oss-hunter-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:3c992361d8346b6947948a3ba5d5f1c4f1b75acd23d05e06da9d97f3cd357ed9",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "6wxpjorulybex93mcamxyz_wgqyiixm9zxsf5ekaxgg": {
    "status": "pinned",
@@ -6988,18 +7010,6 @@
    "branch": "main",
    "digest": "sha256:61c8c5d474c579fe1a2d465086134d26c5657179088bee39f4f06b39daff4c50",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "7n3tyrjhb4ljgtxabxkcg8x-zirqyvsajy1msp-ofd4": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/page-cro/SKILL.md",
-   "archive_path": "marketing/page-cro-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:457e078b7e82db83be71c660b9752780390e7513f5d77e47a62f35bd4ca07277",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "page-cro",
-   "description": "Analyze and optimize individual pages for conversion performance."
   },
   "7ncwk-lvyxcl79a2dv6gmrnx4kypmrrsopu0yfliixe": {
    "status": "bundled_files",
@@ -7639,6 +7649,16 @@
    "name": "openspec-new-change",
    "description": "Start a new OpenSpec change using the experimental artifact workflow. Use when the user wants to create a new feature, fix, or modification with a structured step-by-step approach."
   },
+  "8e6sba-skiv53kiykrmtuzddu1fibgqdutfijwdlwxq": {
+   "status": "bundled_files",
+   "path": "library/design/skills/gpt-tasteskill/SKILL.md",
+   "archive_path": "design/gpt-tasteskill-nexu-io-opengame/SKILL.md",
+   "repo": "nexu-io/opengame",
+   "branch": "main",
+   "digest": "sha256:b2c381afe4563d8610cf21ebff7343cfaf64b57c4461c6f65bb036d9b4bb5608",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "c3631fb20f58fdf14e79acb5b7a0e06603832dc0"
+  },
   "8edw6aifsnsbvchvrbeseu7ixbsb7rybyyu1ty3hmbk": {
    "status": "ambiguous",
    "archive_path": "api/muapi-media-prasanth595-agentic-awesome-skil/SKILL.md",
@@ -7688,6 +7708,18 @@
    "commit": "2fca246d93eb2b643eb88fb2a91a1d3b0071ae02",
    "name": "spec-writing",
    "description": "Execute this skill should be used when the user asks about \"writing specs\", \"specs.md format\", \"how to write specifications\", \"sprint requirements\", \"testing configuration\", \"scope definition\", or needs guidance on creating effective sprint specifications for agentic development. Use when appropriate context detected. Trigger with relevant phrases based on skill purpose."
+  },
+  "8gl5h4gh4pva_8surupmupe9sges72tukoehihzafh8": {
+   "status": "pinned",
+   "path": "skills-library/astropy/SKILL.md",
+   "archive_path": "data/astropy-preetbansal99-my-workflow/SKILL.md",
+   "repo": "preetbansal99/my-workflow",
+   "branch": "main",
+   "digest": "sha256:27ca463afae9fdfa2ae5c104fd1f6653d1467eea65ba51c5b02320f50293a522",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3653fb5e92abf609a9f9579c30d66925d0d6a9d8",
+   "name": "astropy",
+   "description": "Astropy is the core Python package for astronomy, providing essential functionality for astronomical research and data analysis."
   },
   "8h5l568m7vaquvpcija5xhourmde_7h8mxdzwino3yq": {
    "status": "upstream_unavailable",
@@ -7877,14 +7909,6 @@
    "digest": "sha256:ef774b925eb1d1fc12e4f5ddc3f5ad925ecd795315827447228c70cc44c6170c",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5"
-  },
-  "8mirvj6va2lecrd0cvfcyttw4ui3mfjjtkrcnk-duhs": {
-   "status": "upstream_changed",
-   "archive_path": "productivity/orchestrator/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:b4fa06acdf977983823e34d21bf07743f036cd01e7f98e1ba1f742e579b07089",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "8n8xsc0dwkwogakjebzosh1pze4ozoxr2nfve8w4bmy": {
    "status": "upstream_changed",
@@ -8104,6 +8128,14 @@
    "digest": "sha256:1699984e76312757c6b9744fb68d09d6729a5f1cdb2e0bb17dfa98433e194a0b",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "8vluga7hm0ittgqmiymcs6nslhwtwtwmcvzqvxjjlce": {
+   "status": "ambiguous",
+   "archive_path": "other/code-reviewer-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:092968108ca66df12248f7569a89e736d94587c10c34fae2a9187df73fbebc9b",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "8vq9va1_crxprxpianoqlhqkuh6qiezltg9e2q9s6be": {
    "status": "ambiguous",
    "archive_path": "security/hardening-linux-endpoint-with-cis-benchmark-yanacuti1121-yana-ai-2/SKILL.md",
@@ -8177,16 +8209,6 @@
    "branch": "main",
    "digest": "sha256:114ac09274b6eca5567f78ac022fa1ff7c597534448517a540ddd379d5a66063",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "8zimlaag1aadpkkn8la-fwnazp-3sfre3hoxeyhqtdu": {
-   "status": "bundled_files",
-   "path": "skills/growth-experimenter/SKILL.md",
-   "archive_path": "testing/growth-experimenter/SKILL.md",
-   "repo": "daffy0208/ai-dev-standards",
-   "branch": "main",
-   "digest": "sha256:b487ffc4653adce0be6780020c0e9478572d1c4d7a898e0337ce7dbb9ffd7a18",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "32c3241e48f9fe2c3de611ad9168503ea41f28fd"
   },
   "8zxpvjvi6j1nv72jvxppyhhbcj3rwsye6ppr2rtwnji": {
    "status": "ambiguous",
@@ -9065,6 +9087,14 @@
    "digest": "sha256:376fd21d6adfd37f7d102fa17ca099abddef16943389f37588405b013cef23b8",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "9xr01vsu6wvbtem7uad5anupjv-m0dteptcxh-qmjfm": {
+   "status": "ambiguous",
+   "archive_path": "design/vizcom-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:74bfd6da68618365a5e3ba40e0732e0f7419651841aadbc7e6c860175937413f",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "9xvcg7zjhqzvqwh1buwezzxmscwswhqjj8mh6vqicqe": {
    "status": "bundled_files",
    "path": ".claude/skills/iru-setup-apple-app/SKILL.md",
@@ -9278,16 +9308,6 @@
    "digest": "sha256:3d90f5e59e453f63d677321ad9cb86d2637dabb6176c962cf3a7896f10e1c8bd",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
-  },
-  "_bfv9szhzbeplhdcwsmhio49ux0gnzncrvreqqawvay": {
-   "status": "bundled_files",
-   "path": "skills/antigravity-awesome-skills/lex/SKILL.md",
-   "archive_path": "security/lex-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:746b98e03e7c7f76f4f3aa8557cb25e693a8ece3e800080216fc394b685b00df",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab"
   },
   "_bw78lgtevnzgbnacrxjwna-ddywwcfpxoelhvka9vw": {
    "status": "tree_truncated",
@@ -9594,6 +9614,14 @@
    "digest": "sha256:de5e02c90e1cb7fff329513a4273c7874ff137cc475f0a9ec437c66938f9ede2",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "_qxrk9cupaerqr8_cxwjj0vemgc2kjcfbfgz8abckxs": {
+   "status": "ambiguous",
+   "archive_path": "data/database-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:27def3cab3efab47c5c4a49c8773befa4036777312919c26e56390aa97879f50",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "_rbnnj5rzvncuftxswbksoddcnrsedqzcwyh4gia1jm": {
    "status": "bundled_files",
    "path": ".claude/skills/urban-planner-analyst/SKILL.md",
@@ -9603,14 +9631,6 @@
    "digest": "sha256:866ee8d9fae257bb8ae906aafb78a87500c5249c062085f396674eea97a7b6f2",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
-  },
-  "_rdtyn893k-bc4gtkiqzdbnmsdu2ttjncnnmxpufliw": {
-   "status": "upstream_changed",
-   "archive_path": "testing/portfolio-manager/SKILL.md",
-   "repo": "tradermonty/claude-trading-skills",
-   "branch": "main",
-   "digest": "sha256:863c837a38bd8392641d457e8b80ec87bc5200d58f8c2b4ee4d39f83eaeb9db2",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "_rmm4wh2kcj8wju12fp2f2cmytf9qwlmcym7uyputcw": {
    "status": "bundled_files",
@@ -9691,6 +9711,14 @@
    "branch": "main",
    "digest": "sha256:af48f91f4fbfc387387a3e1cc203caf3375f45aa9558bd67aaa77dc92d24e57d",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "_vdudizyjo4zrzahpyjqnqb6htf-ecaaaq1la3quxrq": {
+   "status": "ambiguous",
+   "archive_path": "documents/xlsx-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:c68eb5792efbe2dc02f893ba348efeb0c73af4bfb3d4565e298f6f4ce71f2807",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "_vhrxht3dgjac7cx5_nowjztw6s427o3ze5yzi48lrw": {
    "status": "pinned",
@@ -9781,6 +9809,14 @@
    "branch": "main",
    "digest": "sha256:d29acfeac522b3d6cf396a4ecce85803d08ed62b97c92b61055b4d5499c1e150",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "_zhxyph1c14sf3dlxu0qfywadsot0mzqo2uyshx7xao": {
+   "status": "ambiguous",
+   "archive_path": "documents/pdf-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:bfd0a845c4d8f90443733fda8660da42e082d307c77b333d40c8dd99b73d3068",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "_zsl1e4uvdbkqwumqyhgidl9zp_16qkaf7t1qdi3yss": {
    "status": "bundled_files",
@@ -10055,6 +10091,14 @@
    "checked_at": "2026-12-10T16:59:06+00:00",
    "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
   },
+  "a9zdeoqhxxmqz067rb_03vaqkqj_nvuehjaa5w0vvmk": {
+   "status": "ambiguous",
+   "archive_path": "bash/git-pushing-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:439107585e16ddc39d143d751c66f239567887f7bfbf0d366bb93d130bb3f8c6",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "a_ahoisvwcylfo2lsyaaseapdfy6z2isonfenm3tmzk": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
@@ -10260,6 +10304,14 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
+  "adoxraqsf0jim1u-hsxlbwjx46bv49gic2ybrix4e1g": {
+   "status": "ambiguous",
+   "archive_path": "other/speed-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:a074171a9f1b5304771c72aca8d2836a44d63487c12635bb0b9ddd6e8407a177",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "adr2sqo_jevgkpblm8fvcvfnulh4iagge9fopalmlis": {
    "status": "pinned",
    "path": ".claude/skills/team-live-ops/SKILL.md",
@@ -10309,16 +10361,6 @@
    "commit": "a8d8ca2cde01b847b6a98d74c2c5aebddca94c71",
    "name": "onnx-converter",
    "description": "Convert onnx converter operations. Auto-activating skill for ML Deployment.\nTriggers on: onnx converter, onnx converter\nPart of the ML Deployment skill category. Use when working with onnx converter functionality. Trigger with phrases like \"onnx converter\", \"onnx converter\", \"onnx\"."
-  },
-  "aedweqoomsad4rg3ucfx6bnrpiskglgkiy7ru5ac4-s": {
-   "status": "bundled_files",
-   "path": "skills/shader-fundamentals/SKILL.md",
-   "archive_path": "development/shader-fundamentals-bbeierle12-skill-mcp-claude/SKILL.md",
-   "repo": "Bbeierle12/Skill-MCP-Claude",
-   "branch": "main",
-   "digest": "sha256:62fbc489dd9439e12fb7f5fbbfe2b5e939c126a2cc0bb458bf52b76783858983",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "de803b8b38da795652c8d93920ecd60377df2615"
   },
   "aeek7tfzkayvwbcaxfzvwjq1pz1u5cqlybgb5uvii9g": {
    "status": "ambiguous",
@@ -10586,6 +10628,14 @@
    "branch": "main",
    "digest": "sha256:09a4d5edbeb919890d04cb13e09867240ed8756f85392678d7b53deb0509b477",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "aif7pssqkoqyya7yi3hbsimtspmef5oxr5ztik_yp1s": {
+   "status": "ambiguous",
+   "archive_path": "documents/issues-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:d5073c49112d15051346c32ee1c2b501a294be0ff51c8f7b45e3ed84cccf9d96",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "aipze-3u_e2jpencxgvagbmaq5d1jfrgctq47qb01zi": {
    "status": "upstream_changed",
@@ -11251,6 +11301,14 @@
    "name": "fp-async",
    "description": "Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples"
   },
+  "auxowa6ergiceg4ii0yt0a_ltjpgoafi_lkcserw9ag": {
+   "status": "ambiguous",
+   "archive_path": "ai-ml/ai-ml-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:ef32d8c4fe7b83433e085075e64087abb4e0b6529b232613f34a257202de214f",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "auyfenf0hzf5wp_djg7j9uq7qzn5vwolrktokxezmka": {
    "status": "upstream_changed",
    "archive_path": "development/architect-review/SKILL.md",
@@ -11492,18 +11550,6 @@
    "branch": "main",
    "digest": "sha256:3186e6cee8dd468514558f6893fcf88b2cfdfa9a7539c13296c81fcc7063b193",
    "checked_at": "2026-12-10T16:59:06+00:00"
-  },
-  "ayoxxbbpbbk2g4shwnvr2dn393rnh-eaq2ez56y6a_8": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/issues/SKILL.md",
-   "archive_path": "documents/issues-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:c51a38e1fff8828fd9784ef108d88aacc581a7ce5b35787aa390067b4396a6d6",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "issues",
-   "description": "Interact with GitHub issues - create, list, and view issues."
   },
   "aypymejownwjf81tdwoiu54pcyo_ejwbykoew_hwltm": {
    "status": "ambiguous",
@@ -12222,14 +12268,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
   },
-  "bgb2gh-xg_vgor8qsamo8j0ookpaz-6vfgug8lpln9m": {
-   "status": "upstream_changed",
-   "archive_path": "testing/backtest-expert/SKILL.md",
-   "repo": "tradermonty/claude-trading-skills",
-   "branch": "main",
-   "digest": "sha256:14a4592ceb8064a4431294303cc7e78b4237a067575e822f6efd77acf52318fc",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "bgbt-iivwtxen29daktn_zoiom0t9njgrjgp2mndpmk": {
    "status": "tree_truncated",
    "archive_path": "other/system-profile-lisresearchgroup-math-rsi/SKILL.md",
@@ -12469,16 +12507,6 @@
    "commit": "fc6d794f8311daea40f42ba7e2c9ec8b08019f94",
    "name": "task-search",
    "description": "Provides fast, case-insensitive text search across task titles, descriptions, and tags with debounced input, relevance ranking, and highlighted matching text. Uses AND logic for multi-token queries and limits results to top 50 for performance."
-  },
-  "bjnhm1-cexdt1pejt_yweiiw_r4qwkozh6wfgezf9pc": {
-   "status": "bundled_files",
-   "path": "skills/cf-scientific/astropy/SKILL.md",
-   "archive_path": "data/astropy-pauldx-claudifying/SKILL.md",
-   "repo": "pauldx/claudifying",
-   "branch": "main",
-   "digest": "sha256:4e5307346c12e169600d4f9294ffe1592db1e33ce27a4bd29aef3587f7e09460",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "cd9e8b2689b5327098bae2582b1c0282d1e521b9"
   },
   "bk5kqqkhjhnle0y1mongcq9dg-bgv61ri1soygsup5s": {
    "status": "bundled_files",
@@ -13212,6 +13240,18 @@
    "digest": "sha256:9f97e29678ba91f90937a1abf3e11a2cc6ee30fdbe70adf1db97f7b216b10668",
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "cd9e8b2689b5327098bae2582b1c0282d1e521b9"
+  },
+  "c-k5wha2jcbcdruti0dokfgrn2bmswm4ju6myziwtiy": {
+   "status": "pinned",
+   "path": "skills-library/seaborn/SKILL.md",
+   "archive_path": "other/seaborn-preetbansal99-my-workflow/SKILL.md",
+   "repo": "preetbansal99/my-workflow",
+   "branch": "main",
+   "digest": "sha256:64429cb9ea227ca6f447bfe87c61b742813d8a6529f0c07f20027f6c33f7c33d",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3653fb5e92abf609a9f9579c30d66925d0d6a9d8",
+   "name": "seaborn",
+   "description": "Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-panel figures with minimal code."
   },
   "c-spsz2w6cq_tk0qprviex2iw_w1cx42rrrsaqu6r8c": {
    "status": "pinned",
@@ -14414,18 +14454,6 @@
    "digest": "sha256:a01df48bcdd437afd697d2785d961776edee234a69a39ee0e377e57c9f9946da",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "ctvhkoq6f_nta0g2d5n9hvdk0gri_ecdmzndnsyuky4": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/imagen/SKILL.md",
-   "archive_path": "design/imagen-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:2df938b0affb1193ae397f6714f153b221bea9930109ce9c10fd41785eb19447",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "imagen",
-   "description": "AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design assets."
-  },
   "cu00sa65omswyotwn4yaxsglzk-h4jch6wsjqw1v36c": {
    "status": "upstream_changed",
    "archive_path": "data/product-operations-refoundai-lenny-skills/SKILL.md",
@@ -14611,6 +14639,14 @@
    "digest": "sha256:4377eb1892e0385e18d408c5dccc96ca0615f16d7333d94c780c08501106c775",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "e7e336ac628c3e3bd771aff1aaa469c93778f94a"
+  },
+  "cy-yclk5john7a5myj8qfx_s_wgn3xjri_a7mapi5r0": {
+   "status": "ambiguous",
+   "archive_path": "other/wiki-page-writer-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:fe819dc39244301cd00259344e03d39556a2927fac5271bac0ecf253f62a7d5b",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "cy5a2-1kxclkmpdwa-8izmpp_thagrmmpxbpywtqipe": {
    "status": "bundled_files",
@@ -15604,6 +15640,14 @@
    "digest": "sha256:3b4058cc7964a234eb0a7db985e9c5e8e0de8cacfe2abc8693be0fb171f85d04",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "dm0rqus_iua22mi4olg2ewydcjsshtz_e8hewv4bc3u": {
+   "status": "ambiguous",
+   "archive_path": "security/lex-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:746b98e03e7c7f76f4f3aa8557cb25e693a8ece3e800080216fc394b685b00df",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "dm3teaa_wxi4yss0k1nlqbys-gzauvx8zat0cnus-gk": {
    "status": "bundled_files",
    "path": ".claude/skills/enrich-persona/SKILL.md",
@@ -16171,6 +16215,14 @@
    "digest": "sha256:e4707c78ef4489746d9b49f23be495cc4a94530d6465e649db47daec49e7efaf",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "dxg-gfo_9dcdjs2lg7hwxviujyxrf1gogxqkreagufq": {
+   "status": "ambiguous",
+   "archive_path": "other/receiving-code-review-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:433c235f3fe41b18dd5f357e6773dbf9b446c65729b55287a0305ee69e70bea9",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "dxssve1zxwpdo95zdyiwxd6cicjttlswchsacfqn85i": {
    "status": "upstream_changed",
    "archive_path": "other/explain-lovrozagar-oat-4/SKILL.md",
@@ -16662,18 +16714,6 @@
    "branch": "main",
    "digest": "sha256:7f9918166b0672e754d407ea2a4a305717dab25f44ebb852ad9ceed4f397d18d",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "ebqypmtuglzyyotvw5rsgubrnvtsfue-jo2qctxvbr8": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/hono/SKILL.md",
-   "archive_path": "development/hono-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:8f63ed854b9d9d5dd292a263bc4dcfece1a69d0fccfa5776f39c874b675163ef",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "hono",
-   "description": "Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime."
   },
   "ebrzovktcwuhsuvget_ii30qynrh3jcxfo58mlwo-u0": {
    "status": "pinned",
@@ -18711,16 +18751,6 @@
    "digest": "sha256:208ad3fd5131fa0da603d4bc354a29826967397f5aeef483fa0564113df13e9e",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "fjju4rbjpuvnl2jhz5fel2irm44-zavfovbkg2t5gaa": {
-   "status": "bundled_files",
-   "path": "vs-code-agents/skills/release-procedures/SKILL.md",
-   "archive_path": "development/release-procedures-groupzer0-vs-code-agents/SKILL.md",
-   "repo": "groupzer0/vs-code-agents",
-   "branch": "main",
-   "digest": "sha256:ac88d47f562074c3852ce13bc745009415ff935a5f5ded751d0af93ac2a5e7f4",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "c28eb5fe2cd87a362cc6fafefe3926712b0be482"
-  },
   "fjnchdrcfdm-8mw2p5dfdr-lv2hjzk-aksuhoos2rx8": {
    "status": "ambiguous",
    "archive_path": "security/securing-github-actions-workflows-yanacuti1121-yana-ai-2/SKILL.md",
@@ -18943,6 +18973,14 @@
    "branch": "main",
    "digest": "sha256:4c18e31e2f3a9a492e7fca1648f824ac31427ed08298ec12dff4b39823653a23",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "fom4_nvwz3y06memeh3kdzjssxqcnhfn8-_np1u1r1w": {
+   "status": "ambiguous",
+   "archive_path": "documents/docx-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:d4b2e5aff893b317de451ba4bf941b59d42d26ebfa05f3f734d0355298f8a78c",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "fotn7fyovzhbwe4dnzx-7quhlwvjdhjry5hnd1diayo": {
    "status": "bundled_files",
@@ -19228,14 +19266,6 @@
    "digest": "sha256:dc39f58de300ec478168a373a2c885407196076d50ab375025bd349bcbb929a7",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
-  "fvbdmuoqi08dk2kaio2xtuxocz8cyt0utit6v7z06j0": {
-   "status": "upstream_changed",
-   "archive_path": "testing/competitive-cartographer/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:57532e55193819dcc7fc7620a6de082a0712b2318afc3bdda2b0fbc5b6aa6480",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "fvgsnpectj8g79tz79fi1e_gqyhvrx1k3ye4rsatfli": {
    "status": "pinned",
    "path": "skills/geodesist/SKILL.md",
@@ -19278,14 +19308,6 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:e2b7326b7f2868673274950dc2b9e43a8edc710a990e80bdd4ca3a2cd4320838",
-   "checked_at": "2026-12-11T16:52:15+00:00"
-  },
-  "fvy6swrgueo0srqear9b1bfdtyjjm3-lg4xzhucclus": {
-   "status": "upstream_changed",
-   "archive_path": "other/typesafe-ai-huaxel-dotfiles/SKILL.md",
-   "repo": "huaxel/dotfiles",
-   "branch": "main",
-   "digest": "sha256:71ea90d7906c6554c4f4c460ef7361b2d26f59116ccdae986dc6d997b9389f52",
    "checked_at": "2026-12-11T16:52:15+00:00"
   },
   "fvzdnhyyist-oi2fqkpch5phyzs7lfse3clobzniwzm": {
@@ -20523,6 +20545,16 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "d567c9becda67115d380bb6be3f9197db0a5b78f"
   },
+  "gj21omtfwj4kguiihfbdgxzl8i-lacg7yr6zyr9stqy": {
+   "status": "bundled_files",
+   "path": "skills/typesafe-ai/SKILL.md",
+   "archive_path": "other/typesafe-ai-mahdyarief-openclaude-plugins/SKILL.md",
+   "repo": "mahdyarief/openclaude-plugins",
+   "branch": "main",
+   "digest": "sha256:f5382bc6bfb644f962ec3aa5583b969daea5701c56331a9ea4e6a022bdbf2660",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3b5e64fc2b2674d0b8fcd4a7fd9706a8e43cc0b4"
+  },
   "gjcn4zwc8oy36r8-qhrrvjcdqu4rqzb2l5bbxux_pje": {
    "status": "tree_truncated",
    "archive_path": "development/sag-clawdbot-clawdbot/SKILL.md",
@@ -20578,6 +20610,14 @@
    "digest": "sha256:ecd448d26e830161800d4e6dbae284130353344c2fc9cc12ed61f567386fd487",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "9a628f4917581c2e234f1f5893c609c8ce28a151"
+  },
+  "gkfbzsn-jsxiwtod5f_yaxoegrdlwccwexqj9icli24": {
+   "status": "ambiguous",
+   "archive_path": "other/qiskit-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:1c5cfd62c58be1ba7a789f5c476763959ced68edfe206e37630fab734c38d84a",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "gkli4defhzfwqxqi6g5krkwnojvw37oyrffkw15cras": {
    "status": "bundled_files",
@@ -21625,6 +21665,14 @@
    "branch": "main",
    "digest": "sha256:6126ff255ae600fae622e56ad332af12070640881923d8891a2270448784f120",
    "checked_at": "2026-12-10T16:59:06+00:00"
+  },
+  "h3azb7awxi_qwtsnzoy1bnwymgsdy2fpydz8dwcqgaq": {
+   "status": "ambiguous",
+   "archive_path": "other/git-advanced-workflows-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:0950c3bb7873c4fc251ccf2c5f7510d16cf9267966b76beee79d1a37e6c76336",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "h3dzufaglsg8jwjdzkj_huzvrjq_x58s15wo_wjh3hg": {
    "status": "upstream_changed",
@@ -22918,6 +22966,14 @@
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
   },
+  "humqhuouwwkqq7psvkbguohpwwp-1s0nrhbwvilyfpu": {
+   "status": "ambiguous",
+   "archive_path": "other/langfuse-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:2be94c362b1a7fb8c13e2a9a8008b3ef8f6af2724431cc0d94efca3ed7075185",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "huqhcoxfw8abnecytsieg8_i93t27sn2uzjq_3g3try": {
    "status": "ambiguous",
    "archive_path": "other/adobe-manolovara-edge-delivery-servic/SKILL.md",
@@ -22989,18 +23045,6 @@
    "digest": "sha256:cef5860c52630e8794d6f896091fa135eed91ca4250a5f8b4c3e52cf759983da",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4e647b68aabe849e143b6950971c380f7adccdef"
-  },
-  "hx9wg1sbjcj3javyywz6yresev71jruzzdi-rl7lk64": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/plotly/SKILL.md",
-   "archive_path": "other/plotly-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:813fa8bc711cd2ebaefd6a4f73fc6093edbf24a48ca80c381b67623b6c0c982b",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "plotly",
-   "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scientific-visualization."
   },
   "hxekhzkppd8uipwaeq-ledcyjfqac_on8k7tonarpdm": {
    "status": "pinned",
@@ -23169,6 +23213,14 @@
    "digest": "sha256:12d89487d0c8075d69e985b71da92005ab895674bb79aa2a81f671a589f3a9c9",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "i-rag6dh4osyoy-uvar8lkxzdzbvnptn5hanfhpooki": {
+   "status": "ambiguous",
+   "archive_path": "other/skill-improver-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:c59a983789769f19c1e29727c0e04dbd02f4ead0374c57aae4ad7dafb6f97b5c",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "i-vgivgoq1t8ga5ffr9oidvpnarcyp6ni150ax5gpds": {
    "status": "bundled_files",
    "path": "skills/sympy/SKILL.md",
@@ -23236,6 +23288,14 @@
    "digest": "sha256:51221e4d90408f312d435f4e047adf2c1965825efefcd7d24b2ff8ab606d312d",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
+  },
+  "i1lh-erwfyydfcrqi21wayuekfltcuzuywigqtdzmdy": {
+   "status": "ambiguous",
+   "archive_path": "productivity/diary-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:578de750e30263c44e46d7f5930040929d22aefa0edd092ad122f86fd87a8e28",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "i1urwcd099umtaz29tn-vog9rnx2afr7hr9tyf6hlzc": {
    "status": "pinned",
@@ -23669,16 +23729,6 @@
    "name": "principle-subtract-before-you-add",
    "description": "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base."
   },
-  "ida31dvnva8luxfrp-0lmfunlwkfcrudekzp998gvgu": {
-   "status": "bundled_files",
-   "path": "skills/open-design/gpt-tasteskill/SKILL.md",
-   "archive_path": "design/gpt-tasteskill-hadooyy-hadooyy-cli/SKILL.md",
-   "repo": "hadooyy/hadooyy-cli",
-   "branch": "main",
-   "digest": "sha256:b2c381afe4563d8610cf21ebff7343cfaf64b57c4461c6f65bb036d9b4bb5608",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
-  },
   "idd7cdc131qko0wwujma58i5tru29lkcyipwe7lutws": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -23882,18 +23932,6 @@
    "branch": "main",
    "digest": "sha256:7d420f14829ba4062dcaf354a91808e41523c091516160593bac048533679973",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "ihkzoov29ep5atksqg5l63vb-xfnyboldmpfjrepbpo": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/database/SKILL.md",
-   "archive_path": "data/database-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:27def3cab3efab47c5c4a49c8773befa4036777312919c26e56390aa97879f50",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "database",
-   "description": "Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, and data engineering."
   },
   "ihsctnfiy55ycud2viqoltlxyyn1vsh2kt-u3jv8460": {
    "status": "bundled_files",
@@ -24984,18 +25022,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "615d69ab2dbb42c5921eaf62198dea8876f031af"
   },
-  "iyvp2inizvojd5qrnmns5cnm3qjpvk0ov0ut8-33x14": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/form-cro/SKILL.md",
-   "archive_path": "performance/form-cro-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:f176643bc6335572528610c4772eb495352c45552f3b2e3a3df5fa1a8c3c6206",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "form-cro",
-   "description": "Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, application, survey, quote, and checkout forms."
-  },
   "iyvx5gbkppieep-cstgueit-tzjdrc4ftxisgcpatcm": {
    "status": "bundled_files",
    "path": ".agents/skills/paid-ads/SKILL.md",
@@ -25341,16 +25367,6 @@
    "name": "handoff",
    "description": "Compact the current conversation into a handoff document for another agent to pick up."
   },
-  "ja5wa8qcgvsvh9wvtbc8o96goax5tigmsej0nzyoldq": {
-   "status": "bundled_files",
-   "path": "vs-code-agents/skills/code-review-checklist/SKILL.md",
-   "archive_path": "development/code-review-checklist-groupzer0-vs-code-agents/SKILL.md",
-   "repo": "groupzer0/vs-code-agents",
-   "branch": "main",
-   "digest": "sha256:16c8a5e929d175e9adc1d51b8be74ba2681d03fdbe14af6f6b8ed5a486ee082b",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "c28eb5fe2cd87a362cc6fafefe3926712b0be482"
-  },
   "ja7n3bdylrp7a_680bvcio6e9rwcueaqks83wgcaylm": {
    "status": "bundled_files",
    "path": "skills/ai-agents/weaviate/SKILL.md",
@@ -25390,6 +25406,16 @@
    "digest": "sha256:c09691f63543573f876bf46e9c62ecb21374167991abdfc50ddac38c6443358c",
    "checked_at": "2026-12-16T14:19:11+00:00",
    "commit": "1080b1e9c552a1e14ac9239cfbc00d64b4c21ef0"
+  },
+  "jbbfuklcjhutdfagkrnegili1tvvl_h2hs6rq7p4_2u": {
+   "status": "bundled_files",
+   "path": "skills/reanimate/SKILL.md",
+   "archive_path": "design/reanimate/SKILL.md",
+   "repo": "NiazMorshed2007/reanimate",
+   "branch": "main",
+   "digest": "sha256:dec8499d220918750de9d5ca14162f7fe5bf96edda84dbf851355545e1adedc8",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3f7a55a2986a84ca2173e86ee9127eefe31d046d"
   },
   "jbbw4rsm0a1wej90wfls8wjswqkruzkpowdg3at_jv8": {
    "status": "upstream_changed",
@@ -25539,6 +25565,14 @@
    "branch": "main",
    "digest": "sha256:9c40b9ceda9094b3ce256d62ca8a33e8f82f323cff357da294e14262ed429b69",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "je9gdd0bzmrqt3tfvrlt5ttmf0vwzzeesnxl12bii0g": {
+   "status": "ambiguous",
+   "archive_path": "development/hono-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:8f63ed854b9d9d5dd292a263bc4dcfece1a69d0fccfa5776f39c874b675163ef",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "jegkrjryrvqfscdkbryktlfv9xgdwqpf26u283cmbmo": {
    "status": "upstream_changed",
@@ -25871,6 +25905,14 @@
    "digest": "sha256:0533b39444aaf29d9d844db0861c7e76a54d6c559cf0eeb738a0f55653c53a80",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
+  },
+  "jm_udq4qdzuqqbcdee5sp1syp-h3ublxmxiehredaoy": {
+   "status": "ambiguous",
+   "archive_path": "other/github-issue-creator-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:dbaa1100c723944e534258d93652786c4934453339492f1647ce19ae114827ba",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "jmbii8lc_b9txzapf-nhgdy1un2whixrhoncyqd_5n4": {
    "status": "upstream_unavailable",
@@ -27555,14 +27597,6 @@
    "branch": "main",
    "digest": "sha256:8dde5589ee083fb4999106d116f01c8fdaf3116a8a9813fdedeb80329de49046",
    "checked_at": "2026-12-11T16:52:15+00:00"
-  },
-  "kme0tcivmsarme_ok4ssa-2pf3ewe7w8uh2mvtvnoks": {
-   "status": "upstream_changed",
-   "archive_path": "other/networkx-raktim-mondol-academic-harness/SKILL.md",
-   "repo": "raktim-mondol/academic-harness",
-   "branch": "main",
-   "digest": "sha256:bad47dab6e76b9d41c8ceb4527955e663afa96b840e4ff034a35339ae7a07c1d",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "kmgbowu_rks2xd_75efqrlfdaohzifx_w-dp-6_unxs": {
    "status": "pinned",
@@ -29874,14 +29908,6 @@
    "digest": "sha256:1a58b1935326a8a80958dd979ac101df7f16c900ebfa0cc75908cf4c044a034d",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "ly_gki0tavobhxqcex-6tbzstckfvg_od4lib-fi1gc": {
-   "status": "upstream_changed",
-   "archive_path": "development/reviewing-skills/SKILL.md",
-   "repo": "Suntory-N-Water/sui-blog",
-   "branch": "main",
-   "digest": "sha256:3fad3305d53efbe62daf1f3b53492c56df801bdf331163bcc211f3e7e93c246c",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "lyxthkkjzo5c1g3hmyhibsuezatacv6k2wn60fygtry": {
    "status": "invalid_frontmatter",
    "archive_path": "other/jee-jesperancinha-whiskers-kotlin-nati/SKILL.md",
@@ -29889,6 +29915,18 @@
    "branch": "main",
    "digest": "sha256:0ca4dd7e3babf9c81f87b77c65a764599196f6b80645496916585d043befa781",
    "checked_at": "2026-12-11T16:52:15+00:00"
+  },
+  "lz_cutwmdeg7tahuq5xhkm31zmmzqyxh2ti8viwvj-y": {
+   "status": "pinned",
+   "path": "skills/frontend/web-ui/use-dom/SKILL.md",
+   "archive_path": "design/use-dom-peterish8-prats-skill-atlas-4/SKILL.md",
+   "repo": "peterish8/prats-skill-atlas",
+   "branch": "main",
+   "digest": "sha256:7041bb26db02e24c45eb6c4c4879138a0f52786dd928eefd66c90a35b0e3197d",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3539959279ecf3c04e56884c8c8e05b47c6ef58f",
+   "name": "use-dom",
+   "description": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally."
   },
   "lz_rtthnd-tyxr8xoq9j0cpcmaqynqrpzhoee9bznj8": {
    "status": "bundled_files",
@@ -30123,6 +30161,18 @@
    "branch": "main",
    "digest": "sha256:5b6023deb6f1927452a78a16be9cfa2349f1b4ccb57ac27ac8caff8a8ed41049",
    "checked_at": "2026-12-10T16:59:06+00:00"
+  },
+  "m6libsc-om66ersa-crjd0l0wmiycmthmrywmhfr_b8": {
+   "status": "pinned",
+   "path": "skills-library/cirq/SKILL.md",
+   "archive_path": "workflow/cirq-preetbansal99-my-workflow/SKILL.md",
+   "repo": "preetbansal99/my-workflow",
+   "branch": "main",
+   "digest": "sha256:2cfa65ab1ddb9591162f162bb6c1c605ba2c3338ea93da8fb515f422845c600d",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "3653fb5e92abf609a9f9579c30d66925d0d6a9d8",
+   "name": "cirq",
+   "description": "Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators."
   },
   "m6u9shvtalpw7ebxe45zqbuklpwdjuvynh2jhys8was": {
    "status": "ambiguous",
@@ -31427,6 +31477,14 @@
    "digest": "sha256:53fa4e5ef426bced13c56ca13d9e47151d89033f934318dc34f7a8eeb44ce75b",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "mwsdditiu-tyfhhk_uir16nreb-1w-aw2l5fzlfy-90": {
+   "status": "ambiguous",
+   "archive_path": "security/differential-review-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:7b048a921da5358628bb030270297abe9dfe93a77060710c23f77245c7343f40",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "mwt8vlzoo6bnqvblyltl2kfn9gmnz9hxrkwzfibzpxo": {
    "status": "bundled_files",
    "path": "skills/degraders/SKILL.md",
@@ -32012,6 +32070,14 @@
    "branch": "main",
    "digest": "sha256:9ef20a6b22940cda9e650cc2e31a83d474ab7933d4bc63892fdcff88a269b980",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "nd9y_nsdrib9ayq64a-3mml673pstv30nexyql_zxes": {
+   "status": "ambiguous",
+   "archive_path": "other/page-cro-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:457e078b7e82db83be71c660b9752780390e7513f5d77e47a62f35bd4ca07277",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "ndchek7cuhlra6o1wpjxl3irwxqv_a1ehkeuatyxqsy": {
    "status": "ambiguous",
@@ -33112,14 +33178,6 @@
    "digest": "sha256:705e49b1d1c885ebd35b009d00f5aaf5d65a36d2920695eac7f4b88f72905f9a",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "293ce9f76e3abcd5ba18db284688bc0d9ac6691d"
-  },
-  "nwdzj5zeaqf0iklwnugwskvj1oepr9psmlj38ot3dgs": {
-   "status": "upstream_changed",
-   "archive_path": "development/create-serena-memory-for-component/SKILL.md",
-   "repo": "hzqst/MetaHookSv",
-   "branch": "main",
-   "digest": "sha256:f904d3d8bc1fa15a524eafcb153b8737d3e3393c4fb072f10b2311505836a01f",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "nwgcxrepwpvtbceqe6pvltaz6xjh8vub2r5g-p6bpgu": {
    "status": "bundled_files",
@@ -34227,16 +34285,6 @@
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
   },
-  "ojmcz6nm8un65kza31ca4fvjbr0s4gmiiu2igepcbzq": {
-   "status": "bundled_files",
-   "path": ".agent/oss-hunter/SKILL.md",
-   "archive_path": "other/oss-hunter-rus-ticurtis-match-maker-renamher/SKILL.md",
-   "repo": "RUS-TICurtis/Match_Maker_RenamHer",
-   "branch": "main",
-   "digest": "sha256:3c992361d8346b6947948a3ba5d5f1c4f1b75acd23d05e06da9d97f3cd357ed9",
-   "checked_at": "2026-12-15T01:24:30+00:00",
-   "commit": "1b808c1e3ac8ba000c50d1b080c25cc15f2472c4"
-  },
   "ojvwytdl3ekppmv2h3a38mgxkl2g_7xkpvds6mwbtfg": {
    "status": "bundled_files",
    "path": "skills/skill-creator/SKILL.md",
@@ -34322,6 +34370,14 @@
    "branch": "main",
    "digest": "sha256:13a8b621bb6541edbfd43e7b886b515eea5403ccb5e69883fcb84fac9e75c295",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "ol1iyabaixutnfbtte-1yk3keajbpazdjlswydloywc": {
+   "status": "ambiguous",
+   "archive_path": "development/commit-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:364102401c4fa6bcf52db0de82adec614961481da096bf390a4fd295b8763fe8",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "ol5wfl3kbv6ehnsynkyhvwvbf4xgifyiw_6oc_ojcww": {
    "status": "upstream_unavailable",
@@ -34624,18 +34680,6 @@
    "digest": "sha256:885fdd13fde8eb32fea5b760d64dcc18cce0ca6accd3e80594967b3b50ef82e5",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "622303566a013e35565bc3a3f100a8b11180c722"
-  },
-  "or2s3mxyiofghes5icudrd_0dswax2ffjnglaj0ko1s": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/speed/SKILL.md",
-   "archive_path": "other/speed-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:70d0f8a67a65fbb051523c77a33f1160fd1b4e053c0c0cae222167c4f50ed795",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "speed",
-   "description": "Launch RSVP speed reader for text"
   },
   "or5jyabvwqo3d7snhqtqe4x6t7g_k5dqkuuiekxacxa": {
    "status": "pinned",
@@ -35095,14 +35139,6 @@
    "digest": "sha256:c6bd369dbd488793f07611eb384171adb79dfd496cb82772f46cab31c593f1a6",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "ozmsqdqqjfcus6g30ldshgzksgkcla6hldqx79om2g8": {
-   "status": "upstream_changed",
-   "archive_path": "development/omg/SKILL.md",
-   "repo": "mcclowes/omg",
-   "branch": "main",
-   "digest": "sha256:ae6f3d6ed77d64fa879cb2157ff92c40a8cff4d3da5f2dc911654bf65400a112",
-   "checked_at": "2026-12-11T16:52:15+00:00"
-  },
   "ozridkhge2tt64j-qj9qhnclehn3kttfdjh2zav4u0c": {
    "status": "ambiguous",
    "archive_path": "design/snowflake-shaz-norc-aem-eds-2/SKILL.md",
@@ -35196,16 +35232,6 @@
    "branch": "main",
    "digest": "sha256:43a74c34f9fc2d65d05f3f2ebe7ca16f7525fe83b40f75304871011b98485dd4",
    "checked_at": "2026-12-11T16:52:15+00:00"
-  },
-  "p1u8qs_4za1rxz2wtcjbk4_cmfg71br-ybx72a1ihjw": {
-   "status": "bundled_files",
-   "path": "biogeobears/SKILL.md",
-   "archive_path": "data/biogeobears/SKILL.md",
-   "repo": "brunoasm/my_claude_skills",
-   "branch": "main",
-   "digest": "sha256:6a872dc71353f89651825f0bcdd14d9e226103345d08380c9d6b4ba7de2df10a",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "e7f9b7dc71ed1339a4648e75fce1a952ae112180"
   },
   "p1wwxx3n2kppcibtukf9a9lzn7grll5inahpz86_zao": {
    "status": "bundled_files",
@@ -35626,15 +35652,13 @@
    "digest": "sha256:0b3eb394f2504576184bb16ce6d05bea47c832c2e5359ce3e4c9e9365f49c354",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
-  "pcx1i8ervcczfegcvmntmn0dtnwu9ogxfnuict7maqq": {
-   "status": "bundled_files",
-   "path": "skills/product-analytics/SKILL.md",
-   "archive_path": "product/product-analytics/SKILL.md",
-   "repo": "daffy0208/ai-dev-standards",
+  "pd5vqc4fjberrv5czwugrypzla5qtf2lhhrb5gjtqjy": {
+   "status": "ambiguous",
+   "archive_path": "other/pr-writer-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
    "branch": "main",
-   "digest": "sha256:f9401d9233689c1b62ce02bc009305fbc7538845df4b0b62c966e61d8ace3c57",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "32c3241e48f9fe2c3de611ad9168503ea41f28fd"
+   "digest": "sha256:338abf29a7a4f0153ab9d8abf225848917f5eb060824a4f03ddf4764f41b396b",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "pdakd5vpkv7sqjmhlubfpo6xsnpdhnckxki4ipydcom": {
    "status": "bundled_files",
@@ -37310,14 +37334,6 @@
    "name": "openspec-verify-change",
    "description": "Verify implementation matches change artifacts. Use when the user wants to validate that implementation is complete, correct, and coherent before archiving."
   },
-  "qd-ghzxvvt51hvgzqtmyuy2jc8xdwtuxlf70amzvjze": {
-   "status": "upstream_changed",
-   "archive_path": "documents/readme-improvement/SKILL.md",
-   "repo": "duc01226/EasyPlatform",
-   "branch": "main",
-   "digest": "sha256:18f3b49feff0f30a6be0e101bb2cdd542b49c8603f0fe923e5a60866d9bcb460",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "qd1fcyx16r0qo67gc9r4cw7j9jxscdtv5f1zzlfedbk": {
    "status": "ambiguous",
    "archive_path": "other/laravel-security-yanacuti1121-yana-ai-2/SKILL.md",
@@ -37345,16 +37361,6 @@
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "web3-audit",
    "description": "Smart contract security audit — 10 DeFi bug classes (accounting desync, access control, incomplete path, off-by-one, oracle, ERC4626, reentrancy, flash loan, signature replay, proxy), pre-dive kill signals (TVL < $500K etc), Foundry PoC template, grep patterns for each class, and real Immunefi paid examples. Use for any Solidity/Rust contract audit or when deciding whether a DeFi target is worth hunting."
-  },
-  "qe_kkhz393o0rrg5uvyuocevr0na8lojobgsnkb5dku": {
-   "status": "bundled_files",
-   "path": "cli-tool/components/skills/development/git-pushing/SKILL.md",
-   "archive_path": "integration/git-pushing-davila7-claude-code-template/SKILL.md",
-   "repo": "davila7/claude-code-templates",
-   "branch": "main",
-   "digest": "sha256:58ba22907d621bca88f93c44fb278cee88ef365f3c186189dc1d308d2d6fcfdd",
-   "checked_at": "2026-12-15T01:24:30+00:00",
-   "commit": "7685eef0a036be8170a3fc80402ebd6e5e945355"
   },
   "qeey1gguv7jbtx_xaaev_hftvqcp7zshy3gybllqgc8": {
    "status": "pinned",
@@ -38063,14 +38069,6 @@
    "digest": "sha256:d15564ce73681e7572c214cf9e8aacc46ee9fae528cc4c4f03f2fb052e6fb6eb",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
-  "qspvhvw8g5gcj7kuvul9hwtbwg31nzs7xsv513yadye": {
-   "status": "upstream_changed",
-   "archive_path": "devops/plan-analysis/SKILL.md",
-   "repo": "duc01226/EasyPlatform",
-   "branch": "main",
-   "digest": "sha256:7c4ecfcddf9d1e4afa5454bc46d86a8075228c29239c9ef2bc82832654f2a342",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "qsxdcweaxvnsw-jqbvhfjlvqnknoxeb_dv0d2agal2a": {
    "status": "bundled_files",
    "path": "skills/@openai/notion-meeting-intelligence/SKILL.md",
@@ -38238,14 +38236,6 @@
    "branch": "main",
    "digest": "sha256:8be8428b7b7a515ac1bffbca83d64b3fa41329229ef2bfb6ef5f50a525444e28",
    "checked_at": "2026-12-10T16:59:06+00:00"
-  },
-  "qx3lle_ektzdtyw4r-sazugrn3fxcnys_kdvhx0lt20": {
-   "status": "upstream_changed",
-   "archive_path": "development/brand-voice-consistency-luongnv89-claude-howto/SKILL.md",
-   "repo": "luongnv89/claude-howto",
-   "branch": "main",
-   "digest": "sha256:bc046aafab458653f8e099866e06b904517a58aa99e69d4f116484df238fe1e9",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "qx7w4qdnjemkcjhcrzixys78weiirzvxeimp3abtwk0": {
    "status": "pinned",
@@ -39667,6 +39657,16 @@
    "digest": "sha256:abc31c6a2a3e6ca8f2510b50eabed1f9a40db89bdb651150d9820902a7161f7d",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "rsa5ipymsedtzo7gccjnz5x7sfm0likt7tll6kmn1ga": {
+   "status": "bundled_files",
+   "path": "library/design/skills/emil-design-eng/SKILL.md",
+   "archive_path": "design/emil-design-eng-nexu-io-opengame/SKILL.md",
+   "repo": "nexu-io/opengame",
+   "branch": "main",
+   "digest": "sha256:4800b653846be97f3ca6d5586aea07753c5601f0569ab6162e46e0c53f8ae14a",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "c3631fb20f58fdf14e79acb5b7a0e06603832dc0"
+  },
   "rsayeeotf2dxqscojabd4igovhk7xvfevz-hnhf5zzw": {
    "status": "ambiguous",
    "archive_path": "forensics/analyzing-mft-for-deleted-file-recovery-yanacuti1121-yana-ai-2/SKILL.md",
@@ -39853,6 +39853,14 @@
    "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
    "name": "jobgpt",
    "description": "Job search automation, auto apply, resume generation, application tracking, salary intelligence, and recruiter outreach using the JobGPT MCP server."
+  },
+  "rvssfy9qxlyfahpv4-w7ml86lnywnuxi8mwi44fwen0": {
+   "status": "ambiguous",
+   "archive_path": "development/wiki-onboarding-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:34edf9bc34b030001edf18fb238bf3520e73fe1af2167b7dc26d61f3291ebe9e",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "rvsszoc02lczw7iwla2sllf7wc_qdasdb3gleewpf7k": {
    "status": "upstream_unavailable",
@@ -40564,18 +40572,6 @@
    "digest": "sha256:ffa64b32e03202ff98d4f3ebd261a98253bc1b48eb5dfb43e8e5c0088486712d",
    "checked_at": "2026-12-10T16:59:06+00:00"
   },
-  "scwfaoqpze33ppwu2juf0gg60eb1_knicv70wjmtlim": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/daily/SKILL.md",
-   "archive_path": "ai-llm/daily-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:e11f7acc3353537af4229b3fe97f0de0cc27ef6fa299b356cac5ef727941d6df",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "daily",
-   "description": "Documentation and capabilities reference for Daily"
-  },
   "scwymbbgxmjsx_-nsav5nryatxoxvwb0mticl3fars8": {
    "status": "tree_truncated",
    "archive_path": "other/flowkit-lingxling-awesome-skills-cn/SKILL.md",
@@ -41086,14 +41082,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "df93e9b726f306180a532355f979a391c780c7fc"
   },
-  "slf9abw90d-l9qny7c88fvjgztdpjt17vkueqbt2g4i": {
-   "status": "upstream_changed",
-   "archive_path": "devops/us-stock-analysis/SKILL.md",
-   "repo": "tradermonty/claude-trading-skills",
-   "branch": "main",
-   "digest": "sha256:4de04c619b187c52edb86bd82f1c5e157875f4add29ec3984931b548c903278b",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "slj7fr7ldwkpez5yaxqwxoal0ickr9hqnut8lnnzrpk": {
    "status": "ambiguous",
    "archive_path": "other/configuring-zscaler-private-access-for-ztna-yanacuti1121-yana-ai/SKILL.md",
@@ -41343,18 +41331,6 @@
    "digest": "sha256:f7446716a74d72f9765c5236c8123837ac86fb1e0cb0fad707ce20b790f6c634",
    "checked_at": "2026-12-16T14:19:11+00:00"
   },
-  "sqoprldmeicsbcqja00r7yvtzjdhwkvda68r5ltpunc": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/commit/SKILL.md",
-   "archive_path": "development/commit-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:9763fe666c9a1c500aac6ea628955fe0da4d97862d411c34da62d8361c77240f",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "commit",
-   "description": "ALWAYS use this skill when committing code changes — never commit directly without it. Creates commits following Sentry conventions with proper conventional commit format and issue references. Trigger on any commit, git commit, save changes, or commit message task."
-  },
   "sqqg6pz3ldqsbmsz6x-phela3qleobmsbueizq1rhjo": {
    "status": "bundled_files",
    "path": ".claude/skills/dossier/SKILL.md",
@@ -41538,16 +41514,6 @@
    "branch": "main",
    "digest": "sha256:8f854fe23703558bebc948118f1fd76c942857802e19d9bb573b5062f784e02e",
    "checked_at": "2026-12-11T16:52:15+00:00"
-  },
-  "stczche9sbc6seeagp5wejnv4abl-g91uolgbllf-em": {
-   "status": "bundled_files",
-   "path": "skills/pricing-strategist/SKILL.md",
-   "archive_path": "product/pricing-strategist/SKILL.md",
-   "repo": "daffy0208/ai-dev-standards",
-   "branch": "main",
-   "digest": "sha256:754475fef95eef5ad460067bb99e0d461b68638135f15f1c7bc61d2938f69214",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "32c3241e48f9fe2c3de611ad9168503ea41f28fd"
   },
   "stpcqdtji3viiffz3-ryehic_d0idbnriau9gmayd4m": {
    "status": "pinned",
@@ -43624,6 +43590,14 @@
    "checked_at": "2026-12-10T16:59:06+00:00",
    "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
   },
+  "u-1sy5pwxcazwzxk0pweyge0tbz1few-afqg8iim6wo": {
+   "status": "ambiguous",
+   "archive_path": "other/favicon-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:aaebdbdef994e593cc9879310abe97425fd20ba88eb8b809638ddae5f4560a4c",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "u0llxg4pyvvs75e4wsy7u42r3ng1y4brdcf2a7ingkg": {
    "status": "pinned",
    "path": ".rulesync/skills/teach/SKILL.md",
@@ -43910,18 +43884,6 @@
    "branch": "main",
    "digest": "sha256:ecd35e54ee110a81623893617567aca442bbe6b13699bd4c65bb8bfec9ac920c",
    "checked_at": "2026-12-13T12:52:26+00:00"
-  },
-  "u_ngyunm5lyfhkcqsx6tcfetbhstj1l4bfq_umo6na8": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/ai-ml/SKILL.md",
-   "archive_path": "ai-ml/ai-ml-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:ef32d8c4fe7b83433e085075e64087abb4e0b6529b232613f34a257202de214f",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "ai-ml",
-   "description": "AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features."
   },
   "u_xmuns-bebatbnppwf_pw2ap7y0ynklemeu6qgwzz8": {
    "status": "pinned",
@@ -44254,6 +44216,14 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "9493114829dd8f154a1ca94e7b13db71efbafe50"
   },
+  "ue9uymceexcjeb4m9w9auqjultwtayyhqtpzt7vmb8y": {
+   "status": "ambiguous",
+   "archive_path": "other/plotly-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:473bf09de122f2d3cb9062fd6a9e801137be9e85d09ac230a4d9e6aa6b985081",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "uettdex7fwcnzqdiamukrrf68t0dl4i9ehiakscop6i": {
    "status": "ambiguous",
    "archive_path": "performance/media-processing-haidonglethqb-bahau/SKILL.md",
@@ -44296,14 +44266,6 @@
    "archive_path": "data/data-migration/SKILL.md",
    "digest": "sha256:ded586fa2528b816291ba6f38844d3b3ae6465e9fbd303fcaa0f735edd051761",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "uflmgc1msjmgpaj9gkdprpih4abnax9biniibtf1qcy": {
-   "status": "invalid_frontmatter",
-   "archive_path": "design/linux-bash/SKILL.md",
-   "repo": "oriolrius/pki-manager-web",
-   "branch": "main",
-   "digest": "sha256:a484d6fd3b39f9700e640652ceba36b486109ace60deaf3def1713ce068abbc5",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "ufoosk3mrz1hgu0e3siqjwpjgje3agrodeyilhvp0m4": {
    "status": "pinned",
@@ -44512,6 +44474,14 @@
    "digest": "sha256:0b12117db8320f3307f9f3769d5038179eea41b5142da8c400e3b1d4ae4fb1ab",
    "checked_at": "2026-12-11T16:52:15+00:00",
    "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
+  },
+  "ujatd4th96r-q41wfvuvwy6qg1xpaymol9qvrqpwykm": {
+   "status": "ambiguous",
+   "archive_path": "other/using-git-worktrees-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:1cd75c08bafbef2853ccf2b7acd8bd75627070f311caa786fd364aab0202a975",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "ujehztmk8iiwk73kmc68zafznpezfwyi72s8sdvvs2c": {
    "status": "ambiguous",
@@ -45735,18 +45705,6 @@
    "digest": "sha256:f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
    "checked_at": "2026-12-10T16:59:06+00:00",
    "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
-  },
-  "vaphfacrlkskywnuuoxvwwvorrzpjkrpfqxorwavmvm": {
-   "status": "pinned",
-   "path": ".opencode/skills/cirq/SKILL.md",
-   "archive_path": "workflow/cirq-amidvoshakul-opencode-secops-blue/SKILL.md",
-   "repo": "AmidVoshakul/opencode-secops-blueprint",
-   "branch": "main",
-   "digest": "sha256:2cfa65ab1ddb9591162f162bb6c1c605ba2c3338ea93da8fb515f422845c600d",
-   "checked_at": "2026-12-15T01:24:30+00:00",
-   "commit": "0c93058c49eee621c027aab135d3c9075b52e60f",
-   "name": "cirq",
-   "description": "Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators."
   },
   "vapi1aitqoykrjis89bfc7vtlveacbxow5f36q-sjus": {
    "status": "bundled_files",
@@ -47620,6 +47578,14 @@
    "name": "iru-kmp-code-quality",
    "description": "/iru-kmp-code-quality [scope] runs a Kotlin Multiplatform project's wired detekt, ktlint, Android Lint and SwiftLint (iosApp) across every source set and reports issues per tool and rule id; scope (file, path, module, source set) narrows the run and the report. Unwired tools are reported as not wired; a supplied baseline reports only the diff. Report-only."
   },
+  "wd5ecked1qyob94upvpezddkexd4-b3t2u7ekl0dsue": {
+   "status": "ambiguous",
+   "archive_path": "other/networkx-ratnesh-maurya-cursor-claude-person-2/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:b7725a661b3aa6ac1cd76c169b92bb67524656995c692c63d3c43a5bba686461",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "wd6mr9yopxiqlwvz4wxcswvho5-ca2qd363peawv52y": {
    "status": "bundled_files",
    "path": "04-mechanistic-interpretability/nnsight/SKILL.md",
@@ -47936,18 +47902,6 @@
    "commit": "1b808c1e3ac8ba000c50d1b080c25cc15f2472c4",
    "name": "evaluation",
    "description": "Build evaluation frameworks for agent systems"
-  },
-  "wjjuhvye7applzmnkcv7ltw6__hcml8xhpejzbb0l1s": {
-   "status": "pinned",
-   "path": "skills/antigravity-awesome-skills/favicon/SKILL.md",
-   "archive_path": "bash/favicon-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:5dbe8095d3f1c0d206a887d582d6d45428a62a3f36406cc793efc49344005c74",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab",
-   "name": "favicon",
-   "description": "Generate favicons from a source image"
   },
   "wjwrenmzvb1f-v0jmnj1wxxpf1v7wzsfslpyhww3abi": {
    "status": "bundled_files",
@@ -48293,14 +48247,6 @@
    "name": "how",
    "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
   },
-  "wsemdxzob4d--5zanyrbw6r17afsq-t3fmedgfxinua": {
-   "status": "upstream_changed",
-   "archive_path": "other/qiskit-raktim-mondol-academic-harness/SKILL.md",
-   "repo": "raktim-mondol/academic-harness",
-   "branch": "main",
-   "digest": "sha256:21e8440d81f471e58965b8a409d840c32726b42b1dc3fffe7720e679b74e1a41",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "wsf3iilg4g1t69e0jbplil7ujzf5ztzy74wod_gljxu": {
    "status": "bundled_files",
    "path": "skills/replica-recon/SKILL.md",
@@ -48481,6 +48427,14 @@
    "archive_path": "integration/spots-moltbot-skills/SKILL.md",
    "digest": "sha256:235dce3953505f146dcb76a3393698454f09ca31bcd6cf04d7b730fa2f2b9588",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "wvceuo2uawtnvpluc934eu4xtqmfg8ahgpnadpm3lws": {
+   "status": "ambiguous",
+   "archive_path": "devops/gha-security-review-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:4bd1ed12983fea9c2bbf4a73caaeb58bb48cc7bc97a2d02582bd6ddb4d7ce4ef",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "wvkmliehvfrnpnnwpetxlnwm_7w9_iwxljhi-gp3qay": {
    "status": "upstream_unavailable",
@@ -48824,6 +48778,14 @@
    "digest": "sha256:2da65aaa976f03e43c638d3d140c44fd9e270f38f8221e7fee495d52d800c925",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "x6tvmyw6gn8o-d4kzoe6amyno2xarqmg0atf8roj1uc": {
+   "status": "ambiguous",
+   "archive_path": "development/wiki-vitepress-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:bafc0132a52b783d5e6c54a1a9115424d2d13de095f97567bff9d1f402b3f4f1",
+   "checked_at": "2026-12-17T07:57:45+00:00"
+  },
   "x6xbqdejfzi_r_pjc7jipms_m54xo3kvvbxnuyurjrs": {
    "status": "ambiguous",
    "archive_path": "other/improve-website-tdryhf-oo/SKILL.md",
@@ -48875,18 +48837,6 @@
    "branch": "main",
    "digest": "sha256:7e4703013b5c720bbe5960c5d9699e21ee3e622ca9b8925245b9f93e0354c431",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "x85w9eqqgdmh7mvjpusdor8f1gjxy81ive1wvkumcwg": {
-   "status": "pinned",
-   "path": "skills/frontend/emil-design-eng/SKILL.md",
-   "archive_path": "other/emil-design-eng-hadooyy-hadooyy-cli/SKILL.md",
-   "repo": "hadooyy/hadooyy-cli",
-   "branch": "main",
-   "digest": "sha256:433b5a239cda18e0576e4e558532e7e53512e21fafe5b85db4894c28ec399b72",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509",
-   "name": "emil-design-eng",
-   "description": "This skill encodes Emil Kowalski's philosophy on UI polish, component design, animation decisions, and the invisible details that make software feel great."
   },
   "x93udzgqtap_yyp8bkfbojw31c6m2jmec_8bmuc7rk8": {
    "status": "ambiguous",
@@ -49084,6 +49034,18 @@
    "digest": "sha256:0d0587194b7716f09ddcf67607b719b2f230bc3de96283eddc4c87b8d58cd06c",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "xefx_e1-maifagziatwybxwdw_hk44_utk0eyxdndzi": {
+   "status": "pinned",
+   "path": "skills/threejs-react-three-fiber/SKILL.md",
+   "archive_path": "other/threejs-react-three-fiber/SKILL.md",
+   "repo": "Badhon-00/MDCP",
+   "branch": "main",
+   "digest": "sha256:07c0f09516dce50c91c3d23c5baca83c35d161e1abe3d8460782aba56e9476fa",
+   "checked_at": "2026-12-17T07:57:45+00:00",
+   "commit": "14ee15e46f9434b8abea6cc7cfacaf135148c665",
+   "name": "threejs-react-three-fiber",
+   "description": "Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js."
+  },
   "xel1igfj2x18ksc3z5f3lsnxpvsybop8kytx4ibfcog": {
    "status": "upstream_changed",
    "archive_path": "development/bot-developer/SKILL.md",
@@ -49265,14 +49227,6 @@
    "branch": "main",
    "digest": "sha256:505eb57f23bc6b89ae275242f5b5090a995573b0be2bac52409d250a661ce57c",
    "checked_at": "2026-12-10T16:59:06+00:00"
-  },
-  "xhilvjqrdzv7c8welbqyl5v3dkp8bfy_taobtw-afj0": {
-   "status": "upstream_changed",
-   "archive_path": "design/sound-engineer/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:b8484cd1bbedb61290d5d404a75a91ff0dfad40d4e0c694cfd5e8bfed0309019",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "xhktzmzsvjjic0jymckhispmjf_evfkf6zgij9dn86i": {
    "status": "bundled_files",
@@ -49472,18 +49426,6 @@
    "commit": "d2c13f80e19f08da2805c5e3d26cbe9963adfdba",
    "name": "su",
    "description": "Short status update: done, next, and blockers or on-track ETA."
-  },
-  "xm6k_6pris64aik_-7cp8ijgtfwowffvu_cmlw_9au4": {
-   "status": "pinned",
-   "path": ".claude/skills/testing-workflow/SKILL.md",
-   "archive_path": "testing/testing-workflow/SKILL.md",
-   "repo": "VilnaCRM-Org/core-service",
-   "branch": "main",
-   "digest": "sha256:b316253d5ec7d2d6dd5a0c6aa2609f5848e236fd9a7e021de4ba8a2b6796c5a0",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "af1248f2eb43ad5b850a8492897db93761cba271",
-   "name": "testing-workflow",
-   "description": "Run and manage functional tests (unit, integration, E2E, mutation). Use when running tests, debugging test failures, ensuring test coverage, or fixing mutation testing issues. Covers PHPUnit, Behat, and Infection. For K6 load/performance tests, use the load-testing skill instead."
   },
   "xm_ehg58z6flocclpz296tm6lhxb4dm_s39jl3ow6po": {
    "status": "ambiguous",
@@ -49759,6 +49701,14 @@
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "animate-expo",
    "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture Handler, Expo Router and expo-haptics. Use when animating anything in an Expo app, adding gestures, sheets, screen transitions, press feedback or haptics, or fixing motion that stutters on device. For web animation use `animate`."
+  },
+  "xs4uxpfqfmxs08igb_m66rprpepzml70gkzm3hxzyma": {
+   "status": "ambiguous",
+   "archive_path": "bash/iterate-pr-ratnesh-maurya-cursor-claude-person/SKILL.md",
+   "repo": "ratnesh-maurya/cursor-claude-personas",
+   "branch": "main",
+   "digest": "sha256:5b811ba279d8e1b715cd10b11e11bf29211d4346162e6f30f3dbd665ff1cac4e",
+   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "xsbnpg89teeegj7bk69bpo7erlldza3rtiyu4wjdyx4": {
    "status": "bundled_files",
@@ -51931,16 +51881,6 @@
    "name": "research",
    "description": "Use when current web info needed, verifying APIs still work, checking latest versions, or avoiding outdated implementations"
   },
-  "z4zvjsokquqcvxq0ncjamp9hcljsow5nuxeuh_dvkb8": {
-   "status": "bundled_files",
-   "path": "skills/antigravity-awesome-skills/diary/SKILL.md",
-   "archive_path": "productivity/diary-andrejrunb-quila-pro-v-1-0-0/SKILL.md",
-   "repo": "andrejrunb/-quila-pro-v-1.0.0",
-   "branch": "main",
-   "digest": "sha256:578de750e30263c44e46d7f5930040929d22aefa0edd092ad122f86fd87a8e28",
-   "checked_at": "2026-12-11T16:52:15+00:00",
-   "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab"
-  },
   "z516avzkvczfgz_pg7jaciehmlzvf_d7fdgclp5zlpo": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -53355,18 +53295,6 @@
    "branch": "main",
    "digest": "sha256:30def86c5a5a0794a954b2a046d24c847c7129f316d79892abff73d54d79adc0",
    "checked_at": "2026-12-11T16:52:15+00:00"
-  },
-  "zwyi6eimfr8dm5fn_yuo-ctwn4jizk7re9dmucgfmmw": {
-   "status": "pinned",
-   "path": ".opencode/skills/seaborn/SKILL.md",
-   "archive_path": "other/seaborn-amidvoshakul-opencode-secops-blue/SKILL.md",
-   "repo": "AmidVoshakul/opencode-secops-blueprint",
-   "branch": "main",
-   "digest": "sha256:64429cb9ea227ca6f447bfe87c61b742813d8a6529f0c07f20027f6c33f7c33d",
-   "checked_at": "2026-12-15T01:24:30+00:00",
-   "commit": "0c93058c49eee621c027aab135d3c9075b52e60f",
-   "name": "seaborn",
-   "description": "Seaborn is a Python visualization library for creating publication-quality statistical graphics. Use this skill for dataset-oriented plotting, multivariate analysis, automatic statistical estimation, and complex multi-panel figures with minimal code."
   },
   "zx1ekvhznhtawzuofcyznewwer6u0dd7-u6pylnbgju": {
    "status": "ambiguous",

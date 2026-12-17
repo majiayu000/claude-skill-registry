@@ -38,7 +38,7 @@ def registry_entry_errors(entry: dict, seen_ids: set[str]) -> tuple[str, ...]:
     seen_ids.add(shard_id)
     if entry.get("path") != f"registry-shards/{shard_id}.json":
         errors.append("registry_shard_path_mismatch")
-    if entry.get("gzip_path") != f"registry-shards/{shard_id}.json.gz":
+    if "gzip_path" in entry and entry.get("gzip_path") != f"registry-shards/{shard_id}.json.gz":
         errors.append("registry_shard_path_mismatch")
     return tuple(dict.fromkeys(errors))
 

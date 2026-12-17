@@ -3,6 +3,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import shutil
@@ -10,6 +11,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable
 
+from check_artifact_api import content_timestamp_ok
 from rebuild_registry import (
     artifact_reference,
     build_compatibility_pointer,
@@ -105,6 +107,48 @@ def build_part_entry(path: Path, gzip_path: Path, count: int, base_dir: Path) ->
         "gzip_bytes": gzip_path.stat().st_size,
         "sha256": file_sha256(path),
     }
+
+
+def category_part_digest(payload: dict) -> str:
+    """Digest of a category part payload, ignoring its ``updated_at``."""
+    comparable = {key: value for key, value in payload.items() if key != "updated_at"}
+    encoded = json.dumps(comparable, ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+    return hashlib.sha256(encoded.encode("utf-8")).hexdigest()
+
+
+def load_previous_category_parts(categories_dir: Path) -> dict[str, tuple[str, str]]:
+    """Map each existing ``<slug>/part-NNN.json`` to its ``updated_at`` and digest.
+
+    Category parts are committed to the merged repository together with their
+    gzip twins. Reading them before the category tree is cleared lets a part
+    whose skills did not change keep its previous ``updated_at``, so the part and
+    its gzip stay byte-identical instead of being rewritten on every publish.
+    """
+    previous: dict[str, tuple[str, str]] = {}
+    if not categories_dir.is_dir():
+        return previous
+    for part_path in sorted(categories_dir.glob("*/part-*.json")):
+        try:
+            payload = json.loads(part_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not isinstance(payload, dict) or not isinstance(payload.get("updated_at"), str):
+            continue
+        key = part_path.relative_to(categories_dir).as_posix()
+        previous[key] = (payload["updated_at"], category_part_digest(payload))
+    return previous
+
+
+def carry_forward_part_timestamp(payload: dict, previous: tuple[str, str] | None) -> None:
+    """Reuse the previous ``updated_at`` when the part is otherwise unchanged."""
+    if previous is None:
+        return
+    previous_updated_at, previous_digest = previous
+    if not content_timestamp_ok(previous_updated_at, payload.get("updated_at")):
+        return
+    if previous_digest != category_part_digest(payload):
+        return
+    payload["updated_at"] = previous_updated_at
 
 
 def write_search_artifacts(
@@ -261,6 +305,7 @@ def write_category_artifacts(
     target_part_bytes: int = DEFAULT_PART_TARGET_BYTES,
 ) -> CategoryArtifactStats:
     categories_dir.mkdir(parents=True, exist_ok=True)
+    previous_parts = load_previous_category_parts(categories_dir)
     remove_generated_children(categories_dir)
     categories_dir.mkdir(parents=True, exist_ok=True)
 
@@ -298,6 +343,7 @@ def write_category_artifacts(
                 "count": len(chunk),
                 "skills": chunk,
             }
+            carry_forward_part_timestamp(payload, previous_parts.get(f"{slug}/part-{idx:03d}.json"))
             part_path = category_dir / f"part-{idx:03d}.json"
             gzip_path = category_dir / f"part-{idx:03d}.json.gz"
             safe_write_json(part_path, payload)

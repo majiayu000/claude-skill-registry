@@ -91,6 +91,8 @@ eval(extract(app, 'fetchJson'));
 eval(extract(app, 'normalizeCategoryCode'));
 eval(extract(app, 'normalizeSkillRecord'));
 eval(extract(artifactApi, 'requireExactFields'));
+eval(extract(artifactApi, 'withPresentOptional'));
+eval(extract(artifactApi, 'requireGzipPair'));
 eval(extract(artifactApi, 'requireSchemaOne'));
 eval(extract(artifactApi, 'isSafeArtifactPath'));
 eval(extract(artifactApi, 'requireNonNegativeInteger'));
@@ -102,6 +104,7 @@ eval(extract(artifactApi, 'validateSearchShardPayload'));
 eval(extract(artifactApi, 'validateCategoryIndexEntry'));
 eval(extract(artifactApi, 'validateCategoryManifest'));
 eval(extract(artifactApi, 'validateCategoryPartEntry'));
+eval(extract(artifactApi, 'contentTimestampOk'));
 eval(extract(artifactApi, 'validateCategoryPartPayload'));
 eval(extract(app, 'loadSearchIndex'));
 eval(extract(app, 'findCategoryByCode'));
@@ -158,6 +161,18 @@ responses.set('search-index-lite.json', {
   assert.deepStrictEqual(requests.slice(1), [
     'categories/development/manifest.json', 'categories/development/part-000.json'
   ]);
+  // An unchanged first part keeps its earlier updated_at after a newer publish.
+  const firstPartPayload = responses.get('categories/development/part-000.json');
+  state.categoryCache = {};
+  firstPartPayload.updated_at = '2026-07-10T00:00:00Z';
+  assert.strictEqual((await loadCategoryLeaderboardSkills('dev')).length, 60);
+  for (const badTimestamp of ['2026-07-12T00:00:00Z', '2026-07-10T00:00:00', 'not-a-time', null]) {
+    state.categoryCache = {};
+    firstPartPayload.updated_at = badTimestamp;
+    await assert.rejects(loadCategoryLeaderboardSkills('dev'), /identity\/count mismatch/);
+  }
+  firstPartPayload.updated_at = '2026-07-11T00:00:00Z';
+  state.categoryCache = {};
   state.categoryCache = {};
   const categoryManifest = responses.get('categories/development/manifest.json');
   delete categoryManifest.part_strategy;
@@ -492,6 +507,8 @@ eval(extract(app, 'fetchJson'));
 eval(extract(app, 'normalizeCategoryCode'));
 eval(extract(app, 'normalizeSkillRecord'));
 eval(extract(artifactApi, 'requireExactFields'));
+eval(extract(artifactApi, 'withPresentOptional'));
+eval(extract(artifactApi, 'requireGzipPair'));
 eval(extract(artifactApi, 'requireSchemaOne'));
 eval(extract(artifactApi, 'isSafeArtifactPath'));
 eval(extract(artifactApi, 'requireNonNegativeInteger'));
@@ -579,6 +596,8 @@ const CATEGORY_META_BY_CODE = {};
 const CATEGORY_META_BY_SLUG = {};
 let DEFAULT_CATEGORY_CODE = 'oth';
 eval(extract(artifactApi, 'requireExactFields'));
+eval(extract(artifactApi, 'withPresentOptional'));
+eval(extract(artifactApi, 'requireGzipPair'));
 eval(extract(artifactApi, 'requireSchemaOne'));
 eval(extract(artifactApi, 'requireNonNegativeInteger'));
 eval(extract(artifactApi, 'validateCategoryTaxonomy'));
@@ -738,6 +757,60 @@ assert(!render.includes("toggleFavorite(event, '${"));
 assert(!index.includes('Official (Anthropic)'));
 assert(!index.includes('id="stat-official"'));
 process.stdout.write(JSON.stringify({ ok: true }));
+"""
+    )
+    assert result == {"ok": True}
+
+
+def test_pages_validators_accept_entries_without_gzip_twins():
+    result = run_node_harness(
+        r"""
+const fs = require('fs');
+const assert = require('assert');
+const artifactApi = fs.readFileSync('docs/js/artifact-api.js', 'utf8');
+function extract(source, name) {
+  const start = source.indexOf(`function ${name}(`);
+  assert(start >= 0, `missing function ${name}`);
+  const bodyStart = source.indexOf('{', start);
+  let depth = 0;
+  for (let i = bodyStart; i < source.length; i += 1) {
+    if (source[i] === '{') depth += 1;
+    else if (source[i] === '}') { depth -= 1; if (depth === 0) return source.slice(start, i + 1); }
+  }
+  throw new Error(`unterminated function ${name}`);
+}
+for (const name of ['requireExactFields', 'withPresentOptional', 'requireGzipPair',
+  'requireSchemaOne', 'isSafeArtifactPath', 'requireNonNegativeInteger',
+  'validateSearchManifest', 'validateSearchShardEntry', 'validateCategoryIndexEntry',
+  'validateCategoryManifest', 'validateCategoryPartEntry']) {
+  eval(extract(artifactApi, name));
+}
+const sha = 'a'.repeat(64);
+const plainPart = { path: 'categories/development/part-000.json', count: 1, bytes: 10, sha256: sha };
+validateCategoryPartEntry(plainPart, new Set());
+validateCategoryPartEntry({ ...plainPart, gzip_path: 'categories/development/part-000.json.gz',
+  gzip_bytes: 5 }, new Set());
+assert.throws(() => validateCategoryPartEntry({ ...plainPart,
+  gzip_path: 'categories/development/part-000.json.gz' }, new Set()), /shape mismatch/);
+assert.throws(() => validateCategoryPartEntry({ ...plainPart, gzip_bytes: 5 }, new Set()),
+  /shape mismatch/);
+assert.throws(() => validateCategoryPartEntry({ ...plainPart, extra: 1 }, new Set()),
+  /shape mismatch/);
+const plainShard = { path: 'search-shards/part-000.json', count: 1, bytes: 10, sha256: sha };
+validateSearchShardEntry(plainShard, new Set());
+assert.throws(() => validateSearchShardEntry({ ...plainShard, gzip_bytes: 5 }, new Set()),
+  /shape mismatch/);
+const category = { name: 'development', code: 'dev', count: 1, path: 'categories/development.json',
+  manifest: 'categories/development/manifest.json', part_count: 1, largest_part_bytes: 10 };
+validateCategoryIndexEntry(category, 'dev');
+validateCategoryManifest({ schema_version: 1, category: 'development', code: 'dev',
+  updated_at: '2026-12-08T00:00:00Z', total_count: 1, count: 1, part_count: 1,
+  part_strategy: 'bounded-sequential-stars-desc', largest_part_bytes: 10, parts: [plainPart] },
+  category, 'dev');
+validateSearchManifest({ schema_version: 1, v: 'v', updated_at: '2026-12-08T00:00:00Z',
+  total_count: 1, shard_strategy: 'bounded-sequential-stars-desc', record_schema: 'search-mini-v2',
+  shard_count: 1, largest_shard_bytes: 10, shards: [plainShard] }, { total_count: 1, v: 'v' });
+console.log(JSON.stringify({ ok: true }));
 """
     )
     assert result == {"ok": True}

@@ -126,10 +126,14 @@ sync_core_to_main() {
   # Keep main-owned workflows, their security tests, and routing docs/templates stable.
   # Mirroring a new workflow file from core requires token workflow scope in the
   # publish repo and breaks scheduled publish.
+  # docs/categories/ is ignored in core and generated in main. Keep main's
+  # previous parts through the mirror so the rebuild can carry forward the
+  # updated_at of unchanged parts instead of rewriting every part.
   rsync -a --delete \
     --exclude '.git' \
     --exclude '.gitignore' \
     --exclude 'README.md' \
+    --exclude '/docs/categories' \
     --exclude 'skills' \
     --exclude 'skills/**' \
     --exclude '.github/ISSUE_TEMPLATE' \

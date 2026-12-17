@@ -164,10 +164,10 @@ Search, quality, security, and ranking manifests use shard entries with:
 Category manifests use part entries with:
 
 - `path`
-- `gzip_path`
+- `gzip_path` when a gzip artifact is written
 - `count`
 - `bytes`
-- `gzip_bytes`
+- `gzip_bytes` when a gzip artifact is written
 - `sha256`
 
 Category manifests also publish
@@ -180,10 +180,10 @@ Registry manifests use shard entries with:
 
 - `id`
 - `path`
-- `gzip_path`
+- `gzip_path` when a gzip artifact is written
 - `count`
 - `bytes`
-- `gzip_bytes`
+- `gzip_bytes` when a gzip artifact is written
 - `sha256`
 
 The registry manifest contains exactly the canonical 256 lowercase hexadecimal
@@ -194,9 +194,33 @@ hexadecimal characters of `sha256("<skill-install-key>|<branch>")`, where the
 install key is `repo/path`, then `repo`, then `local/path`, then
 `local/category/name`; an absent or empty branch is `main`.
 
+`gzip_path` and `gzip_bytes` always appear together. Manifest and category
+index size summaries (`largest_shard_gzip_bytes`, `largest_part_gzip_bytes`)
+appear only while gzip artifacts are written.
+
 Consumers should validate `sha256` when they need reproducible syncs. Consumers
-should prefer `gzip_path` when bandwidth matters and plain `path` when a simpler
-client is more important.
+should fetch plain `path` and ask for HTTP compression (`Accept-Encoding: gzip`):
+raw.githubusercontent.com serves these JSON files gzip-encoded, which costs about
+the same bandwidth as the separate `.json.gz` file. Gzip twins are deprecated;
+see the migration note below.
+
+### Migration: gzip twins
+
+Gzip twins (`*.json.gz` next to each shard or part, and
+`docs/search-index.json.gz`) are deprecated in `static-artifact-api-v1`. Every
+committed twin adds a new, incompressible copy of its data to the merged
+repository's Git history on each publish.
+
+- Until 2027-01-11, publishes keep writing gzip twins and listing them in
+  manifests.
+- From 2027-01-11, publishes stop writing gzip twins. Manifest entries omit
+  `gzip_path` and `gzip_bytes`, and manifests and the category index omit
+  `largest_shard_gzip_bytes` and `largest_part_gzip_bytes`.
+- Consumers that read `gzip_path` must fall back to `path` when it is absent.
+  claude-skill-manager v0.3.0 and later already do this for registry shards,
+  category parts, and search shards.
+- Consumers must not build `.json.gz` URLs from `path`; after the window those
+  URLs return 404.
 
 ## Shard Payloads
 
@@ -222,6 +246,11 @@ Registry shard `generated_at` is the time that shard's content last changed. An
 unchanged shard keeps its previous value, so it may be earlier than the manifest
 `generated_at` but never later. Consumers should use the manifest `generated_at`
 as the publish time.
+
+Category part `updated_at` follows the same rule: it is the time that part's
+content last changed. An unchanged part keeps its previous value, so it may be
+earlier than its category manifest `updated_at` but never later. Consumers should
+use the category manifest `updated_at` as the publish time.
 
 ## Same-set Count Groups
 
@@ -292,9 +321,10 @@ payload shapes are errors and must not be silently ignored.
 Minimal standard-library Python example:
 
 ```python
+import gzip
 import json
 from urllib.parse import urljoin
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 manifest_url = (
     "https://raw.githubusercontent.com/majiayu000/"
@@ -303,8 +333,12 @@ manifest_url = (
 
 
 def load_json(url):
-    with urlopen(url) as response:
-        return json.load(response)
+    request = Request(url, headers={"Accept-Encoding": "gzip"})
+    with urlopen(request) as response:
+        body = response.read()
+        if response.headers.get("Content-Encoding") == "gzip":
+            body = gzip.decompress(body)
+    return json.loads(body)
 
 
 manifest = load_json(manifest_url)

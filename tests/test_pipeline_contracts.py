@@ -6,6 +6,8 @@ import re
 import shutil
 import subprocess
 import sys
+import time
+from datetime import datetime
 from pathlib import Path
 
 import pytest
@@ -2108,3 +2110,77 @@ def test_python_tests_workflow_runs_full_suite_with_coverage_gate():
     assert "branch = true" in pyproject
     assert "omit =" not in pyproject
     assert "exclude_also =" not in pyproject
+
+
+def test_publish_sync_keeps_unchanged_category_parts_across_publishes(tmp_path):
+    core, data, main = (tmp_path / name for name in ("core", "data", "main"))
+    shutil.copytree(
+        ROOT, core, ignore=shutil.ignore_patterns(".git", "tests", "__pycache__", "node_modules")
+    )
+    data.mkdir()
+    main.mkdir()
+    for index in range(3):
+        skill = data / f"design/legal-example-{index}"
+        skill.mkdir(parents=True)
+        (skill / "SKILL.md").write_text(f"# legal example {index}\n", encoding="utf-8")
+        (skill / "metadata.json").write_text(
+            json.dumps(
+                {
+                    "name": f"legal-example-{index}",
+                    "repo": f"owner/repo{index}",
+                    "category": "design",
+                    "dir_name": f"legal-example-{index}",
+                    "author": "Owner",
+                    "license": "MIT",
+                    "copyright": "Copyright 2026 Owner",
+                    "distribution": "compatible",
+                    "source_url": f"https://github.com/owner/repo{index}/blob/main/SKILL.md",
+                    "permission_note": "Preserve the copyright and permission notice.",
+                }
+            ),
+            encoding="utf-8",
+        )
+
+    def publish():
+        result = subprocess.run(
+            [
+                "bash", str(core / "scripts/sync_main_repo.sh"),
+                "--core", str(core), "--data", str(data), "--main", str(main),
+                "--no-skills-mirror",
+            ],
+            cwd=main,
+            env={
+                **os.environ,
+                "PATH": f"{Path(sys.executable).parent}{os.pathsep}{os.environ['PATH']}",
+            },
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert result.returncode == 0, result.stdout + result.stderr
+        categories = main / "docs/categories"
+        return (
+            {
+                path.relative_to(categories).as_posix(): path.read_bytes()
+                for path in categories.rglob("part-*.json*")
+            },
+            json.loads((categories / "design/manifest.json").read_text(encoding="utf-8")),
+        )
+
+    first_parts, first_manifest = publish()
+    assert "design/part-000.json" in first_parts
+    stale = main / "docs/categories/obsolete/part-000.json"
+    stale.parent.mkdir()
+    stale.write_text("{}\n", encoding="utf-8")
+    time.sleep(1.1)
+
+    second_parts, second_manifest = publish()
+
+    # docs/categories/ is ignored in core, so the core mirror must not delete
+    # main's previous parts before the rebuild compares against them.
+    assert second_parts == first_parts
+    def published_at(manifest):
+        return datetime.fromisoformat(manifest["updated_at"].replace("Z", "+00:00"))
+
+    assert published_at(second_manifest) > published_at(first_manifest)
+    assert not stale.exists()

@@ -27,16 +27,21 @@ def parse_utc_timestamp(value: object) -> datetime | None:
     return parsed
 
 
-def registry_shard_timestamp_ok(shard_generated_at: object, manifest_generated_at: object) -> bool:
-    """Registry shards carry the time their content last changed.
+def content_timestamp_ok(content_at: object, publish_at: object) -> bool:
+    """Committed shards and parts carry the time their content last changed.
 
-    Unchanged shards keep their previous ``generated_at`` so publishes do not
-    rewrite them; the value must be a valid UTC timestamp no later than the
-    manifest's ``generated_at``.
+    Unchanged registry shards and category parts keep their previous timestamp
+    so publishes do not rewrite them (or their gzip twins); the value must be a
+    valid UTC timestamp no later than the manifest's publish timestamp.
     """
-    shard_time = parse_utc_timestamp(shard_generated_at)
-    manifest_time = parse_utc_timestamp(manifest_generated_at)
-    return shard_time is not None and manifest_time is not None and shard_time <= manifest_time
+    content_time = parse_utc_timestamp(content_at)
+    publish_time = parse_utc_timestamp(publish_at)
+    return content_time is not None and publish_time is not None and content_time <= publish_time
+
+
+def registry_shard_timestamp_ok(shard_generated_at: object, manifest_generated_at: object) -> bool:
+    """Registry shards carry the time their content last changed."""
+    return content_timestamp_ok(shard_generated_at, manifest_generated_at)
 
 
 POINTER_REQUIRED = {
@@ -50,7 +55,10 @@ POINTER_REQUIRED = {
     "compat_until",
 }
 COUNT_ALIASES = {"t", "count", "registry_skill_count_dedup"}
-ENTRY_REQUIRED = {"path", "gzip_path", "count", "bytes", "gzip_bytes", "sha256"}
+ENTRY_REQUIRED = {"path", "count", "bytes", "sha256"}
+# Gzip twins are optional and deprecated (see artifact-api-contract.md); when an
+# entry lists one it must list both fields and the file must match the plain JSON.
+ENTRY_GZIP = {"gzip_path", "gzip_bytes"}
 POINTER_EXTRA_FIELDS = {
     "registry": {
         "version",
@@ -255,13 +263,17 @@ class ArtifactValidator:
             code="invalid_entry_shape",
         )
         count = self.require_count(entry, "count", owner)
+        gzip_fields = ENTRY_GZIP & entry.keys()
+        if gzip_fields and gzip_fields != ENTRY_GZIP:
+            self.error("invalid_entry_shape", owner, "gzip_path and gzip_bytes must appear together")
+            return None
         plain = self.resolve_file(base, entry.get("path"), owner)
-        compressed = self.resolve_file(base, entry.get("gzip_path"), owner)
-        if plain is None or compressed is None or count is None:
+        compressed = self.resolve_file(base, entry.get("gzip_path"), owner) if gzip_fields else None
+        if plain is None or count is None or (gzip_fields and compressed is None):
             return None
         if entry.get("bytes") != plain.stat().st_size:
             self.error("bytes_mismatch", owner, "bytes does not match file size")
-        if entry.get("gzip_bytes") != compressed.stat().st_size:
+        if compressed is not None and entry.get("gzip_bytes") != compressed.stat().st_size:
             self.error("gzip_bytes_mismatch", owner, "gzip_bytes does not match file size")
         digest = hashlib.sha256(plain.read_bytes()).hexdigest()
         if entry.get("sha256") != digest:
@@ -271,14 +283,15 @@ class ArtifactValidator:
         except (OSError, UnicodeDecodeError, json.JSONDecodeError):
             self.error("invalid_json", owner, "plain artifact is invalid JSON")
             return None
-        try:
-            with gzip.open(compressed, "rt", encoding="utf-8") as handle:
-                gzip_payload = json.load(handle)
-        except (OSError, UnicodeDecodeError, json.JSONDecodeError, gzip.BadGzipFile):
-            self.error("invalid_gzip", owner, "gzip artifact is invalid")
-            return None
-        if plain_payload != gzip_payload:
-            self.error("gzip_payload_mismatch", owner, "gzip JSON differs from plain JSON")
+        if compressed is not None:
+            try:
+                with gzip.open(compressed, "rt", encoding="utf-8") as handle:
+                    gzip_payload = json.load(handle)
+            except (OSError, UnicodeDecodeError, json.JSONDecodeError, gzip.BadGzipFile):
+                self.error("invalid_gzip", owner, "gzip artifact is invalid")
+                return None
+            if plain_payload != gzip_payload:
+                self.error("gzip_payload_mismatch", owner, "gzip JSON differs from plain JSON")
         if not isinstance(plain_payload, dict):
             self.error("invalid_shape", owner, "payload must be an object")
             return None
@@ -353,13 +366,13 @@ class ArtifactValidator:
                 "record_schema",
                 "shard_count",
                 "largest_shard_bytes",
-                "largest_shard_gzip_bytes",
                 "shards",
             }
             self.require_fields(
                 manifest,
                 manifest_owner,
                 required=common_fields | ({"v"} if kind == "search" else set()),
+                optional={"largest_shard_gzip_bytes"},
                 code="invalid_manifest_shape",
             )
         total = self.require_count(manifest, "total_count", manifest_owner)
@@ -368,7 +381,7 @@ class ArtifactValidator:
         entries = manifest.get("shards")
         entry_count = self.require_count(manifest, "shard_count", manifest_owner)
         for size_key in ("largest_shard_bytes", "largest_shard_gzip_bytes"):
-            if kind != "registry":
+            if kind != "registry" and (size_key in manifest or size_key == "largest_shard_bytes"):
                 self.require_count(manifest, size_key, manifest_owner)
         if kind == "registry":
             plugin_count = self.require_count(manifest, "plugin_count", manifest_owner)
@@ -437,7 +450,7 @@ class ArtifactValidator:
         for index, raw_entry in enumerate(entries):
             owner = f"{pointer_path}#entry-{index}"
             allowed = {"path", "gzip_path", "count", "bytes", "gzip_bytes", "sha256"}
-            required = set(allowed)
+            required = allowed - ENTRY_GZIP
             if kind == "registry":
                 allowed.add("id")
                 required.add("id")
@@ -545,8 +558,8 @@ class ArtifactValidator:
                     "manifest",
                     "part_count",
                     "largest_part_bytes",
-                    "largest_part_gzip_bytes",
                 },
+                optional={"largest_part_gzip_bytes"},
                 code="invalid_category_entry_shape",
             )
             for key in ("name", "code", "path", "manifest"):
@@ -555,7 +568,8 @@ class ArtifactValidator:
             entry_total = self.require_count(category, "count", owner)
             self.require_count(category, "part_count", owner)
             self.require_count(category, "largest_part_bytes", owner)
-            self.require_count(category, "largest_part_gzip_bytes", owner)
+            if "largest_part_gzip_bytes" in category:
+                self.require_count(category, "largest_part_gzip_bytes", owner)
             pointer_path = category.get("path")
             if not isinstance(pointer_path, str):
                 continue
@@ -599,16 +613,17 @@ class ArtifactValidator:
                     "part_count",
                     "part_strategy",
                     "largest_part_bytes",
-                    "largest_part_gzip_bytes",
                     "parts",
                 },
+                optional={"largest_part_gzip_bytes"},
                 code="invalid_manifest_shape",
             )
             manifest_count = self.require_count(manifest, "total_count", manifest_owner)
             alias_count = self.require_count(manifest, "count", manifest_owner)
             manifest_parts = self.require_count(manifest, "part_count", manifest_owner)
             self.require_count(manifest, "largest_part_bytes", manifest_owner)
-            self.require_count(manifest, "largest_part_gzip_bytes", manifest_owner)
+            if "largest_part_gzip_bytes" in manifest:
+                self.require_count(manifest, "largest_part_gzip_bytes", manifest_owner)
             if manifest_count is not None:
                 manifest_total += manifest_count
             if len({entry_total, pointer.get("total_count"), manifest_count, alias_count}) != 1:
@@ -662,7 +677,7 @@ class ArtifactValidator:
                     or payload.get("part_count") != len(parts)
                     or payload.get("category") != manifest.get("category")
                     or payload.get("code") != manifest.get("code")
-                    or payload.get("updated_at") != manifest.get("updated_at")
+                    or not content_timestamp_ok(payload.get("updated_at"), manifest.get("updated_at"))
                 ):
                     self.error("payload_identity_mismatch", part_owner, "category part identity is invalid")
                 if not isinstance(skills, list):

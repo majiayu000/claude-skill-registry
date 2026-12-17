@@ -9,6 +9,26 @@ function requireExactFields(value, fields, label) {
     if (missing.length || unknown.length) throw new Error(`${label} shape mismatch`);
 }
 
+function withPresentOptional(value, fields, optional) {
+    const present = optional.filter(field =>
+        value && typeof value === 'object' && Object.prototype.hasOwnProperty.call(value, field));
+    return fields.concat(present);
+}
+
+// Gzip twins are optional and deprecated (static-artifact-api contract). When a
+// manifest still lists them, both fields must be present and well formed.
+function requireGzipPair(entry, prefix, label, seenPaths) {
+    const present = ['gzip_path', 'gzip_bytes'].filter(
+        field => Object.prototype.hasOwnProperty.call(entry, field));
+    if (!present.length) return;
+    if (present.length !== 2) throw new Error(`${label} shape mismatch`);
+    requireNonNegativeInteger(entry.gzip_bytes, `${label} gzip_bytes`);
+    if (!isSafeArtifactPath(entry.gzip_path, prefix) || seenPaths.has(entry.gzip_path)) {
+        throw new Error(`Invalid or duplicate ${label} gzip path`);
+    }
+    seenPaths.add(entry.gzip_path);
+}
+
 function requireSchemaOne(value, label) {
     if (!value || value.schema_version !== 1) throw new Error(`${label} schema_version must be 1`);
 }
@@ -127,12 +147,14 @@ function validateSearchPointer(pointer) {
 }
 
 function validateSearchManifest(manifest, pointer) {
-    requireExactFields(manifest, ['schema_version', 'v', 'updated_at', 'total_count',
-        'shard_strategy', 'record_schema', 'shard_count', 'largest_shard_bytes',
-        'largest_shard_gzip_bytes', 'shards'], 'Search index manifest');
+    const searchManifestFields = withPresentOptional(manifest, ['schema_version', 'v', 'updated_at',
+        'total_count', 'shard_strategy', 'record_schema', 'shard_count', 'largest_shard_bytes',
+        'shards'], ['largest_shard_gzip_bytes']);
+    requireExactFields(manifest, searchManifestFields, 'Search index manifest');
     requireSchemaOne(manifest, 'Search index manifest');
-    ['total_count', 'shard_count', 'largest_shard_bytes', 'largest_shard_gzip_bytes'].forEach(
-        key => requireNonNegativeInteger(manifest[key], `Search manifest ${key}`));
+    ['total_count', 'shard_count', 'largest_shard_bytes', 'largest_shard_gzip_bytes']
+        .filter(key => searchManifestFields.includes(key)).forEach(
+            key => requireNonNegativeInteger(manifest[key], `Search manifest ${key}`));
     if (!Array.isArray(manifest.shards) || manifest.shards.length !== manifest.shard_count ||
         manifest.total_count !== pointer.total_count || manifest.v !== pointer.v ||
         manifest.shard_strategy !== 'bounded-sequential-stars-desc' ||
@@ -143,18 +165,16 @@ function validateSearchManifest(manifest, pointer) {
 }
 
 function validateSearchShardEntry(entry, seenPaths) {
-    requireExactFields(entry, ['path', 'gzip_path', 'count', 'bytes', 'gzip_bytes', 'sha256'],
-        'Search shard entry');
-    ['count', 'bytes', 'gzip_bytes'].forEach(
+    requireExactFields(entry, withPresentOptional(entry, ['path', 'count', 'bytes', 'sha256'],
+        ['gzip_path', 'gzip_bytes']), 'Search shard entry');
+    ['count', 'bytes'].forEach(
         key => requireNonNegativeInteger(entry[key], `Search shard ${key}`));
-    if (!isSafeArtifactPath(entry.path, 'search-shards/') ||
-        !isSafeArtifactPath(entry.gzip_path, 'search-shards/') ||
-        seenPaths.has(entry.path) || seenPaths.has(entry.gzip_path) ||
+    if (!isSafeArtifactPath(entry.path, 'search-shards/') || seenPaths.has(entry.path) ||
         typeof entry.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(entry.sha256)) {
         throw new Error('Invalid or duplicate search shard path');
     }
     seenPaths.add(entry.path);
-    seenPaths.add(entry.gzip_path);
+    requireGzipPair(entry, 'search-shards/', 'Search shard', seenPaths);
 }
 
 function validateSearchShardPayload(payload, entry, index, manifest) {
@@ -171,10 +191,12 @@ function validateSearchShardPayload(payload, entry, index, manifest) {
 }
 
 function validateCategoryIndexEntry(category, categoryCode) {
-    requireExactFields(category, ['name', 'code', 'count', 'path', 'manifest', 'part_count',
-        'largest_part_bytes', 'largest_part_gzip_bytes'], 'Category index entry');
-    ['count', 'part_count', 'largest_part_bytes', 'largest_part_gzip_bytes'].forEach(
-        key => requireNonNegativeInteger(category[key], `Category entry ${key}`));
+    const categoryFields = withPresentOptional(category, ['name', 'code', 'count', 'path', 'manifest',
+        'part_count', 'largest_part_bytes'], ['largest_part_gzip_bytes']);
+    requireExactFields(category, categoryFields, 'Category index entry');
+    ['count', 'part_count', 'largest_part_bytes', 'largest_part_gzip_bytes']
+        .filter(key => categoryFields.includes(key)).forEach(
+            key => requireNonNegativeInteger(category[key], `Category entry ${key}`));
     if (category.code !== categoryCode || !category.name ||
         !isSafeArtifactPath(category.path, 'categories/') ||
         !isSafeArtifactPath(category.manifest, 'categories/')) {
@@ -183,12 +205,14 @@ function validateCategoryIndexEntry(category, categoryCode) {
 }
 
 function validateCategoryManifest(manifest, category, categoryCode) {
-    requireExactFields(manifest, ['schema_version', 'category', 'code', 'updated_at',
-        'total_count', 'count', 'part_count', 'part_strategy', 'largest_part_bytes',
-        'largest_part_gzip_bytes', 'parts'], 'Category manifest');
+    const manifestFields = withPresentOptional(manifest, ['schema_version', 'category', 'code',
+        'updated_at', 'total_count', 'count', 'part_count', 'part_strategy', 'largest_part_bytes',
+        'parts'], ['largest_part_gzip_bytes']);
+    requireExactFields(manifest, manifestFields, 'Category manifest');
     requireSchemaOne(manifest, 'Category manifest');
-    ['total_count', 'count', 'part_count', 'largest_part_bytes', 'largest_part_gzip_bytes'].forEach(
-        key => requireNonNegativeInteger(manifest[key], `Category manifest ${key}`));
+    ['total_count', 'count', 'part_count', 'largest_part_bytes', 'largest_part_gzip_bytes']
+        .filter(key => manifestFields.includes(key)).forEach(
+            key => requireNonNegativeInteger(manifest[key], `Category manifest ${key}`));
     if (!Array.isArray(manifest.parts) || manifest.parts.length !== manifest.part_count ||
         manifest.total_count !== manifest.count || manifest.count !== category.count ||
         manifest.part_count !== category.part_count || manifest.code !== categoryCode ||
@@ -199,17 +223,31 @@ function validateCategoryManifest(manifest, category, categoryCode) {
 }
 
 function validateCategoryPartEntry(entry, seenPaths) {
-    requireExactFields(entry, ['path', 'gzip_path', 'count', 'bytes', 'gzip_bytes', 'sha256'],
-        'Category part entry');
-    ['count', 'bytes', 'gzip_bytes'].forEach(
+    requireExactFields(entry, withPresentOptional(entry, ['path', 'count', 'bytes', 'sha256'],
+        ['gzip_path', 'gzip_bytes']), 'Category part entry');
+    ['count', 'bytes'].forEach(
         key => requireNonNegativeInteger(entry[key], `Category part ${key}`));
-    if (!isSafeArtifactPath(entry.path, 'categories/') ||
-        !isSafeArtifactPath(entry.gzip_path, 'categories/') || seenPaths.has(entry.path) ||
-        seenPaths.has(entry.gzip_path) || !/^[0-9a-f]{64}$/.test(entry.sha256)) {
+    if (!isSafeArtifactPath(entry.path, 'categories/') || seenPaths.has(entry.path) ||
+        typeof entry.sha256 !== 'string' || !/^[0-9a-f]{64}$/.test(entry.sha256)) {
         throw new Error('Invalid or duplicate category part path');
     }
     seenPaths.add(entry.path);
-    seenPaths.add(entry.gzip_path);
+    requireGzipPair(entry, 'categories/', 'Category part', seenPaths);
+}
+
+// Unchanged category parts keep the time their content last changed, so a
+// part's updated_at may be older than its manifest's publish time but never
+// newer. Matches content_timestamp_ok in scripts/check_artifact_api.py.
+function contentTimestampOk(contentAt, publishAt) {
+    const utc = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$/;
+    if (typeof contentAt !== 'string' || typeof publishAt !== 'string' ||
+        !utc.test(contentAt) || !utc.test(publishAt)) {
+        return false;
+    }
+    const contentTime = Date.parse(contentAt);
+    const publishTime = Date.parse(publishAt);
+    return Number.isFinite(contentTime) && Number.isFinite(publishTime) &&
+        contentTime <= publishTime;
 }
 
 function validateCategoryPartPayload(payload, entry, manifest, categoryCode) {
@@ -220,7 +258,8 @@ function validateCategoryPartPayload(payload, entry, manifest, categoryCode) {
         key => requireNonNegativeInteger(payload[key], `Category payload ${key}`));
     if (payload.part !== 0 || payload.part_count !== manifest.part_count ||
         payload.category !== manifest.category || payload.code !== categoryCode ||
-        payload.updated_at !== manifest.updated_at || !Array.isArray(payload.skills) ||
+        !contentTimestampOk(payload.updated_at, manifest.updated_at) ||
+        !Array.isArray(payload.skills) ||
         payload.count !== entry.count || payload.skills.length !== entry.count) {
         throw new Error('Category first-part identity/count mismatch');
     }

@@ -74,7 +74,7 @@ from your project directory and select your coding agent when prompted:
 npx skills add https://github.com/anthropics/skills/tree/main/skills/docx
 ```
 
-The earlier `sk` CLI is maintained separately without new features.
+The earlier `sk` CLI ([claude-skill-manager](https://github.com/majiayu000/claude-skill-manager)) is archived. Use the Skills CLI above instead.
 
 ### Option 3: Direct API
 
@@ -391,7 +391,6 @@ In this stack, the registry is the **Extend** layer — the front door where you
 
 | Project | Description |
 |---------|-------------|
-| [claude-skill-manager](https://github.com/majiayu000/claude-skill-manager) | Earlier `sk` install CLI (maintenance only) |
 | [anthropics/skills](https://github.com/anthropics/skills) | Official Anthropic skills |
 | [SkillsMP](https://skillsmp.com) | Web-based skill marketplace |
 | [awesome-claude-skills](https://github.com/travisvn/awesome-claude-skills) | Curated skill list |

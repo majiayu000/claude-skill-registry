@@ -1,0 +1,29 @@
+# This file is published into the merged claude-skill-registry repository too.
+# Paths that do not exist in a given repository are ignored.
+
+# Publish outputs rebuilt by the pipeline. GitHub collapses their diffs in pull
+# requests and commits, and leaves them out of language statistics.
+/registry.json linguist-generated=true
+/registry-manifest.json linguist-generated=true
+/registry_summary.json linguist-generated=true
+/registry-shards/** linguist-generated=true
+/install-pins.json linguist-generated=true
+/skill-content-history.json linguist-generated=true
+/THIRD_PARTY_NOTICES.md linguist-generated=true
+/THIRD_PARTY_NOTICES.d/** linguist-generated=true
+/provenance/** linguist-generated=true
+/docs/categories/** linguist-generated=true
+/docs/search-shards/** linguist-generated=true
+/docs/search-index.json linguist-generated=true
+/docs/search-index.json.gz linguist-generated=true
+/docs/search-index-manifest.json linguist-generated=true
+/docs/featured.json linguist-generated=true
+/docs/plugins.json linguist-generated=true
+/docs/stats.json linguist-generated=true
+/docs/category-taxonomy.json linguist-generated=true
+/docs/sitemap.xml linguist-generated=true
+
+# Frozen legacy pointers in the merged repository (about 312,000 files). They
+# only keep old GitHub links working, so leave them out of git archive and the
+# "Download ZIP" archives GitHub builds with it.
+/skills/ export-ignore

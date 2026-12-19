@@ -1,9 +1,10 @@
 'use strict';
 function sourceKey(key) {
   if(typeof key!=='string'||!key.includes('|')) throw Error('Invalid source key');
-  const [owner,name,...rest]=key.split('/');
+  const separator=key.indexOf('|');
+  const [owner,name,...rest]=key.slice(0,separator).split('/');
   if(!owner||!name) throw Error('Invalid repository and path');
-  return [owner.toLowerCase(),name.toLowerCase(),...rest].join('/');
+  return [owner.toLowerCase(),name.toLowerCase(),...rest].join('/')+key.slice(separator);
 }
 function scoreCase(requirements, lite, full, topLite, topFull) {
   const fullKeys = new Set(full);

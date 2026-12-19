@@ -45,6 +45,27 @@ assert.throws(()=>scoreCase([],[],[],[],[]),/No requirements/);
 """)
 
 
+def test_root_install_preserves_branch_case():
+    run_node("""
+const assert = require('node:assert/strict');
+const {scoreCase} = require('./scripts/registry_search_eval/score.cjs');
+const upper = 'demo/repo|Release/V1', lower = 'demo/repo|release/V1';
+const item = {id:'a',original:'Demo/Repo|Release/V1'};
+const exact = scoreCase([item],[upper],[upper],[upper],[upper]);
+assert.equal(exact.requirements[0].originalInFull,true);
+assert.equal(exact.lite.hitAt1,true);
+const miss = scoreCase([item],[lower],[lower],[lower],[lower]);
+assert.equal(miss.requirements[0].availability,'unaligned');
+assert.equal(miss.full.recallAt10,0);
+const both = scoreCase([item,{id:'b',original:lower}],[],[upper,lower],[],[lower,upper]);
+assert.deepEqual(both.requirements.map(row=>row.fullRank),[2,1]);
+const mirror = {id:'c',original:'source/demo/path|main',verifiedEquivalent:['Demo/Repo|Dev']};
+const key = 'demo/repo|Dev';
+assert.equal(scoreCase([mirror],[],[key],[],[key]).requirements[0].verifiedCopyInFull,true);
+assert.throws(()=>scoreCase([item,{id:'d',original:upper}],[],[],[],[]),/multiple requirements/);
+""")
+
+
 def test_probe_rejects_stale_snapshot_before_rank():
     run_node("""
 const assert = require('node:assert/strict');

@@ -158,6 +158,50 @@ function type(value) {
 
     await node('search-all-btn').listeners.click();
     assert.deepEqual(requests, Array(5).fill('search-index.json'), 'an explicit retry still works');
+
+    // Narrowing the old query would miss in highlights. The visible input
+    // already matches, so changing a filter should not start a shard load.
+    queries.length = requests.length = 0;
+    const rows = [
+        { n: 'Draft', i: 'acme/doc', r: 2 },
+        { n: 'Charts', i: 'acme/chart', r: 100 }
+    ];
+    state.isLoading = false;
+    state.index.s = rows;
+    state.fuse.search = query => {
+        queries.push(query);
+        return rows.filter(item => item.n.toLowerCase() === query).map(item => ({ item }));
+    };
+    type('Draft');
+    flush();
+    type('Charts');
+    const stars = node('stars-filter');
+    stars.value = '100+';
+    stars.listeners.change({ target: stars });
+    await context.waitForSearchCompletion();
+    assert.equal(state.currentQuery, 'charts');
+    assert.equal(state.results[0].item.i, 'acme/chart');
+    flush();
+    assert.deepEqual(queries, ['draft', 'charts']);
+    assert.deepEqual(requests, []);
+
+    // A queued clear still leaves the stars filter applied. A genuine
+    // subsequent miss must still trigger the usual single expansion.
+    type('');
+    stars.value = '10+';
+    stars.listeners.change({ target: stars });
+    await context.waitForSearchCompletion();
+    flush();
+    assert.equal(state.currentQuery, '');
+    assert.equal(state.results.length, 1);
+    assert.deepEqual(requests, []);
+    type('Unknown');
+    node('clear-filters').listeners.click();
+    await context.waitForSearchCompletion();
+    flush();
+    await context.waitForSearchCompletion();
+    assert.deepEqual(queries, ['draft', 'charts', 'unknown']);
+    assert.deepEqual(requests, ['search-index.json']);
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """], cwd=ROOT, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

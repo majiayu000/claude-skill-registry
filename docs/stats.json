@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T09:35:55.136436Z",
+  "updated_at": "2026-12-19T10:48:14.078936Z",
   "archive_skill_md_count_raw": 107376,
   "archive_metadata_count_raw": 426371,
-  "indexed_skill_count_scan_shape": 382923,
-  "registry_skill_count_dedup": 382493,
+  "indexed_skill_count_scan_shape": 382924,
+  "registry_skill_count_dedup": 382494,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -26,7 +26,7 @@
     {
       "name": "analysis",
       "code": "analysis",
-      "count": 3872
+      "count": 3873
     },
     {
       "name": "api",
@@ -209,7 +209,7 @@
       "count": 2566
     }
   ],
-  "unique_repo_count": 16910,
+  "unique_repo_count": 16911,
   "official_skill_count": 35,
   "official_source_owners": [
     "anthropics"
@@ -257,7 +257,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 244362,
+  "independent_skill_count": 244363,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 174
@@ -270,17 +270,17 @@
   "index_size_bytes": 324,
   "index_size_gzip_bytes": 211,
   "search_shard_count": 16,
-  "search_largest_shard_bytes": 8388646,
-  "search_largest_shard_gzip_bytes": 1948336,
+  "search_largest_shard_bytes": 8388672,
+  "search_largest_shard_gzip_bytes": 1948317,
   "category_shard_count": 72,
   "category_largest_part_bytes": 8388748,
   "category_largest_part_gzip_bytes": 1967688,
-  "lite_index_count": 382923,
+  "lite_index_count": 382924,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4288702,
   "lite_index_gzip_size_bytes": 820324,
   "quality_index_size_bytes": 364,
-  "quality_index_gzip_size_bytes": 239,
+  "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 14,
   "quality_largest_shard_bytes": 8388685,
   "quality_largest_shard_gzip_bytes": 1527811,
@@ -288,12 +288,12 @@
   "security_index_gzip_size_bytes": 238,
   "security_shard_count": 22,
   "security_largest_shard_bytes": 8388681,
-  "security_largest_shard_gzip_bytes": 1977272,
+  "security_largest_shard_gzip_bytes": 1977273,
   "ranking_index_size_bytes": 364,
   "ranking_index_gzip_size_bytes": 238,
   "ranking_shard_count": 12,
-  "ranking_largest_shard_bytes": 8388720,
-  "ranking_largest_shard_gzip_bytes": 1759910,
+  "ranking_largest_shard_bytes": 8388715,
+  "ranking_largest_shard_gzip_bytes": 1759922,
   "largest_generated_file_bytes": 12004757,
   "security_scan": {
     "total": 107374,

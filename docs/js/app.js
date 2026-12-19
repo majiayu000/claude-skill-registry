@@ -82,6 +82,7 @@ let state = {
     pendingSearch: null,
     searchRevision: 0,
     featured: [],
+    featuredIncomplete: false,
     plugins: [],
     pluginStatus: 'loading',
     categories: [],
@@ -124,6 +125,7 @@ const elements = {
     leaderboardList: document.getElementById('leaderboard-list'),
     leaderboardCategory: document.getElementById('leaderboard-category'),
     leaderboardStatus: document.getElementById('leaderboard-status'),
+    leaderboardRetry: document.getElementById('leaderboard-retry-btn'),
     statsSection: document.getElementById('stats-section'),
     pluginsSection: document.getElementById('plugins-section'),
     pluginsList: document.getElementById('plugins-list'),
@@ -245,12 +247,15 @@ function formatResultCount(count) {
 
 function readNumericStat(key, fallback = 0) {
     const rawValue = state.stats?.[key];
-    if (rawValue === null || rawValue === undefined || rawValue === '') {
+    // These fields count records. Keep decimal strings and real zeroes, but
+    // don't let coercion turn booleans or arrays into reported totals.
+    if (typeof rawValue !== 'number' &&
+        !(typeof rawValue === 'string' && /^[0-9]+$/.test(rawValue.trim()))) {
         return fallback;
     }
 
     const value = Number(rawValue);
-    return Number.isFinite(value) ? value : fallback;
+    return Number.isSafeInteger(value) && value >= 0 ? value : fallback;
 }
 
 function getDisplaySkillCount() {
@@ -337,6 +342,14 @@ function updateRegistryCountDisplay() {
     }
 }
 
+function setEmptySearchMessage(heading, advice) {
+    // A cached page may still have the older static empty state.
+    const title = document.getElementById('empty-search-heading');
+    const hint = document.getElementById('empty-search-advice');
+    if (title) title.textContent = heading;
+    if (hint) hint.textContent = advice;
+}
+
 function updateSearchScopeDisplay() {
     const included = Number(state.index?.includedCount || state.index?.s?.length || 0);
     const total = Number(state.index?.t || included);
@@ -346,6 +359,12 @@ function updateSearchScopeDisplay() {
         : `Searching ${included.toLocaleString()} highlighted of ${total.toLocaleString()} source entries`;
     elements.searchAllBtn.textContent = full ? 'All source entries loaded' : `Search all ${total.toLocaleString()}`;
     elements.searchAllBtn.disabled = full;
+    if (full) {
+        setEmptySearchMessage('No skills found', 'Try different keywords or clear a filter.');
+    } else {
+        setEmptySearchMessage('No matches in highlights',
+            'Try different keywords, clear a filter, or use Search all to check the full catalog.');
+    }
 }
 
 function configureSourceFilter(stats) {
@@ -364,6 +383,19 @@ function configureSourceFilter(stats) {
     }
 }
 
+// Featured is optional, but its records are also reused in Favorites and the
+// leaderboard. Keep usable rows in order without invalidating the search index.
+function setFeaturedSkills(payload) {
+    const rows = payload?.skills;
+    state.featured = Array.isArray(rows) ? rows.filter(skill =>
+        typeof skill?.name === 'string' && skill.name.trim() &&
+        typeof skill.install === 'string' && skill.install.trim() &&
+        (skill.branch == null || typeof skill.branch === 'string') &&
+        (skill.tags == null || Array.isArray(skill.tags))) : [];
+    state.featuredIncomplete = !Array.isArray(rows) || state.featured.length !== rows.length ||
+        (payload.count !== undefined && payload.count !== rows.length);
+}
+
 async function init() {
     elements.sourceFilter.disabled = true;
     try {
@@ -372,8 +404,8 @@ async function init() {
         const [rawIndex, taxonomyData, featuredData, categoriesData, statsData] = await Promise.all([
             fetchJson(CONFIG.INDEX_URL),
             fetchJson(CONFIG.TAXONOMY_URL),
-            fetch(CONFIG.FEATURED_URL).then(r => r.json()).catch(() => ({ skills: [] })),
-            fetch(CONFIG.CATEGORIES_URL).then(r => r.json()).catch(() => ({ categories: [] })),
+            fetchJson(CONFIG.FEATURED_URL).catch(() => null),
+            fetchJson(CONFIG.CATEGORIES_URL).catch(() => null),
             fetchJson(CONFIG.STATS_URL).catch(() => ({}))
         ]);
 
@@ -381,8 +413,22 @@ async function init() {
         configureCategoryTaxonomy(taxonomyData);
         state.index = normalizeSearchIndex(rawIndex);
         state.taxonomy = taxonomyData;
-        state.featured = featuredData.skills || [];
-        state.categories = categoriesData.categories || [];
+        setFeaturedSkills(featuredData);
+        // Category navigation is optional. Do not leave a working search index
+        // behind a fatal loading message, or show a partial category breakdown.
+        const categories = categoriesData?.categories;
+        const usable = Array.isArray(categories) && categories.every(category =>
+            typeof category?.code === 'string' && category.code.trim() &&
+            Number.isSafeInteger(category.count) && category.count >= 0) &&
+            new Set(categories.map(category => category.code)).size === categories.length;
+        state.categories = usable ? categories : [];
+        if (!usable) {
+            for (const select of [elements.categoryFilter, elements.leaderboardCategory]) {
+                select.disabled = true;
+                const all = select.options?.[0];
+                if (all) all.textContent = 'All Categories (filter unavailable)';
+            }
+        }
         state.stats = statsData || {};
         configureSourceFilter(state.stats);
 
@@ -531,6 +577,7 @@ async function activateFullSearch() {
     state.fullSearchError = null;
     elements.searchAllBtn.disabled = true;
     elements.searchAllBtn.textContent = 'Loading all shards…';
+    setEmptySearchMessage('Checking the full catalog…', 'Results will update when the search finishes.');
     elements.searchScope.textContent = 'Loading the complete offline search index…';
     state.fullSearchPromise = (async () => {
         try {
@@ -558,6 +605,8 @@ async function activateFullSearch() {
             state.fullSearchError = error;
             elements.searchScope.textContent = `Full search failed: ${error.message}`;
             elements.searchAllBtn.textContent = 'Retry Search all';
+            setEmptySearchMessage('Full search unavailable',
+                'Use Retry Search all to check the full catalog, or try different keywords.');
             elements.searchAllBtn.disabled = false;
             if (state.currentQuery && state.results.length === 0) {
                 elements.emptyState.classList.remove('hidden');
@@ -585,12 +634,18 @@ function setCurrentView(view) {
     });
 }
 
+function updateViewButtons(view) {
+    document.querySelectorAll('.nav-tab').forEach(tab => {
+        const current = tab.dataset.view === view;
+        tab.classList.toggle('active', current);
+        if (current) tab.setAttribute('aria-current', 'true');
+        else tab.removeAttribute('aria-current');
+    });
+}
+
 function switchView(view) {
     setCurrentView(view);
-
-    document.querySelectorAll('.nav-tab').forEach(tab => {
-        tab.classList.toggle('active', tab.dataset.view === view);
-    });
+    updateViewButtons(view);
 
     elements.featuredSection.classList.add('hidden');
     elements.leaderboardSection.classList.add('hidden');
@@ -655,7 +710,7 @@ function search(query) {
     elements.searchResults.classList.remove('hidden');
     elements.statsBar.classList.remove('hidden');
 
-    document.querySelectorAll('.nav-tab').forEach(tab => tab.classList.remove('active'));
+    updateViewButtons('search');
 
     if (state.searchBatches.length) {
         state.pendingSearch = searchFullCatalog(state.currentQuery, startTime);
@@ -736,7 +791,19 @@ elements.sortFilter.addEventListener('change', (e) => {
     runFilterSearch();
 });
 
-elements.loadMoreBtn.addEventListener('click', displayResults);
+elements.loadMoreBtn.addEventListener('click', (event) => {
+    // New cards precede the trigger in tab order. On keyboard activation,
+    // give Tab a starting point in the new page without adding a tab stop.
+    const keyboard = event?.detail === 0 && document.activeElement === elements.loadMoreBtn;
+    const start = state.displayedCount;
+    displayResults();
+    if (!keyboard) return;
+    const firstNew = elements.searchResults.children[start];
+    if (firstNew) {
+        firstNew.tabIndex = -1;
+        firstNew.focus();
+    }
+});
 elements.searchAllBtn.addEventListener('click', () => {
     pausedSubmission = null;
     // Use any text still waiting on the debounce timer. A miss and this
@@ -768,6 +835,15 @@ elements.leaderboardCategory.addEventListener('change', (e) => {
     showLeaderboard(e.target.value);
 });
 
+elements.leaderboardRetry?.addEventListener('click', e => {
+    const retry = e.currentTarget;
+    if (state.currentView !== 'leaderboard' || retry.classList.contains('hidden')
+        || !elements.leaderboardCategory.value) return;
+    // A keyboard user should keep a working focus target when the button hides.
+    if (document.activeElement === retry) elements.leaderboardCategory.focus();
+    return showLeaderboard();
+});
+
 elements.randomBtn.addEventListener('click', showRandomSkill);
 
 elements.quickTags.addEventListener('click', (e) => {
@@ -781,18 +857,35 @@ elements.quickTags.addEventListener('click', (e) => {
     }
 });
 
-elements.modalClose.addEventListener('click', () => {
-    elements.modal.classList.add('hidden');
-});
-
-elements.modal.querySelector('.modal-backdrop').addEventListener('click', () => {
-    elements.modal.classList.add('hidden');
-});
+elements.modalClose.addEventListener('click', closeSkillDetail);
+elements.modal.querySelector('.modal-backdrop').addEventListener('click', closeSkillDetail);
 
 document.addEventListener('keydown', (e) => {
     if (e.defaultPrevented || e.isComposing || e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'Escape') {
-        elements.modal.classList.add('hidden');
+        // Some IMEs report their final cancellation with 229 after compositionend.
+        if (e.keyCode === 229) return;
+        closeSkillDetail();
+        return;
+    }
+
+    if (e.key === 'Tab' && !elements.modal.classList.contains('hidden')) {
+        // Matching sources can arrive later and Post is disabled while saving.
+        // Recheck the edges on every Tab; leave ordinary movement to the browser.
+        const controls = [...elements.modal.querySelectorAll(
+            'a[href], button, input, select, textarea, [tabindex]'
+        )];
+        const canTab = el => el.tabIndex >= 0 && !el.matches(':disabled') &&
+            !el.closest('[inert]') && el.getClientRects().length > 0 &&
+            window.getComputedStyle(el).visibility === 'visible';
+        const first = controls.find(canTab);
+        if (!first) return;
+        const last = controls.reverse().find(canTab);
+        const current = document.activeElement;
+        if (current === (e.shiftKey ? first : last) || !controls.includes(current) || !canTab(current)) {
+            e.preventDefault();
+            (e.shiftKey ? last : first).focus();
+        }
         return;
     }
 
@@ -810,8 +903,9 @@ document.addEventListener('keydown', (e) => {
 });
 
 elements.filterToggle.addEventListener('click', () => {
-    elements.advancedFilters.classList.toggle('hidden');
-    elements.filterToggle.classList.toggle('active');
+    const expanded = !elements.advancedFilters.classList.toggle('hidden');
+    elements.filterToggle.classList.toggle('active', expanded);
+    elements.filterToggle.setAttribute('aria-expanded', String(expanded));
 });
 
 elements.starsFilter.addEventListener('change', (e) => {
@@ -830,7 +924,9 @@ elements.tagFilter.addEventListener('keydown', (e) => {
     if (e.isComposing || e.keyCode === 229) return;
     if (e.key === 'Enter' && e.target.value.trim()) {
         e.preventDefault();
-        const tag = e.target.value.trim().toLowerCase();
+        // Cards and active filters display #tag. Accept that spelling without
+        // adding a second #, but leave a lone # and embedded hashes (C#) intact.
+        const tag = e.target.value.trim().replace(/^#(?=\S)/, '').toLowerCase();
         if (!state.currentTagFilters.includes(tag)) {
             state.currentTagFilters.push(tag);
             renderActiveTags();
@@ -843,7 +939,7 @@ elements.tagFilter.addEventListener('keydown', (e) => {
 function renderActiveTags() {
     elements.activeTags.innerHTML = state.currentTagFilters.map(tag => {
         const safe = escapeHtml(tag);
-        return `<span class="active-tag">#${safe}<button class="remove-tag-btn" data-tag="${safe}">&times;</button></span>`;
+        return `<span class="active-tag">#${safe}<button type="button" class="remove-tag-btn" data-tag="${safe}" aria-label="Remove tag ${safe}">&times;</button></span>`;
     }).join('');
 }
 
@@ -851,8 +947,17 @@ elements.activeTags.addEventListener('click', (e) => {
     const btn = e.target.closest('.remove-tag-btn');
     if (btn) {
         const tag = btn.dataset.tag;
+        const buttons = Array.from(elements.activeTags.querySelectorAll('.remove-tag-btn'));
+        const focused = buttons.indexOf(document.activeElement);
+        const removed = buttons.indexOf(btn);
         state.currentTagFilters = state.currentTagFilters.filter(t => t !== tag);
         renderActiveTags();
+        if (focused !== -1) {
+            // Keep the same chip, or its next (then previous) neighbor if removed.
+            const remaining = elements.activeTags.querySelectorAll('.remove-tag-btn');
+            const index = focused > removed ? focused - 1 : focused;
+            (remaining[Math.min(index, remaining.length - 1)] || elements.tagFilter).focus();
+        }
         runFilterSearch();
     }
 });
@@ -877,6 +982,12 @@ function runFilterSearch() {
 }
 
 async function applyFiltersAndSearch() {
+    // Apply the filter to the visible text, not the previous query. A
+    // temporary miss on that old query can download the entire catalog.
+    if (!state.isLoading && state.fuse && !searchComposition && searchAfterTyping.cancel?.()) {
+        runInputSearch(elements.searchInput.value);
+        return;
+    }
     if (state.currentQuery) {
         search(state.currentQuery);
     } else if (hasActiveFilters()) {
@@ -925,7 +1036,7 @@ async function searchWithFiltersOnly() {
     elements.searchResults.classList.remove('hidden');
     elements.statsBar.classList.remove('hidden');
 
-    document.querySelectorAll('.nav-tab').forEach(tab => tab.classList.remove('active'));
+    updateViewButtons('search');
 
     elements.resultCount.textContent = formatResultCount(results.length);
     elements.searchTime.textContent = `${searchTimeMs}ms`;

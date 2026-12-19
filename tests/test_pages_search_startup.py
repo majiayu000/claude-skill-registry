@@ -25,11 +25,13 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
+async function check({ url, categoryIndex = ok({ categories: [] }), unavailable = false,
+    categoryCount = 0, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     function node(id) {
         if (!nodes.has(id)) nodes.set(id, {
-            value: '', listeners: {}, querySelector: node,
+            value: '', listeners: {}, querySelector: node, options: [{ textContent: 'All Categories' }],
+            appendChild(option) { this.options.push(option); },
             addEventListener(name, handler) { this.listeners[name] = handler; },
             classList: { add() {}, remove() {}, toggle() {} },
             setAttribute() {}, removeAttribute() {}
@@ -42,6 +44,7 @@ async function check({ url, edits = [], restored = '', enter = false, ime, slow 
     input.value = restored;
     const loaded = vm.runInNewContext(app, {
         document: { documentElement: node('root'), getElementById: node, querySelector: node,
+            createElement: () => ({}),
             querySelectorAll: () => [], addEventListener() {} },
         localStorage: { getItem: () => null }, location: { search: url }, URLSearchParams,
         performance: { now: () => 0 },
@@ -50,6 +53,7 @@ async function check({ url, edits = [], restored = '', enter = false, ime, slow 
         fetch: async url => {
             requests.push(url);
             if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
+            if (url === 'categories/index.json') return categoryIndex;
             return ok(url === 'category-taxonomy.json' ? taxonomy : {});
         },
         Fuse: function(items) {
@@ -86,6 +90,12 @@ async function check({ url, edits = [], restored = '', enter = false, ime, slow 
     assert.deepEqual(queries, []);
     finish(ok(lite));
     await loaded;
+    for (const id of ['category-filter', 'leaderboard-category']) {
+        const picker = node(id);
+        assert.equal(Boolean(picker.disabled), unavailable);
+        assert.equal(picker.options[0].textContent, unavailable ? 'All Categories (filter unavailable)' : 'All Categories');
+        assert.equal(picker.options.length, categoryCount + 1);
+    }
     if (ime?.duringLoad) {
         assert.deepEqual(queries, []);
         endComposition();
@@ -102,6 +112,18 @@ async function check({ url, edits = [], restored = '', enter = false, ime, slow 
 
 (async () => {
     const url = '?q=stale';
+    const row = { code: 'oth', count: 1 };
+    const link = { url: '?q=Sample', expected: 'Sample' };
+    await check({ ...link, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
+    for (const categoryIndex of [
+        ok(null), ok({ categories: {} }), ok({ categories: [row, null] }),
+        ok({ categories: [row, { code: 'dev' }] }), ok({ categories: [row, row] }),
+        ok({ categories: [{ code: 'oth', count: -1 }] }),
+        ok({ categories: [{ code: '  ', count: 1 }] }), ok({ categories: [{ code: 'oth', count: '1' }] }),
+        { ...ok({ categories: [row] }), ok: false, status: 503 }
+    ]) {
+        await check({ ...link, categoryIndex, unavailable: true });
+    }
     for (const slow of [false, true]) {
         await check({ url, edits: ['data', '数据库'], slow, expected: '数据库' });
         await check({ url, edits: ['data', ''], slow, expected: '' });

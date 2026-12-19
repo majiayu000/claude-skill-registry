@@ -23,6 +23,8 @@ class SearchStatusTests(unittest.TestCase):
         count = next(attrs for _, attrs in parsed.elements if attrs.get("id") == "result-count")
         self.assertEqual(count.get("role"), "status")
         self.assertEqual(count.get("aria-atomic"), "true")
+        views = [a for tag, a in parsed.elements if tag == "button" and "nav-tab" in a.get("class", "").split()]
+        self.assertEqual([a["data-view"] for a in views if a.get("aria-current") == "true"], ["featured"])
         scope = next(
             attrs for _, attrs in parsed.elements if attrs.get("class") == "search-scope-row"
         )
@@ -30,6 +32,8 @@ class SearchStatusTests(unittest.TestCase):
         search = next(a for _, a in parsed.elements if a.get("id") == "search-input")
         self.assertIn("search-scope", search.get("aria-describedby", "").split())
         self.assertTrue(any(a.get("id") == "search-scope" for _, a in parsed.elements))
+        for tag, element_id in (("h3", "empty-search-heading"), ("p", "empty-search-advice")):
+            self.assertEqual(sum(t == tag and a.get("id") == element_id for t, a in parsed.elements), 1)
         shortcuts = [(tag, attrs) for tag, attrs in parsed.elements if "data-query" in attrs]
         self.assertTrue(shortcuts)
         for tag, attrs in shortcuts:
@@ -70,6 +74,22 @@ const node = id => {
     if (!nodes.has(id)) nodes.set(id, element());
     return nodes.get(id);
 };
+const views = ['featured', 'leaderboard', 'stats', 'plugins', 'favorites'].map(view => {
+    const button = element();
+    button.dataset.view = view;
+    const attrs = new Map();
+    button.setAttribute = (key, value) => attrs.set(key, value);
+    button.removeAttribute = key => attrs.delete(key);
+    button.getAttribute = key => attrs.get(key);
+    return button;
+});
+function assertCurrent(view) {
+    for (const button of views) {
+        const current = button.dataset.view === view;
+        assert.strictEqual(button.classList.contains('active'), current);
+        assert.strictEqual(button.getAttribute('aria-current'), current ? 'true' : undefined);
+    }
+}
 const shortcut = element();
 shortcut.classList.add('tag');
 shortcut.dataset.query = 'python';
@@ -78,7 +98,8 @@ const context = {
     URLSearchParams,
     document: {
         getElementById: node, querySelector: () => element(),
-        querySelectorAll: selector => selector === '#quick-tags button[data-query]' ? [shortcut] : [],
+        querySelectorAll: selector => selector === '.nav-tab' ? views :
+            selector === '#quick-tags button[data-query]' ? [shortcut] : [],
         addEventListener() {}, createElement: () => element(), documentElement: element()
     },
     localStorage: { getItem: () => null },
@@ -102,6 +123,10 @@ vm.runInContext(`
     }}] };
 `, context);
 context.updateRegistryCountDisplay();
+const heading = node('empty-search-heading');
+const advice = node('empty-search-advice');
+assert.strictEqual(heading.textContent, 'No matches in highlights');
+assert(advice.textContent.includes('Search all'));
 assert.strictEqual(node('search-scope').textContent,
     'Searching 2 highlighted of 10 source entries');
 context.search('review');
@@ -139,11 +164,15 @@ assert(node('empty-state').classList.contains('hidden'));
 
     context.loadFullSearchIndex = async () => { throw Error('offline'); };
     const failed = context.activateFullSearch();
+    assert.strictEqual(heading.textContent, 'Checking the full catalog…');
+    assert(!advice.textContent.includes('Search all'));
     assert.strictEqual(node('search-scope').textContent,
         'Loading the complete offline search index…');
     await failed;
     assert.strictEqual(node('search-scope').textContent, 'Full search failed: offline');
     assert.strictEqual(node('search-all-btn').disabled, false);
+    assert.strictEqual(heading.textContent, 'Full search unavailable');
+    assert(advice.textContent.includes('Retry Search all'));
 
     context.loadFullSearchIndex = async () => ({ s: [], isLite: false, t: 10 });
     context.Fuse = function () { this.search = () => []; };
@@ -151,6 +180,9 @@ assert(node('empty-state').classList.contains('hidden'));
     assert.strictEqual(node('search-scope').textContent, 'Searching all 10 source entries');
     assert.strictEqual(node('result-count').textContent, '0 results');
     assert.strictEqual(node('search-all-btn').disabled, true);
+    assert(!node('empty-state').classList.contains('hidden'));
+    assert.strictEqual(heading.textContent, 'No skills found');
+    assert(!advice.textContent.includes('Search all'));
 
     // A native button supplies a single click for pointer or keyboard activation.
     const queries = [];
@@ -169,9 +201,17 @@ assert(node('empty-state').classList.contains('hidden'));
     assert.deepStrictEqual(queries, ['python']);
     assert.strictEqual(node('result-count').textContent, '0 results');
     openTab('favorites');
+    assertCurrent('favorites');
     assert(node('stats-bar').classList.contains('hidden'));
     openTab('featured');
+    assertCurrent('featured');
     assertFeaturedStatus();
+    context.search('python');
+    assertCurrent(null);
+    openTab('favorites');
+    assertCurrent('favorites');
+    await context.searchWithFiltersOnly();
+    assertCurrent(null);
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """],
             cwd=ROOT,

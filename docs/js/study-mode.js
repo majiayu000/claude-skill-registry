@@ -268,9 +268,32 @@
             globalScope.showSkillDetail = trackedShowSkillDetail;
         }
 
-        globalScope.document.addEventListener('DOMContentLoaded', installDetailTrackingHook, {
-            once: true
-        });
+        // Record the state that this toggle produced before a later click
+        // can flip the same heart again or overtake it in the study log.
+        function installFavoriteTrackingHook() {
+            const original = globalScope.toggleFavorite;
+            if (typeof original !== 'function' || original.__registryStudyWrapped) return;
+            function trackedToggleFavorite(event, install) {
+                const button = event.currentTarget;
+                const result = original.apply(this, arguments);
+                const path = install || button.getAttribute('data-install');
+                if (typeof path === 'string' && path.trim()) {
+                    recorder.track('favorite_toggled', {
+                        skill_install: path,
+                        selected: button.classList.contains('active')
+                    });
+                }
+                return result;
+            }
+
+            trackedToggleFavorite.__registryStudyWrapped = true;
+            globalScope.toggleFavorite = trackedToggleFavorite;
+        }
+
+        globalScope.document.addEventListener('DOMContentLoaded', () => {
+            installDetailTrackingHook();
+            installFavoriteTrackingHook();
+        }, { once: true });
 
         globalScope.document.addEventListener('input', event => {
             if (event.target.id !== 'search-input') return;
@@ -309,18 +332,6 @@
                 return;
             }
 
-            const favoriteButton = target.closest('.favorite-btn');
-            if (favoriteButton) {
-                const install = installFromTarget(favoriteButton);
-                globalScope.setTimeout(() => {
-                    recorder.track('favorite_toggled', {
-                        skill_install: install,
-                        selected: favoriteButton.classList.contains('active')
-                    });
-                }, 0);
-                return;
-            }
-
             const copyButton = target.closest('.copy-btn');
             if (copyButton) {
                 if (copyButton.closest('.plugin-card')) return;
@@ -338,7 +349,10 @@
 
         }, true);
 
+        // A new study or a download can supersede an unfinished clipboard write.
+        let controlsRevision = 0;
         function refreshControls(message) {
+            controlsRevision += 1;
             const active = recorder.isActive();
             startButton.disabled = active;
             finishButton.disabled = !active;
@@ -370,10 +384,13 @@
         finishButton.addEventListener('click', async () => {
             recorder.finish();
             refreshControls('Study finished. Copying the summary…');
+            const revision = controlsRevision;
             try {
                 await globalScope.navigator.clipboard.writeText(serializeSummary());
+                if (revision !== controlsRevision) return;
                 refreshControls('Study finished. Summary copied to the clipboard.');
             } catch (error) {
+                if (revision !== controlsRevision) return;
                 console.error('Unable to copy study summary:', error);
                 refreshControls('Study finished, but copying failed. Use Download JSON instead.');
             }

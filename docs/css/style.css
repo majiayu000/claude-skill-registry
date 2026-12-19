@@ -1164,6 +1164,21 @@ input, select, textarea {
     color: var(--accent-hover);
 }
 
+.skill-details {
+    padding: 3px 5px;
+    border: 0;
+    border-radius: var(--radius-sm);
+    background: transparent;
+    color: var(--accent-hover);
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.skill-details:hover,
+.skill-details:focus-visible {
+    text-decoration: underline;
+}
+
 .official-badge {
     display: inline-grid;
     place-items: center;
@@ -1830,6 +1845,8 @@ input, select, textarea {
 
 .similar-card {
     display: flex;
+    min-width: 0;
+    text-align: left;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
@@ -1900,6 +1917,8 @@ input, select, textarea {
 
 .rating-input {
     display: flex;
+    align-items: center;
+    flex-wrap: wrap;
     gap: 4px;
     font-size: 22px;
     line-height: 1;
@@ -1907,6 +1926,11 @@ input, select, textarea {
 }
 
 .rating-star {
+    min-width: 24px;
+    min-height: 24px;
+    padding: 0;
+    border: 0;
+    background: transparent;
     cursor: pointer;
     transition: color 0.1s ease;
 }
@@ -1967,6 +1991,7 @@ input, select, textarea {
 .comment-text {
     font-size: 14px;
     color: var(--text-2);
+    white-space: pre-wrap;
     overflow-wrap: anywhere;
 }
 

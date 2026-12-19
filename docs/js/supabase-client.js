@@ -120,7 +120,7 @@ const DEVICE_ID = getDeviceIdFallback();
 /**
  * 切换点赞状态
  * @param {string} skillInstall - 技能安装路径
- * @returns {Promise<{liked: boolean, count: number}>}
+ * @returns {Promise<{liked: boolean, count: number, localOnly?: boolean}>}
  */
 async function toggleLike(skillInstall) {
     try {
@@ -152,7 +152,7 @@ function toggleLikeLocal(skillInstall) {
     }
 
     localStorage.setItem('localLikes', JSON.stringify(likes));
-    return { liked: isLiked, count: 0 };
+    return { liked: isLiked, count: 0, localOnly: true };
 }
 
 /**
@@ -228,9 +228,10 @@ async function addComment(skillInstall, content, nickname = 'Anonymous', rating 
  * @param {string} skillInstall
  * @param {number} limit
  * @param {number} offset
- * @returns {Promise<Array>}
+ * @param {{reportFailure?: boolean}} options 读取失败时可选择返回 null，避免误报空列表。
+ * @returns {Promise<Array|null>}
  */
-async function getComments(skillInstall, limit = 20, offset = 0) {
+async function getComments(skillInstall, limit = 20, offset = 0, { reportFailure = false } = {}) {
     try {
         const { data, error } = await supabaseClient
             .from('skill_comments')
@@ -241,10 +242,11 @@ async function getComments(skillInstall, limit = 20, offset = 0) {
             .range(offset, offset + limit - 1);
 
         if (error) throw error;
-        return data || [];
+        if (!Array.isArray(data)) throw new Error('Invalid comments response');
+        return data;
     } catch (error) {
         console.error('Error fetching comments:', error);
-        return [];
+        return reportFailure ? null : [];
     }
 }
 
@@ -364,9 +366,10 @@ async function syncFavoritesToCloud() {
 /**
  * 获取技能统计
  * @param {string} skillInstall
- * @returns {Promise<{likes_count, comments_count, liked, favorited}>}
+ * @param {{reportFailure?: boolean}} options 读取失败时可选择返回 null，避免误报为零。
+ * @returns {Promise<{likes_count, comments_count, liked, favorited}|null>}
  */
-async function getSkillStats(skillInstall) {
+async function getSkillStats(skillInstall, { reportFailure = false } = {}) {
     try {
         await initAuth();
 
@@ -378,6 +381,7 @@ async function getSkillStats(skillInstall) {
         if (error) throw error;
         return data;
     } catch (error) {
+        if (reportFailure) return null;
         return {
             likes_count: 0,
             comments_count: 0,

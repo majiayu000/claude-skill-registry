@@ -6,7 +6,10 @@
 // Show featured skills
 function showFeatured() {
     elements.featuredSection.classList.remove('hidden');
-    elements.featuredList.innerHTML = state.featured.slice(0, 12).map(skill =>
+    const notice = state.featuredIncomplete
+        ? '<p class="section-note" role="status">Some featured skills are unavailable. You can still search the catalog.</p>'
+        : '';
+    elements.featuredList.innerHTML = notice + state.featured.slice(0, 12).map(skill =>
         createSkillCard(skill, true)
     ).join('');
 }
@@ -14,6 +17,8 @@ function showFeatured() {
 // Show leaderboard
 async function showLeaderboard(categoryFilter = elements.leaderboardCategory.value) {
     const requestToken = ++state.leaderboardRequestToken;
+    const retry = elements.leaderboardRetry;
+    retry?.classList.add('hidden');
     elements.leaderboardSection.classList.remove('hidden');
     elements.leaderboardList.innerHTML = '';
     elements.leaderboardStatus.textContent = categoryFilter
@@ -37,18 +42,26 @@ async function showLeaderboard(categoryFilter = elements.leaderboardCategory.val
                 pending.set(categoryFilter, loadRanking());
             }
             skills = await pending.get(categoryFilter);
+            if (state.currentView === 'favorites' && state.favorites.length) {
+                refreshPendingFavorites(skills);
+            }
         } else {
             skills = state.featured.map(normalizeSkillRecord);
         }
         if (requestToken !== state.leaderboardRequestToken) return;
         elements.leaderboardStatus.textContent = categoryFilter
             ? 'Top skills from the first stars-ranked category part'
-            : 'Top skills from the featured catalog — no full-index download';
+            : state.featuredIncomplete
+                ? 'The featured ranking is incomplete. Reload the page to try again.'
+                : 'Top skills from the featured catalog — no full-index download';
     } catch (error) {
         if (requestToken !== state.leaderboardRequestToken) return;
         if (categoryFilter) {
+            retry?.classList.remove('hidden');
+            const nextStep = retry ? 'Use Retry ranking to try again.'
+                : 'Change the category and switch back to retry.';
             elements.leaderboardStatus.textContent =
-                `Leaderboard load failed: ${error.message}. Select the category again to retry.`;
+                `Leaderboard load failed: ${error.message}. ${nextStep}`;
             return;
         }
         elements.leaderboardStatus.textContent =
@@ -67,6 +80,12 @@ async function showLeaderboard(categoryFilter = elements.leaderboardCategory.val
     elements.leaderboardList.innerHTML = topSkills.map((skill, index) =>
         createLeaderboardCard(skill, index + 1)
     ).join('');
+}
+
+function skillDetailsButton(name) {
+    // Let native activation bubble once to the card, alongside (not inside)
+    // the existing guide link. The card itself contains other controls.
+    return `<button type="button" class="skill-details" aria-haspopup="dialog" aria-controls="skill-modal" aria-label="Details for ${escapeHtml(name)}">Details</button>`;
 }
 
 // Create leaderboard card
@@ -92,6 +111,7 @@ function createLeaderboardCard(skill, rank) {
                 <div class="leaderboard-header">
                     <span class="skill-name">
                         ${skill.u ? `<a href="${escapeHtml(skill.u)}" onclick="event.stopPropagation()">${escapeHtml(name)}</a>` : escapeHtml(name)}
+                        ${skillDetailsButton(name)}
                         ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
                     </span>
                     <span class="skill-stars"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> ${stars.toLocaleString()}</span>
@@ -100,7 +120,8 @@ function createLeaderboardCard(skill, rank) {
                 <div class="leaderboard-meta">
                     <span class="skill-category">${escapeHtml(category)}</span>
                     ${skill.tier === 'listed' ? '<span>Listed only · Not archived or verified</span>' : ''}
-                    <button class="favorite-btn ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}">
+                    <button class="favorite-btn ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}"
+                            aria-label="${favoriteLabel(name, install)}" aria-pressed="${isFavorite}">
                         <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
                     </button>
                 </div>
@@ -114,7 +135,7 @@ function showStats() {
     elements.statsSection.classList.remove('hidden');
 
     const totalSkills = getTotalSkillCount();
-    const reportedRepos = getNumericStat('unique_repo_count', null);
+    const reportedRepos = readNumericStat('unique_repo_count', null);
     const uniqueRepos = reportedRepos ?? countUniqueRepos(state.index.s);
     // A partial stats.json can supply either measure without the other.
     const highlightsOnly = state.index.isLite && state.index.s.length < state.index.t;
@@ -124,7 +145,7 @@ function showStats() {
         ? 'Repositories in highlights' : 'Repositories';
     if (chartTitle) chartTitle.textContent = highlightsOnly && !hasRepositoryRanking()
         ? 'Top repositories in highlights' : 'Top repositories';
-    const categoryCount = state.categories.length || getNumericStat('categories', 0);
+    const categoryCount = state.categories.length || readNumericStat('categories', 0);
 
     document.getElementById('stat-total').textContent = totalSkills === null ? '—' : totalSkills.toLocaleString();
     document.getElementById('stat-repos').textContent = uniqueRepos.toLocaleString();
@@ -134,18 +155,8 @@ function showStats() {
     renderReposChart();
 }
 
-function getNumericStat(key, fallback) {
-    const rawValue = state.stats?.[key];
-    if (rawValue === null || rawValue === undefined || rawValue === '') {
-        return fallback;
-    }
-
-    const value = Number(rawValue);
-    return Number.isFinite(value) ? value : fallback;
-}
-
 function getTotalSkillCount() {
-    return getNumericStat('independent_skill_count', null);
+    return readNumericStat('independent_skill_count', null);
 }
 
 function getCategoryCount(code) {
@@ -395,6 +406,26 @@ function copyToClipboard(event, text) {
     if (value) return writeInstallCommand(btn, value);
 }
 
+// A ranking can finish after the visitor has switched to Favorites.
+// Replace just the unresolved rows: other cards may have focus or copy feedback.
+function refreshPendingFavorites(skills) {
+    const pending = elements.favoritesList.querySelectorAll('[data-unresolved-favorite]');
+    if (!pending.length) return;
+    const loaded = new Map();
+    for (const skill of skills) {
+        if (!loaded.has(skill.i)) loaded.set(skill.i, skill);
+    }
+    for (const row of pending) {
+        const skill = loaded.get(row.dataset.unresolvedFavorite);
+        if (!skill) continue;
+        const focused = row.contains(document.activeElement);
+        row.insertAdjacentHTML('afterend', createSkillCard(skill));
+        const card = row.nextElementSibling;
+        row.remove();
+        if (focused) card.querySelector('.favorite-btn').focus({ preventScroll: true });
+    }
+}
+
 // Show favorites
 function showFavorites() {
     if (!state.index) return; // init will render a tab opened during startup.
@@ -427,7 +458,7 @@ function showFavorites() {
         // Keep an unresolved favorite visible and removable without starting
         // a full download or offering an install based on a saved path alone.
         const source = escapeHtml(install);
-        return `<div>
+        return `<div data-unresolved-favorite="${source}">
             <div class="skill-header">
                 <span class="skill-name">${source}</span>
                 <button type="button" class="favorite-btn active" data-install="${source}" onclick="toggleFavorite(event)" title="Remove from favorites" aria-label="Remove ${source} from favorites">
@@ -439,6 +470,11 @@ function showFavorites() {
                 : 'This source is not in the current catalog.'}</p>
         </div>`;
     }).join('');
+}
+
+function favoriteLabel(name, install) {
+    const title = name && name !== install ? `${name} (${install})` : install;
+    return escapeHtml(`Favorite ${title}`);
 }
 
 // Toggle favorite
@@ -468,6 +504,11 @@ function toggleFavorite(event, install) {
     const updateButton = button => {
         button.classList.toggle('active', isFavorite);
         button.title = isFavorite ? 'Remove from favorites' : 'Add to favorites';
+        // Unresolved rows remain remove-only buttons with their own action label.
+        const pressed = button.getAttribute('aria-pressed');
+        if (pressed === 'true' || pressed === 'false') {
+            button.setAttribute('aria-pressed', String(isFavorite));
+        }
     };
     updateButton(event.currentTarget);
     for (const button of document.querySelectorAll('.favorite-btn[data-install]')) {
@@ -476,9 +517,22 @@ function toggleFavorite(event, install) {
         }
     }
 
-    // Update favorites view if currently showing
+    // Rerendering removes the focused heart. Follow its old position only
+    // for a removal from the list itself, never a toggle in the dialog.
     if (state.currentView === 'favorites') {
+        const list = elements.favoritesList;
+        const selector = '.favorite-btn[data-install]';
+        const position = document.activeElement === event.currentTarget
+            ? Array.from(list.querySelectorAll(selector)).indexOf(event.currentTarget)
+            : -1;
         showFavorites();
+        if (position !== -1) {
+            // An empty list is hidden but can retain its old children.
+            const hearts = state.favorites.length ? list.querySelectorAll(selector) : [];
+            const target = hearts[Math.min(position, hearts.length - 1)] ||
+                elements.navTabs.querySelector('[data-view="favorites"]');
+            target?.focus();
+        }
     }
 }
 
@@ -519,12 +573,14 @@ function createSkillCard(skill, isFeatured = false, showFavoriteBtn = true) {
             <div class="skill-header">
                 <span class="skill-name">
                     ${skill.u ? `<a href="${escapeHtml(skill.u)}" onclick="event.stopPropagation()">${escapeHtml(name)}</a>` : escapeHtml(name)}
+                    ${skillDetailsButton(name)}
                     ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
                 </span>
                 <div class="skill-header-right">
                     ${stars > 0 ? `<span class="skill-stars"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> ${stars.toLocaleString()}</span>` : ''}
                     ${showFavoriteBtn ? `
-                        <button class="favorite-btn ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}">
+                        <button class="favorite-btn ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}"
+                                aria-label="${favoriteLabel(name, install)}" aria-pressed="${isFavorite}">
                             <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
                         </button>
                     ` : ''}
@@ -548,9 +604,9 @@ function createSkillCard(skill, isFeatured = false, showFavoriteBtn = true) {
 }
 
 // Display results with pagination
-function displayResults() {
+function displayResults({ pageSize = CONFIG.PAGE_SIZE } = {}) {
     const start = state.displayedCount;
-    const end = start + CONFIG.PAGE_SIZE;
+    const end = start + pageSize;
     const pageResults = state.results.slice(start, end);
 
     const html = pageResults.map(result => createSkillCard(result.item)).join('');
@@ -573,6 +629,18 @@ function displayResults() {
 
 // A fresh view also distinguishes reopening the same skill from an earlier visit.
 let communityView = { rating: 0 };
+let skillDetailOpener = null;
+
+function closeSkillDetail() {
+    if (elements.modal.classList.contains('hidden')) return;
+    elements.modal.classList.add('hidden');
+    const opener = skillDetailOpener;
+    skillDetailOpener = null;
+    if (!opener || opener === document.body) return;
+    if (opener.isConnected) opener.focus?.();
+    // A filter change or removing a favorite can replace the original card.
+    if (document.activeElement !== opener) elements.searchInput.focus?.();
+}
 
 // Show skill detail modal with similar skills
 async function showSkillDetail(card) {
@@ -603,23 +671,26 @@ async function showSkillDetail(card) {
             <h4>Similar skills</h4>
             <div class="similar-grid">
                 ${similarSkills.map(s => `
-                    <div class="similar-card" data-install="${escapeHtml(s.i)}" data-branch="${escapeHtml(s.b || 'main')}" onclick="showSkillDetail(this)">
+                    <button type="button" aria-controls="skill-modal" class="similar-card" data-install="${escapeHtml(s.i)}" data-branch="${escapeHtml(s.b || 'main')}" onclick="showSkillDetail(this)">
                         <span class="similar-name">${escapeHtml(s.n)}</span>
                         <span class="similar-stars">${s.r > 0 ? '<svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> ' + s.r.toLocaleString() : ''}</span>
-                    </div>
+                    </button>
                 `).join('')}
             </div>
         </div>
     ` : '';
 
     communityView = { rating: 0 };
+    // An unavailable community client must not leave a live-looking form.
+    const hasCommunity = Boolean(globalThis.window?.SkillsDB);
     elements.modalBody.innerHTML = `
         <div class="modal-header-row">
             <h2>
                 ${escapeHtml(skill.n)}
                 ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
             </h2>
-            <button class="favorite-btn large ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}">
+            <button class="favorite-btn large ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}"
+                    aria-label="${favoriteLabel(skill.n, install)}" aria-pressed="${isFavorite}">
                 <svg class="ic" aria-hidden="true"><use href="#i-heart"/></svg>
             </button>
         </div>
@@ -635,14 +706,15 @@ async function showSkillDetail(card) {
 
         ${tagsHtml ? `<div style="margin-bottom: 1rem;">${tagsHtml}</div>` : ''}
 
-        <!-- Community Stats -->
+        ${hasCommunity ? `<!-- Community Stats -->
         <div class="community-stats" id="community-stats-${escapeHtml(install).replace(/[^a-zA-Z0-9]/g, '-')}">
             <button class="like-btn" id="like-btn" data-install="${escapeHtml(install)}" onclick="handleLike(event)">
                 <span class="like-icon" aria-hidden="true"><svg class="ic"><use href="#i-thumb"/></svg></span>
-                <span class="like-count" id="like-count">0</span>
+                <span class="like-count" id="like-count">—</span>
             </button>
-            <span class="comment-count" id="comment-count-display">0 comments</span>
+            <span class="comment-count" id="comment-count-display">Comments</span>
         </div>
+        <div id="like-status" role="status"></div>` : ''}
 
         <div style="margin-top: 1.5rem;">
             <strong>${isListed ? 'Upstream source:' : 'Install:'}</strong>
@@ -661,32 +733,42 @@ async function showSkillDetail(card) {
 
         ${similarHtml}
 
-        <!-- Comments Section -->
+        ${hasCommunity ? `<!-- Comments Section -->
         <div class="comments-section">
             <h4>Comments</h4>
             <div class="comment-form">
                 <input type="text" id="comment-nickname" placeholder="Nickname (optional)" maxlength="30">
-                <div class="rating-input" id="rating-input">
-                    <span class="rating-star" data-rating="1">☆</span>
-                    <span class="rating-star" data-rating="2">☆</span>
-                    <span class="rating-star" data-rating="3">☆</span>
-                    <span class="rating-star" data-rating="4">☆</span>
-                    <span class="rating-star" data-rating="5">☆</span>
+                <div class="rating-input" id="rating-input" role="group" aria-label="Rating (optional)">
+                    <button type="button" class="rating-star" data-rating="1" aria-label="1 out of 5 stars" aria-pressed="false">☆</button>
+                    <button type="button" class="rating-star" data-rating="2" aria-label="2 out of 5 stars" aria-pressed="false">☆</button>
+                    <button type="button" class="rating-star" data-rating="3" aria-label="3 out of 5 stars" aria-pressed="false">☆</button>
+                    <button type="button" class="rating-star" data-rating="4" aria-label="4 out of 5 stars" aria-pressed="false">☆</button>
+                    <button type="button" class="rating-star" data-rating="5" aria-label="5 out of 5 stars" aria-pressed="false">☆</button>
+                    <button type="button" class="btn clear-rating">Clear rating</button>
                 </div>
                 <textarea id="comment-content" placeholder="Share your thoughts about this skill..." maxlength="500"></textarea>
                 <button class="submit-comment-btn" data-install="${escapeHtml(install)}" onclick="handleSubmitComment(event)">Post Comment</button>
             </div>
+            <div id="comment-post-status" role="status"></div>
             <div class="comments-list" id="comments-list">
                 <div class="loading-comments">Loading comments...</div>
             </div>
-        </div>
+        </div>` : '<p role="status">Likes and comments are unavailable. Reload the page to try again.</p>'}
     `;
 
+    // Keep the original list trigger when following a related skill.
+    if (!card.classList?.contains?.('similar-card')) {
+        skillDetailOpener = card.querySelector?.('.skill-details') || document.activeElement;
+    }
     elements.modal.classList.remove('hidden');
+    elements.modalClose?.focus?.();
     if (!isListed) loadSkillSourceCopies(skill);
+    // Similar navigation replaces only the body. The two scroll containers survive.
+    elements.modal.scrollTop = 0;
+    if (elements.modalBody.parentElement) elements.modalBody.parentElement.scrollTop = 0;
 
     // Load community stats and comments
-    loadCommunityData(install);
+    if (hasCommunity) loadCommunityData(install);
 }
 
 async function loadSkillSourceCopies(skill) {
@@ -719,6 +801,47 @@ async function loadSkillSourceCopies(skill) {
     }
 }
 
+async function readDetailStats(install) {
+    try {
+        return await window.SkillsDB.getSkillStats(install, { reportFailure: true });
+    } catch {
+        return null;
+    }
+}
+
+// Keep a failed read distinct from an empty page, without changing the
+// default paging or the fallback for other callers of SkillsDB.getComments.
+async function readDetailComments(install) {
+    try {
+        const comments = await window.SkillsDB.getComments(install, undefined, undefined, { reportFailure: true });
+        // Malformed rows must not turn an acknowledged post into a failed post.
+        if (!Array.isArray(comments) || comments.some(row =>
+            typeof row?.content !== 'string' ||
+            (row.rating != null && (!Number.isInteger(row.rating) || row.rating < 1 || row.rating > 5))
+        )) return null;
+        return comments;
+    } catch {
+        return null;
+    }
+}
+
+// undefined = opening stats pending, null = no reliable total. A capped
+// comments page can disprove a total but cannot supply a replacement.
+function updateCommentCount(view, total, comments, posted = false) {
+    const minimum = Math.max(comments?.length || 0, posted ? 1 : 0);
+    view.commentCount = Number.isSafeInteger(total) && total >= minimum ? total : null;
+
+    const display = document.getElementById('comment-count-display');
+    if (!display) return;
+    if (view.commentCount !== null) {
+        display.textContent = `${total} ${total === 1 ? 'comment' : 'comments'}`;
+    } else if (Array.isArray(comments) && (!posted || comments.length)) {
+        display.textContent = `${comments.length} ${comments.length === 1 ? 'comment' : 'comments'} shown`;
+    } else {
+        display.textContent = posted ? 'Comment posted' : 'Comments';
+    }
+}
+
 // Load community data (stats + comments)
 async function loadCommunityData(install) {
     if (!window.SkillsDB) return;
@@ -726,28 +849,27 @@ async function loadCommunityData(install) {
 
     try {
         // Load stats
-        const stats = await window.SkillsDB.getSkillStats(install);
+        const stats = await readDetailStats(install);
         if (view !== communityView) return;
         const likeBtn = document.getElementById('like-btn');
         const likeCount = document.getElementById('like-count');
-        const commentCountDisplay = document.getElementById('comment-count-display');
 
-        if (likeBtn && likeCount && !view.likeUpdated) {
-            likeCount.textContent = stats.likes_count || 0;
+        if (stats && likeBtn && likeCount && !view.likeUpdated) {
+            // An absent tally is not a confirmed public zero.
+            likeCount.textContent = Number.isSafeInteger(stats.likes_count) && stats.likes_count >= 0
+                ? stats.likes_count : '—';
             if (stats.liked) {
                 likeBtn.classList.add('liked');
             }
         }
         // A successful post owns both the count and the comment list from now on.
         if (view.commentsUpdated) return;
-        view.commentCount = Number(stats.comments_count || 0);
-        if (commentCountDisplay) {
-            commentCountDisplay.textContent = `${view.commentCount} comments`;
-        }
+        updateCommentCount(view, stats?.comments_count);
 
         // Load comments
-        const comments = await window.SkillsDB.getComments(install);
+        const comments = await readDetailComments(install);
         if (view !== communityView || view.commentsUpdated) return;
+        updateCommentCount(view, view.commentCount, comments);
         renderComments(comments);
 
     } catch (error) {
@@ -764,24 +886,40 @@ async function handleLike(event) {
     const likeBtn = document.getElementById('like-btn');
     const likeCount = document.getElementById('like-count');
 
-    // Optimistic UI update
-    const wasLiked = likeBtn.classList.contains('liked');
-    likeBtn.classList.toggle('liked');
-    const currentCount = parseInt(likeCount.textContent) || 0;
-    likeCount.textContent = wasLiked ? Math.max(0, currentCount - 1) : currentCount + 1;
-
-    // API call
-    const result = await window.SkillsDB.toggleLike(install);
-    if (result && view === communityView) {
+    if (view.likePending) return;
+    view.likePending = true;
+    const status = document.getElementById('like-status');
+    if (status) status.textContent = 'Updating like…';
+    try {
+        const result = await window.SkillsDB.toggleLike(install);
+        if (view !== communityView) return;
+        if (typeof result?.liked !== 'boolean' || !Number.isSafeInteger(result.count) || result.count < 0) {
+            throw new Error('Unconfirmed like result');
+        }
         view.likeUpdated = true;
-        likeCount.textContent = result.count;
         likeBtn.classList.toggle('liked', result.liked);
+        // Local storage has no public total. Only a confirmed server zero is a zero.
+        likeCount.textContent = result.localOnly ? '—' : result.count;
+        if (status) status.textContent = result.localOnly
+            ? (result.liked ? 'Liked on this device. Public total unavailable.'
+                : 'Local like removed. Public total unavailable.')
+            : '';
+    } catch {
+        if (view !== communityView) return;
+        view.likeUpdated = true;
+        likeCount.textContent = '—';
+        if (status) status.textContent = 'Could not confirm this change. Reopen the skill to check.';
+    } finally {
+        view.likePending = false;
     }
 }
 
 // Handle rating click
 document.addEventListener('click', (e) => {
-    if (e.target.classList.contains('rating-star')) {
+    if (e.target.classList.contains('clear-rating')) {
+        communityView.rating = 0;
+        updateRatingDisplay(0);
+    } else if (e.target.classList.contains('rating-star')) {
         const rating = parseInt(e.target.dataset.rating);
         communityView.rating = rating;
         updateRatingDisplay(rating);
@@ -792,6 +930,8 @@ function updateRatingDisplay(rating) {
     document.querySelectorAll('.rating-star').forEach((star, index) => {
         star.textContent = index < rating ? '★' : '☆';
         star.classList.toggle('active', index < rating);
+        // All stars through the rating are filled, but only one value is selected.
+        star.setAttribute('aria-pressed', String(index + 1 === rating));
     });
 }
 
@@ -814,6 +954,9 @@ async function handleSubmitComment(event) {
 
     const nickname = draft.nickname.trim() || 'Anonymous';
 
+    const receipt = document.getElementById('comment-post-status');
+    if (receipt) receipt.textContent = '';
+
     // Disable button
     submitBtn.disabled = true;
     submitBtn.textContent = 'Posting...';
@@ -824,6 +967,7 @@ async function handleSubmitComment(event) {
 
         if (result.success) {
             view.commentsUpdated = true;
+            if (receipt) receipt.textContent = 'Comment posted. Refreshing comments…';
             // The form stays editable while posting. Preserve a newer draft.
             if (contentInput.value === draft.content && nicknameInput.value === draft.nickname
                 && view.rating === draft.rating) {
@@ -835,19 +979,22 @@ async function handleSubmitComment(event) {
 
             // If the opening stats are still pending, read the total after the
             // write instead of adding one to a placeholder (or a paged list).
-            const [{ value: comments }, { value: stats }] = await Promise.allSettled([
-                window.SkillsDB.getComments(install),
-                view.commentCount === undefined ? window.SkillsDB.getSkillStats(install) : null
+            const [comments, stats] = await Promise.all([
+                readDetailComments(install),
+                view.commentCount === undefined ? readDetailStats(install) : null
             ]);
             if (view !== communityView) return;
             // A failed refresh must not report the successful post as failed.
-            if (comments) renderComments(comments);
-            const count = view.commentCount === undefined
-                ? Number(stats?.comments_count || 0) : view.commentCount + 1;
-            view.commentCount = Math.max(count, comments?.length || 1);
-            const commentCountDisplay = document.getElementById('comment-count-display');
-            if (commentCountDisplay) {
-                commentCountDisplay.textContent = `${view.commentCount} comments`;
+            const count = view.commentCount === undefined ? stats?.comments_count
+                : view.commentCount === null ? null : view.commentCount + 1;
+            updateCommentCount(view, count, comments, true);
+            renderComments(comments, true);
+            if (receipt) {
+                // A full or stale page may omit a successful write. Match the RPC
+                // ID, not the text: another person can post an identical comment.
+                const missing = result.id && comments?.length
+                    && comments.every(row => row.id && row.id !== result.id);
+                receipt.textContent = missing ? 'Comment posted. It isn’t among the comments shown.' : '';
             }
         } else {
             alert('Failed to post comment. Please try again.');
@@ -863,11 +1010,24 @@ async function handleSubmitComment(event) {
 }
 
 // Render comments
-function renderComments(comments) {
+function renderComments(comments, posted = false) {
     const commentsList = document.getElementById('comments-list');
     if (!commentsList) return;
 
-    if (!comments || comments.length === 0) {
+    if (!Array.isArray(comments) || (posted && comments.length === 0)) {
+        const message = posted
+            ? 'Comment posted. Reopen this skill to refresh the comments.'
+            : 'Could not load comments. Reopen this skill to try again.';
+        commentsList.innerHTML = `<div class="no-comments" role="status">${message}</div>`;
+        return;
+    }
+
+    if (comments.length === 0 && communityView.commentCount > 0) {
+        commentsList.innerHTML = '<div class="no-comments" role="status">No comments returned. Reopen this skill to refresh.</div>';
+        return;
+    }
+
+    if (comments.length === 0) {
         commentsList.innerHTML = '<div class="no-comments">No comments yet. Be the first to share your thoughts!</div>';
         return;
     }
@@ -910,10 +1070,10 @@ function findSimilarSkills(skill, limit = 4) {
             score += tagOverlap * 2;
 
             // Same category
-            if (s.c === category) score += 1;
+            if (category && s.c === category) score += 1;
 
-            // Bonus for stars
-            if (s.r > 0) score += 0.1;
+            // Popularity can break ties, but cannot establish similarity.
+            if (score > 0 && s.r > 0) score += 0.1;
 
             return { skill: s, score };
         })

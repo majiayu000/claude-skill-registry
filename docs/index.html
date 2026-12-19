@@ -163,7 +163,7 @@
                         <option value="name">Name A-Z</option>
                     </select>
                 </label>
-                <button class="filter-toggle" id="filter-toggle" type="button" title="Advanced Filters" aria-controls="advanced-filters">
+                <button class="filter-toggle" id="filter-toggle" type="button" title="Advanced Filters" aria-controls="advanced-filters" aria-expanded="false">
                     <span class="filter-icon" aria-hidden="true"><svg class="ic"><use href="#i-sliders"/></svg></span>
                     <span class="filter-label">Filters</span>
                 </button>
@@ -258,7 +258,7 @@
 
         <!-- Views -->
         <nav class="nav-tabs" id="nav-tabs" aria-label="Views">
-            <button class="nav-tab active" data-view="featured" type="button">
+            <button class="nav-tab active" data-view="featured" type="button" aria-current="true">
                 <span class="tab-label">Featured</span>
             </button>
             <button class="nav-tab" data-view="leaderboard" type="button">
@@ -306,6 +306,7 @@
                     </label>
                 </div>
                 <p id="leaderboard-status" class="leaderboard-status" aria-live="polite"></p>
+                <button id="leaderboard-retry-btn" type="button" class="search-all-btn hidden">Retry ranking</button>
                 <div id="leaderboard-list" class="leaderboard-grid"></div>
             </div>
 
@@ -376,8 +377,8 @@
 
             <div id="empty-state" class="empty-state hidden">
                 <span class="empty-icon" aria-hidden="true"><svg class="ic"><use href="#i-empty"/></svg></span>
-                <h3>No skills found</h3>
-                <p>Try different keywords, clear a filter, or use <strong>Search all</strong> to load the full catalog.</p>
+                <h3 id="empty-search-heading">No skills found</h3>
+                <p id="empty-search-advice">Try different keywords or clear a filter.</p>
             </div>
         </div>
 

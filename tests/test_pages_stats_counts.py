@@ -249,6 +249,27 @@ function check(count, countLabel, chartLabel, first) {
     assert(/<button[^>]*id="stats-tab"[^>]*disabled/.test(html));
     assert.strictEqual(node('stats-tab').disabled, false);
 
+    // Invalid scalar totals must behave like absent values, not displace
+    // highlight-only fallbacks or become page metadata.
+    for (const raw of [true, false, [7], [], -1, 0.5, ' ', '0x10', '1e3', Number.MAX_SAFE_INTEGER + 1]) {
+        state.stats = { unique_repo_count: raw, independent_skill_count: raw, total_plugins: raw };
+        context.updateRegistryCountDisplay();
+        context.updateHeroStats();
+        open('stats');
+        check('1', 'Repositories in highlights', 'Top repositories in highlights', 'team/a');
+        assert.strictEqual(node('stat-total').textContent, '—');
+        assert.strictEqual(node('total-count').textContent, 'skills');
+        assert.strictEqual(node('hero-stat-plugins').textContent, '—');
+    }
+    state.stats = { independent_skill_count: ' 13 ', unique_repo_count: '0', total_plugins: 0 };
+    context.updateRegistryCountDisplay();
+    context.updateHeroStats();
+    open('stats');
+    assert.strictEqual(node('stat-total').textContent, '13');
+    assert.strictEqual(node('total-count').textContent, '13');
+    assert.strictEqual(node('hero-stat-plugins').textContent, '0');
+    check('0', 'Repositories', 'Top repositories in highlights', 'team/a');
+
     state.stats = { unique_repo_count: 0 };
     open('stats');
     check('0', 'Repositories', 'Top repositories in highlights', 'team/a');

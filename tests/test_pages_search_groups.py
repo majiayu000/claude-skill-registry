@@ -154,6 +154,20 @@ vm.runInContext(app.replace(/\ninit\(\);\s*$/, ''), context);
     assert.deepStrictEqual(await suggestions([selected, ...copies]), []);
     assert(!node('modal-body').innerHTML.includes('Similar skills'));
 
+    // Popularity breaks ties, but is not evidence of a related skill.
+    const unrelated = { ...selected, i: 'acme/popular', canonical_id: 'x', c: 'ops', g: ['deploy'], r: 5000 };
+    assert.deepStrictEqual(await suggestions([selected, unrelated]), []);
+    assert(!node('modal-body').innerHTML.includes('Similar skills'));
+    // Two missing category values are not a match either.
+    assert.deepStrictEqual(await suggestions([
+        { ...selected, c: undefined }, { ...unrelated, c: undefined, r: 0 },
+    ]), []);
+    const byTag = { ...unrelated, i: 'acme/tag', canonical_id: 'y', g: ['lint'], r: 0 };
+    const starred = { ...byTag, i: 'acme/starred', canonical_id: 'z', r: 1 };
+    assert.deepStrictEqual(await suggestions([selected, unrelated, byTag, starred, others[4]]), [
+        ['acme/starred', 'main'], ['acme/tag', 'main'], ['acme/category', 'main'],
+    ]);
+
     // Preserve individual sources when an older artifact has no group IDs.
     const legacy = { ...selected, canonical_id: undefined };
     assert.deepStrictEqual(await suggestions([

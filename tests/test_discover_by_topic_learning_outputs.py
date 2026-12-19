@@ -792,7 +792,7 @@ def test_incomplete_repo_search_reads_complete_default_branch_tree(monkeypatch, 
     ]
 
 
-def truncated_tree_discovery(monkeypatch, trees, *, branch="feature/skills"):
+def truncated_tree_discovery(monkeypatch, trees, *, branch="feature/skills", hint_size=1):
     """Provide only API fixtures; unexpected requests fail the test."""
     module = load_module()
     discovery = module.GitHubTopicDiscovery(request_delay=0)
@@ -805,14 +805,13 @@ def truncated_tree_discovery(monkeypatch, trees, *, branch="feature/skills"):
             raise module.IncompleteDiscoveryResults("incomplete index")
         if url == f"{module.GITHUB_API}/repos/acme/demo":
             return {"default_branch": branch}
-        if params == {"recursive": "1"}:
-            assert url.endswith("/" + module.quote(branch, safe=""))
-            # This partial hit must never leak into the complete inventory.
-            return {"sha": "root", "truncated": True,
-                    "tree": [{"type": "blob", "path": "partial/SKILL.md"}]}
-        assert params is None, "Even recursive=0 or false enables GitHub recursion"
         sha = url.rsplit("/", 1)[-1]
-        payload = trees[sha]
+        if params == {"recursive": "1"} and sha == module.quote(branch, safe=""):
+            # These partial hits must never leak into the complete inventory.
+            return {"sha": "root", "truncated": True,
+                    "tree": [{"type": "blob", "path": "partial/SKILL.md"}] * hint_size}
+        assert params is None or params == {"recursive": "1"}
+        payload = trees[(sha, "recursive")] if params else trees[sha]
         if isinstance(payload, Exception):
             raise payload
         return payload
@@ -847,6 +846,73 @@ def test_truncated_recursive_tree_walk_preserves_repeated_subtree_paths(monkeypa
     ]
     tree_calls = [(url.rsplit("/", 1)[-1], params) for url, params in calls[3:]]
     assert sorted(tree_calls) == [("leaf", None), ("root", None), ("shared", None)]
+
+
+def test_large_truncated_tree_uses_complete_immutable_subtrees(monkeypatch):
+    nested = [
+        {"type": "tree", "path": f"dir-{i}", "sha": f"leaf-{i}"}
+        for i in range(1200)
+    ]
+    trees = {
+        "root": tree_payload(
+            "root",
+            {"type": "tree", "path": "a", "sha": "large"},
+            {"type": "tree", "path": "b", "sha": "large"},
+            {"type": "blob", "path": "SKILL.md"},
+        ),
+        ("large", "recursive"): tree_payload(
+            "large", *nested,
+            {"type": "blob", "path": "dir-0/SKILL.md"},
+            {"type": "blob", "path": "dir-1199/skill.md"},
+            {"type": "blob", "path": "dir-1199/SKILL.md.bak"},
+            {"type": "commit", "path": "external", "sha": "submodule"},
+        ),
+    }
+    _, discovery, calls = truncated_tree_discovery(monkeypatch, trees, hint_size=1000)
+    assert [s["path"] for s in discovery.get_skill_files_from_repo("acme/demo")] == [
+        "SKILL.md", "a/dir-0/SKILL.md", "a/dir-1199/skill.md",
+        "b/dir-0/SKILL.md", "b/dir-1199/skill.md",
+    ]
+    assert [(url.rsplit("/", 1)[-1], params) for url, params in calls[3:]] == [
+        ("root", None), ("large", {"recursive": "1"}),
+    ]
+
+
+@pytest.mark.parametrize("limit", [3, 4])
+def test_large_subtree_fallback_counts_discarded_requests(monkeypatch, limit):
+    trees = {
+        "root": tree_payload("root", {"type": "tree", "path": "a", "sha": "large"}),
+        ("large", "recursive"): {"sha": "large", "truncated": True,
+                                  "tree": [{"type": "blob", "path": "partial/SKILL.md"}]},
+        "large": tree_payload("large", {"type": "tree", "path": "nested", "sha": "leaf"}),
+        ("leaf", "recursive"): tree_payload("leaf", {"type": "blob", "path": "SKILL.md"}),
+    }
+    module, discovery, calls = truncated_tree_discovery(monkeypatch, trees, hint_size=1000)
+    monkeypatch.setattr(module, "MAX_TREE_REQUESTS", limit)
+    if limit == 3:
+        with pytest.raises(RuntimeError, match="tree request limit exceeded"):
+            discovery.get_skill_files_from_repo("acme/demo")
+    else:
+        assert [s["path"] for s in discovery.get_skill_files_from_repo("acme/demo")] == [
+            "a/nested/SKILL.md",
+        ]
+    assert len(calls[3:]) == limit
+
+
+@pytest.mark.parametrize("payload", [
+    tree_payload("different", {"type": "blob", "path": "SKILL.md"}),
+    tree_payload("large", {"type": "blob", "path": "bad/../SKILL.md"}),
+    tree_payload("large", {"type": "blob", "path": "nested//SKILL.md"}),
+    tree_payload("large", {"type": "blob", "path": "SKILL.md"}, {"type": "blob", "path": "SKILL.md"}),
+])
+def test_large_subtree_rejects_untrusted_listings(monkeypatch, payload):
+    trees = {
+        "root": tree_payload("root", {"type": "tree", "path": "a", "sha": "large"}),
+        ("large", "recursive"): payload,
+    }
+    _, discovery, _ = truncated_tree_discovery(monkeypatch, trees, hint_size=1000)
+    with pytest.raises(RuntimeError, match="cannot complete repository discovery"):
+        discovery.get_skill_files_from_repo("acme/demo")
 
 
 def test_truncated_recursive_tree_can_prove_empty_inventory(monkeypatch):

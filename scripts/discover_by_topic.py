@@ -390,15 +390,31 @@ class GitHubTopicDiscovery:
         logger.info(f"Total discovered: {len(self.discovered_repos)} repositories")
         return list(self.discovered_repos)
 
-    def _walk_tree_skill_paths(self, repo, root_sha):
-        """Enumerate a truncated snapshot by immutable, nonrecursive tree SHAs."""
+    def _walk_tree_skill_paths(self, repo, root_sha, *, large_snapshot=False):
+        """Enumerate a truncated snapshot by immutable subtree SHAs."""
         pending = [("", root_sha, frozenset())]
         cache = {}
         paths = []
+        requests_used = 0
         expanded_entries = 0
 
         def incomplete(reason):
             return RuntimeError(f"{reason} for {repo}; cannot complete repository discovery")
+
+        def fetch_tree(sha, recursive=False):
+            nonlocal requests_used
+            self._check_budget()
+            if requests_used >= MAX_TREE_REQUESTS:
+                raise incomplete("GitHub tree request limit exceeded")
+            requests_used += 1
+            url = f"{GITHUB_API}/repos/{repo}/git/trees/{quote(sha, safe='')}"
+            # Omit recursive entirely for a direct listing: even recursive=0 enables it.
+            tree = self._request(url, {"recursive": "1"}) if recursive else self._request(url)
+            if (not isinstance(tree, dict) or tree.get("sha") != sha
+                    or (tree.get("truncated") is not True and tree.get("truncated") is not False)
+                    or not isinstance(tree.get("tree"), list)):
+                raise incomplete("GitHub returned an incomplete or malformed subtree")
+            return tree
 
         while pending:
             self._check_budget()
@@ -406,35 +422,43 @@ class GitHubTopicDiscovery:
             if sha in ancestors:
                 raise incomplete("GitHub tree ancestry cycle")
             if sha not in cache:
-                if len(cache) >= MAX_TREE_REQUESTS:
-                    raise incomplete("GitHub tree request limit exceeded")
-                # Omit recursive entirely: even recursive=0 enables recursion.
-                tree = self._request(f"{GITHUB_API}/repos/{repo}/git/trees/{quote(sha, safe='')}")
-                if (not isinstance(tree, dict) or tree.get("sha") != sha
-                        or tree.get("truncated") is not False
-                        or not isinstance(tree.get("tree"), list)):
+                # The root recursive result is already known to be truncated.
+                # A large snapshot may still fit in whole child subtrees. Cache
+                # complete responses by SHA; never use entries from truncated ones.
+                recursive = large_snapshot and bool(prefix)
+                tree = fetch_tree(sha, recursive=recursive)
+                if recursive and tree["truncated"]:
+                    recursive = False
+                    tree = fetch_tree(sha)
+                if tree["truncated"]:
                     raise incomplete("GitHub returned an incomplete or malformed subtree")
-                cache[sha] = tree["tree"]
-            entries = cache[sha]
-            # A SHA can be mounted at multiple paths. Reuse the response, but count
-            # and expand each occurrence so neither files nor work are hidden.
+                cache[sha] = (recursive, tree["tree"])
+            recursive, entries = cache[sha]
+            # A SHA may be mounted at more than one path. Each occurrence still
+            # counts toward expansion and needs its own correctly prefixed paths.
             expanded_entries += len(entries)
             if expanded_entries > MAX_TREE_ENTRIES:
                 raise incomplete("GitHub tree expanded entry limit exceeded")
             child_ancestors = ancestors | {sha}
+            seen = set()
             for entry in entries:
                 self._check_budget()
-                if (not isinstance(entry, dict)
-                        or not isinstance(entry.get("path"), str)
-                        or not entry["path"] or "/" in entry["path"]
+                rel = entry.get("path") if isinstance(entry, dict) else None
+                if (not isinstance(rel, str) or not rel
+                        or any(part in {"", ".", ".."} for part in rel.split("/"))
+                        or (not recursive and "/" in rel) or rel in seen
                         or entry.get("type") not in {"blob", "tree", "commit"}):
                     raise incomplete("GitHub returned a malformed subtree entry")
-                path = prefix + entry["path"]
+                seen.add(rel)
+                path = prefix + rel
                 if entry["type"] == "tree":
                     child_sha = entry.get("sha")
                     if not isinstance(child_sha, str) or not child_sha:
                         raise incomplete("GitHub returned a subtree without a SHA")
-                    pending.append((path + "/", child_sha, child_ancestors))
+                    if child_sha in child_ancestors:
+                        raise incomplete("GitHub tree ancestry cycle")
+                    if not recursive:
+                        pending.append((path + "/", child_sha, child_ancestors))
                 elif entry["type"] == "blob" and self._is_skill_md_path(path):
                     paths.append(path)
         return sorted(paths)
@@ -476,7 +500,12 @@ class GitHubTopicDiscovery:
                 root_sha = tree.get("sha")
                 if not isinstance(root_sha, str) or not root_sha:
                     raise RuntimeError(f"GitHub returned a truncated tree without a root SHA for {repo}; cannot complete repository discovery") from None
-                paths = self._walk_tree_skill_paths(repo, root_sha)
+                # The already-returned partial entry count is only a cost hint.
+                # The inventory always comes from complete listings of immutable SHAs.
+                hint = tree.get("tree")
+                paths = self._walk_tree_skill_paths(
+                    repo, root_sha, large_snapshot=isinstance(hint, list) and len(hint) >= MAX_TREE_REQUESTS
+                )
             elif tree["truncated"] is not False:
                 raise RuntimeError(f"GitHub returned a truncated tree for {repo}; cannot complete repository discovery") from None
             else:

@@ -108,6 +108,38 @@ function checkKeyboardShortcuts() {
     assert(node('modal-body').innerHTML.includes('acme/highlighted'));
     assert(!press(comment, '/'));
     assert(!press(node('modal-close'), '/'), 'shortcuts must not move focus behind the modal');
+    // Check both edges and simulate a pending post without reopening the modal.
+    function stop(extra = {}) {
+        return {
+            ...element(), tabIndex: 0, matches: s => s === ':disabled' && !!extra.disabled,
+            closest: s => s === '[inert]' && !!extra.inert,
+            getClientRects: () => extra.hidden ? [] : [{}],
+            focus() { context.document.activeElement = this; }, ...extra
+        };
+    }
+    const close = stop(), guide = stop(), draft = stop(), posting = {}, submit = stop(posting);
+    context.window.getComputedStyle = el => ({ visibility: el.visibility || 'visible' });
+    modal.querySelectorAll = () => [
+        close, guide, draft, submit, stop({ tabIndex: -1 }),
+        stop({ hidden: true }), stop({ inert: true }), stop({ visibility: 'hidden' })
+    ];
+    assert(press(close, 'Tab', { shiftKey: true }));
+    assert.strictEqual(context.document.activeElement, submit);
+    assert(press(submit, 'Tab'));
+    assert.strictEqual(context.document.activeElement, close);
+    assert(!press(guide, 'Tab'));
+    assert(!press(draft, 'Tab'));
+    posting.disabled = true;
+    assert(press(draft, 'Tab'));
+    assert.strictEqual(context.document.activeElement, close);
+    assert(press(close, 'Tab', { shiftKey: true }));
+    assert.strictEqual(context.document.activeElement, draft);
+    assert(!press(close, 'Tab', { ctrlKey: true, shiftKey: true }));
+    assert(press(page, 'Tab'));
+    assert.strictEqual(context.document.activeElement, close);
+    delete modal.querySelectorAll;
+    delete context.window.getComputedStyle;
+
     press(comment, 'Escape', { isComposing: true });
     assert(!modal.classList.contains('hidden'));
     press(comment, 'Escape');
@@ -115,8 +147,47 @@ function checkKeyboardShortcuts() {
     assert(press(page, '/'));
     assert.strictEqual(context.document.activeElement, search);
 }
+async function checkDetailTriggers() {
+    reset();
+    const modal = node('skill-modal'), close = node('modal-close'), search = node('search-input');
+    const [item] = vm.runInContext('state.index.s', context);
+    item.u = '/guide';
+    item.n = 'A & "B"';
+    vm.runInContext('state.index.s.push({n: "Related", i: "acme/other", c: "dev", r: 5})', context);
+    const featured = { name: item.n, install: item.i, category: item.c, stars: item.r };
+    const trigger = { isConnected: true, focus() { context.document.activeElement = this; } };
+    close.focus = () => { context.document.activeElement = close; };
+    const card = { dataset: { install: item.i }, querySelector: s => s === '.skill-details' ? trigger : null };
+    const html = context.createSkillCard(item);
+    assert(html.includes('href="/guide" onclick="event.stopPropagation()"'));
+    for (const source of [html, context.createSkillCard(featured, true), context.createLeaderboardCard(item, 1)]) {
+        assert.strictEqual((source.match(/class="skill-details"/g) || []).length, 1);
+        assert(source.includes('<button type="button" class="skill-details" aria-haspopup="dialog" aria-controls="skill-modal" aria-label="Details for A &amp; &quot;B&quot;">Details</button>'));
+        assert.strictEqual((source.match(/onclick="showSkillDetail\(this\)"/g) || []).length, 1);
+    }
+
+    trigger.focus();
+    await context.showSkillDetail(card);
+    assert.strictEqual(context.document.activeElement, close);
+    assert(node('modal-body').innerHTML.includes('<button type="button" aria-controls="skill-modal" class="similar-card" data-install="acme/other"'));
+    const related = element();
+    related.classList.add('similar-card');
+    related.dataset.install = 'acme/other';
+    context.document.activeElement = related;
+    await context.showSkillDetail(related);
+    assert.strictEqual(context.document.activeElement, close);
+    close.listeners.click();
+    assert.strictEqual(context.document.activeElement, trigger);
+
+    await context.showSkillDetail(card);
+    trigger.isConnected = false;
+    keyHandlers.forEach(handle => handle({ key: 'Escape', target: close }));
+    assert.strictEqual(context.document.activeElement, search);
+    assert(modal.classList.contains('hidden'));
+}
 (async () => {
     checkKeyboardShortcuts();
+    await checkDetailTriggers();
     reset();
     context.search('highlighted');
     assert.strictEqual(loads, 0, 'a highlighted match should not download the full catalog');
@@ -352,10 +423,34 @@ function checkKeyboardShortcuts() {
     assert.match(node('result-count').textContent, /Searching/);
     assert.deepStrictEqual(scanned, []);
     assert.strictEqual(resumes.length, 2);
+    const area = node('search-results');
+    const body = context.document.body = element();
+    let markup = area.innerHTML, card, heart;
+    function paint(html) {
+        markup = html;
+        if (context.document.activeElement === heart) context.document.activeElement = body;
+        assert(html.includes('data-install="owner/second"'));
+        card = {...element(), dataset: { install: 'owner/second', branch: 'main' }};
+        heart = {...element(), closest: selector => selector === '.skill-card' ? card : null,
+            getAttribute: () => null, focus: () => { context.document.activeElement = heart; }};
+        card.querySelector = selector => selector === 'button.favorite-btn' ? heart : null;
+    }
+    paint(markup);
+    Object.defineProperty(area, 'innerHTML', { configurable: true, get: () => markup, set: paint });
+    area.contains = target => target === card || target === heart;
+    area.querySelectorAll = selector => selector === '.skill-card' ? [card] : [];
+    const focusedPreview = heart;
+    focusedPreview.focus();
     const resumeOld = resumes.shift();
     const latest = context.waitForSearchCompletion();
     while (resumes.length) { resumes.shift()(); await settle(); }
     assert.strictEqual(await latest, true);
+    assert.notStrictEqual(heart, focusedPreview);
+    assert.strictEqual(context.document.activeElement, heart, 'focus follows the reranked skill');
+    delete area.innerHTML;
+    area.innerHTML = markup;
+    delete area.contains;
+    delete area.querySelectorAll;
     assert.strictEqual(names(), 'best,second,second-copy');
     assert.strictEqual(node('result-count').textContent, '3 results');
     resumeOld();
@@ -402,6 +497,43 @@ function checkKeyboardShortcuts() {
         assert(accepts({ d: q.slice(-32) }));
         assert(!accepts({ n: 'unrelated' }));
     }
+
+    // Expanding the literal-name preview should survive its final ranking.
+    reset();
+    change('sort-filter', 'relevance');
+    context.scheduler = { postTask: () => new Promise(resolve => resumes.push(resolve)) };
+    const hits = Array.from({ length: 65 }, (_, i) => skill('page' + i, 0.2));
+    const paged = [...hits, ...Array.from({ length: 447 }, (_, i) => skill('unused' + i, 1)),
+        skill('bonus', 0.1, { d: 'page' })];
+    const expanding = context.activateFullSearch();
+    finish({ s: paged, isLite: false, t: paged.length });
+    await expanding;
+    const cards = () => Array.from(node('search-results').innerHTML.matchAll(
+        /class="skill-card" data-install="([^"]+)"/g), match => match[1]);
+    const more = () => node('load-more-btn').listeners.click({ type: 'click' });
+    const submit = () => node('search-input').listeners.keydown({ key: 'Enter', target: { value: 'page' } });
+    submit();
+    assert.strictEqual(cards().length, 20);
+    more();
+    resumes.shift()();
+    await settle();
+    more();
+    assert.deepStrictEqual(cards(), hits.slice(0, 60).map(item => item.i));
+    resumes.shift()();
+    assert.strictEqual(await context.waitForSearchCompletion(), true);
+    const ranked = ['owner/bonus', ...hits.map(item => item.i)];
+    assert.deepStrictEqual(cards(), ranked.slice(0, 60));
+    assert(!node('load-more').classList.contains('hidden'));
+    more();
+    assert.deepStrictEqual(cards(), ranked);
+    assert(node('load-more').classList.contains('hidden'));
+
+    // A fresh scan does not inherit the previous expansion.
+    submit();
+    assert.strictEqual(cards().length, 20);
+    while (resumes.length) { resumes.shift()(); await settle(); }
+    assert.strictEqual(await context.waitForSearchCompletion(), true);
+    assert.deepStrictEqual(cards(), ranked.slice(0, 20));
 })().catch(error => { console.error(error); process.exitCode = 1; });
 """], cwd=ROOT, capture_output=True, text=True, check=False)
     assert result.returncode == 0, result.stderr

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T12:00:25.984929Z",
-  "total_count": 1869,
+  "updated_at": "2026-12-19T13:25:48.780018Z",
+  "total_count": 1870,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11191,36 +11191,38 @@
       "repo": "jackpas23/pitstop",
       "branch": "main",
       "relative_path": "skills/pitstop-brief/SKILL.md",
-      "commit_sha": "d8bc737b2e35c386d55121dfb595e18363938693",
       "updated_at": "2026-12-19T12:00:17.816132Z"
     },
     "NikitaPichuev/chainfold-cli:skills/chainfold-network-check": {
       "repo": "NikitaPichuev/chainfold-cli",
       "branch": "main",
       "relative_path": "skills/chainfold-network-check/SKILL.md",
-      "commit_sha": "08249f367fce7c946c817ba1ddee6c392112f20a",
       "updated_at": "2026-12-19T12:00:18.267454Z"
     },
     "NikitaPichuev/hourloom-cli:skills/hourloom-meeting-window": {
       "repo": "NikitaPichuev/hourloom-cli",
       "branch": "main",
       "relative_path": "skills/hourloom-meeting-window/SKILL.md",
-      "commit_sha": "60fa050c189da9d3a73387059fd55af6490457c9",
       "updated_at": "2026-12-19T12:00:18.279797Z"
     },
     "cherry-nft/shuffle-social-calendar:name:shuffle-social-calendar": {
       "repo": "cherry-nft/shuffle-social-calendar",
       "branch": "main",
       "relative_path": "SKILL.md",
-      "commit_sha": "2ae61e6ce60f8e50717c902cab41d8dea73d66f2",
       "updated_at": "2026-12-19T12:00:19.357759Z"
     },
     "Xyzophic/spec-probe:integrations/agents/spec-probe": {
       "repo": "Xyzophic/spec-probe",
       "branch": "main",
       "relative_path": "integrations/agents/spec-probe/SKILL.md",
-      "commit_sha": "80ab1597688d3fc2f1d2acce02d2725c86dc6386",
       "updated_at": "2026-12-19T12:00:19.759581Z"
+    },
+    "mrjeeves/AllMyStuff:skills/allmystuff": {
+      "repo": "mrjeeves/AllMyStuff",
+      "branch": "main",
+      "relative_path": "skills/allmystuff/SKILL.md",
+      "commit_sha": "99ada2887fb6d84e073fa1ad7a7a233fa97c228f",
+      "updated_at": "2026-12-19T13:25:38.705302Z"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T11:23:50.730205Z",
+  "updated_at": "2026-12-19T13:30:36.620615Z",
   "count": 100,
   "skills": [
     {
@@ -414,8 +414,7 @@
       ],
       "canonical_id": "qns_vcaozntk0zqcaqx3wfnubfl0asc6hf02z26hiqk",
       "copies": 2,
-      "is_canonical": true,
-      "u": "skills/fact-check-d152192ec879/"
+      "is_canonical": true
     },
     {
       "name": "resource-curator",
@@ -500,8 +499,7 @@
       ],
       "canonical_id": "ydqw8zfs1bjiovehpaphv5nosjsuk_xaqk6zyehyhy8",
       "copies": 2,
-      "is_canonical": true,
-      "u": "skills/write-concept-8901216673c9/"
+      "is_canonical": true
     },
     {
       "name": "claude-opus-4-5-migration",
@@ -2054,7 +2052,7 @@
         "Claude Code"
       ],
       "canonical_id": "0uogss1djcxkk3yeodqtnte6-cambf4hialvpvz0ega",
-      "copies": 92,
+      "copies": 93,
       "is_canonical": true,
       "u": "skills/internal-comms-75ef6b7c1d3a/"
     },
@@ -2178,7 +2176,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 123,
+      "copies": 124,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },

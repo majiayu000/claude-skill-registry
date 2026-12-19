@@ -3881,14 +3881,6 @@
    "digest": "sha256:a9583a290a3b29a78342d2f2b46d1951eb8b57d57b2934bb3f1d7a2e59b2d7da",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "3ohvppw8vkslvl8zwsyo7vudtsfygzkggchhh5job48": {
-   "status": "ambiguous",
-   "archive_path": "other/skill-8eeth0ven-skillfit/SKILL.md",
-   "repo": "8eeth0ven/skillfit",
-   "branch": "main",
-   "digest": "sha256:3171ffa47caf8494b2764965214959057c1e52ca55193d9f06a388f0377f56f3",
-   "checked_at": "2026-12-13T19:40:01+00:00"
-  },
   "3p_ijm3tvlz4_pgqppmrwhbzmhmgquhc7wgy4cf1klw": {
    "status": "bundled_files",
    "path": ".claude/skills/setup-pre-commit/SKILL.md",
@@ -6819,14 +6811,6 @@
    "name": "eval",
    "description": "Evaluate and rank agent results by metric or LLM judge for an AgentHub session."
   },
-  "7hfh1iuvemdl97ybnvfolix6vn6xd2-dpv1ribd-0wk": {
-   "status": "ambiguous",
-   "archive_path": "bash/worker-id-2-old-one/SKILL.md",
-   "repo": "id-2/old-one",
-   "branch": "main",
-   "digest": "sha256:bb46b31f275a7ec4006d43bba9bf5d0e05955c846a3b58e66b82dc930ac0ac70",
-   "checked_at": "2026-12-18T09:05:24+00:00"
-  },
   "7hmifn1u0qtgjiszjf3dcpskdecozxhgnoyrlxuhwzc": {
    "status": "ambiguous",
    "archive_path": "other/mle-workflow-yanacuti1121-yana-ai-2/SKILL.md",
@@ -8044,14 +8028,6 @@
    "digest": "sha256:403ecee4ee6a6814a7fa106a0dc96ad12f5855dc61075675dc51118e2966b00e",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "8sbay-nyphjiawux3at0ftwnrwnuvsmfjoz9uxd_leq": {
-   "status": "upstream_changed",
-   "archive_path": "development/write-plan-lovrozagar-oat-4/SKILL.md",
-   "repo": "lovrozagar/oat",
-   "branch": "main",
-   "digest": "sha256:6a30cd153d0ea44331e6c493b18f31e1c420215cbc361ace2092295df733d178",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "8sebrh5qfnbc7smb1ubsof5eax7bl8nalc7bei9fuao": {
    "status": "upstream_changed",
    "archive_path": "development/gpg-signing/SKILL.md",
@@ -9112,14 +9088,6 @@
    "digest": "sha256:db731ce89be24348561e8474e5a824abe481b002d36acaa568a84b2ce989c0fe",
    "checked_at": "2026-12-15T21:35:39+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
-  },
-  "9xvz0-uhceevqjhbpkextc4ghfrsxoidm6mr-cklz5c": {
-   "status": "tree_truncated",
-   "archive_path": "other/gsap-core-salimipuria-blip-megaskillclaude/SKILL.md",
-   "repo": "salimipuria-blip/MegaSkillClaude",
-   "branch": "main",
-   "digest": "sha256:aa24d1fee674123cb352550ab1be612ad5e02170b4960ebc7fd7d354512f86e4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
   },
   "9yue5busd9xxdx-llx8vyktusyzpyhup6iqp6ahismq": {
    "status": "ambiguous",
@@ -14503,16 +14471,6 @@
    "digest": "sha256:ae1750f715fc99d776f334ade390f913f77ba41335d8db96d3f7a97a7a518959",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "cvqvumh7x-zxeefqdfvslt-k33aaze2urmb1srvecw4": {
-   "status": "bundled_files",
-   "path": ".claude/skills/design/SKILL.md",
-   "archive_path": "design/design-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-   "checked_at": "2026-12-13T19:40:01+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
   "cvurferxkb2p3dth795buhsjktiiydxq7gdszu8_lma": {
    "status": "ambiguous",
    "archive_path": "design/imagen-popey-claude-code-skills/SKILL.md",
@@ -16982,14 +16940,6 @@
    "digest": "sha256:f2f14318547dd689dd617219d115cfc12a4c3a36f4118a9dae0bd717f17b0f09",
    "checked_at": "2026-12-19T13:17:27+00:00"
   },
-  "egzrqpjlu2bbflnxn0gnmjhto-v2hxiuwzizpdkepp4": {
-   "status": "ambiguous",
-   "archive_path": "other/benchmark-yanacuti1121-yana-ai/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:879f43d7fade4d436a62bdd32714ceb52bde7060bcba1e45b7b864d3b209b98d",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "eh2aytrnhmh1roxwnayme0c7wysxzkrsdm-hdgg64cy": {
    "status": "tree_truncated",
    "archive_path": "security/meta-apply-lisresearchgroup-math-rsi/SKILL.md",
@@ -18048,6 +17998,18 @@
    "digest": "sha256:4282b2e73f84ace9af2001b1db842340ea8a2426e938d0d20728182ec61fc0f0",
    "checked_at": "2026-12-15T21:35:39+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
+  },
+  "f4yohymnfr96jvznl1urbneqavbfddfcixuas566kui": {
+   "status": "pinned",
+   "path": "skills/ponytail/SKILL.md",
+   "archive_path": "development/ponytail-zeravrix-all-what-you-need/SKILL.md",
+   "repo": "zeravrix/All-What-You-Need",
+   "branch": "main",
+   "digest": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb",
+   "name": "ponytail",
+   "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra."
   },
   "f5a23-z5h1yz9btlalryeofv5jky3hztpv0c0pxv3gc": {
    "status": "pinned",
@@ -19834,16 +19796,6 @@
    "digest": "sha256:887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
    "checked_at": "2026-12-16T14:19:11+00:00",
    "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
-  },
-  "g4zz2zgmaj4ylldgb5dkeqlilmzl1vzonko5ivry6uo": {
-   "status": "bundled_files",
-   "path": ".claude/skills/ponytail/SKILL.md",
-   "archive_path": "development/ponytail-prabaharshyam-xplaind/SKILL.md",
-   "repo": "prabaharshyam/xplaind",
-   "branch": "main",
-   "digest": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
-   "checked_at": "2026-12-19T10:32:55+00:00",
-   "commit": "8ebe95695b50d5df480aae593cf7e8ef0d53649e"
   },
   "g5bdmm5abijfq91clsfg-ofra6rnklreq04x4jdkwoq": {
    "status": "bundled_files",
@@ -22320,6 +22272,18 @@
    "digest": "sha256:47225646e504717482158eb87f4ec781849b3bad4c6b5f8c087cf808cd43f20d",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4c699a67b804da8208fee5c75a6c52aff122c01a"
+  },
+  "hl22zw93hay9t79u8thn3exwh1m_7cdliobi6objx-g": {
+   "status": "pinned",
+   "path": "skills/gestures/SKILL.md",
+   "archive_path": "design/gestures-anilsoylu-consigliere/SKILL.md",
+   "repo": "anilsoylu/consigliere",
+   "branch": "master",
+   "digest": "sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "e112bcec0e39d0a2b236a5f6d374ff704eb726c1",
+   "name": "gestures",
+   "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\"."
   },
   "hl551eenjgmvsd5nj3ljufjhc6pqqhthwv2tkjafdwc": {
    "status": "upstream_changed",
@@ -26255,6 +26219,18 @@
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "7685eef0a036be8170a3fc80402ebd6e5e945355"
   },
+  "jsyupsvkqr6muhdmta12ivsz3-ibifsmwzywzuhttrg": {
+   "status": "pinned",
+   "path": "skills/storage/affaan-m_ECC/leanrea/SKILL.md",
+   "archive_path": "bash/leanrea/SKILL.md",
+   "repo": "mdnaimul22/human-skills",
+   "branch": "main",
+   "digest": "sha256:2e44922a34d6f3567a1c8621c48058ba553b3fcad322e80ee7caeed63b54d850",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "4f00a3a7022b6680be94fd6d7ba91627f2d56224",
+   "name": "leanrea",
+   "description": "Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference."
+  },
   "jt6iscrziagxqz6c71sbseaw1jyuyfb8bwmlo8byrdc": {
    "status": "ambiguous",
    "archive_path": "development/logistics-exception-management-yanacuti1121-yana-ai/SKILL.md",
@@ -27139,18 +27115,6 @@
    "archive_path": "other/x-api-mhyahya854-ai-second-brain-univ/SKILL.md",
    "digest": "sha256:e36c246b1bb5d78d6201fcbc501c7b698db83d32e09c25ce2400e45422392c96",
    "checked_at": "2026-12-13T12:52:26+00:00"
-  },
-  "kdw6fdysdr22jymksrl10c77vyvhuofoenh6wbcvofc": {
-   "status": "pinned",
-   "path": "skills/cyberstrike/references/WEB/OWASP_WSTG_4.2/wstg-athn-05/SKILL.md",
-   "archive_path": "security/wstg-athn-05-sebastianmkk-artifex/SKILL.md",
-   "repo": "sebastianmkk/ARTIFEX",
-   "branch": "main",
-   "digest": "sha256:73c3cc343f4c9ad71ae0d976e4e66fc18767220ce6fa1e93ff471cefda4a06dc",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432",
-   "name": "wstg-athn-05",
-   "description": "Testing for Vulnerable Remember Password"
   },
   "kdyouggwlwa7eb27qqhzxk5x2e_xgw9a-khyzq7gkcs": {
    "status": "upstream_changed",
@@ -29165,6 +29129,18 @@
    "digest": "sha256:d94f6c69361533edfe57bf6d0c50d419de39520c31ea35f3f7deb39116b62683",
    "checked_at": "2026-12-18T09:05:24+00:00"
   },
+  "lkergeumew2hiitc1lxal8e0mf1hfuvvpxfu6qlzynk": {
+   "status": "pinned",
+   "path": "skills/benchmark/SKILL.md",
+   "archive_path": "performance/benchmark-zeravrix-all-what-you-need/SKILL.md",
+   "repo": "zeravrix/All-What-You-Need",
+   "branch": "main",
+   "digest": "sha256:58e34c3ccf60ee5155e3db74357b73770015a7aad3594649b6758ba8375ab6ff",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb",
+   "name": "benchmark",
+   "description": "Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in git-tracked .ecc/benchmarks JSON. Use when checking page speed, responding to 'it feels slow' reports, verifying launch performance targets, or comparing stack alternatives."
+  },
   "lkj3uqlaaw0yg9fey7rweqo6ec7vjkq8kuyiebcjp1u": {
    "status": "ambiguous",
    "archive_path": "security/negotiation-tdryhf-oo/SKILL.md",
@@ -29778,6 +29754,18 @@
    "branch": "main",
    "digest": "sha256:cc161b7117a060bc57c58adbb164aedb3fd3a2c93fc2ad4d69b9d55f539352a2",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "luwkib2rrucqatiifqzvzsbdrzuy2k9nslffylw_bu4": {
+   "status": "pinned",
+   "path": "skills/storage/affaan-m_ECC/devfleet/SKILL.md",
+   "archive_path": "other/devfleet/SKILL.md",
+   "repo": "mdnaimul22/human-skills",
+   "branch": "main",
+   "digest": "sha256:9c51efcbeb9a9afe7bfe3007f111272f92f6ef734d6b73fc1e006de5f810dde1",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "4f00a3a7022b6680be94fd6d7ba91627f2d56224",
+   "name": "devfleet",
+   "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports."
   },
   "lv-8p2ov00pvnebo1seezq8mhz8pqvousdvie0gg_u0": {
    "status": "bundled_files",
@@ -34764,18 +34752,6 @@
    "digest": "sha256:2bc1d79311701609f372d03e5ad31dc2902dcff6d89dc6d3cbef286abe8430bb",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "oougz3sho2bxurkcxx-y9iiysdnigc5poeudidbhlpq": {
-   "status": "pinned",
-   "path": "skills/cyberstrike/references/WEB/OWASP_WSTG_4.2/wstg-info-08/SKILL.md",
-   "archive_path": "other/wstg-info-08-sebastianmkk-artifex/SKILL.md",
-   "repo": "sebastianmkk/ARTIFEX",
-   "branch": "main",
-   "digest": "sha256:2b3d8823c019039f81f804268224e3ab1558af2dd8c35ed4f835faa3a441bbff",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432",
-   "name": "wstg-info-08",
-   "description": "Fingerprint Web Application Framework"
-  },
   "opowymewhpdgc7rogi6pejsyoqo8bbkcj3b6whk_c8c": {
    "status": "pinned",
    "path": ".claude/skills/iru-pr-description/SKILL.md",
@@ -37264,18 +37240,6 @@
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "b1da357c91ea615277a3d1375a5b97997b0021ee"
   },
-  "q7ai4tcznojywpxyb3wfcriqhvgy2lsru8_2wijyhru": {
-   "status": "pinned",
-   "path": ".vexor-skills/skill/WEB/OWASP_WSTG_4.2/wstg-inpv-17/SKILL.md",
-   "archive_path": "security/wstg-inpv-17-sha25x-vexor/SKILL.md",
-   "repo": "sha25x/vexor",
-   "branch": "main",
-   "digest": "sha256:26a400b72caba70883b678eae0422a44175b78b43497c1b3cd80bd8ca9543836",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
-   "name": "wstg-inpv-17",
-   "description": "Testing for Host Header Injection"
-  },
   "q7gihrdyzdwmfbxzcln0-0pmjdmhc2fk-kwjxtawce4": {
    "status": "pinned",
    "path": "plugins/backend-development/skills/cqrs-implementation/SKILL.md",
@@ -38574,6 +38538,16 @@
    "name": "agentica-sdk",
    "description": "Build Python agents with Agentica SDK - @agentic decorator, spawn(), persistence, MCP integration"
   },
+  "qzigx1mkvag2kjrk8b0std0g0tf2rumfgaa57dtlfre": {
+   "status": "bundled_files",
+   "path": "skills/humanizer/SKILL.md",
+   "archive_path": "writing/humanizer-zeravrix-all-what-you-need/SKILL.md",
+   "repo": "zeravrix/All-What-You-Need",
+   "branch": "main",
+   "digest": "sha256:3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
+  },
   "qzvgdvkyqexjllthrnqrqy4ufc_vpfrjna1r7weqvqg": {
    "status": "bundled_files",
    "path": ".claude/skills/to-questionnaire/SKILL.md",
@@ -39511,6 +39485,16 @@
    "digest": "sha256:c4b69a170bf32f0a7e44643eb1c4093bb4d30b813b7c1f11b15dc8d20e7b27fa",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "rm8fi0fm4izuexxfijwtcoi4rtwud2kirhdovjqneiy": {
+   "status": "bundled_files",
+   "path": "library/design/templates/critique/SKILL.md",
+   "archive_path": "other/critique-nexu-io-openmotion/SKILL.md",
+   "repo": "nexu-io/openmotion",
+   "branch": "main",
+   "digest": "sha256:8727e6489d802edc50746c01a23c0169a2ae517913cb88c9280341ce0c711b71",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "056d8855a794922838407415eeeec470f2392a02"
+  },
   "rmepmucaxtfn3cgfotk06ft9wlulnbdekmdmnnr1644": {
    "status": "bundled_files",
    "path": "skills/security-review/SKILL.md",
@@ -40154,6 +40138,18 @@
    "digest": "sha256:60f254763e3e93a6422319bc0afbd503f4eadb1b976acff8511b2bb07e2880d7",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
+  "rx5yuzs0psutnzakkwhwfu_vvladwpkfwxt9dxddzpk": {
+   "status": "pinned",
+   "path": "skills/storage/affaan-m_ECC/ui-canvas/SKILL.md",
+   "archive_path": "design/ui-canvas/SKILL.md",
+   "repo": "mdnaimul22/human-skills",
+   "branch": "main",
+   "digest": "sha256:858c52297c206a40b4f94e8049df9e6057d67b5e57b6c8cc1f4d15c5ab5abc8b",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "4f00a3a7022b6680be94fd6d7ba91627f2d56224",
+   "name": "ui-canvas",
+   "description": "Preview a UI component mockup in a local browser canvas where the human directly edits it (move, resize, edit text, delete, restyle), switches mobile/desktop/custom viewports, tests it, chats with you, and clicks Save and Finish. You then turn the exported edited markup into the production component. Use before committing or rebuilding a feature just to check a visual change."
+  },
   "rx7bbz6kb_m3bq2cngrs5togxmnjgt09kb1tt5wa2xo": {
    "status": "pinned",
    "path": "skills/botanist/SKILL.md",
@@ -40629,18 +40625,6 @@
    "digest": "sha256:88edc641e4535d4fcda44708e2959155d07830b2cd1f316e21dbe8a946516322",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
-  },
-  "s95ceuml9al8ehdo_635mwc9k-krbzor2rglplxlpeu": {
-   "status": "pinned",
-   "path": "skills/xhs-explore/SKILL.md",
-   "archive_path": "bash/xhs-explore-xinyaoliao93-xiaohongshu-research/SKILL.md",
-   "repo": "xinyaoliao93/xiaohongshu-research-agent",
-   "branch": "main",
-   "digest": "sha256:ec8630e6c62cec66249a39ceeb630ece1c1b3dd5346f9eb6e8ffa7d75547b8d7",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "b354685f0a17f3fcc6d072b511ffa4e342e40db2",
-   "name": "xhs-explore",
-   "description": "小红书内容发现与分析技能。搜索笔记、浏览首页、查看详情、获取用户资料。\n当用户要求搜索小红书、查看笔记详情、浏览首页、查看用户主页时触发。"
   },
   "s9iwnkywvedg9zfpj_5wzqsgh8htz8jlphepsh9oyvu": {
    "status": "bundled_files",
@@ -41388,6 +41372,16 @@
    "commit": "965e0a2823956b4f047e1cb55e4472e1c6ec3a78",
    "name": "speckit-implement",
    "description": "Execute the implementation plan by processing and executing all tasks defined in tasks.md"
+  },
+  "slvc4zz5quta6p2emfgw1dzryrh3gtrspizweu97aw0": {
+   "status": "bundled_files",
+   "path": "skills/gsap-core/SKILL.md",
+   "archive_path": "other/gsap-core-zeravrix-all-what-you-need/SKILL.md",
+   "repo": "zeravrix/All-What-You-Need",
+   "branch": "main",
+   "digest": "sha256:aa24d1fee674123cb352550ab1be612ad5e02170b4960ebc7fd7d354512f86e4",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
   },
   "sm4dbzehhcmf3wbl5zvfq8qyqvo1fgkvbojje-sdd7i": {
    "status": "upstream_unavailable",
@@ -45576,6 +45570,16 @@
    "commit": "451766ceb04a6c93dbf26188b41963c990731462",
    "name": "figure-it-out",
    "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions via show-me-your-work. Use for /figure-it-out, 'figure it out', a large migration, or when no narrower playbook applies."
+  },
+  "uy06hkz3wjq-koii8bxv_zcwqltavbxflweq59a0zgk": {
+   "status": "bundled_files",
+   "path": "library/design/templates/dashboard/SKILL.md",
+   "archive_path": "design/dashboard-nexu-io-openmotion/SKILL.md",
+   "repo": "nexu-io/openmotion",
+   "branch": "main",
+   "digest": "sha256:a05a2cb84f7cb3457003859a08dfe9ae278f3cde32a75977e4a8048c11037a5d",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "056d8855a794922838407415eeeec470f2392a02"
   },
   "uy9mcszs0xdn5luj1pwnq_hqutige-ozfslmu4tikcg": {
    "status": "upstream_changed",
@@ -53309,6 +53313,16 @@
    "branch": "main",
    "digest": "sha256:ab17292519ea5f0d334efcb6cf03ac04b05f76996bd6474067e7b04f96f600d0",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "zo8oqszql3h9ehrwug903hf3qjxf0wdcf332grg0zvg": {
+   "status": "bundled_files",
+   "path": "skills/design/SKILL.md",
+   "archive_path": "design/design-zeravrix-all-what-you-need/SKILL.md",
+   "repo": "zeravrix/All-What-You-Need",
+   "branch": "main",
+   "digest": "sha256:ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
+   "checked_at": "2026-12-19T14:56:43+00:00",
+   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
   },
   "zodj5yrih1dqs7pu548udd9ccohk8bbq3xkutrtsk4i": {
    "status": "upstream_changed",

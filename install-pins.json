@@ -978,16 +978,6 @@
    "name": "iru-java-coverage",
    "description": "/iru-java-coverage [selector] [TargetClass1,...] reports a JVM (Java or Kotlin) project's line coverage per class using JaCoCo or Kover under Maven or Gradle (plus quarkus-jacoco), with the iru-java-test selector syntax; none means the full unit suite. Unit tests only; shows uncovered lines."
   },
-  "0bfxplczhcwsdn_ftpbbiacsyudpmk6f9gryfqrvsls": {
-   "status": "bundled_files",
-   "path": "optional-skills/blockchain/solana/SKILL.md",
-   "archive_path": "other/solana-filewrap-hermes/SKILL.md",
-   "repo": "filewrap/hermes",
-   "branch": "main",
-   "digest": "sha256:d6b383f6932800f9efda0311f51778fed4cac85f788235d30d1745e272f940d0",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "df30fac17df3007a660f9fa6a52b121c1b66c185"
-  },
   "0bhmc3whqpmhy81luljlz-px7ra1bmzb_dlb8kbdv18": {
    "status": "bundled_files",
    "path": "plugins/dev-workflow/skills/kql/SKILL.md",
@@ -1033,6 +1023,18 @@
    "digest": "sha256:acdb318f94624517c8cdb3c925c7a2e8b34c65e8ca02b301777c51eea9f0f73c",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+  },
+  "0dbn6urvzpdwadgi8gthkrethg8uqb6jsclv0tspoiu": {
+   "status": "pinned",
+   "path": "skills/library/okta-attack/SKILL.md",
+   "archive_path": "api/okta-attack-hsigei-forgecli/SKILL.md",
+   "repo": "HSigei/forgeCLI",
+   "branch": "main",
+   "digest": "sha256:f52a55aca18604292d588fe5144bf1c5fed31e3c084c07cf9c15d90be3d3e589",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "7127cb7c92117f392428d4b003d01818622284c3",
+   "name": "okta-attack",
+   "description": "Okta-as-IdP red-team attack chain — tenant discovery, user enumeration (multiple vectors), authentication flow analysis (factors enumeration, push-notification fatigue, SMS bypass), password spray with lockout discipline, Okta-specific phishing primitives (kits, FastPass abuse, OIDC redirect_uri tampering), MFA enumeration, post-compromise admin API surface. Many enterprise orgs use Okta instead of (or alongside) Entra ID. Distinct endpoints, distinct rate-limiting, distinct factor flows. Use when recon shows `<tenant>.okta.com`, `<tenant>.okta-emea.com`, `<tenant>.oktapreview.com`, or autodiscover-style records pointing at Okta IdP."
   },
   "0dlkyonk3-1ymoviwfj7rgazil51xh-b_kr8_yt-35s": {
    "status": "tree_truncated",
@@ -1913,14 +1915,6 @@
    "digest": "sha256:46d34271ee05d3d278e296823069a8988288960626c371a18b76784bcc1db6a1",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "1d1ogihvmasxwnzllpsilqlzrli2b-8oxrtyfzwbyp0": {
-   "status": "upstream_changed",
-   "archive_path": "design/ui-mobile-alinaqi-claude-bootstrap-3/SKILL.md",
-   "repo": "alinaqi/claude-bootstrap",
-   "branch": "main",
-   "digest": "sha256:0769d5d154b52d14f97e099889dd8f3ff7c7763ce9383c53c0c6b5ba03901a9f",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "1dbsk-q2rldhvj53dkzght2dtzp1yxrrys_8muq9osc": {
    "status": "upstream_changed",
    "archive_path": "security/absolute-audit-punkouter27-pofootball/SKILL.md",
@@ -2683,14 +2677,6 @@
    "digest": "sha256:11299c8a170286b24a040e965fc19d74d9d631b32a021678286e4480a24d1408",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "28rhho2mns6jqstvdbggq6pi9f6mkd4ef4gcokyczpo": {
-   "status": "ambiguous",
-   "archive_path": "analysis/sleep-analyzer-huifer-wellally-health-3/SKILL.md",
-   "repo": "huifer/WellAlly-health",
-   "branch": "main",
-   "digest": "sha256:367364c625fa554efc98fe26d6a443fa3763def3cfa49b275ce1e976f9947295",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "2__vb-z2dnsylxmbpen0a7z8r_tmikxosldouxlkqqq": {
    "status": "pinned",
    "path": ".codex/skills/openai-knowledge/SKILL.md",
@@ -3261,6 +3247,18 @@
    "branch": "main",
    "digest": "sha256:1fddf1eb0c1e3c063e2f340fc908e1191470b315622732d070abf13e52af7ca9",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "2qz_8siut-enxijgem-xgmytrxpcbgniiwemmyyt6go": {
+   "status": "pinned",
+   "path": "skills/hack-skills/crlf-injection/SKILL.md",
+   "archive_path": "other/crlf-injection-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:03a3f55658d3d6f17c051764024dfec99074ec23d9a03983ddab5c470620634e",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "crlf-injection",
+   "description": "CRLF injection playbook. Use when user input reaches HTTP response headers, Location redirects, Set-Cookie values, or log files where carriage-return/line-feed characters can split or inject content."
   },
   "2rf72wzjvkvqlmu2ab2hy3wpirg3hcnn9-muxulprwu": {
    "status": "bundled_files",
@@ -4165,6 +4163,16 @@
    "digest": "sha256:190b642924ce0fc28732ac4d2752a84dc85c2948a923aa912f1ca46c38c80768",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "43xuq9qqhn4rbti6lthwcyzgbg6gtj39dyqvljuoirc": {
+   "status": "bundled_files",
+   "path": "skills/ctf-ai-ml/SKILL.md",
+   "archive_path": "ai-ml/ctf-ai-ml-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:5b9911c99ff161de1b584251824b9cccc31c02f6a3e467cae5e503032f55c1a4",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf"
+  },
   "44iry6h3qht3b3gktv9iazivc7-1begeyp1_i4benbo": {
    "status": "upstream_changed",
    "archive_path": "data/validate-mojo-patterns/SKILL.md",
@@ -4172,6 +4180,18 @@
    "branch": "main",
    "digest": "sha256:e5b0f367ee59e00adeb6117fe565a09272c24f52d5f04960e2bff2ae7b04d6b5",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "44pgkmo0w_wg8fdyphegbt8ixeougrm1ajcy08bs1cu": {
+   "status": "pinned",
+   "path": "skills/hack-skills/auth-sec/SKILL.md",
+   "archive_path": "other/auth-sec-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:f960753f76bfcb0dc7014a0214588308d7799c1ed34d9c17f98d594a3e2447ab",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "auth-sec",
+   "description": "Entry P1 category router for authentication and authorization. Use when testing login flows, sessions, object authorization, JWT, OAuth, CORS, CSRF, and enterprise SSO weaknesses before any deeper auth topic skill."
   },
   "44tp2ngqezd21gp2iasmspajxtj8kqlc9omnuojzfv4": {
    "status": "ambiguous",
@@ -5915,6 +5935,16 @@
    "name": "ai-video-generation",
    "description": "Generate AI videos on RunComfy via the `runcomfy` CLI — a smart router across the full video-model catalog: HappyHorse 1.0 (Arena #1, native in-pass audio), Wan-AI Wan 2-7 (open weights, audio-driven lip-sync), ByteDance Seedance v2 / 1-5 / 1-0 (multi-modal cinematic), Kling 3.0 / 2-6, Google Veo 3-1, MiniMax Hailuo 2-3, ByteDance Dreamina 3-0. Covers text-to-video (t2v), image-to-video (i2v), and Veo's video-extend endpoint. The skill picks the right model for the user's intent (Arena-#1 quality, multi-shot character identity, in-pass audio, cinematic motion, fastest path, sub-15s clip, longest duration) and ships each model's documented prompting patterns plus the minimal `runcomfy run` invoke. Triggers on \"generate video\", \"make a video\", \"text to video\", \"t2v\", \"image to video\", \"i2v\", \"animate\", \"AI video\", \"make X move\", \"video from prompt\", \"video from image\", or any explicit ask to produce a video clip from prompt or still."
   },
+  "69weffnmksy97xt-2bnrxmirpkc92vsitatzyqyclzq": {
+   "status": "bundled_files",
+   "path": "plugins/superstacks/skills/diagnosing-bugs/SKILL.md",
+   "archive_path": "other/diagnosing-bugs-kunanonj-superstacks/SKILL.md",
+   "repo": "KunanonJ/superstacks",
+   "branch": "main",
+   "digest": "sha256:3cc67527b27218066fdce7754a7c9b8e1017714408b173ce5b9a1f0f1d19644e",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "d55f3debbd10a91cb6e2ba5d8a2328e2feec8293"
+  },
   "69wzw4au1crj0ywvl8ryoehqx6anp3xpvrgj_ypxsfk": {
    "status": "upstream_changed",
    "archive_path": "devops/aws-serverless-davila7-claude-code-template/SKILL.md",
@@ -7656,6 +7686,18 @@
    "branch": "main",
    "digest": "sha256:c5fc21ea3439043089bb4a1659748241f708212b376396e402d76b051b675c6d",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "8emlt-x8excbniesms0c34tr3pfcwuiims6ghoucl2k": {
+   "status": "pinned",
+   "path": "skills/hack-skills/open-redirect/SKILL.md",
+   "archive_path": "development/open-redirect-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:ff08ad872fa5d3ee6de92d53bfc5164769bbe8204aaafa3d6d9226288ef825bc",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "open-redirect",
+   "description": "Open redirect playbook. Use when URL parameters, form actions, or JavaScript sinks control navigation targets and may redirect users to attacker-controlled destinations."
   },
   "8es0w7x8zgk4rglzahjsdtw7jilbginwn70k6f9-hci": {
    "status": "upstream_changed",
@@ -9809,14 +9851,6 @@
    "digest": "sha256:9bba755285a4c9ad72a4a41b9c7baef6fb516d329c0b44ed0573715f4479b906",
    "checked_at": "2026-12-16T14:19:11+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
-  },
-  "_zucauokrlgdafm7dsrksfblgltrgdec-fykewiqjoy": {
-   "status": "upstream_changed",
-   "archive_path": "other/speckit-git-remote-pathableai-org-pre-ets-2/SKILL.md",
-   "repo": "PathableAI-org/Pre-ETS",
-   "branch": "main",
-   "digest": "sha256:533b18675d7a06f4bd16b72eebb7d00fce0bde70bf0a7d4aa7b0af9c89f16217",
-   "checked_at": "2026-12-14T10:01:32+00:00"
   },
   "a0fwzaymbmiwxeasu-mpbazdzpivfzgnfqswc7ckghi": {
    "status": "bundled_files",
@@ -12709,6 +12743,18 @@
    "digest": "sha256:7b7469831b15347e2bfc90efb357629a73d76bf2218c31b0f6c47f31b5a6e7ab",
    "checked_at": "2026-12-19T10:32:55+00:00"
   },
+  "bohh5q4sfh8d6dkarg14jbbqk3mvn3oo1tbhpubsplm": {
+   "status": "pinned",
+   "path": "skills/hack-skills/type-juggling/SKILL.md",
+   "archive_path": "other/type-juggling-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:b8da531733cb205c89b73599229c83ffa7f0aa4e49cd8a02347402e4f3962a18",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "type-juggling",
+   "description": "PHP type juggling and weak comparison (`==`) bypass. Use when authentication, HMAC/signature checks, or token validation uses loose equality, numeric coercion, or hash comparisons without strict types — common in legacy PHP and CTF-style code paths."
+  },
   "bomzvqb6dshyxf_ho7i8okz4vnvj8xzcwpdmxwgglpc": {
    "status": "bundled_files",
    "path": ".agent/.agent/skills/python-pro/SKILL.md",
@@ -13399,13 +13445,6 @@
    "digest": "sha256:a619c4088e1be6f6feaa5838c63ff8c4381fa21b4adee2a9276aa61464f3a034",
    "checked_at": "2026-12-19T13:17:27+00:00"
   },
-  "c8ml-xhiyl_9yhrhsmgydboyowpniuhk55biepmrbwq": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "security/security-reviewer-u9401066-rootcause-mcp/SKILL.md",
-   "digest": "sha256:4e0adcee3b138ece72164e0310b088f419377d46db97c5d0270e2d82fb9689a6",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "c8texqde2eehhfeldp19qsbiemtwqvh2l61z84phefk": {
    "status": "pinned",
    "path": "skills/principle-experience-first/SKILL.md",
@@ -13868,6 +13907,14 @@
    "commit": "4599906d528ba18d5780200bd09bc42ec379b81f",
    "name": "how",
    "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
+  },
+  "chpw6ubs2wkfwnbsd0bgo6qtyxeei4_00-p7ge4j1ie": {
+   "status": "ambiguous",
+   "archive_path": "other/seo-sitemap-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:798af6bba3e54dee1408257c9cff015581001a20188f69bae6f17d2a06b75c29",
+   "checked_at": "2026-12-20T11:56:54+00:00"
   },
   "chqsm3k7kkhnueo-6qngmknli4q6dn5uxmx2rbm8bgw": {
    "status": "upstream_changed",
@@ -14598,18 +14645,6 @@
    "commit": "78e0419f4440bcb43bc80127e174ecf5adef1753",
    "name": "deal-desk",
    "description": "Use to manage pricing, packaging, and approval workflows for renewal negotiations."
-  },
-  "cyozyi6sdtdc3ns2_qraok-1iaxv2dpox_t2p8eprao": {
-   "status": "pinned",
-   "path": ".claude/skills/tldr-overview/SKILL.md",
-   "archive_path": "data/tldr-overview/SKILL.md",
-   "repo": "parcadei/Continuous-Claude-v3",
-   "branch": "main",
-   "digest": "sha256:f3f07ad21a359c76b689a2aff68fd20c3465f4a1dd69085427a67336b0c25222",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "d07ff4b06b62f43771bc0c927d0211b734d6149e",
-   "name": "tldr-overview",
-   "description": "Get a token-efficient overview of any project using the TLDR stack"
   },
   "cyt2cbcbybkrmfaxgdflwz7x0jvasptc8qdud_ql_ss": {
    "status": "ambiguous",
@@ -15978,6 +16013,18 @@
    "digest": "sha256:e94cea7a174f395df02d935065fe05db8ecb637c52e443b6380c703963758d7a",
    "checked_at": "2026-12-19T13:17:27+00:00"
   },
+  "duamq-zul8tboridx8yqobyt_ckxwvzydhncra7dnkc": {
+   "status": "pinned",
+   "path": "skills/hack-skills/clickjacking/SKILL.md",
+   "archive_path": "other/clickjacking-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:e8d576fea77ec24f32078e7d98d3edc0da8c55985867660bfbb67204a6655661",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "clickjacking",
+   "description": "Clickjacking playbook. Use when testing whether target pages can be framed, whether X-Frame-Options or CSP frame-ancestors are properly configured, and whether UI redress attacks can trigger sensitive actions."
+  },
   "duhovod1d0wxo2rn3t_lf5tveio4tsfa9dqbnmng-xg": {
    "status": "ambiguous",
    "archive_path": "documents/working-with-spreadsheets-abdullahmalik17-hacathan-2-524205b7/SKILL.md",
@@ -16699,18 +16746,6 @@
    "digest": "sha256:1f9379f3e99b23e7e0d6679ec04670574905feba62b2d63c2576e2821854862d",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
-  },
-  "ednvo6l_b2w3b6lt4b_r4aonijglafu6ee84ws5w7pg": {
-   "status": "pinned",
-   "path": "skills/ui-a11y/SKILL.md",
-   "archive_path": "design/ui-a11y-huytran1120-vie-agentic-skills/SKILL.md",
-   "repo": "huytran1120/vie-agentic-skills",
-   "branch": "main",
-   "digest": "sha256:044c9a2f12ee8ee30ab5f9b00edbe1c0ca88a74f1ad6f6aa1e4480d680806936",
-   "checked_at": "2026-12-13T19:40:01+00:00",
-   "commit": "16fa5d1883bea7369863ed700d74288bce0df561",
-   "name": "ui-a11y",
-   "description": "Audit a component or page for accessibility issues and fix them"
   },
   "edqg7mba0q-p_irs6ifqypgdu2yjqgbhtqswbo6hbya": {
    "status": "bundled_files",
@@ -21006,6 +21041,18 @@
    "name": "commit-push",
    "description": "Commit with a Conventional Commits subject, then push. Use for /commit-push, \"commit and push\", \"commit this and push\". Must push. Never force-push."
   },
+  "gsxy4ovvk5qkshvulwswlyld5y51t3rq91zuwrvlunm": {
+   "status": "pinned",
+   "path": "skills/library/hunt-ntlm-info/SKILL.md",
+   "archive_path": "other/hunt-ntlm-info/SKILL.md",
+   "repo": "HSigei/forgeCLI",
+   "branch": "main",
+   "digest": "sha256:2ebe0e8acfc301a4986ac508cc5e032727e01f0246dff1df8b2073dcae2ea86f",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "7127cb7c92117f392428d4b003d01818622284c3",
+   "name": "hunt-ntlm-info",
+   "description": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, computer name, AD timestamp via AV_PAIRS structure. Default Windows-installer hostnames (WIN-XXXXXXXXXXX pattern) signal lazy provisioning. Use when target advertises `WWW-Authenticate: NTLM` or `Negotiate` headers anonymously."
+  },
   "gszuyefv9r-4byqcb19fddgjz7cc4i1qdsl1kwyaj6a": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -21566,6 +21613,18 @@
    "branch": "main",
    "digest": "sha256:5c5e95830754bbdd838213fa05fc8f07523f591fd558fd3c86031ffd479f7a9e",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "h4a5h8c2zugwrrn7d5yyvat288a6bqu-9vek1hjqnha": {
+   "status": "pinned",
+   "path": "skills/skill-issue/SKILL.md",
+   "archive_path": "quality/skill-issue-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:ce529aa76ffed985961c6d69088c7a9117f5ebeaa8ff5fcd9e16177ebc32c6cd",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "a3072641b750a1fb2f6ce695a5f984ea3d4c3ec1",
+   "name": "skill-issue",
+   "description": "Find out why a coding-agent skill won't fire — grade each SKILL.md A–F on activation, simulate which skill a prompt triggers, and flag collisions where one silently shadows another."
   },
   "h4aoi4qz40_z9wrkmx7gywjzgg-k2vejdkaq_-ldnx8": {
    "status": "bundled_files",
@@ -27405,14 +27464,6 @@
    "checked_at": "2026-12-15T21:35:39+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
-  "kk_4qklgabxjtgua8si6x53r9gpqbaduclngqxoczdy": {
-   "status": "tree_truncated",
-   "archive_path": "local-ai-infrastructure/sherpa-onnx-tts-clawdbot-clawdbot/SKILL.md",
-   "repo": "clawdbot/clawdbot",
-   "branch": "main",
-   "digest": "sha256:d2253363f7ee9aaac58ff555e473be33c8808e0fe1ee449a08fd74e517f309d3",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "kkhvog7ozk9mw8ve7ugw8mzoaovvjm44bhu4einqa1s": {
    "status": "bundled_files",
    "path": ".claude/skills/awesome-design/skills/professional/SKILL.md",
@@ -29703,6 +29754,14 @@
    "branch": "main",
    "digest": "sha256:1e4b4329c09ea47069f618e9c95e910b766fe3be0be98123567e14b63858de7a",
    "checked_at": "2026-12-19T10:32:55+00:00"
+  },
+  "ltzmneffyolqphzn8030aoahl1ff3pno_fixgejt--a": {
+   "status": "ambiguous",
+   "archive_path": "design/rayden-use-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:0b7223bba49e78a7b7f5287f72c1e37889481f136d0c6a61e7f269d8382d9947",
+   "checked_at": "2026-12-20T11:56:54+00:00"
   },
   "lu31nmsbm0do7fh4qsn9slqeqiycwn1a-4fdklvt23i": {
    "status": "upstream_unavailable",
@@ -33024,18 +33083,6 @@
    "name": "roku",
    "description": "App dashboard with purple-themed aesthetic, top-bar navigation, card-based layouts, and developer-first workflows."
   },
-  "nsaakxvsjqsykpak6twta2ukjwcbq2i3udygkv_egbm": {
-   "status": "pinned",
-   "path": ".claude/skills/tldr-router/SKILL.md",
-   "archive_path": "data/tldr-router/SKILL.md",
-   "repo": "parcadei/Continuous-Claude-v3",
-   "branch": "main",
-   "digest": "sha256:2be3f431a1216dd7b7205ff9125a9e92e815d6d296cecf58da13d811bef77b1c",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "d07ff4b06b62f43771bc0c927d0211b734d6149e",
-   "name": "tldr-router",
-   "description": "Maps questions to the optimal tldr command. Use this to pick the right layer"
-  },
   "nscmf9xw06-730fcfbqxwgfzk2pu9zpthtk6bhhvz3q": {
    "status": "pinned",
    "path": ".agents/skills/threejs-interaction/SKILL.md",
@@ -33666,14 +33713,6 @@
    "digest": "sha256:c1ed4aa3cc0b80becc5dd977151d5313e1d902a7595d334eea2e70301b7da370",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "o3ul9ripdgeaqjj3k600b7gfnwz-ugcxe65lmhmpboc": {
-   "status": "upstream_changed",
-   "archive_path": "testing/ui-testing-alinaqi-claude-bootstrap-3/SKILL.md",
-   "repo": "alinaqi/claude-bootstrap",
-   "branch": "main",
-   "digest": "sha256:2dc0bc8d609cdaa5ec3ad194973f2511b35e622a0b2ba51192d305736e41c051",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "o3wg4irivxgrt7yqvjzgd0skqsvxl7ltfjfdao6eugo": {
    "status": "tree_truncated",
    "archive_path": "development/tmux-clawdbot-clawdbot/SKILL.md",
@@ -33803,6 +33842,18 @@
    "branch": "main",
    "digest": "sha256:36abb8a50755bea0b0da40b87f91e3536ee44d02a576e5697ec8aec29058570e",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "o6c1zotiidma0wr-ctjdmro5nnvnf9kxep_zakaocww": {
+   "status": "pinned",
+   "path": ".ai/skills/csharp-async/SKILL.md",
+   "archive_path": "other/csharp-async/SKILL.md",
+   "repo": "I-Synergy/AI",
+   "branch": "main",
+   "digest": "sha256:5588503e6c9e4454407ccdead42060a8e99d2dc56bba0bb2287c705f02118567",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "name": "csharp-async",
+   "description": "Get best practices for C# async programming Use when writing or reviewing C# async code, task-based APIs or async streams."
   },
   "o6idtfdx7q2gjiiiu4c65xmnwfpf16quxejfc8qjw84": {
    "status": "upstream_changed",
@@ -36080,13 +36131,6 @@
    "branch": "main",
    "digest": "sha256:ab3f3e4f505440f85b74ba3a2a2b1b15440860eaa6420a7654d3e5638dee8a6b",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "pjbmnakd6rxjenoekt82bwgsg8mvd4vxgjdfypa7bzu": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "testing/test-generator-u9401066-rootcause-mcp/SKILL.md",
-   "digest": "sha256:cf346f7f33abbcb6f3b87daec612e57679dd1b1eaf5c1c04821ec239550894cd",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "pjfl4mjbldckhl14cetr6yvt0e4pgvvjugnuamafhwm": {
    "status": "upstream_changed",
@@ -38996,14 +39040,6 @@
    "digest": "sha256:7012deeb65dd21aa0e12a2ac7bb7c668b2c125ac7efb964ad6736e9dd1d9b06c",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "rebki2zk1svrmfdsgn4uzh94mdtsgjducshuz42tpk8": {
-   "status": "ambiguous",
-   "archive_path": "other/smart-git-automation-bennercas-antigravity-os-v2/SKILL.md",
-   "repo": "BennerCas/antigravity-os-v2",
-   "branch": "main",
-   "digest": "sha256:1a2341c9da3db3f1d9ac77f087cffa1a3fc9c137c523258c76ce88a741336e32",
-   "checked_at": "2026-12-14T09:22:05+00:00"
-  },
   "refiialjyydcrebrk4sba9zm1mf482mwipyp03srlju": {
    "status": "pinned",
    "path": ".agent/tool-design/SKILL.md",
@@ -39339,14 +39375,6 @@
    "digest": "sha256:0cbab06cbe2266ec9950509835036c5e97098dbdc0fa640c005bc767a9e44b95",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
-  "rjwjq_gi6ycesp_lqm3yvjskhpumtwfqrm9dnsdoxg8": {
-   "status": "ambiguous",
-   "archive_path": "design/styling-ngxtm-devkit/SKILL.md",
-   "repo": "ngxtm/devkit",
-   "branch": "main",
-   "digest": "sha256:19053e51b1db3ed222bb07daf8a1c9b06156d5e09cf242f2b07a3d075bb32109",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "rkey4qixumnay1b_rbehwuhouui1opeqexuzvviirh8": {
    "status": "pinned",
    "path": "templates/skills/context7-auto-research/SKILL.md",
@@ -39457,14 +39485,6 @@
    "branch": "main",
    "digest": "sha256:bebc6ed9a5040d79075e3007d77cdee2c243cfcd8ae4357e05b62738dab8e977",
    "checked_at": "2026-12-13T19:40:01+00:00"
-  },
-  "rlng-9albc07oqgdryp7syyq4cfziyafbgvbrfsp1p0": {
-   "status": "ambiguous",
-   "archive_path": "domains/tcm-constitution-analyzer-huifer-wellally-health-3/SKILL.md",
-   "repo": "huifer/WellAlly-health",
-   "branch": "main",
-   "digest": "sha256:37c68a153d8a73f08cf98663b965bce3ea8eef0e1d0186744d417ca9a83baaf9",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "rlyhxicfwhtatsl5lg5nkjov9xwcaeiyjvamlebrvxm": {
    "status": "upstream_changed",
@@ -40775,14 +40795,6 @@
    "archive_path": "productivity/ynab-moltbot-skills/SKILL.md",
    "digest": "sha256:2440ad2094ccc9952419b11435d00dd7e5c9d7e53c100daa42242fb9a9d83d62",
    "checked_at": "2026-12-15T01:24:30+00:00"
-  },
-  "scjhdponwvfuhezrngcoa_x5pgqa6hnkl6bfn_bwwe0": {
-   "status": "ambiguous",
-   "archive_path": "quality/search-specialist-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
-   "repo": "iamanacarolinarezende/antigravity-awesome-skills",
-   "branch": "main",
-   "digest": "sha256:f1f6ab3fa81a442eea5d191470f9451c9a4e3fd91e3840c61657b82bc0d11420",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "scnbkm1floossf4j71m8j124-ekeeu7pcwcyhkofj04": {
    "status": "ambiguous",
@@ -42819,6 +42831,18 @@
    "digest": "sha256:96e30c6501a388c1626b53c059817374e038e70b4b0ac34b2be3d4b874084782",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "thu9qniy3gajkuvhmibhnuiajqvokwopk6yes9ji0_k": {
+   "status": "pinned",
+   "path": ".ai/skills/documentation-writer/SKILL.md",
+   "archive_path": "other/documentation-writer-i-synergy-ai/SKILL.md",
+   "repo": "I-Synergy/AI",
+   "branch": "main",
+   "digest": "sha256:b0903c2be88d5a1f2bd70b41bd05fef2439a844de36f191aebf73a2a51ada6aa",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "name": "documentation-writer",
+   "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework. Use when writing or restructuring project documentation in the Diataxis framework (tutorials, how-to guides, reference and explanation)."
+  },
   "thusrlkzgxmxlpql_xnztvhgipyonrjvjqqzdytqg90": {
    "status": "bundled_files",
    "path": ".claude/skills/openspec/SKILL.md",
@@ -43039,6 +43063,18 @@
    "branch": "main",
    "digest": "sha256:85bcc8d4b336bb70c3a0d5b37fc9799d357ec439c87b8a23d6da26a54d5bd34c",
    "checked_at": "2026-12-13T12:52:26+00:00"
+  },
+  "tmkc1o9mpnykkcfyx45tfuxzsimo0_7jmxib-ygmtyi": {
+   "status": "pinned",
+   "path": "skills/hack-skills/api-sec/SKILL.md",
+   "archive_path": "api/api-sec-aqr325-baize/SKILL.md",
+   "repo": "Aqr325/BaiZe",
+   "branch": "main",
+   "digest": "sha256:d3da8c0ed9b11b621cda769310d9dea451e635909fc4a8911fc298243d0a4bca",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "name": "api-sec",
+   "description": "Entry P1 category router for API security. Use when choosing between API recon, authorization, token abuse, and hidden-parameter workflows before any deeper API topic skill."
   },
   "tmubt610uqrjuwgneqjig19jxdveiglgxmklghm4sda": {
    "status": "pinned",
@@ -48709,16 +48745,6 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
   },
-  "wtu_ead-ym1ihpi6gayinmzgqme5xsjl-zynshwddis": {
-   "status": "bundled_files",
-   "path": "source/skill/sepia-write/SKILL.md",
-   "archive_path": "other/sepia-write-wanfeng1028-muse/SKILL.md",
-   "repo": "Wanfeng1028/muse",
-   "branch": "main",
-   "digest": "sha256:73cf6d0ea0371127a42ba9a512363591909a24c7b821930f9136d49f282aa778",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "c46347f496ed26a67d59f03d71ef8d14c9f403d5"
-  },
   "wturasrzco7v3q0r3cm1kaz0mwwlw1uryxvtgopr5s8": {
    "status": "ambiguous",
    "archive_path": "devops/detecting-bluetooth-low-energy-attacks-yanacuti1121-yana-ai-2/SKILL.md",
@@ -49335,6 +49361,18 @@
    "digest": "sha256:0bd90681fcab2e282025ee14acf508b60bbd6c41ac6c3bf83c0dc14d52c37933",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "6626a706d9d413029d6e30cb3a3d6a7f9d0feeac"
+  },
+  "xcdx3b8bqxkhttqh3sfzbr9_cj7mna4simgkjglh59w": {
+   "status": "pinned",
+   "path": ".ai/skills/aspnet-minimal-api-openapi/SKILL.md",
+   "archive_path": "api/aspnet-minimal-api-openapi/SKILL.md",
+   "repo": "I-Synergy/AI",
+   "branch": "main",
+   "digest": "sha256:1764efd82823f2dfc5ffd138fcca6ed84c1b78651d42e0f93ee82c81d0a43d55",
+   "checked_at": "2026-12-20T11:56:54+00:00",
+   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "name": "aspnet-minimal-api-openapi",
+   "description": "Create ASP.NET Minimal API endpoints with proper OpenAPI documentation Use when creating ASP.NET Minimal API endpoints that need OpenAPI documentation."
   },
   "xcmmgq4z3khqm-ypo7gdz8kocmg-4o2kvqv0g5-lwds": {
    "status": "invalid_frontmatter",

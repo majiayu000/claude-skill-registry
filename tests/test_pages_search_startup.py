@@ -26,14 +26,19 @@ const lite = {
 };
 
 async function check({ url, categoryIndex = ok({ categories: [] }), unavailable = false,
-    categoryCount = 0, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
+    categoryCount = 0, leaderboard = false, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
+    const hidden = new Set();
     function node(id) {
         if (!nodes.has(id)) nodes.set(id, {
             value: '', listeners: {}, querySelector: node, options: [{ textContent: 'All Categories' }],
             appendChild(option) { this.options.push(option); },
             addEventListener(name, handler) { this.listeners[name] = handler; },
-            classList: { add() {}, remove() {}, toggle() {} },
+            classList: {
+                add(c) { if (c === 'hidden') hidden.add(id); },
+                remove(c) { if (c === 'hidden') hidden.delete(id); },
+                toggle() {},
+            },
             setAttribute() {}, removeAttribute() {}
         });
         return nodes.get(id);
@@ -54,6 +59,9 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
             requests.push(url);
             if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
             if (url === 'categories/index.json') return categoryIndex;
+            if (leaderboard && url === 'featured.json') {
+                return ok({ count: 1, skills: [{ name: 'Starter', install: 'acme/starter', category: 'other', stars: 7 }] });
+            }
             return ok(url === 'category-taxonomy.json' ? taxonomy : {});
         },
         Fuse: function(items) {
@@ -63,6 +71,9 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
             };
         }
     });
+    if (leaderboard) {
+        node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view: 'leaderboard' } }) } });
+    }
     for (const value of edits) {
         input.value = value;
         input.listeners.input({ target: input });
@@ -90,6 +101,11 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     assert.deepEqual(queries, []);
     finish(ok(lite));
     await loaded;
+    if (leaderboard && !edits.length) {
+        assert.equal(hidden.has('featured-section'), true);
+        assert.equal(hidden.has('leaderboard-section'), false);
+        assert.match(node('leaderboard-list').innerHTML, /Starter/);
+    }
     for (const id of ['category-filter', 'leaderboard-category']) {
         const picker = node(id);
         assert.equal(Boolean(picker.disabled), unavailable);
@@ -112,6 +128,9 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
 
 (async () => {
     const url = '?q=stale';
+    await check({ url: '', leaderboard: true, expected: '' });
+    await check({ url, leaderboard: true, expected: '' });
+    await check({ url, leaderboard: true, edits: ['Review'], slow: true, expected: 'Review' });
     const row = { code: 'oth', count: 1 };
     const link = { url: '?q=Sample', expected: 'Sample' };
     await check({ ...link, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });

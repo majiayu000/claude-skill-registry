@@ -446,12 +446,13 @@ async function init() {
         } else if (state.currentView === 'plugins') {
             showPlugins();
         } else {
-            showFeatured();
+            if (state.currentView === 'leaderboard') void showLeaderboard();
+            else showFeatured();
             // Treat ?q= as a default, not permission to replace a restored value
             // or text the visitor has edited (including an intentional clear).
             const initialQuery = new URLSearchParams(globalThis.location?.search || '').get('q');
             const input = elements.searchInput;
-            if (state.startupInput === 'untouched' && initialQuery) {
+            if (state.currentView !== 'leaderboard' && state.startupInput === 'untouched' && initialQuery) {
                 if (!input.value) input.value = initialQuery;
                 search(input.value);
             } else if (['elapsed', 'submitted'].includes(state.startupInput) && input.value) {

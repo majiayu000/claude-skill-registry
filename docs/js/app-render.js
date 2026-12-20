@@ -76,6 +76,9 @@ async function showLeaderboard(categoryFilter = elements.leaderboardCategory.val
 
     // Take top N
     const topSkills = skills.slice(0, CONFIG.LEADERBOARD_SIZE);
+    if (categoryFilter && topSkills.length === 0) {
+        elements.leaderboardStatus.textContent = 'No skills with recorded stars in this category.';
+    }
 
     elements.leaderboardList.innerHTML = topSkills.map((skill, index) =>
         createLeaderboardCard(skill, index + 1)

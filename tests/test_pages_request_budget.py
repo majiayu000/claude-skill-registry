@@ -275,6 +275,13 @@ responses.set('search-index-lite.json', {
   await Promise.all([selected, reopened]);
   assert.strictEqual(delayedElements.leaderboardList.innerHTML, 'Selected category');
   assert.match(delayedElements.leaderboardStatus.textContent, /category part/);
+  for (const rows of [[], [{ n: 'Unstarred', r: 0, i: 'fixture/skill', b: 'main' }]]) {
+    const emptyRanking = delayedRunner('dev');
+    releaseSlow(rows);
+    await emptyRanking;
+    assert.strictEqual(delayedElements.leaderboardList.innerHTML, '');
+    assert.match(delayedElements.leaderboardStatus.textContent, /no skills with recorded stars/i);
+  }
   delayedElements.leaderboardCategory.value = '';
   await delayedRunner();
   assert.strictEqual(delayedElements.leaderboardList.innerHTML, 'Featured AFeatured B');

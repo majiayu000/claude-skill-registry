@@ -878,3 +878,12 @@ def test_unusable_pin_falls_back_to_catalog_directory_and_branch(tmp_path, statu
     assert 'href="https://github.com/acme/skills/blob/feature%2Fdocs/skills/pdf/SKILL.md">View source' in detail
     assert pin["commit"] not in detail
     assert not (guide / ".well-known").exists()
+
+
+def test_related_guide_truncates_visible_text_before_escaping(tmp_path):
+    docs = tmp_path / "docs"
+    first = skill("one")
+    description = "A" * 157 + "&BCZ"
+    build_static_skill_pages([first, skill("two", description=description)], docs)
+    detail = (docs / "skills" / skill_page_slug(first) / "index.html").read_text(encoding="utf-8")
+    assert f'<span>{"A" * 157}&amp;BC</span>' in detail

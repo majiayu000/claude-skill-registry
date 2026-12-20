@@ -896,3 +896,10 @@ def test_related_guide_truncates_visible_text_before_escaping(tmp_path):
     build_static_skill_pages([first, skill("two", description=description)], docs)
     detail = (docs / "skills" / skill_page_slug(first) / "index.html").read_text(encoding="utf-8")
     assert f'<span>{"A" * 157}&amp;BC</span>' in detail
+
+
+@pytest.mark.parametrize("end", ["。", "！", "？"])
+def test_meta_description_respects_unspaced_sentence_end(end):
+    first = "校对标题" + end
+    description = first + "请再检查正文" * 40
+    assert _meta_description(skill("demo", description=description)) == first + " Install demo for Claude Code."

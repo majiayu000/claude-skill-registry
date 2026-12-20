@@ -1,507 +1,1301 @@
 {
-  "discovered_at": "2026-12-19T13:24:47.569150Z",
-  "total_repos": 5330,
-  "total_skills": 106,
-  "scanned_repos": 66,
+  "discovered_at": "2026-12-20T04:27:18.335739Z",
+  "total_repos": 300,
+  "total_skills": 246,
+  "scanned_repos": 300,
   "limits": {
-    "max_repos": 0,
-    "max_topic_pages": 10,
+    "max_repos": 300,
+    "max_topic_pages": 2,
     "max_code_pages": 10,
-    "skip_code_search": false,
-    "request_delay": 2.0
+    "skip_code_search": true,
+    "request_delay": 1.0
   },
   "repos": [
-    "zekhoi/claude",
+    "0xS4N4TG/papercut-explainer",
+    "2389-research/claude-plugins",
+    "23blocks-OS/ai-maestro",
+    "57blocks/ai-security-audit",
+    "Aaryan1524/Visualize",
+    "AlpacaLabsLLC/skills-for-architects",
+    "Appllama/appllama-skills",
+    "Ar9av/obsidian-wiki",
+    "Avijit07x/claude-db",
+    "BayramAnnakov/claude-reflect",
+    "BrianRWagner/ai-marketing-skills",
+    "Cassette-Editor/oh-my-cassette",
+    "CesiumGS/cesiumjs-skills",
+    "Claude-Guardian/Claude-Guardian",
+    "ComPDFKit/compdf-skills",
+    "DataWithBaraa/claude-code-data-engineering-skills",
+    "DeadInternetStudios/dead-internet-skills",
+    "DheerG/swarms",
+    "DozenTwelve/Papermorph",
+    "EL4CTEO/blender-skills",
+    "EricJujianZou/rederive",
+    "Frappucc1no/recall-loom",
+    "GaZmagik/iso-24495",
+    "Gabberflast/academic-pptx-skill",
+    "HeyChengC/vibe-knowledge-film",
+    "Illyism/seo-skills",
+    "Jakeschincariol/day-trader-skill",
+    "Jakeschincariol/founder-skill",
+    "Jakeschincariol/linkedin-agent-skill",
+    "Jakeschincariol/replica-skill",
+    "Jakeschincariol/trader-skill",
+    "JasonColapietro/suede-creator-skills",
+    "JayPokale/Chisle",
+    "JayantDevkar/claude-code-karma",
+    "Jeffallan/claude-skills",
+    "JensHeitmann/rocket-fuel-skill",
+    "JimLiu/baoyu-skills",
+    "JuneYaooo/gpt-image2-ppt-skills",
+    "JuneYaooo/nihaisha-nishi-tcm",
+    "JuneYaooo/self-media-compliance-review",
+    "JuneYaooo/social-account-doctor",
+    "JuneYaooo/teacher-to-skills",
+    "JuneYaooo/xhs-writer-skill",
+    "K-Dense-AI/scientific-agent-skills",
+    "Klotzkette/claude-fuer-deutsches-recht",
+    "KnowifyLab/Understand-Anything",
+    "LCY000/zh-tw-writing",
+    "Leonxlnx/cinetic",
+    "LukasNiessen/terrashark",
+    "MIKOTOKAWAII25/local-ai-code-assistant",
+    "Mahanaicoach/google-maps-scraper-kit",
+    "MetcalfSolutions/Satori",
+    "MythicEchoCloak/claude-jailbreak-prompt",
+    "Natively-AI-assistant/natively-cluely-ai-assistant",
+    "NevaMind-AI/memU",
+    "NiazMorshed2007/reanimate",
+    "OneMoh/html-explainer",
+    "Orchestra-Research/AI-Research-SKILLs",
+    "OthmanAdi/planning-with-files",
+    "PerfectionFormer/Claude-Codex-Multi-Agent-Runner",
+    "Prat011/awesome-llm-skills",
+    "QingYunA/answer-me-with-html",
+    "REMvisual/claude-handoff",
+    "Ryze-AI-Adgent/marketing-engineering-skills",
+    "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "ScrapeCreators/social-media-research-skills",
+    "SeamanSpiral/crash-plan",
+    "ShadowSwaps/REA-Reconstruction-Companion",
+    "SnailSploit/Claude-Red",
+    "StarKnightt/world-taste",
+    "ToluVictor/canvas-apps-tools",
+    "UiPath/coder_eval",
+    "UnderleveledBuilder/awesome-short-drama-skills",
+    "VikashLoomba/copilot-mcp",
+    "Vincentwei1021/video-shotcraft",
+    "Vitorlindo201/Themata-Claude-Scribe",
+    "VoltAgent/claude-code-skills",
+    "Weizhena/Deep-Research-skills",
+    "WenyuChiou/awesome-agentic-ai-zh",
+    "XiaoMaColtAI/math-modeling-skill",
+    "a5c-ai/babysitter",
+    "aaddrick/attention-control",
+    "aaddrick/building-with-typesafe-jev",
+    "actionow-ai/c2c_img",
+    "adamentwistle/fable-skills",
+    "addyosmani/web-quality-skills",
+    "adityaarsharma/youtube-marketing-skills",
+    "agiwhitelist/auteur",
+    "ahacker-1/cre-agent-skills",
+    "alchaincyf/darwin-skill",
+    "alchaincyf/elon-musk-skill",
+    "alchaincyf/feynman-skill",
+    "alchaincyf/huashu-art-motion",
+    "alchaincyf/huashu-design",
+    "alchaincyf/huashu-excel",
+    "alchaincyf/huashu-flash",
+    "alchaincyf/huashu-mac-use",
+    "alchaincyf/huashu-md-html",
+    "alchaincyf/huashu-motion",
+    "alchaincyf/huashu-report",
+    "alchaincyf/huashu-skills",
+    "alchaincyf/huashu-weread",
+    "alchaincyf/karpathy-skill",
+    "alchaincyf/mrbeast-skill",
+    "alchaincyf/munger-skill",
+    "alchaincyf/naval-skill",
+    "alchaincyf/nuwa-skill",
+    "alchaincyf/paul-graham-skill",
+    "alchaincyf/seedance-skill",
+    "alchaincyf/steve-jobs-skill",
+    "alchaincyf/sun-yuchen-perspective",
+    "alchaincyf/taleb-skill",
+    "alchaincyf/trump-skill",
+    "alchaincyf/x-mentor-skill",
+    "alchaincyf/zhang-yiming-skill",
+    "alchaincyf/zhangxuefeng-skill",
+    "alexgreensh/anidoodle",
+    "alirezarezvani/claude-skills",
+    "alookai/alook",
+    "amElnagdy/delegate-skills",
+    "anbeime/skill",
+    "antonbabenko/terraform-skill",
+    "aofp/yume",
+    "arbiterForge/codeArbiter",
+    "arjun988/blender-skills",
+    "artemnovitckii/claude-animation-skills",
+    "arvindrk/extract-design-system",
+    "avibebuilder/claude-prime",
+    "ayghri/i-have-adhd",
+    "backnotprop/pstack",
+    "baidu-netdisk/bdpan-storage",
+    "billy-enrizky/openbrowser-ai",
+    "bitwize-music-studio/claude-ai-music-skills",
+    "brianlee0113/hire-your-mck",
+    "browser-act/skills",
+    "c2g-dev/city2graph",
+    "caru-ini/stack-diagram",
+    "cbrock84/headcount",
+    "chengzhongwei/Prompt-sensei",
+    "ciembor/agent-rules-books",
+    "claude-world/claude-skill-antivirus",
+    "claude-world/director-mode-lite",
+    "code-yeongyu/oh-my-openagent",
+    "codeaashu/claude-code",
+    "coldteadotai/abide",
+    "coldteadotai/pr-lens",
+    "composio-community/awesome-claude-plugins",
+    "coreyhaines31/marketingskills",
+    "damionrashford/RivalSearchMCP",
+    "davepoon/buildwithclaude",
+    "deanpeters/Product-Manager-Skills",
+    "decebals/claude-code-java",
+    "dembrandt/dembrandt-skills",
+    "dgtldept/claude-marketing",
+    "doorlessai/explainer-video",
+    "doorlessai/stickman-video-director",
+    "dream-num/skills",
+    "drobins25/craft",
+    "dryforge-ai/dryforge-plugin",
+    "eatmoreduck/boss-zhipin-scraper",
+    "elementalsouls/Claude-BugHunter",
+    "erkamyaman/unslop-anything",
+    "everyinfra/seo-skills",
+    "existential-birds/beagle",
+    "fengyiqicoder/awesome-fable-5.2",
+    "firecrawl/firecrawl-claude-plugin",
+    "firecrawl/skills",
+    "flysheep-ai/education-skills",
+    "gbessoni/seobuild-onpage",
+    "gcpdev/llm-council-skill",
+    "geekjourneyx/md2wechat-skill",
+    "georgeguimaraes/elixir-agent-tools",
+    "getaero-io/gtm-eng-skills",
+    "ginuim/skill-base",
+    "giuseppe-trisciuoglio/developer-kit",
+    "glitternetwork/pinme",
+    "google/elephant-goldfish-model",
+    "gosom/google-maps-scraper",
+    "gosuda/The-Dalcom-Skills",
+    "gulucaptain/Best-Paper-Writing-Skill",
+    "haddock-development/claude-reflect-system",
+    "haidrrrry/claude-remotion-skill",
+    "hardikrana111h-spec/trade-stories-dsl",
+    "hqhq1025/skill-optimizer",
+    "hypnguyen1209/offensive-claude",
+    "iart-ai/motion-skills",
+    "ikaijua/Awesome-AITools",
+    "ilang-ai/Imprint",
+    "ilang-ai/autocode",
+    "ilyautov/humanizer-ru",
+    "jabrena/plinth",
+    "jangviktor-web/nihaixia",
+    "jeecgboot/skills",
+    "jiweiyeah/Skills-Manager",
+    "joetawil7/first-pass",
+    "joeyvansommeren/journey-mapper",
+    "juliobsz/skills",
+    "justxor/claude-code-pro-course",
+    "kaankiziltug/logo-design-skill",
+    "karanb192/awesome-claude-skills",
+    "kazukinagata/shinkoku",
+    "keskinonur/claude-code-ios-dev-guide",
+    "kharmanskyi/open-steps",
+    "khendzel/skills-janitor",
+    "kishormorol/cli-faq-shortcuts",
+    "kjagsadvisors/keeran.ai",
+    "laolaoshiren/claude-code-skills-zh",
+    "latent-spaces/brag",
+    "levnikolaevich/claude-code-skills",
+    "liustack/modlens",
+    "ljagiello/ctf-skills",
+    "lufox-digital/claude-code-marketplace",
+    "majiayu000/spellbook",
+    "mankidev/antialgorithm",
+    "marketingjuliancongdanh79-pixel/skill-generator",
+    "mattgierhart/PRD-driven-context-engineering",
+    "me2resh/apexyard",
+    "meshy-dev/meshy-3d-agent",
+    "mex-memory/mex",
+    "michael-denyer/pstack-claude",
+    "michtio/craftcms-claude-skills",
+    "microsoft/power-platform-skills",
+    "mliu98/awesome-human-distillation",
+    "modu-ai/moai-adk",
+    "morganlinton/BeautifulRust",
+    "motiful/product-shots",
+    "mvanhorn/last30days-skill",
+    "mxyhi/ok-skills",
+    "nWave-ai/nWave",
+    "nanocoai/nanoclaw",
+    "nexscope-ai/eCommerce-Skills",
+    "nidhinjs/prompt-master",
+    "nowork-studio/notfair-plugin",
+    "nuwa-skills/awesome-nuwa",
+    "obsidianmd/obsidian-skills",
+    "oil-oil/beautify-github-readme",
+    "oil-oil/oil-motion",
+    "oil-oil/oil-ui",
+    "oliver-kriska/claude-elixir-phoenix",
+    "ombulabs/claude-code_rails-upgrade-skill",
+    "omergocmen/vibe-coder-kit",
+    "paperclipai/paperclip",
+    "parcadei/Continuous-Claude-v3",
+    "pedrohcgs/claude-code-my-workflow",
+    "plugin87/ux-ui-agent-skills",
+    "rebelytics/one-skill-to-rule-them-all",
+    "rohitg00/pro-workflow",
+    "romainsimon/paperasse",
+    "ronkenx9/motion-library-skill",
+    "ronnythedev/dotnet-clean-architecture-skills",
+    "scenario-labs/skills",
+    "seb1n/awesome-ai-agent-skills",
+    "secondsky/claude-skills",
+    "serejaris/personal-corp-os",
+    "sergebulaev/linkedin-skills",
+    "sevenevesai/riso-windowseat",
+    "seyedehsanhadi/sloptrim",
+    "shanraisshan/claude-code-best-practice",
+    "shanraisshan/claude-code-hooks",
+    "shifulegend/claude-ready",
+    "sickn33/agentic-awesome-skills",
+    "slimeglitch/gryffin-calorai-ventus",
+    "sno-ai/agent-skills",
+    "sno-ai/sno-station",
+    "soyenriquerocha/skill-vault",
+    "specstoryai/getspecstory",
+    "sunchaokun/PPT-Design-Skill",
+    "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+    "tamtom/play-console-cli",
+    "tance-mang/chinese-webnovel-skills",
+    "taxueseek/argo",
+    "teng-lin/notebooklm-py",
+    "thedotmack/claude-mem",
+    "timescale/pg-aiguide",
+    "titanwings/distilly",
+    "tonone-ai/tonone",
+    "travisvn/awesome-claude-skills",
+    "tt-a1i/archify",
+    "tzachbon/smart-ralph",
+    "vargHQ/skills",
+    "vitaecontext/vitaecontext",
+    "voygr-tech/placecall",
+    "wanshuiyin/Anti-Autoresearch",
+    "wanshuiyin/Auto-claude-code-research-in-sleep",
+    "wednesday-solutions/alfred",
+    "wesammustafa/Claude-Code-Quest",
+    "wondelai/skills",
+    "wrsmith108/linear-claude-skill",
+    "wshobson/agents",
+    "y49/tlive",
+    "yanstd888/humanizer-lint",
+    "yusufkaraaslan/Skill_Seekers",
+    "zanwei/design-dna",
+    "zebbern/claude-code-guide",
     "zenbu-labs/terminal-browser",
-    "zendev-lab/ulota",
     "zenstory-ai/drama-skills",
     "zenstory-ai/novel-to-game",
     "zenstory-ai/oh-story-claudecode",
-    "zenstory-ai/oh-story-dsh",
-    "zenstory-ai/video-recap-skills",
-    "zerAda/RestaurantAgentAutomation",
-    "zeravrix/All-What-You-Need",
-    "zero-yx/static_flow",
-    "zeroa234/game-asset-aesthetic-test",
-    "zerosky1221/zerion-ai",
-    "zeuikli/claude-code-workspace",
-    "zgcagi/Harness-RSI",
-    "zgl-gits/my-skill",
-    "zhangqi444/open-forge",
-    "zhangzhongnan928/codex-phone-assistant",
-    "zhao123xiao/gpt-image2-skill",
-    "zhaog100/openclaw-skills",
-    "zhengkai-p-unsw/fins5557-rv-forecasting",
-    "zhoujiegg123-svg/official-docx-cn-skill",
-    "zhouwei713/luobo-ppt",
-    "zhouziyue233/great-econometrics",
-    "zhu8233/agents-knowledge-db",
-    "zhuangfanupup/modular-rag-mcp-server",
-    "zhuyansen/agent-skills-hub",
-    "zhuyansen/awesome-claude-code-skills-collections",
     "zhuyansen/awesome-claude-video-skills",
-    "zhuyansen/awesome-codex-skills",
-    "zhuyansen/backlink-guard",
-    "zhuyansen/new-term-radar",
-    "zhuyansen/wx-favorites-report",
-    "zibo-chen/codex-defer-and-resume",
-    "zilligm/openproject-mcp",
-    "ziri22/agency-roster",
-    "zixiangyang0-rgb/Harness-kk-god5.0",
-    "ziyabicilecommerce-hub/ai-cash-machine",
-    "ziyetsui/wechat-article-skills",
-    "zjinhu/SwiftMesh",
-    "zjunlp/SkillX",
-    "zl9099/codex-academic-writing-skills",
-    "zls3434/Software-Engineering-Studios",
-    "zls3434/quick-input",
-    "zlsjtj/FigureCraft",
-    "zlsjtj/PaperCraft",
-    "zmerlynn/manifold-csg",
-    "zongtingwei/Bioclaw_Skills_Hub",
-    "zscole/adversarial-spec",
-    "zthagyamin/adaptive-frontend-design",
-    "zudochkin/go-clean-ddd-skill",
-    "zwl0520/codex-blender-skill",
-    "zwright8/OpenClaw-Code",
-    "zwx1127/gdx",
-    "zx029w/zhuangxiu-skills",
-    "zxerai/novelix",
-    "zxhwolfe-dev/aiworkstation-open-source-intelligence",
-    "zxhwolfe-dev/aiworkstation-topic-intelligence",
-    "zxkane/aws-skills",
-    "zxzin/runpro",
-    "zy-zmc/tianming-skill",
-    "zyj010216y/hermes-dept-redteam",
-    "zz5475/aoying-capital-skill",
-    "zzj2004/minimax-hub",
-    "zzr2718281828/claude-physics",
-    "zzsoszz/ai-software-factory"
+    "zhuyansen/new-term-radar"
   ],
   "skills": [
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/pr/SKILL.md"
+      "repo": "AlpacaLabsLLC/skills-for-architects",
+      "path": "skills/discovery-research/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ck/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/pdf/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-chat/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/doc/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-diff/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/seo/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-figma/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/tdd/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-domain/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wiki/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-explain/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/save/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-publish/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/pptx/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-onboard/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wpds/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-dashboard/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/xlsx/SKILL.md"
+      "repo": "KnowifyLab/Understand-Anything",
+      "path": "understand-anything-plugin/skills/understand-knowledge/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/brag/SKILL.md"
+      "repo": "Leonxlnx/cinetic",
+      "path": "skills/cinetic-studio/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/docx/SKILL.md"
+      "repo": "StarKnightt/world-taste",
+      "path": "skills/world-taste/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/sora/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/distilly/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/brand/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/figma/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/taste/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/x-api/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/retro/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/think/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/teach/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/imagen/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/unlazy/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/fal-3d/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/triage/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/canvas/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/slides/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wizard/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/speech/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/all-ui/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/design/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/loop-me/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/handoff/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/videodb/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/caveman/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/invoice/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/leanrea/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/pm-spec/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ui-demo/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/council/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/threejs/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/uncloud/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/to-spec/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/connect/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ask-matt/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/imagegen/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/grilling/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wiki-cli/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ponytail/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/dev-team/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/critique/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/research/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/faq-page/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/devfleet/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/remotion/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/grill-me/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/brandkit/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/gestures/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/defuddle/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/megacave/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/code-tour/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/token-map/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wait-what/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wiki-mode/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/migration/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/replicate/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/crosspost/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/gsap-core/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/apple-hig/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/dashboard/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/fal-tryon/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/email-ops/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/benchmark/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/fal-train/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/hatch-pet/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wayfinder/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/repo-scan/SKILL.md"
-    },
-    {
-      "repo": "zeravrix/All-What-You-Need",
+      "repo": "anbeime/skill",
       "path": "skills/humanizer/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ui-canvas/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/nuwa-skill/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/prototype/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/graphify/graphify/skill.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/config-gc/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/cli-anything/macrocli/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/figma-use/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/shadcn-ui/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/megacave/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/design-md/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/cavecrew/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wiki-lint/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/cli-anything/codex-skill/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ecc-guide/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/graphify/skills/graphify/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/brag-slim/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/ultracave/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/pascal-3d/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/migration/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/docs-page/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/lean-build/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/i18n-sync/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/cli-anything/hermes-skill/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/slideshow/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/cli-anything/reasonix-skill/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/web-clone/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-help/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/blog-post/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/safe-refactor/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ultracave/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-setup/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/wiki-fold/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-learn/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/team-okrs/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-stats/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/ui-to-vue/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-commit/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/architect/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-manage/SKILL.md"
     },
     {
-      "repo": "zeravrix/All-What-You-Need",
-      "path": "skills/blueprint/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/surgical-patch/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/healthcheck/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-review/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/video-frames/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/agent-reach/agent_reach/skill/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/context-manager-v2/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-explore/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/smart-model-switch/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/verify-and-stop/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/china-exam-info-core/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-discover/SKILL.md"
     },
     {
-      "repo": "zhaog100/openclaw-skills",
-      "path": "skills/agency-agents/orchestrator/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-optimize/SKILL.md"
     },
     {
-      "repo": "zz5475/aoying-capital-skill",
-      "path": "skills/aoying-capital/SKILL.md"
+      "repo": "anbeime/skill",
+      "path": "skills/cli-anything/cli-hub-meta-skill/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/caveman-compress/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/ltx2/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/ltx2/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/music/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/caveman/skills/investigate-first/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/music/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/superpowers/skills/writing-plans/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/lyria/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/superpowers/skills/brainstorming/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/ffmpeg/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/ffmpeg/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/heygen/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/heygen/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/d3-viz/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/superpowers/skills/writing-skills/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/d3-viz/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.agents/skills/agents/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/agents/SKILL.md"
+    },
+    {
+      "repo": "anbeime/skill",
+      "path": "skills/openmontage/.claude/skills/acestep/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/tax/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/retention/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "plugins/revenue/skills/chief-revenue-officer/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/org-design/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/activation/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/api-design/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "plugins/product/skills/chief-product-officer/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/ceo-advisor/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/head-of-pmo/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/code-review/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/brand-voice/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "plugins/finance/skills/chief-financial-officer/SKILL.md"
+    },
+    {
+      "repo": "cbrock84/headcount",
+      "path": "claude-directory/headcount/skills/service-desk/SKILL.md"
+    },
+    {
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/all-skills/skills/eikino/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/braze/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/shopify/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/llms-txt/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/safe-push/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/brand-dna/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/dep-audit/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/sync-repos/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/tiktok-ads/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/google-ads/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/cro-auditor/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/repo-health/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/facebook-ads/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/tech-diagram/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/icp-research/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/linkedin-ads/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/release-notes/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/looker-studio/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/microsoft-ads/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/github-readme/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/data-viz-deck/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/repo-scaffold/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/remotion-video/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/email-composer/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/social-preview/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/market-research/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/klaviyo-analyst/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/research-digest/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/frontend-design/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/content-creator/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/pro-deck-builder/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/pricing-strategy/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/google-analytics/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/programmatic-seo/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/content-pipeline/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/content-workflow/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/aeo-geo-optimizer/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/klaviyo-developer/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/google-tag-manager/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/seo-content-writer/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/pro-report-builder/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/technical-seo-audit/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/html-report-builder/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/cold-email-outreach/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/wasted-spend-finder/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/cross-platform-audit/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/ab-testing-framework/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/social-media-strategy/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/copywriting-frameworks/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/landing-page-optimizer/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/brand-voice-guidelines/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/vendor-contract-review/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/competitor-ads-analyst/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/schema-markup-generator/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/customer-journey-mapping/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/utm-attribution-strategy/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/account-structure-review/SKILL.md"
+    },
+    {
+      "repo": "dgtldept/claude-marketing",
+      "path": "skills/retention-churn-prevention/SKILL.md"
+    },
+    {
+      "repo": "doorlessai/explainer-video",
+      "path": "skills/explainer-video/SKILL.md"
+    },
+    {
+      "repo": "doorlessai/stickman-video-director",
+      "path": "skills/directing-stickman-videos/SKILL.md"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "path": "skills/grill-me/SKILL.md"
+    },
+    {
+      "repo": "elementalsouls/Claude-BugHunter",
+      "path": "skills/exploit-research/SKILL.md"
+    },
+    {
+      "repo": "getaero-io/gtm-eng-skills",
+      "path": "skills/estimate-costs/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/askme/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/retro/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/wizard/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/plans/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/inits/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/triage/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-native/skills/gdb/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/ci-fix/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/commit/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-infra/skills/ci-cd/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-native/skills/make/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/teach/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/unslop/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-testing/skills/e2e/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/decide/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/worktree/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/unblock/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/resolve/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/fan-out/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/explore/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/catchup/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/clarify/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-research/skills/how/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/show-me/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/reviews/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/handoff/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-design/skills/design/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/autoshot/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/onboard/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/reframe/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/fromzero/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/sloplint/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/autoplan/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/modernize/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/watch-for/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/ast-grep/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/simplify/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/research/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-writing/skills/proof/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-rust/skills/rust-ffi/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/scheduler/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/compound/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-review/skills/no-hide/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/autowatch/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/do-it-now/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/wayfinder/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/sync-docs/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/capstone/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/taste/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/prism/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/frame/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/architect/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-writing/skills/reorder/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/git-cleanup/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/no-excuses/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/setup-repo/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-rust/skills/rust-cross/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/grill-core/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/exhaustive/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/wait-what/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/guillotine/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/brainstorm/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/autodecide/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-c/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/generalize/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/council/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-go/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/no-comments/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/minimap/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/type-driven/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-design/skills/prototype/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/plan-review/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/bakeoff/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/size-the-run/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-learn/skills/map-corpus/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/spec-driven/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-native/skills/zig-cross/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/automaintain/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-rust/skills/rust-unsafe/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-planning/skills/sharpen/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/diamond-task/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-security/skills/fuzzing/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/doubt-driven/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-lua/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/deps-upgrade/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-git/skills/propose-issue/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-sql/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-php/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-cpp/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-run/skills/figure-it-out/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/todos-update/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-rust/skills/rustc-basics/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-zig/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-native/skills/sanitizers/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-vue/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/dstack-guide/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-core/skills/proof-driven/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-nim/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-code/skills/practice-bash/SKILL.md"
+    },
+    {
+      "repo": "gosuda/The-Dalcom-Skills",
+      "path": "plugins/dstack-review/skills/interrogate/SKILL.md"
+    },
+    {
+      "repo": "ilang-ai/Imprint",
+      "path": "plugin/skills/imprint/SKILL.md"
+    },
+    {
+      "repo": "ilang-ai/autocode",
+      "path": "plugin/skills/security/SKILL.md"
+    },
+    {
+      "repo": "ilang-ai/autocode",
+      "path": "plugin/skills/product-study/SKILL.md"
+    },
+    {
+      "repo": "kjagsadvisors/keeran.ai",
+      "path": "cartoon-ad/SKILL.md"
+    },
+    {
+      "repo": "kjagsadvisors/keeran.ai",
+      "path": "hand-to-foot/SKILL.md"
+    },
+    {
+      "repo": "wondelai/skills",
+      "path": "hillclimb/SKILL.md"
+    },
+    {
+      "repo": "wondelai/skills",
+      "path": "plugins/metaskills/skills/hillclimb/SKILL.md"
+    },
+    {
+      "repo": "wondelai/skills",
+      "path": "plugins/wondelai-skills/skills/hillclimb/SKILL.md"
     }
   ]
 }

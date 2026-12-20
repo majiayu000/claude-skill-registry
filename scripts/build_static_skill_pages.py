@@ -321,7 +321,7 @@ def _meta_description(record: dict[str, Any]) -> str:
     room = 160 - len(tail)
     if len(body) > room:
         first_sentence = None
-        for ending in re.finditer(r"[.!?](?=\s|$)", body):
+        for ending in re.finditer(r"[.!?](?=\s|$)|[。！？]", body):
             if ending.end() > room:
                 break
             if ending.group() == ".":

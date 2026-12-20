@@ -368,13 +368,13 @@ def _json_script(payload: dict[str, Any]) -> str:
     return f'<script type="application/ld+json">{encoded}</script>'
 
 
-def _guide_structured_data(record: dict[str, Any], slug: str, canonical: str, category_name: str, category_url: str) -> dict[str, Any]:
+def _guide_structured_data(record: dict[str, Any], slug: str, canonical: str, category_name: str, category_url: str, source_url: str) -> dict[str, Any]:
     code: dict[str, Any] = {
         "@type": "SoftwareSourceCode",
         "name": str(record.get("name") or slug),
         "description": _plain(record.get("description")) or f"{record.get('name') or slug} skill",
         "url": canonical,
-        "codeRepository": _source_url(record),
+        "codeRepository": source_url,
         "runtimePlatform": "Claude Code",
         "isPartOf": {"@type": "WebSite", "name": "Claude Skills Registry", "url": PUBLIC_SITE},
     }
@@ -531,7 +531,6 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     category_slug = _category_slug(category_name)
     category_url = _category_page_url(category_slug)
     meta_description = esc(_meta_description(record))
-    structured = _json_script(_guide_structured_data(record, slug, canonical, category_name, category_url))
     verified = pin if pin and pin.get("status") == "pinned" else None
     install_heading = "Verified install" if verified else "Install"
     cta_attr = ' class="cta"' if verified else ""
@@ -551,6 +550,8 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
         # The resolver can match the archived bytes after the skill moved upstream.
         source_commit = pin["commit"]
         source_record = {**pin, "branch": source_commit}
+    source_url = _source_url(source_record)
+    structured = _json_script(_guide_structured_data(record, slug, canonical, category_name, category_url, source_url))
     install_source = _install_source(source_record)
     source = shlex.quote(install_source)
     command = f"npx skills add {source}"
@@ -611,7 +612,7 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     <p class="kicker">{esc(category_name)} · Found in {repository_count} {repository_word}</p>
     <h1>{name}</h1><p class="intro">{description}</p>
     <div class="tags">{tags}</div>
-    <div class="hero-actions"><a class="button primary" href="#install">{install_heading}</a><a class="source" href="{esc(_source_url(source_record))}">View source: {repo} ↗</a></div>
+    <div class="hero-actions"><a class="button primary" href="#install">{install_heading}</a><a class="source" href="{esc(source_url)}">View source: {repo} ↗</a></div>
   </section>
   <div class="layout">
     <article>

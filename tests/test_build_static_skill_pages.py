@@ -1,3 +1,4 @@
+import json
 import re
 import sys
 from pathlib import Path
@@ -848,7 +849,11 @@ def test_bundled_file_guides_install_from_the_matched_directory_and_commit(tmp_p
     expected = ["npx", "skills", "add", f"acme/skills/plugins/pdf tools#{pin['commit']}"]
     commands = [shlex.split(line) for line in re.findall(r"(?:<code>|\n)(npx skills add [^<\n]+)", detail)]
     assert commands == [expected, *(expected + ["-g", "-a", agent] for agent in ("claude-code", "codex", "cursor"))]
-    assert f'href="https://github.com/acme/skills/blob/{pin["commit"]}/plugins/pdf%20tools/SKILL.md">View source' in detail
+    expected_url = f'https://github.com/acme/skills/blob/{pin["commit"]}/plugins/pdf%20tools/SKILL.md'
+    assert f'href="{expected_url}">View source' in detail
+    match = re.search(r'<script type="application/ld\+json">(.*?)</script>', detail)
+    assert match is not None
+    assert json.loads(match.group(1))["@graph"][0]["codeRepository"] == expected_url
     assert "#main'" not in detail
     assert "at commit cccccccccccc, where SKILL.md matches" in detail
 
@@ -875,7 +880,11 @@ def test_unusable_pin_falls_back_to_catalog_directory_and_branch(tmp_path, statu
     detail = html.unescape((guide / "index.html").read_text())
 
     assert detail.count("npx skills add 'acme/skills/skills/pdf#feature%2Fdocs'") == 4
-    assert 'href="https://github.com/acme/skills/blob/feature%2Fdocs/skills/pdf/SKILL.md">View source' in detail
+    expected_url = "https://github.com/acme/skills/blob/feature%2Fdocs/skills/pdf/SKILL.md"
+    assert f'href="{expected_url}">View source' in detail
+    match = re.search(r'<script type="application/ld\+json">(.*?)</script>', detail)
+    assert match is not None
+    assert json.loads(match.group(1))["@graph"][0]["codeRepository"] == expected_url
     assert pin["commit"] not in detail
     assert not (guide / ".well-known").exists()
 

@@ -3126,6 +3126,16 @@
    "digest": "sha256:9e5cbb3674304ab1b2d08a0379e702d0c2029ddcb1a64451313ca610178ce5c7",
    "checked_at": "2026-12-13T12:52:26+00:00"
   },
+  "2m64rbjc_yuovft8hrdawf-of7f_cqwharc7wrea6xa": {
+   "status": "bundled_files",
+   "path": "skills/investigate-first/SKILL.md",
+   "archive_path": "other/investigate-first-sant1jmnz-claude-code-kit/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:d3e275a284841a96fbc0f95dba5d3ed103f4f7eba461896e2ba27edbeb54f7bf",
+   "checked_at": "2026-12-20T04:59:41+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
+  },
   "2m6gvyvfvq7_gaxr0pice6awpayaqy4nb0wiu_rmwow": {
    "status": "tree_truncated",
    "archive_path": "writing/crossframe-salimipuria-blip-megaskillclaude/SKILL.md",
@@ -4118,6 +4128,18 @@
    "branch": "main",
    "digest": "sha256:b7ef6b62ecc68f231b777d1b1e8ac7a47832b9e7fa33d6ffef7dc2222eb4b1ba",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "41psjxzxajv9vu8jkjyuvnltiqg8igkylkkeq6rkzm0": {
+   "status": "pinned",
+   "path": "skills/caveman-discover/SKILL.md",
+   "archive_path": "development/caveman-discover/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:7d64dc21bf9acc4d3003b157ef63b018199392946c72444bbb1c6362ea13dc0a",
+   "checked_at": "2026-12-20T04:59:41+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
+   "name": "caveman-discover",
+   "description": "Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for \"discover workflows\" or breaking LLM spend down by workflow."
   },
   "42ieotxwjmo__pkltgh7ajz1k9oag193q0p9gw3t_fc": {
    "status": "upstream_changed",
@@ -7205,14 +7227,6 @@
    "digest": "sha256:1f35685eadc0aa9f0c3299c248425d83740271e679170f8048356926fc1403aa",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "7tyam-mxcsm9hton1rzfydnmjax8jhwyfkftnaonbag": {
-   "status": "ambiguous",
-   "archive_path": "other/rankaj/SKILL.md",
-   "repo": "kbarbel640-del/skills",
-   "branch": "main",
-   "digest": "sha256:b896ecbadae76ff9f2b64ab9bad87afaa9f03fdb3cbaa1c8b7a7c83878baae70",
-   "checked_at": "2026-12-13T12:52:26+00:00"
-  },
   "7u5alvydvvaic2b-fjgczmzsqqjwawowo2dgeklvyo4": {
    "status": "ambiguous",
    "archive_path": "security/exploiting-nopac-cve-2021-42278-42287-yanacuti1121-yana-ai-2/SKILL.md",
@@ -7509,14 +7523,6 @@
    "branch": "main",
    "digest": "sha256:eaa4ba7cd7974d8c8704eeba7e33f48bc3c281cd0aeb53d55aec80e277001461",
    "checked_at": "2026-12-19T10:32:55+00:00"
-  },
-  "8aoudntuearqjfualvnd2vnevi5ghgeth6r_3l9emk8": {
-   "status": "upstream_changed",
-   "archive_path": "design/ui-web-alinaqi-claude-bootstrap-3/SKILL.md",
-   "repo": "alinaqi/claude-bootstrap",
-   "branch": "main",
-   "digest": "sha256:bccfa3d25ce5b05ed2b7090b1d2e605e07a054f87de56e5a4fef39ba9c314151",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g": {
    "status": "bundled_files",
@@ -8918,14 +8924,6 @@
    "digest": "sha256:d7fc30ce41a1953023630666940b0c98b7b4f9cc98160e743165a000a91656b2",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "6e22999bcd698d29524acf60e3933580dfcf6bab"
-  },
-  "9rkh2s_egmyuvb5zkdkp-itr4njiryzqbymw4iqjt9g": {
-   "status": "ambiguous",
-   "archive_path": "other/verify-id-2-old-one/SKILL.md",
-   "repo": "id-2/old-one",
-   "branch": "main",
-   "digest": "sha256:6cd36805efb8bf6b85b2f249041dfa6941354322a8716dc7b898c84c154a024c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
   },
   "9rkuxfimmo-hvyrghkjyyb5oq9qgh32knabd2xp7w1g": {
    "status": "bundled_files",
@@ -10367,18 +10365,6 @@
    "digest": "sha256:424229021bf637b8267ea1fabebde7b7bd921324b9add51b444a7fda75020c7b",
    "checked_at": "2026-12-15T01:24:30+00:00",
    "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
-  },
-  "aejzpvge8ksbidytxosy0o7b-dvfpjjn2lndw4axhxq": {
-   "status": "pinned",
-   "path": "skills/ux-flow/SKILL.md",
-   "archive_path": "design/ux-flow-huytran1120-vie-agentic-skills/SKILL.md",
-   "repo": "huytran1120/vie-agentic-skills",
-   "branch": "main",
-   "digest": "sha256:fc89f7847479308cf9e18eba7272d2c1c8c81683bebecd290109d662b783eae4",
-   "checked_at": "2026-12-13T19:40:01+00:00",
-   "commit": "16fa5d1883bea7369863ed700d74288bce0df561",
-   "name": "ux-flow",
-   "description": "Design user flows and navigation structure following proven UX patterns"
   },
   "aemz_ba-f6cfe998w7tp9opzcj1ptziteoxl7xpqp9u": {
    "status": "ambiguous",
@@ -26042,6 +26028,14 @@
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "709123ddbeed36a98d7fd579138be2004f888e09"
   },
+  "jpupqusd2bmyed7dxiof91jllbx9ug37u-ysybj5kgy": {
+   "status": "tree_truncated",
+   "archive_path": "bash/titanwings-distilly/SKILL.md",
+   "repo": "gabrielmoreira/agent-skills-mirror",
+   "branch": "main",
+   "digest": "sha256:43d9df84a0c94adb54a028fd40af50daeed844f83ab67090cd0f1fcc45f7841a",
+   "checked_at": "2026-12-20T04:59:41+00:00"
+  },
   "jpxwwrgtt3cnr5nb1qe18rzisjnkzr210yl5fnhhizu": {
    "status": "pinned",
    "path": "skills/sandbox/review-resume/SKILL.md",
@@ -31424,16 +31418,6 @@
    "digest": "sha256:6529b2ea71b89933f50f6df50f2ba3e96504f3b6428db3faf72603120a631886",
    "checked_at": "2026-12-15T01:24:30+00:00"
   },
-  "mw65ifvb0px3h7_by2rzc5yndcbhnq0wlourlb4mjjk": {
-   "status": "bundled_files",
-   "path": ".claude/skills/ultrathink-orchestrator/SKILL.md",
-   "archive_path": "orchestration/ultrathink-orchestrator-rysweet-azurehaymaker-8a198459/SKILL.md",
-   "repo": "rysweet/AzureHayMaker",
-   "branch": "main",
-   "digest": "sha256:dd50ef4eacb0c8f3f53534ff116a3a904d1516a80e77c0da31b8fd2bdd83d2e0",
-   "checked_at": "2026-12-13T12:52:26+00:00",
-   "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
-  },
   "mw_9q8ubq8yys_7qoqjyoc6sn16luv0jornvcajgzzo": {
    "status": "pinned",
    "path": "templates/skills/brainstorming/SKILL.md",
@@ -33288,6 +33272,18 @@
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "e2da97b1d6e33eefeec7f52bc8859c3ddc60e85d"
   },
+  "nw3e-z-rrpaya3lgpl8w-jsa-wuqkt4jseule0b_wcu": {
+   "status": "pinned",
+   "path": "skills/caveman-optimize/SKILL.md",
+   "archive_path": "other/caveman-optimize-sant1jmnz-claude-code-kit/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:1508b42590cda41a0edae347c3176d64f0bd12d72c4daae77bd52789da94093f",
+   "checked_at": "2026-12-20T04:59:41+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
+   "name": "caveman-optimize",
+   "description": "Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report. Needs explicit approval."
+  },
   "nw5s-nsqt-hmm-cx3ml1jlhnr6lffig-w0vobniguou": {
    "status": "bundled_files",
    "path": "plugins/dev-workflow/skills/node/SKILL.md",
@@ -33451,13 +33447,6 @@
    "digest": "sha256:3e7100df98b00db0a0e22ad35c8f095c94c99ec75c714a9fe68f7d15ceec553f",
    "checked_at": "2026-12-13T12:52:26+00:00",
    "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
-  },
-  "nzgo30xgcvm6xlbh4yo3b9etuoasuwas1-fbitet5ym": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "devops/version-checker-arbgjr-satra/SKILL.md",
-   "digest": "sha256:62ae7614b7e227debe77868d083a1b7bc86f1ac8cd436367780aa83dd7d721a8",
-   "checked_at": "2026-12-13T12:52:26+00:00"
   },
   "nzkwdtrbqdejbsxbgbfdohdg7m0behhkpuxxeygfku0": {
    "status": "upstream_changed",
@@ -43459,6 +43448,16 @@
    "name": "paypal-integration",
    "description": "Integrate PayPal payment processing with support for express checkout, subscriptions, and refund management. Use when implementing PayPal payments, processing online transactions, or building e-commerce checkout flows."
   },
+  "tt48ivqzxogpevft8cqvagtxheprlckg1b_gpgxbe6o": {
+   "status": "bundled_files",
+   "path": "skills/caveman-explore/SKILL.md",
+   "archive_path": "other/caveman-explore-sant1jmnz-claude-code-kit/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:c8971e3b22bc03338a22dd508a8795289408ef3d5a589a587bfbb921a94eac70",
+   "checked_at": "2026-12-20T04:59:41+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
+  },
   "tt9afoqb5sxx6f5a_y6d1_d2pyjjkrvyxet6jmyv0m8": {
    "status": "upstream_changed",
    "archive_path": "development/swiftui-view-refactor-petekp-claude-code-setup/SKILL.md",
@@ -49344,6 +49343,16 @@
    "branch": "main",
    "digest": "sha256:9663fe1f1db631328e571bf176462eac7010fa677af8f21473616665f006790d",
    "checked_at": "2026-12-15T01:24:30+00:00"
+  },
+  "xcmniasqrg1-008jiy3aamwr_dxi2n0naajmxxiu7h8": {
+   "status": "bundled_files",
+   "path": "skills/verify-and-stop/SKILL.md",
+   "archive_path": "other/verify-and-stop-sant1jmnz-claude-code-kit/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:4330f9a1724144c809ed9b93fee96800ad06432f15f4a2ddc3808e37e3b564e1",
+   "checked_at": "2026-12-20T04:59:41+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "xcuu7q2srzwfyarc4tgy3jg-5myy4kzr_4tgpxtnkaa": {
    "status": "upstream_changed",

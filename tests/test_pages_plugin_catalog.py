@@ -106,6 +106,27 @@ function page(pluginResponse, stats = {}) {
         assert.strictEqual(p.requests.length, 6);
     }
 
+
+    for (const [homepage, label] of [
+        ['https://docs.example.org/start', 'Project website'],
+        ['https://www.npmjs.com/package/@team/demo', 'npm'],
+        ['https://npmjs.com.example.org/package/demo', 'Project website'],
+        [null, null]
+    ]) {
+        const plugin = { ...sample, ...(homepage ? { homepage } : {}) };
+        const p = page(() => ok({ count: 1, plugins: [plugin] }));
+        await p.init();
+        await settle();
+        p.open('plugins');
+        const html = p.html();
+        if (homepage) {
+            assert(html.includes('href="' + homepage + '"'));
+            assert(html.includes('>' + label + ' →</a>'));
+        } else {
+            assert(!html.includes('>npm →</a>') && !html.includes('>Project website →</a>'));
+        }
+    }
+
     let finish;
     const p = page(() => new Promise(resolve => { finish = resolve; }), { total_plugins: 8 });
     const startup = p.init();

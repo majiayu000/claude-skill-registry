@@ -300,6 +300,7 @@ function createPluginCard(plugin) {
     const hooks = plugin.hooks || [];
     const tags = plugin.tags || [];
     const category = categoryDisplayName(plugin.category);
+    const homepageLabel = /^https?:\/\/(?:www\.)?npmjs\.com\/package\//i.test(plugin.homepage || '') ? 'npm' : 'Project website';
 
     const skillsHtml = skills.slice(0, 6).map(s =>
         `<span class="plugin-skill-tag">${escapeHtml(s)}</span>`
@@ -353,7 +354,7 @@ function createPluginCard(plugin) {
                 <a href="https://github.com/${escapeHtml(plugin.repo)}" target="_blank" style="color: var(--accent-primary); font-size: 0.85rem;">
                     View on GitHub →
                 </a>
-                ${plugin.homepage && /^https?:\/\//i.test(plugin.homepage) ? `<a href="${escapeHtml(plugin.homepage)}" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 0.85rem;">npm →</a>` : ''}
+                ${plugin.homepage && /^https?:\/\//i.test(plugin.homepage) ? `<a href="${escapeHtml(plugin.homepage)}" target="_blank" rel="noopener noreferrer" style="color: var(--text-secondary); font-size: 0.85rem;">${homepageLabel} →</a>` : ''}
             </div>
         </div>
     `;

@@ -3133,7 +3133,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:d3e275a284841a96fbc0f95dba5d3ed103f4f7eba461896e2ba27edbeb54f7bf",
-   "checked_at": "2026-12-20T04:59:41+00:00",
+   "checked_at": "2026-12-20T05:15:35+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "2m6gvyvfvq7_gaxr0pice6awpayaqy4nb0wiu_rmwow": {
@@ -4136,7 +4136,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:7d64dc21bf9acc4d3003b157ef63b018199392946c72444bbb1c6362ea13dc0a",
-   "checked_at": "2026-12-20T04:59:41+00:00",
+   "checked_at": "2026-12-20T05:15:35+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "caveman-discover",
    "description": "Find and label every LLM workflow in the repository so Caveman Cloud groups spend by workflow instead of one bucket. Use for \"discover workflows\" or breaking LLM spend down by workflow."
@@ -26034,7 +26034,7 @@
    "repo": "gabrielmoreira/agent-skills-mirror",
    "branch": "main",
    "digest": "sha256:43d9df84a0c94adb54a028fd40af50daeed844f83ab67090cd0f1fcc45f7841a",
-   "checked_at": "2026-12-20T04:59:41+00:00"
+   "checked_at": "2026-12-20T05:15:35+00:00"
   },
   "jpxwwrgtt3cnr5nb1qe18rzisjnkzr210yl5fnhhizu": {
    "status": "pinned",
@@ -33279,7 +33279,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:1508b42590cda41a0edae347c3176d64f0bd12d72c4daae77bd52789da94093f",
-   "checked_at": "2026-12-20T04:59:41+00:00",
+   "checked_at": "2026-12-20T05:15:35+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "caveman-optimize",
    "description": "Turn a Caveman optimization observation into an operator-chosen candidate with a paired baseline evaluation. Use when asked to inspect or evaluate a Caveman optimization report. Needs explicit approval."
@@ -43455,7 +43455,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:c8971e3b22bc03338a22dd508a8795289408ef3d5a589a587bfbb921a94eac70",
-   "checked_at": "2026-12-20T04:59:41+00:00",
+   "checked_at": "2026-12-20T05:15:35+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "tt9afoqb5sxx6f5a_y6d1_d2pyjjkrvyxet6jmyv0m8": {
@@ -49351,7 +49351,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:4330f9a1724144c809ed9b93fee96800ad06432f15f4a2ddc3808e37e3b564e1",
-   "checked_at": "2026-12-20T04:59:41+00:00",
+   "checked_at": "2026-12-20T05:15:35+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "xcuu7q2srzwfyarc4tgy3jg-5myy4kzr_4tgpxtnkaa": {

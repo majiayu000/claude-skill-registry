@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T05:36:12.732371Z",
+  "updated_at": "2026-12-20T06:11:17.418122Z",
   "archive_skill_md_count_raw": 109416,
   "archive_metadata_count_raw": 433698,
   "indexed_skill_count_scan_shape": 390251,
@@ -288,12 +288,12 @@
   "security_index_gzip_size_bytes": 237,
   "security_shard_count": 22,
   "security_largest_shard_bytes": 8388719,
-  "security_largest_shard_gzip_bytes": 1956703,
+  "security_largest_shard_gzip_bytes": 1956702,
   "ranking_index_size_bytes": 364,
-  "ranking_index_gzip_size_bytes": 238,
+  "ranking_index_gzip_size_bytes": 236,
   "ranking_shard_count": 12,
   "ranking_largest_shard_bytes": 8388706,
-  "ranking_largest_shard_gzip_bytes": 1764171,
+  "ranking_largest_shard_gzip_bytes": 1764169,
   "largest_generated_file_bytes": 12249585,
   "security_scan": {
     "total": 109414,

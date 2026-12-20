@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "status": "passed",
-  "generated_at": "2026-12-20T05:43:45Z",
+  "generated_at": "2026-12-20T06:19:02Z",
   "core_repo": "majiayu000/claude-skill-registry-core",
-  "core_sha": "7e5cabc509155ca4b15a7f71d9129c99d22559cb",
+  "core_sha": "cc03810fcd734d603915e83dad256f19ab4120e5",
   "data_repo": "majiayu000/claude-skill-registry-data",
   "data_sha": "fb46404446ae09f6c7e930f51a137c36fe30e48b",
-  "github_run_id": "50583773584",
+  "github_run_id": "50585173496",
   "github_run_attempt": "1",
-  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/50583773584",
+  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/50585173496",
   "promotion_gate": {
     "mode": "pre-commit canary validation",
     "result": "allowed"

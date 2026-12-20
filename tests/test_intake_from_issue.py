@@ -55,11 +55,11 @@ def _b64(text):
     return {"content": base64.b64encode(text.encode()).decode()}
 
 
-def fake_api(paths):
+def fake_api(paths, detected="Apache-2.0"):
     responses = {
         "/repos/owner/repo": {"full_name": "owner/repo", "default_branch": "main", "private": False, "archived": False,
                               "stargazers_count": 3, "owner": {"login": "owner"}, "homepage": "https://example.com",
-                              "license": {"spdx_id": "Apache-2.0"}},
+                              "license": {"spdx_id": detected}},
         "/repos/owner/repo/commits/main": {"sha": SHA},
         f"/repos/owner/repo/git/trees/{SHA}?recursive=1": {"tree": [{"path": p, "type": "blob"} for p in paths]},
         f"/repos/owner/repo/contents/LICENSE?ref={SHA}": _b64("MIT License\n\nCopyright (c) 2026 Owner\n"),
@@ -88,6 +88,31 @@ def test_build_rows_pins_commit_and_notes_license_mismatch(monkeypatch):
         "license": "MIT", "distribution": "compatible", "copyright": "Copyright (c) 2026 Owner",
     }
     assert any("GitHub detects `Apache-2.0`" in n for n in notes)
+
+
+LINK = "[MIT](https://example.org/LICENSE)"
+
+
+@pytest.mark.parametrize(("claim", "detected", "expected", "dist", "mismatch"), [
+    (LINK, "MIT", "MIT", "compatible", False),
+    (LINK, "Apache-2.0", LINK, None, True),
+    (LINK, None, LINK, None, False),
+    (LINK, "NOASSERTION", LINK, None, False),
+    ("[NOASSERTION](https://example.org/LICENSE)", "NOASSERTION", None, None, False),
+    (LINK + " OR GPL-3.0-only", "MIT", None, None, True),
+    ("GPL-3.0-only OR " + LINK, "MIT", None, None, True),
+    (LINK + " " + LINK, "MIT", None, None, True),
+    ("[MIT](https:///LICENSE)", "MIT", None, None, True),
+    ("[MIT](LICENSE)", "MIT", None, None, True),
+    ("MIT; https://example.org/LICENSE", "MIT", "MIT", "compatible", False),
+])
+def test_linked_license_intake(monkeypatch, claim, detected, expected, dist, mismatch):
+    monkeypatch.setattr(intake, "api", fake_api(["skills/a/SKILL.md"], detected))
+    rows, notes = intake.build_rows({"repository": "owner/repo", "skill path": "skills/a", "license": claim})
+    assert rows[0]["license"] == (expected or claim)
+    assert rows[0].get("distribution") == dist
+    assert any("not auto-classified" in note for note in notes) == (dist is None)
+    assert any("GitHub detects" in note for note in notes) == mismatch
 
 
 def test_build_rows_rejects_bad_repo_and_missing_skill(monkeypatch):

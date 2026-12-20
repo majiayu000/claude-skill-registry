@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -116,3 +117,28 @@ def test_unreadable_previous_part_is_ignored(tmp_path, previous):
     _write({"development": [_skill("alpha")]}, categories_dir, SECOND_PUBLISH)
 
     assert json.loads(part_path.read_text("utf-8"))["updated_at"] == SECOND_PUBLISH
+
+
+def test_readme_search_shard_example_matches_generated_fields(tmp_path):
+    row = {"n": "alpha", "d": "", "c": "dev", "g": [], "r": 0, "i": "acme/demo"}
+    index_artifacts.write_search_artifacts(
+        [row], tmp_path, version="2026-01-01", updated_at=FIRST_PUBLISH
+    )
+    part = json.loads((tmp_path / "search-shards/part-000.json").read_text(encoding="utf-8"))
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    example = re.search(r"interface Search(?:Index|Shard) \{([^}]+)\}", readme)
+    assert example
+    fields = set(re.findall(r"^\s*(\w+):", example[1], flags=re.M))
+    assert fields == {"v", "count", "s"}
+    assert fields <= part.keys()
+    assert part["count"] == len(part["s"]) == 1
+
+
+def test_readme_core_tree_only_lists_existing_docs_paths():
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    tree = readme.split("## Directory Structure (Core)", 1)[1].split("\n```")[1]
+    docs_tree = re.search(r"^├── docs/[^\n]*\n((?:│[^\n]*\n)+)", tree, flags=re.M)
+    assert docs_tree
+    docs = re.findall(r"^│   [├└]── (\S+)", docs_tree[1], flags=re.M)
+    assert "index.html" in docs
+    assert all((ROOT / "docs" / path).exists() for path in docs)

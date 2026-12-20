@@ -23,7 +23,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from listed_skills import source_identity  # noqa: E402
-from utils import classify_license, normalize_repo  # noqa: E402
+from utils import classify_license, is_unresolved_license, normalize_repo  # noqa: E402
 
 COMMUNITY = Path(__file__).resolve().parent.parent / "sources" / "community.json"
 MAX_DESCRIPTION = 500
@@ -96,11 +96,24 @@ def skill_paths(tree: list[str], requested: str) -> list[str]:
 
 
 def license_id(submitted: str, detected: str | None) -> str:
-    token = re.split(r"[;,\s]", submitted.strip(), maxsplit=1)[0] if submitted.strip() else ""
+    value = submitted.strip()
+    if "[" in value:
+        # Link text is a claim. Only unwrap a standalone ID confirmed by GitHub.
+        link = re.fullmatch(
+            r"\[([A-Za-z0-9][A-Za-z0-9.+-]*)\]"
+            r"\(https://[A-Za-z0-9.-]+(?:/[^\s()\[\]<>\\]*)?\)",
+            value,
+        )
+        if link and link[1] == detected and not is_unresolved_license(detected):
+            return link[1]
+        return value
+    token = re.split(r"[;,\s]", value, maxsplit=1)[0]
     return token or (detected or "")
 
 
 def distribution(license_name: str) -> str | None:
+    if "[" in license_name:  # Unverified links and mixed declarations require review.
+        return None
     if classify_license(license_name) == "compatible":
         return "compatible"
     if license_name.upper().startswith("GPL-3.0"):

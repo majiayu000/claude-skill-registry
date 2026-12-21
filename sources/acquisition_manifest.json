@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T13:25:48.780018Z",
-  "total_count": 1870,
+  "updated_at": "2026-12-21T08:39:54.733659Z",
+  "total_count": 1871,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11221,8 +11221,14 @@
       "repo": "mrjeeves/AllMyStuff",
       "branch": "main",
       "relative_path": "skills/allmystuff/SKILL.md",
-      "commit_sha": "99ada2887fb6d84e073fa1ad7a7a233fa97c228f",
       "updated_at": "2026-12-19T13:25:38.705302Z"
+    },
+    "jeffreymooiweer/account-cleanup-skill:account-cleanup": {
+      "repo": "jeffreymooiweer/account-cleanup-skill",
+      "branch": "main",
+      "relative_path": "account-cleanup/SKILL.md",
+      "commit_sha": "21a9da3672dc5cf74fcd98fef0cb0e7e6a68d07c",
+      "updated_at": "2026-12-21T08:39:46.829201Z"
     }
   }
 }

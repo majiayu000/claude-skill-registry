@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T12:40:28.325458Z",
+  "updated_at": "2026-12-21T07:56:40.194497Z",
   "count": 100,
   "skills": [
     {
@@ -560,7 +560,7 @@
         "Codex CLI"
       ],
       "canonical_id": "57ceqyyguhctukilt98y_8jugd8ou1kzhj6sodbnzue",
-      "copies": 57,
+      "copies": 58,
       "is_canonical": false,
       "u": "skills/skill-creator-efe5cd29f4b3/"
     },
@@ -650,7 +650,7 @@
         "Claude Code"
       ],
       "canonical_id": "tgd-pouw1a1od652jwmfpfpdqcb3kucs_vhmxtxa3uq",
-      "copies": 13,
+      "copies": 14,
       "is_canonical": true
     },
     {
@@ -2052,7 +2052,7 @@
         "Claude Code"
       ],
       "canonical_id": "0uogss1djcxkk3yeodqtnte6-cambf4hialvpvz0ega",
-      "copies": 93,
+      "copies": 94,
       "is_canonical": true,
       "u": "skills/internal-comms-75ef6b7c1d3a/"
     },
@@ -2113,7 +2113,7 @@
         "Claude Code"
       ],
       "canonical_id": "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g",
-      "copies": 121,
+      "copies": 123,
       "is_canonical": true,
       "u": "skills/pdf-46fd5befeeda/"
     },
@@ -2176,7 +2176,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 124,
+      "copies": 125,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },

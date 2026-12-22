@@ -366,6 +366,10 @@ cd docs && python -m http.server 8000
 
 See `docs/FAST_CLONE.md` for more options (existing clones, getting full checkout, Windows notes).
 
+## Support the registry
+
+Found a skill you use every day? You can support my work on [Ko-fi](https://ko-fi.com/lifcc) or [Afdian](https://ifdian.net/a/lifcc). I keep the index up to date and check source links. Sponsorship never affects which skills appear or how they rank.
+
 ---
 
 ## The Agent Infra Stack

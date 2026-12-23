@@ -788,7 +788,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:115c71b0b884fcd4984174235a3f4e7c204754d7c2b5696ffcd6c08652fe5919",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "-zq1riyufmcvcubs6xbfcgkuwcvu4pfh_rx7jsxil-w": {
@@ -971,7 +971,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bd45a81303f53728e63d09827b96a4976acb67f61d90ede2582066f3acf6433f",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-java-coverage",
    "description": "/iru-java-coverage [selector] [TargetClass1,...] reports a JVM (Java or Kotlin) project's line coverage per class using JaCoCo or Kover under Maven or Gradle (plus quarkus-jacoco), with the iru-java-test selector syntax; none means the full unit suite. Unit tests only; shows uncovered lines."
@@ -1262,7 +1262,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:7220f8eee1a115eabe5fdd8b236587b9fd30b75043134b2a117949f5af5ad4c4",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-python-coverage",
    "description": "/iru-python-coverage [selector] [targets] reports a Python project's line and branch coverage from the container-free pytest suite (coverage.py/pytest-cov, Cobertura) with uncovered lines; selector uses iru-python-test syntax, targets are files, directories or modules. A `bar: <N>` line sets the threshold (default 80). Reports 'coverage not wired' rather than a false 0%."
@@ -1745,6 +1745,16 @@
    "digest": "sha256:59b21fecb91d469dc7d2dd0536a7d09713de3e8eb7ec666279fb7b70cb6997e5",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "16z8pfhkrhx8_hkcki3c2i2w-7_gcphx7vbp29j1-qy": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/codex/SKILL.md",
+   "archive_path": "other/codex-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:4d0248763b805518f5c596c2be9d4d44cce9b654b634a97dfd4034d9f2000a31",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "18dd5xzvvyncvwfpu7phoskmfjkkuvv-r7jtx64b9zg": {
    "status": "ambiguous",
    "archive_path": "testing/browser-earthmanweb-claude-flow-plugin/SKILL.md",
@@ -2070,7 +2080,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4b8402867f22fafa5e96f6ddc96fcaedcf3b027ea2cd6fac7ff29c1c378a02c7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-complete",
    "description": "/iru-knowledge-complete <task-id> (or no argument to be asked for the id). Marks one pending task done: deletes knowledge/pending/pending-<task-id>.md and checks off the matching numbered item in its knowledge/agreements/agreement-<timestamp>.md. Use when a task or agreement produced by iru-knowledge-process-inbox is actually completed, instead of hand-editing those files."
@@ -2199,6 +2209,16 @@
    "digest": "sha256:631accb8bbba60eb77abe6dcd9f7c4636fb40cf23c1bbcdb7d9c4caabbf5b1bf",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "1ngfizfso4pxxzery_fr_nuru54w5of0coekm_5trvo": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/land-and-deploy/SKILL.md",
+   "archive_path": "devops/land-and-deploy-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:3fbf34e454e823400d183c0021ccfea4ac232222643a013bf9b27e64ef7855ce",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "1npwhtd0f-m_ksyupasb-lxfp4v6t4gpktkn4c-jrok": {
    "status": "upstream_changed",
    "archive_path": "security/cloudflare-turnstile-jezweb-claude-skills/SKILL.md",
@@ -2254,14 +2274,6 @@
    "commit": "8c5368e6b47aeaa6b9ab69c319d4faf9cd5a5f4d",
    "name": "using-git-worktrees",
    "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback"
-  },
-  "1pqb2dimnon9_v9uh2yllp82oyqdizmhm_0jxor3eqg": {
-   "status": "tree_truncated",
-   "archive_path": "design/v0-shivamchopra7-claude-skill-directo/SKILL.md",
-   "repo": "shivamchopra7/claude-skill-directory",
-   "branch": "main",
-   "digest": "sha256:485d92eda4f86a2bd31b01ac7e86f47b8625ab9f997e8595ef23e98c55c6b69a",
-   "checked_at": "2026-12-19T10:32:55+00:00"
   },
   "1qadmm5jbfyjaswvw3yodlnkylr0gid00jmk-cjgtc4": {
    "status": "ambiguous",
@@ -2320,6 +2332,18 @@
    "branch": "main",
    "digest": "sha256:efeda0c8278b56f78275d9b24755bb7bafd10960a2848b45512b8e48059f9fc0",
    "checked_at": "2026-12-19T10:32:55+00:00"
+  },
+  "1rn8x9-esfssieu1zicflrnwuwwcqttuj40e-g5dsn4": {
+   "status": "pinned",
+   "path": "home/.agents/skills/wrangler/SKILL.md",
+   "archive_path": "other/wrangler-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:ab8fe19b56f5c622c7e77c999c28438ada23c98d2e1aa12d48aab790fd8fba34",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772",
+   "name": "wrangler",
+   "description": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. Load before running wrangler commands to ensure correct syntax and best practices. Biases towards retrieval from Cloudflare docs over pre-trained knowledge."
   },
   "1s-rnjrgdifwbl2rdamjcvdupwkr0_iiegn7iegubma": {
    "status": "tree_truncated",
@@ -2948,7 +2972,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:84878b433ffb8ca3c4575d17278202c204898e3184e01ad16e7cbef41d899f92",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "2hemkuibinzjak17u6fg8smak8reoezn5gcwskamo1s": {
@@ -2962,14 +2986,6 @@
    "commit": "01a302959b3b1645687ed8692d24945daf7b031a",
    "name": "figure-it-out",
    "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions via show-me-your-work. Use for /figure-it-out, 'figure it out', a large migration, or when no narrower playbook applies."
-  },
-  "2i7emsjwqcnolgmrhtdwz25y_5_cifj54wrzbtq0p3o": {
-   "status": "upstream_changed",
-   "archive_path": "integration/vercel-blob-jezweb-claude-skills-3/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:8535fc37c07da4de158e64c288e668447891b40618b0e98cb293fd24bfad3b76",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "2isu5g4jobfvkizlp4s0j9v6dfop2gdlapwajt7ltu4": {
    "status": "ambiguous",
@@ -3333,7 +3349,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:6eac4056925468050ecc85e28b525bac20bc62b784cfeba50e527a3144494f62",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-rust-coverage",
    "description": "/iru-rust-coverage [targets] - measures Rust test coverage with cargo-llvm-cov for a crate or workspace; targets are comma-separated files, directories or module paths. Optional key: value lines: bar (default 80), package, features, filter. Reports line and region % and uncovered ranges; \"coverage not wired\" when the tool is missing."
@@ -3575,6 +3591,16 @@
    "commit": "9a628f4917581c2e234f1f5893c609c8ce28a151",
    "name": "prompt-library",
    "description": "Curated collection of high-quality prompts for various use cases. Includes role-based prompts, task-specific templates, and prompt refinement techniques. Use when user needs prompt templates, role-play prompts, or ready-to-use prompt examples for coding, writing, analysis, or creative tasks."
+  },
+  "3_chlflwasoxga61gpj2senzgn0w_bdgjcmhn62cqqk": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/devex-review/SKILL.md",
+   "archive_path": "bash/devex-review-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:0ab124220eb7257cfc1125e8f9ebd9691be8ec14267f28054ecafb3b59965023",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "3b1y6a1dm_5zbb5c1uztl7rabhgaah3c7lbnojuwvi4": {
    "status": "bundled_files",
@@ -4048,7 +4074,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f6b14cb5f232ef4777bb4af4da6e5a378604571ae14c0f777468cf0f4a2653a5",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-rust-rustdoc",
    "description": "/iru-rust-rustdoc [items-or-files] - audits Rust items or files for complete rustdoc (summary, Errors, Panics, Safety, Examples sections, intra-doc links), fills the gaps, then verifies with the doc lints, cargo doc under -D warnings and cargo test --doc. With no argument it scopes to files changed on the branch."
@@ -4167,14 +4193,6 @@
    "checked_at": "2026-12-20T11:56:54+00:00",
    "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf"
   },
-  "44iry6h3qht3b3gktv9iazivc7-1begeyp1_i4benbo": {
-   "status": "upstream_changed",
-   "archive_path": "data/validate-mojo-patterns/SKILL.md",
-   "repo": "mvillmow/ProjectOdyssey",
-   "branch": "main",
-   "digest": "sha256:e5b0f367ee59e00adeb6117fe565a09272c24f52d5f04960e2bff2ae7b04d6b5",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "44pgkmo0w_wg8fdyphegbt8ixeougrm1ajcy08bs1cu": {
    "status": "pinned",
    "path": "skills/hack-skills/auth-sec/SKILL.md",
@@ -4248,7 +4266,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:beecd70f7809ee123999afacbe15ce78ac05ff936fb90b6a88f14666150af8bd",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kotlin-kdoc",
    "description": "/iru-kotlin-kdoc [scope] audits JVM Kotlin code (library, Spring Boot, Quarkus; not Android) for complete KDoc, generates the missing KDoc, wires Dokka module.md includes and runs the Dokka build (Gradle or Maven). Scope is classes, paths or a package glob; none means uncommitted and branch-only changes."
@@ -4376,7 +4394,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bfd85cc69ff0f70dbbcf326fe4892475de8f2d21b28373d89de6431fe2456a95",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-python-docstrings",
    "description": "/iru-python-docstrings [path-or-glob] audits Python code (FastAPI, Django, library) for complete PEP 257 docstrings in the project's convention (Google by default), generates the missing ones, and verifies with Ruff D rules, interrogate and a strict Sphinx/MkDocs/pdoc build. No argument means uncommitted and branch-only changes."
@@ -4404,7 +4422,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:b2bc463156d19cd6c2c51bd3bc0bdf2ece19f6de9a9d1157459548d2c0a809e7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "4dtqqwyxfrrjema7nqtfvxqtn1ydpuxbnsjnyptwt8o": {
@@ -4725,7 +4743,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:06397ca09621d5c26d3479cca6dcf48bcd47fdf0e84e8b9e7394f31a963440a3",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "4rzhkvzaqwiawllekxinb4jwd9txmdefpe7lyu0zkug": {
@@ -5095,7 +5113,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:e811677646027fb58371b7c19275483a48929d993956da799d234b2bdc49eecf",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "58-t5tpaevye-pfpdrngywzsjt9ekzf6mpcwflyfwms": {
@@ -5589,8 +5607,8 @@
    "repo": "edheltzel/Do-Skills",
    "branch": "master",
    "digest": "sha256:bbd0d24f5263158b9a33c4fcdf13a4b7e49f018fd634462d2684a7698cab3a73",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "2aa8728cc231b8c62832f7652b950c3dd3bf8a22"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "ca005e9275c24d414e5df5e1ec4826fa45cad0e4"
   },
   "5qqunys9iwvimbumeigbyahw-ns1ckzverl250jmmi8": {
    "status": "tree_truncated",
@@ -5659,7 +5677,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:fa14819c218fdf6f5ae4413922bbfb4622bd61a9d342de8a9cafb4933faacd41",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-android-coverage",
    "description": "/iru-android-coverage [scope] reports an Android/Kotlin module's unit-test line/branch coverage (Kover, else AGP unit-test coverage, else JaCoCo CLI on the .exec) and uncovered lines; scope is comma-separated class names or src/main paths, none means the whole module. Reports 'coverage not wired' rather than a false 0%; never runs instrumented tests unless asked."
@@ -6187,8 +6205,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:fd317f375fd18411444217eeef4b430731c67fc6eeccbf5b64f331078071d8fe",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "1bcb4f7e0d56629f7aa0d2fa1742938b0d0413ac"
   },
   "6jqdfk2jnkybegn2gbykspfmnc8irqh_9ywn-0x1im4": {
    "status": "tree_truncated",
@@ -6501,6 +6519,16 @@
    "digest": "sha256:49d33e98b025bdc5eb7829ec31faeb78f5208e8cb186e4401f51ca721ad338d6",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "6vjidm-jaobvvqh00vbng0f2t4xqs7jl4jffbzd76bi": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/plan-devex-review/SKILL.md",
+   "archive_path": "other/plan-devex-review-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:e19e186d12be7b51014b6119cbe0be0e3f2b3b8ebedbc1775cf8f89e5d8695f0",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "6w1urcondgcacqr0-9iwwzvktcl88nudrma9uhmdbws": {
    "status": "bundled_files",
    "path": "optional-skills/creative/comfyui/SKILL.md",
@@ -6676,7 +6704,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:7153688d2560d3e1bda774282dbd1f10c785925dcf1aed095590cce77cc2f2ca",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "75f5ggykfip02chcw76bx3u4jbto4bqc5zdutzzb-yq": {
@@ -7081,6 +7109,18 @@
    "digest": "sha256:38b96f404b6bb2c4a12717a60aa0ffd88b848faca81697938466b9de2a646056",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "7oxd5osldazrsalw33w2tagl4rp3d4bvekgqceiws6s": {
+   "status": "pinned",
+   "path": "skills/crewai/SKILL.md",
+   "archive_path": "other/crewai-huytran1120-vietnam-agentic-skil/SKILL.md",
+   "repo": "huytran1120/vietnam-agentic-skills",
+   "branch": "main",
+   "digest": "sha256:e7afdcf09e871970c865bc9d635f0807be955386f4c4ed9ac7d9bf3b40517836",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "816da5094af301b1536fde76c204a6d2c0506159",
+   "name": "crewai",
+   "description": "Design role-based agents, tasks, crews, and flows with CrewAI."
+  },
   "7ozn4ylh43nxm-3acvyivrvsdliicqlhkavgqmukntg": {
    "status": "ambiguous",
    "archive_path": "other/direct-shaz-norc-aem-eds/SKILL.md",
@@ -7394,7 +7434,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:364ccf66dd86ae3c1eecf6724d635ccf5bb6b89e0fd76aae938243711f0fc441",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "832ppxt6vojvdq1cmldbryzibiszqs9kukdar4e8jzk": {
@@ -8210,6 +8250,18 @@
    "digest": "sha256:2f9d43ae65766a9715112e3b56cb83fb9c12e4e8b6356c0c4c22131c6cfa536f",
    "checked_at": "2026-12-19T13:17:27+00:00"
   },
+  "8xhcatepn4gbmermknuabpiusudoq9qh228ykjqy0te": {
+   "status": "pinned",
+   "path": "home/.agents/skills/cloudflare-one-migrations/SKILL.md",
+   "archive_path": "security/cloudflare-one-migrations-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:765fe5eff408ae8c90320afc9dbae2810761bc81b2c7e75cddcfa782bdd27178",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772",
+   "name": "cloudflare-one-migrations",
+   "description": "Plans migrations from Zscaler ZIA/ZPA, Palo Alto, legacy VPN, SWG, or SASE stacks to Cloudflare One. Use for migration assessments, policy mapping, rollout plans, and parity/gap analysis."
+  },
   "8xmyn2rjrwq12ix9hm7zewwbaf8avfphvtnovpqau4u": {
    "status": "bundled_files",
    "path": ".agents/skills/beads/SKILL.md",
@@ -8582,7 +8634,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:b273dbd540625e866794283730b709c68d90a99b32802344c8d8991d7b2f808c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-dotnet-code-quality",
    "description": "/iru-dotnet-code-quality [path-or-class] runs a .NET solution's Roslyn analyzers (StyleCop, NetAnalyzers CA rules, MSTest) via a clean dotnet build with per-project SARIF logs and reports issues by tool, file, line and rule; the argument only filters the report. Windows-desktop aware; optional `baseline:` line reports only new issues."
@@ -8868,7 +8920,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:10838f18be1aa1d91bc418859847dd8b44ac760b63b57fc0e31cf41ebc7a223c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-to-issue",
    "description": "/iru-knowledge-to-issue [<id-filename-or-description>] - converts pending agreements from the knowledge/ base into a GitHub issue. Accepts a pending task id, a pending or agreement filename (plus item number), or a plain description; no argument asks which to convert. Adds meeting transcription and codebase context (iru-explore), files via iru-create-github-issue, attaches or links the meeting files, and records the issue URL on the pending file so a re-run does not duplicate. Does not mark the agreement complete (iru-knowledge-complete does). Stops if knowledge/ is missing or the host is not GitHub. Use to turn meeting action items into GitHub issues."
@@ -9124,7 +9176,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:db731ce89be24348561e8474e5a824abe481b002d36acaa568a84b2ce989c0fe",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "9yue5busd9xxdx-llx8vyktusyzpyhup6iqp6ahismq": {
@@ -9253,6 +9305,16 @@
    "digest": "sha256:5c65537b76f39f86a25cf182d252860394d39a4828dea11ead0f97fed7f53402",
    "checked_at": "2026-12-18T09:05:24+00:00"
   },
+  "_5kqy9sigka1rz4m0c8lldjru-p0youk7_slbi4o4la": {
+   "status": "bundled_files",
+   "path": "home/.agents/skills/agents-sdk/SKILL.md",
+   "archive_path": "other/agents-sdk-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:71f25eade02772552355e8995e9edd1d87f9b5147d43443de2e0597f56a5fc98",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772"
+  },
   "_61jfl0lq7gtviei9mpg1wszlxwgumarmujbp_j1-ew": {
    "status": "bundled_files",
    "path": ".agents/skills/clerk-nuxt-patterns/SKILL.md",
@@ -9260,7 +9322,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:9091d7cff9f4aa796cd19128d30bdadab2f17f40dca819877c69092b0c0b14a0",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "_6it2uk6ckc2pmnorui37evclr6mgqkhpdxvbt8u55u": {
@@ -9346,14 +9408,6 @@
    "branch": "main",
    "digest": "sha256:3db59b5b0373ec6deeed471b498cd328c50eeaa90aebb4be60e24edd81e08854",
    "checked_at": "2026-12-19T10:32:55+00:00"
-  },
-  "_crbgasguj-dqtdmnmagzpeul6so0uyheao2qtc6-x0": {
-   "status": "ambiguous",
-   "archive_path": "documents/ui-demo-sriramgandhis-skills/SKILL.md",
-   "repo": "SriramGandhiS/Skills",
-   "branch": "master",
-   "digest": "sha256:0974f575ceee869bc47b8913c459cb717ad4ab38e37f37521863d07b26fec277",
-   "checked_at": "2026-12-22T09:05:23+00:00"
   },
   "_cwc_gumpdedrxm3i4ylcvilv5zkjulhqqbtczlmhtu": {
    "status": "upstream_changed",
@@ -9451,7 +9505,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bda862c9188a41c7841bd5ebb7a9e40cebea0bd499a06e875cfc9aec55cf2dc7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "_guqn4q8tk7czfymubzwemsknrnjuqjtbbh5qsxaaay": {
@@ -9539,8 +9593,8 @@
    "repo": "edheltzel/Do-Skills",
    "branch": "master",
    "digest": "sha256:1c9203b8d83750fbc221f8cbf45fbb077efbc5d50dc2d30a0f826269868ce109",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "2aa8728cc231b8c62832f7652b950c3dd3bf8a22"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "ca005e9275c24d414e5df5e1ec4826fa45cad0e4"
   },
   "_ky9jo2ig2zqqmyllzvtbmkpy4gv6b0vgu50s6ifcp4": {
    "status": "ambiguous",
@@ -9614,6 +9668,16 @@
    "digest": "sha256:9b9dd8aeee71e3156a73e83f4e6eab3cb89402f0aa61cae9208d363993b43cfb",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "_olphdkzxckpd3djkv5gbhbbcf4elekx1t6_xv4mfnu": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/qa-only/SKILL.md",
+   "archive_path": "other/qa-only-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:3f2ed0bd1d88e96ab1f2ddbbeba0b58b41e396fd8fa766393f65ea4c86967584",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "_pbtenqe0_4ffzomvhtlqvupc0rnogmxoccqg6myak0": {
    "status": "bundled_files",
    "path": "skills/vendor/marketing/signup/SKILL.md",
@@ -9643,16 +9707,6 @@
    "commit": "159ce388f8437a30f2caeece3719313659b2ab7f",
    "name": "trpc-pro",
    "description": "tRPC guidance — end-to-end typesafe APIs, routers, procedures, auth, and React Query integration."
-  },
-  "_rbnnj5rzvncuftxswbksoddcnrsedqzcwyh4gia1jm": {
-   "status": "bundled_files",
-   "path": ".claude/skills/urban-planner-analyst/SKILL.md",
-   "archive_path": "domains/urban-planner-analyst-rysweet-azurehaymaker/SKILL.md",
-   "repo": "rysweet/AzureHayMaker",
-   "branch": "main",
-   "digest": "sha256:866ee8d9fae257bb8ae906aafb78a87500c5249c062085f396674eea97a7b6f2",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "4338f19862e03ff7d0e03d3eb210a8f297a0d6a5"
   },
   "_rmm4wh2kcj8wju12fp2f2cmytf9qwlmcym7uyputcw": {
    "status": "bundled_files",
@@ -9713,7 +9767,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:cf98e2bad12375f9d37f398188520b33f0c6c3869ccffebd5dbc0f1df8ed5f62",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "_u0hi8rt-bvyi_ibbhg5qnbc28cqje7j4dijwzharti": {
@@ -10103,7 +10157,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a8ac69aaa93eaf549bccb379ce60a73944f3e7eb235b3011f26c4f5aae18fd58",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-swift-bump-version",
    "description": "/iru-swift-bump-version <new-version> - sets a Swift package, command-line tool or Apple app version to the exact value given: the CLI version literal, a SwiftPM library's tag-mirroring files, or an app's MARKETING_VERSION and build number. Optional args: sync-files, dry-run, kind: library|app|cli. Reports old/new values and files touched."
@@ -10154,14 +10208,6 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:84bb2bc31ae4eebce27d974c6655039e3094b8b64b782df53082482cbf458c1d",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "aav0ppsazpy1zoepoc_fy-yjpndbvdzlyfc_hiylxc8": {
-   "status": "ambiguous",
-   "archive_path": "api/v2ex-kingkaonix-minis-skills/SKILL.md",
-   "repo": "KingKaonix/minis-skills",
-   "branch": "main",
-   "digest": "sha256:083056f2d18b0a1368ea1c3a01dc27b5700c6cad052a2aa9d3646ff1d0926ee3",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "aavypoegogbhxujxcn0q9h2guy8lv70frjxr4fvxyru": {
@@ -10463,7 +10509,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:459f844758a909faf6eaba5400a15615c0780136d81378ec81621ebda6f56c60",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-php-coverage",
    "description": "/iru-php-coverage [selector] [TargetClass1,...] runs a PHP project's tests (Pest, PHPUnit or artisan test) with PCOV or Xdebug and reports per-class/file line coverage and uncovered lines from the Clover XML report; selector uses iru-php-test syntax, none means the whole suite. Reports 'no coverage driver' rather than a false 0%. Report-only."
@@ -10505,7 +10551,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a54d9a574f2482ecba115810fb0967f5763b2506e3be1665e786314e5afd97a7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-readme",
    "description": "Invoked as /iru-setup-readme, optionally with args (sonar, ci, pages, on-existing: ask|keep|update|replace). Creates or updates the root README.md from the repository's actual state (badges, status table, docs links, install and usage sections for any catalog stack); shows a diff and asks Update, Keep or Replace if one exists. Use to bootstrap or refresh a README."
@@ -10552,13 +10598,6 @@
    "digest": "sha256:80b1baf82be700b9883cde2c923fb1ad64002d7eb5255af93f5ff134d4e89ec6",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "agzrjvtjbao8blicjtxdb0wfxmj-wom21e4wyqlcmtk": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "design/uiux-design-hellomey-turbo/SKILL.md",
-   "digest": "sha256:e93fe3683b7fa18a9bfcd00c0dc6e12c6859be07b7bfe20145f96ea49b72da13",
-   "checked_at": "2026-12-16T14:19:11+00:00"
-  },
   "ahdyxhkzyqc2jnc8fvprypgdaams1hqkg2_i_nbnlr8": {
    "status": "upstream_changed",
    "archive_path": "other/statechart-ptc-au-the-one-app/SKILL.md",
@@ -10574,7 +10613,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:6ac7c0bfe6b9074307e89ea6ffadafeb82d8ca2f3d1089c5d178ce2545b9b0a6",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "ahfjf78qx1yy3zechlbvnpmhhdgjw_tmsbmveqflqsc": {
@@ -10646,7 +10685,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:c50c537505448fb0da03a9214bb7298398637ac5751c70f0c31572b9f4ba1575",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-typescript-tsdoc",
    "description": "/iru-typescript-tsdoc [path-or-glob] - audits TypeScript files for complete TSDoc on every exported symbol, fills the gaps, then runs the project's TypeDoc or Compodoc build to confirm no warnings. With no argument it scopes to files changed on the branch."
@@ -10903,7 +10942,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:8f10c8666eb385f7062e13353fe4e826bf42e407e1286d03a9967baeb4d171fc",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-check-security",
    "description": "Invoke as `/iru-check-security` (whole repository, maintains `.secrets.baseline`, reports only new or unaudited secrets) or `/iru-check-security <path-or-glob>` (ad hoc scan of that path, reports all findings, baseline untouched). Scans for committed secrets with `detect-secrets`, installing it and Python if needed. Use before committing, pushing or opening a PR."
@@ -11096,6 +11135,16 @@
    "digest": "sha256:5724550291515995fb8f32aac5bc03ad6587e5e0bfa42fb78fcfe667b863b51d",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "arrdyspw_ihxzxzgtzvsvtsvdersqctc8nrbzwuzfi0": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/open-gstack-browser/SKILL.md",
+   "archive_path": "ai-llm/open-gstack-browser-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:969305470b74114270f02632f951aae0c9bc3945f7f5c3a466aab27b4193cfd5",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "as3k86ohtws3olaq6wcwqfyne-lqh8beis_no2xbne0": {
    "status": "pinned",
    "path": "skills/dev-tools/what-the/SKILL.md",
@@ -11147,7 +11196,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:64dec99938ab975a3a19ae537a5e7db442c7c5db5f4ce0ede341cd5f51f8a634",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-code-one-task-group",
    "description": "Invoked as `/iru-code-one-task-group <group text>` by `iru-code`, once per plan group, with the group's full text. Implements every task by dispatching to the matching `<key>-code-one-task-group` skill (best-effort direct implementation if none), checking off each box in `implementation_plan.md` as it happens. Does no session task tracking or project baselines."
@@ -11159,7 +11208,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:1b8d9ab94c9044b84afcf1ca24a4625fd1021f8deccfb75efba0fd5ce2c757b7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "asyvmxnelzei1xqybqzgmgn8obspt89om02n7sslx2m": {
@@ -12019,16 +12068,6 @@
    "digest": "sha256:f2b01a77ba05633df77006be78e8decf947592b4c36df75facdc34cee470ca6d",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
-  "bdebe2dq282utootf7ji8_both9nbpsb1zfcqulyktk": {
-   "status": "bundled_files",
-   "path": "skills/claude-code/brand/SKILL.md",
-   "archive_path": "other/brand-hadooyy-hadooyy-cli/SKILL.md",
-   "repo": "hadooyy/hadooyy-cli",
-   "branch": "main",
-   "digest": "sha256:1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
-  },
   "bdgilx3yfgdln2nbiepmeo8ticsrfzeixvmrhyn5dqy": {
    "status": "upstream_changed",
    "archive_path": "skills/find-skills-petekp-claude-code-setup/SKILL.md",
@@ -12044,7 +12083,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:051cd541aa470f378dd84233504a524cd41fca68b46e1d1c8d888152a2a4f6c9",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-briefing",
    "description": "Invoke as `/iru-knowledge-briefing` or `/iru-knowledge-briefing <subject-or-context>` (person, meeting reference, or topic). Read-only report of the matching agreements and pending tasks in `knowledge/`, with status and who was involved. Use to catch up on what was agreed or is still open about a subject. Stops if `knowledge/` is missing."
@@ -12335,16 +12374,6 @@
    "branch": "main",
    "digest": "sha256:cf81b2ce91a04a46bdc9d3468c3fbe8acdf850e1740e4b1d55cd5f9f19974404",
    "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "bitnnvpeox4q-hlxxkdhce711hud8ei2yh6m_00v3cw": {
-   "status": "bundled_files",
-   "path": "skills/ui-radar/SKILL.md",
-   "archive_path": "design/ui-radar-uizze-uizze/SKILL.md",
-   "repo": "uizze/uizze",
-   "branch": "main",
-   "digest": "sha256:eb361af48922a07ca38ca12d6e25b9f02456ae7c791f8f9ccaad5a614dfcc902",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "f313e5720d0f1c439f1733d66d48a5f71c6100c8"
   },
   "bj-_mss_nc2rfdzcg62sglcz-2u_vrqdzepwdfkjnxe": {
    "status": "bundled_files",
@@ -12729,7 +12758,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:7fad0a772599773d4000945001a9e27534e4ab961e6f64469717a11075188bfd",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-php-code-quality",
    "description": "/iru-php-code-quality [path-or-glob] runs a PHP project's wired PHPStan, Psalm, Pint, PHP-CS-Fixer, PHP_CodeSniffer and Rector (Laravel, WordPress, PrestaShop or plain library, via host php, Sail, ddev or wp-env) and reports issues per tool and rule id. Unwired tools are reported as such; a supplied baseline reports only the diff. Report-only."
@@ -12748,7 +12777,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:b9def559851e83bb9eac6d9f04438d707fd27603bce4d4b0c5846cd5db16264f",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-issue",
    "description": "Invoke as `/iru-issue <ticket-id>` (GitHub issue ID or Jira key; a ticket ID is required, it stops without one). End-to-end kickoff for a ticket: classifies feature or hotfix, confirms the base branch, creates the branch, runs `iru-explore` and `iru-plan`, optionally hands off to `iru-code`, then opens the PR with `iru-pr-description` and `iru-pr-review`. Use to take a ticket from branch to reviewed PR in one pass."
@@ -12886,6 +12915,16 @@
    "archive_path": "communication/imsg-charlie-818-clawd/SKILL.md",
    "digest": "sha256:3d586eca3ca11c868985d4e266451e65515dbc20aaf54343706363fe10ae8458",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "btdh7iay5c9wdx_w_qehmspbg38qe447v2lbrx_q2fy": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/plan-ceo-review/SKILL.md",
+   "archive_path": "other/plan-ceo-review-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:492500b1bd5884be32570195bd55ad1396a385f27bd5e69616c0c739ae3abd74",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "btfoq8fmo9owm1ohnlf6cic0rjifai20-psgwi1_apa": {
    "status": "pinned",
@@ -13253,6 +13292,16 @@
    "name": "write-a-skill",
    "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, or build a new skill."
   },
+  "c3cvuljllfbrykzbujfvoldrbmqqyocf_saar3cqu5m": {
+   "status": "bundled_files",
+   "path": "home/.agents/skills/turnstile-spin/SKILL.md",
+   "archive_path": "other/turnstile-spin-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:431f57422d25ad62f92240c2828e1490ec681031d7968c4aef09469214fdf92e",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772"
+  },
   "c3wuzcmlywva3tvqcsr1__8nul0sd-bhqxo9f9m5vcu": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
@@ -13267,7 +13316,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:853da42a588af51fb2e2d51ba07b8d69d1b0120b6d027b0c0401e8051ed61c88",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "c4c-ck5r_in_2tf6tva4pctrncrrckqhtn_po50g46m": {
@@ -13319,16 +13368,6 @@
    "digest": "sha256:abb799d87a555f5eff4d5c3997b4209a2b70eb523cb7d39e4d3007ab67074872",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
-  },
-  "c5gelwur_mdvjgijajm4pz3i7q_fqhzn7_hnrq-9_fq": {
-   "status": "bundled_files",
-   "path": ".kilocode/skills/using-superpowers/SKILL.md",
-   "archive_path": "development/using-superpowers-wasdqwerty81972-stai-project/SKILL.md",
-   "repo": "wasdqwerty81972/Stai-Project",
-   "branch": "main",
-   "digest": "sha256:30f2ab78e20ddc27ee7158ae8d4a2abe161c360981c7cc3548070913142d3dc3",
-   "checked_at": "2026-12-22T09:05:23+00:00",
-   "commit": "9ff771a36ac37e53c41517d395b29eae64fe8fd8"
   },
   "c5pqydpzpt_5krdpnefxiddyj0vfhg5azpv04n53tf8": {
    "status": "pinned",
@@ -13526,7 +13565,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:3f48b0480ff39a27748e0d51149cacf79b0f209f053fd2f7c0de7b4abebe22e8",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "cbltohjcy0g_czmxsg2ikzteo-rf7qdreycfbgiznti": {
@@ -13856,7 +13895,7 @@
    "repo": "cryptus-neoxys/whipet",
    "branch": "main",
    "digest": "sha256:5a79abdd4dde058ba98bbeace8c159f89a612ab63ff0d2e630ecf098c9cac807",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "4599906d528ba18d5780200bd09bc42ec379b81f",
    "name": "how",
    "description": "Use for \"how does X work\", code walkthroughs before changing something, and placement / ownership / layering questions (\"where should this live\", \"which package owns this\", \"is this the right layer\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for motivation."
@@ -14660,7 +14699,7 @@
    "repo": "andrmaz/cortex",
    "branch": "main",
    "digest": "sha256:562f9834d7c55c37498e0787fe431061f4bb766cd1dd6bb52441790593c7e1a8",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "29fc0bf04f1971597d4f6e6e2ceab702339348ba",
    "name": "next-upgrade",
    "description": "Upgrade Next.js to the latest version following official migration guides and codemods"
@@ -14726,10 +14765,18 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4d718e4defa2b220638b027fd5065806810bbf7295fc2a173e1e91eda0ab8f39",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-android-dokka",
    "description": "/iru-android-dokka [scope] audits Kotlin classes/files/packages for complete KDoc (params, properties, returns, throws, enum entries, companion members), generates the missing KDoc, wires Dokka module.md/package.md includes, and runs dokkaGenerate. Scope: comma-separated classes, paths or a package glob; none means uncommitted and branch-only changes."
+  },
+  "d0nujt-i3lo6tex658aoalknyu6u_wdcvwcspef6oaq": {
+   "status": "ambiguous",
+   "archive_path": "documents/socialite-development-parkroad-fellowship-core-3/SKILL.md",
+   "repo": "parkroad-fellowship/core",
+   "branch": "main",
+   "digest": "sha256:b8e1910e34f63bed84a79750577f69aa077f00e26188844a16171bc34995c909",
+   "checked_at": "2026-12-23T08:09:23+00:00"
   },
   "d12j8fuv315qfgyktnanfsokpu_0uxyuz5lrwrnrwic": {
    "status": "bundled_files",
@@ -15067,16 +15114,6 @@
    "branch": "main",
    "digest": "sha256:3b6686175bb39d478c5c6e5bf0160085aad1900ad7cace0208b4d1e87403fabd",
    "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "dbq5sb8yqiclpkkew2dfyn3zvfms0gtmrt09vwefuaq": {
-   "status": "bundled_files",
-   "path": "skills/agents-sdk/SKILL.md",
-   "archive_path": "productivity/agents-sdk-carloscape-octorato/SKILL.md",
-   "repo": "CarlosCaPe/octorato",
-   "branch": "master",
-   "digest": "sha256:b41589745fc6c8ef4cea96492c5cded47a3a35977ce7cda57196a45bfe31a232",
-   "checked_at": "2026-12-21T15:02:36+00:00",
-   "commit": "1aad6d7e8c51907b076d01fc9475683215e67132"
   },
   "dbraj9s91snrkhuv0dn0iwcgubwmlz_nkrkj-uct3wg": {
    "status": "upstream_changed",
@@ -15581,7 +15618,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:f4683c7ab6846f168272a6905cea24ebfa56218c07f1168230f0991ae3eb6c5b",
-   "checked_at": "2026-12-15T13:34:23+00:00"
+   "checked_at": "2026-12-23T08:09:23+00:00"
   },
   "dmt42d4t_uv-e4fmdoycsfibiaewcut_rouxfyjhsog": {
    "status": "pinned",
@@ -15884,7 +15921,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-explore",
    "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
@@ -16189,7 +16226,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:67736dced69c706df23cf5d66b1dc3dcad481a0c355bfbe12e9dac0455f3aa8c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-to-jira",
    "description": "/iru-knowledge-to-jira [<id-filename-or-description>] - converts pending agreements from the knowledge/ base into a Jira ticket. Accepts a pending task id, a pending or agreement filename (plus item number), or a plain description; no argument asks which to convert. Adds meeting transcription and codebase context (iru-explore), files via iru-create-jira-ticket, attaches or links the meeting files, and records the ticket key on the pending file so a re-run does not duplicate. Does not mark the agreement complete (iru-knowledge-complete does). Stops if knowledge/ is missing or no Jira MCP tool is connected (no CLI fallback; use iru-knowledge-to-issue for GitHub). Use to turn meeting action items into Jira tickets."
@@ -16669,7 +16706,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4eb9d99cf21dde5161cb32b75d6b23711a95ceb57e3fb5e150c8e76428b8dc8e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-dotnet-coverage",
    "description": "/iru-dotnet-coverage [selector] [TargetClass1,...] reports .NET line coverage and uncovered lines per class from Coverlet (or Microsoft.Testing.Platform) Cobertura output, using the iru-dotnet-test selector syntax; none means the full solution. Optional `project:` and `bar:` lines. Windows-desktop aware: UI tests excluded, UI assemblies reported not measured."
@@ -16751,18 +16788,6 @@
    "branch": "main",
    "digest": "sha256:b608d21c107c8beecead3203f12c284f88b9a57f080ae0ea5988ade5ad0569d3",
    "checked_at": "2026-12-22T09:05:23+00:00"
-  },
-  "edwijnrlvwugcbkqwh-aqoabzwopgjinqbjb_1hucee": {
-   "status": "pinned",
-   "path": "workflows/product-manager-workflow/.claude/skills/user-persona-creation/SKILL.md",
-   "archive_path": "product/user-persona-creation-nicepkg-ai-workflow-f8f382de/SKILL.md",
-   "repo": "nicepkg/ai-workflow",
-   "branch": "main",
-   "digest": "sha256:a8656ee8df46e503b22e2a05e110b19ef4f838f0e6a0506a29d38f41885cfaeb",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "d167b41af7f013d3d3c35dca87a6cc72817721d2",
-   "name": "user-persona-creation",
-   "description": "Create detailed user personas based on research and data. Develop realistic representations of target users to guide product decisions and ensure user-centered design."
   },
   "ee0bq4txfit1z1-qkicf3aymturq6xmz5n22pz4jils": {
    "status": "ambiguous",
@@ -16976,6 +17001,16 @@
    "name": "hunt-rag-vector",
    "description": "中文触发：RAG 向量库漏洞、知识库污染 ｜ Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR (unauthenticated or unscoped queries against Pinecone/Weaviate/Chroma/Milvus/Qdrant/pgvector), source-text/metadata leakage in similarity-search resu…"
   },
+  "ehkpyen86qejusfkjyo-5pasnbjlkaf1gukervkkkc4": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/retro/SKILL.md",
+   "archive_path": "development/retro-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:4cc5443f08fc3c20b41780b7aa73d24e13a47acc5ecb511fac7edd2aedd2378e",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "ehoju_th-ktj81tdfzubhd-hylmgxwztkf0wov5meem": {
    "status": "bundled_files",
    "path": "08-distributed-training/pytorch-lightning/SKILL.md",
@@ -17179,7 +17214,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:678254c2bf703d4095ebb50afb8f6e700a39c46bd16150de0e613f9a3a6354f7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "elmm9gw6klfoyanagg9b11rtufonorwrfulmmqmmkxq": {
@@ -18024,7 +18059,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4282b2e73f84ace9af2001b1db842340ea8a2426e938d0d20728182ec61fc0f0",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "f4yohymnfr96jvznl1urbneqavbfddfcixuas566kui": {
@@ -18587,7 +18622,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:ddb2841dc238895808bb6cd91c7215dc9b8e8e27e6d4e8e44cc3f201a8e17222",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-setup",
    "description": "/iru-knowledge-setup - creates the knowledge/ directory with inbox, meetings, people, agreements and pending subdirectories, each with a .gitkeep. Idempotent: only creates what is missing, never overwrites or deletes. Use once per repository before iru-knowledge-process-inbox or iru-knowledge-complete, to bootstrap the knowledge base folders."
@@ -18645,7 +18680,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:7dd2d17aa52e2650c69b91a4a8e5f78bf5bca806ce58924b3fecd6331a1cd3fd",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "fij9xqicfklkluyfuqwo2mnhifbx2z3fgfridyo8eju": {
@@ -18846,7 +18881,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:9508d311c2e710114190450f9a3c233f0aff65c9b90f65391dee0855ce890571",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-php-bump-version",
    "description": "/iru-php-bump-version <new-version> sets a PHP project's version (Laravel, WordPress plugin or theme, PrestaShop module; a plain library uses the git tag so nothing changes) to the literal value given, following the x.y.z-dev convention. Args: sync-files, next-version, dry-run. Reports flavor, old/new version and files touched."
@@ -19041,6 +19076,16 @@
    "digest": "sha256:e6cf6ba30e12e537de0adf8c3ec1f6a7ee40ba8cbec4e3a4260818162245ac26",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "fqzx1inhvlfvows4arqbiflzi2tmokpbp95sg_-pew4": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/setup-deploy/SKILL.md",
+   "archive_path": "other/setup-deploy-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:4f92ef707a06a6a0926e1c0e3b04a6c829d4a982978165a1ac6777d12bd6ad5a",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "frbgdj3z-p7yu4bmxanfttflp2zzp0plhlbvxl6xfaw": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-rough-mockups/SKILL.md",
@@ -19156,14 +19201,6 @@
    "commit": "ee765ac2b65316210a9510ca2be7ffac23437f16",
    "name": "pywf-oss-write-doc",
    "description": "Write or update a user-facing Sphinx documentation page of a pywf open-source Python library, as reStructuredText or as a Jupyter notebook with raw reStructuredText cells for cross-references, then build and check it. Use when the user asks to document a feature for its users, write a guide or tutorial page, add a notebook example, or fix the docs. Maintainer knowledge goes to pywf-oss-write-maintain-skill instead."
-  },
-  "ftlpph69rl_3sbh_qzuzex41qnsnzzo7oavvxytrcfo": {
-   "status": "tree_truncated",
-   "archive_path": "other/unslop-file-salimipuria-blip-megaskillclaude/SKILL.md",
-   "repo": "salimipuria-blip/MegaSkillClaude",
-   "branch": "main",
-   "digest": "sha256:ff4c4f944076bbbad0521a9d77184a386e7cf322b2e71e0380ac40594a0288c4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
   },
   "ftua6ovi0u3pytajnpcyq7cutx5jyaigr_mkeor4hui": {
    "status": "ambiguous",
@@ -19452,7 +19489,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4cf9122c0c395037cfae0b32164da918cbe88c867602b2e6f6e45166773fc8aa",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-swift-docc",
    "description": "/iru-swift-docc [Type1,Type2,... or files] - audits Swift types or files for complete DocC comments and a .docc landing page, generates the missing docs, then verifies via symbol-graph dump and a --warnings-as-errors documentation build. With no argument it scopes to types changed on the branch."
@@ -19565,6 +19602,16 @@
    "digest": "sha256:e7893d31b5e32271d2e3399d5ff8686236812827ab10f6b6d575396915d9b368",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "g--dh5qpatzlrpgi7sxyzxngpdzv_-bqf2berocsy18": {
+   "status": "bundled_files",
+   "path": "home/.agents/skills/workers-best-practices/SKILL.md",
+   "archive_path": "security/workers-best-practices-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:c6546b939697aebf87a85622e25af57473061bd347df04eb14c53a5f8f31b285",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772"
+  },
   "g-cbeay1ypil_kadkpmrx9zhgdbt0_p-oovyw5_et00": {
    "status": "tree_truncated",
    "archive_path": "data/xlsx-official/SKILL.md",
@@ -19636,7 +19683,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:6f1205856efb5ce4a3e08ec13957a71607eb5a30b5b76c5c1e69f2b43a2698d7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-typescript-coverage",
    "description": "/iru-typescript-coverage [scope] - runs a TypeScript/JavaScript project's tests (Vitest, Jest, ng test) with coverage and reports line/branch % per file for a file, directory or name scope, or the whole project, with uncovered line ranges. Reports \"coverage not wired\" instead of a false 0%."
@@ -19692,7 +19739,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:ab22780dd32403d2f4c5e6979a5cc0e721215ea9ec9b1f3e61b49b232c47b251",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "g1ryemblxapj8ci9syw4fvfnmbir_drup8g8okyybqq": {
@@ -19732,7 +19779,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:7577923e7df03b0b66f74c263dce022d9b778db913d8de3431b0824067a19bf4",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "g2qqo7pflhzwckafkx_qngr2m6z5d1v17ookswtirdi": {
@@ -20069,6 +20116,16 @@
    "name": "cmux",
    "description": "Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows."
   },
+  "garqdkgyohbedtas8q0wzaou5dqzs5ugagklefwa4by": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/SKILL.md",
+   "archive_path": "testing/gstack-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:558ee9e607e5831ef68deb8dc75570bcb73934cf4e7262784a318caa25b44fbc",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "gasfse8nph2sobd-scoclnewttnrmiumsad2aj9b328": {
    "status": "pinned",
    "path": ".opencode/skills/ui-review/SKILL.md",
@@ -20292,6 +20349,16 @@
    "checked_at": "2026-12-22T09:05:23+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
   },
+  "gevx7bhkwmof2ptsxslafehwdtyj_qfxb_ssl4idvse": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/qa/SKILL.md",
+   "archive_path": "other/qa-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:1e7a1674bd565d60af2881b4085911037fc816ef512f8500b03448a220a14f1d",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "gfbv1wumwwf9rl6mf7xrnavnm5bygqzlnneti5al2ew": {
    "status": "pinned",
    "path": "library/design/skills/brainstorming/SKILL.md",
@@ -20429,7 +20496,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:2a38c7b0f434277cd75ddee0171139f78cfb4290f3d8a6d53a2f83871a5a4b99",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-release",
    "description": "/iru-release - turns the current development version into a final release; must run from the develop branch (gitflow), else warns and stops. Detects the ecosystem from an iru-explore report or the manifests and delegates the bump to the matching iru-<key>-bump-version skill. Asks the release version (strip pre-release, patch or major bump) and the next pre-release version, creates release_x.y.z off develop, updates README/Antora version mentions, whats-new.adoc and CHANGELOG.md, opens a labelled release PR on the detected host with a description from iru-pr-description. A sync.yml workflow is optional; the report notes if absent. Use to cut a new release."
@@ -20687,7 +20754,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:e763b6b082d1c98678c19f6043ae29aed52b7f727c64b01f5a06b84bb0180ada",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-java-javadoc",
    "description": "/iru-java-javadoc [ClassName1,ClassName2,... or file paths] audits Java classes for complete Javadoc (types, fields, constructors, methods, nested types, package-info.java), generates the missing Javadoc, and runs the project's Javadoc build. No argument means uncommitted and branch-only changes. Maven projects; follows the project's own conventions."
@@ -20983,7 +21050,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:1da8e7bf8b1f33a58894e29df748baad317597e315194a4b9498fe6c05563960",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-java-library",
    "description": "Invoke as `/iru-setup-java-library`, optionally with `args` (key: value lines). Generates the root `pom.xml` and Maven source folders for a new Java library from the house template; asks Update / Keep / Replace / Stop if a pom exists. Normally called by `iru-setup-java-library-repository`."
@@ -21102,7 +21169,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:0862d416ac961d8ffbcc08582a161ad3c8ef8d33e0232fcf04af7bc069977d42",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "gth5yt5hvm0v1b8fgmjm5lmgg-sxm1u2nvqvn9bauno": {
@@ -21111,7 +21178,7 @@
    "repo": "digitalsamba/claude-code-video-toolkit",
    "branch": "main",
    "digest": "sha256:a61ea498acd0f2c88a709dbeecbde64a29f6a3a605e88451d969189318d3c9aa",
-   "checked_at": "2026-12-15T13:34:23+00:00"
+   "checked_at": "2026-12-23T08:09:23+00:00"
   },
   "gtrllupehvlawd8cimsofakirdh5h8lka1q8c3sbgk0": {
    "status": "pinned",
@@ -22083,8 +22150,8 @@
    "repo": "asteasolutions/ai-toolkit",
    "branch": "main",
    "digest": "sha256:94bee8c16cbfcf9f1e15187f7e5d0d5a93c4adb7c512feceecaab80c8ff7c059",
-   "checked_at": "2026-12-15T21:35:39+00:00",
-   "commit": "3afa8113a247481dcc7b2d84a73fb83237cf91fc"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "8d213ea460359108bf2cae3ffe2923a768bcc092"
   },
   "hdykafyls3rjggx1-zkgaaofnej4h3rtmasieofgz-o": {
    "status": "upstream_changed",
@@ -22512,7 +22579,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:02e0e203f76635d6bd382b6500908ab5ab319eac08dd55c1b5892c58278be5f8",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-apply-change",
    "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\"."
@@ -22689,7 +22756,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:4eaea6445a07919b21d41d1b44332c3a7bf70598bcf8b90ba88fd8fc4ea42599",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-knowledge-compact",
    "description": "Invoke as `/iru-knowledge-compact`. Compacts `knowledge/pending` and `knowledge/agreements`: removes duplicate pending tasks that have no tracker issue, and deletes pending files and checks off agreement items whose GitHub or Jira issue is done, fixing drift between the two. Shows all proposed changes for confirmation first. Use when the knowledge base has repeated or stale items. Stops if `knowledge/` is missing."
@@ -22875,6 +22942,16 @@
    "digest": "sha256:c8ca5603699011777eb483848c8fffb5a933620ac930c98b6eddd185e5f60c3d",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "htdvc24shfayr7j5krsbgsvlczqfjo9re0upejsr7ue": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/document-release/SKILL.md",
+   "archive_path": "other/document-release-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:8cfec68f7f2c28f4f24af4e325f12594a9e35e5f523098ea77721f53e7ecd17b",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "htxpamldibokevapdxytnmajmmxlfyicyycrerzt0mk": {
    "status": "bundled_files",
    "path": "skills/marketing-loops/SKILL.md",
@@ -23001,14 +23078,6 @@
    "branch": "main",
    "digest": "sha256:c81cbd0422f70719f8a9da87c653b0b484d02747d1c54d3467d332ccbedcecc9",
    "checked_at": "2026-12-19T13:17:27+00:00"
-  },
-  "hwxpitjfw9z0tw32ujzxj3vclvclv9bwzmucnopyndu": {
-   "status": "ambiguous",
-   "archive_path": "other/wrangler-solizardking-skillhub-main/SKILL.md",
-   "repo": "Solizardking/skillhub-main",
-   "branch": "main",
-   "digest": "sha256:42abe11ba6c0cb0c135deed1d591d844838fe0b61fc8c6d675a832435508a61b",
-   "checked_at": "2026-12-22T09:05:23+00:00"
   },
   "hwxtueyccuz22jdzoaddbw1zjhnuoe0z6-xxvhzgbos": {
    "status": "bundled_files",
@@ -23196,6 +23265,16 @@
    "archive_path": "other/web-frameworks-haidonglethqb-mori-wedding-studio-2/SKILL.md",
    "digest": "sha256:0f96361e8b6794375301335cda1c541dc8217f53f9634db78297ed1d3785fa19",
    "checked_at": "2026-12-19T10:32:55+00:00"
+  },
+  "hzxastuz3afx8c30_zpprp1dn1l0of4knhvqot3jzsc": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/setup-browser-cookies/SKILL.md",
+   "archive_path": "testing/setup-browser-cookies-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:faf3c545363fe4f9ffba04462c402ab382c227580f3d819ea3deab6a5de7ecd2",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "i-6hmtlixj4_tknxtz6w2tidtk_8j72vvigh2mer1is": {
    "status": "tree_truncated",
@@ -23489,6 +23568,16 @@
    "branch": "main",
    "digest": "sha256:e65eeca13a87a7159b357cc01c5112bc92977d3435b53814fce7db614778b61d",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "i_voz1qd-ydbqrsorzajfetqjjyb5tmyk2lb1wnndlm": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/design-review/SKILL.md",
+   "archive_path": "other/design-review-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:e5bd7c2008c806ab587cd10da4784ab84d9864afe2f6818e7a4cc30b27d08b6f",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "i_y9gb8fpbwe9vzrjg_pfhb60olqztpx6rssqxaycew": {
    "status": "bundled_files",
@@ -23848,6 +23937,16 @@
    "digest": "sha256:a938c1256af174030fb2e1761154d840cee8f17b3da1623596b89f1a5aba28a1",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "709123ddbeed36a98d7fd579138be2004f888e09"
+  },
+  "iexvgbto_uaq2uhmvyyzingrzx5ckzbyafs7yws2d4c": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/design-html/SKILL.md",
+   "archive_path": "development/design-html-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:f14fcb74e97fe5ac4b643ec9f347403bf4ec723fb8da42a2f6fcc20cbc7611a3",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "ifafmg6jmnrbivslrmmlt8mywfngd8wpy7tjt9oili8": {
    "status": "ambiguous",
@@ -24260,12 +24359,15 @@
    "name": "translation",
    "description": "Guidelines for translating and localizing the Kilo Code extension, including language-specific rules for German, Simplified Chinese, and Traditional Chinese."
   },
-  "imydzpl1wzwhofc4ense4xsjc4kbkzc8dspinpxl6ac": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
-   "archive_path": "devops/unraid-moltbot-skills/SKILL.md",
-   "digest": "sha256:f1184b759a24f8636a182b5c2482cef04cc68d88b8ad3dfa776d200bd7daa565",
-   "checked_at": "2026-12-21T07:47:10+00:00"
+  "imx61931fuocqymt111aqtahgwbi-4jrwmdoek-v2eq": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/design-consultation/SKILL.md",
+   "archive_path": "design/design-consultation-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:1222e5626df4db0c6e91267ab5e55ba3e95bb40e3790d09ce0ec8c2dca6f3008",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "in1ligsjw6qpllqpw2txvxscxfzp0p1vobno0vkrd5u": {
    "status": "ambiguous",
@@ -24511,7 +24613,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a41d34b031d53d0b0ba9d716d4b842f0ad739de17563ea0872714a4c0a60f3e4",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "ipzdgnvhdu2bzpue_lhiqjl0kvmzheqwoniecaskqxg": {
@@ -24578,16 +24680,6 @@
    "digest": "sha256:4f628dfa9fd13c9fdfbab190b4fd7c2c60023e6da25f753380fdbc08ad450975",
    "checked_at": "2026-12-19T10:32:55+00:00"
   },
-  "ir4rxilwfjtw0wlkdgkpn2c1hf1qfoo7mse-ar8bsrk": {
-   "status": "bundled_files",
-   "path": "packs/domains/gamedev/skills/vantajs/SKILL.md",
-   "archive_path": "development/vantajs-sdf-01-gloriousagentskills/SKILL.md",
-   "repo": "SDF-01/GloriousAgentSkills",
-   "branch": "main",
-   "digest": "sha256:eeacf653ac518fccf3102d85cffb4002ecc2b0b8a4238757b2945a354b9afea0",
-   "checked_at": "2026-12-21T15:02:36+00:00",
-   "commit": "ab521bccf1b28d40499cbaebaa941724f1cacff9"
-  },
   "ir82fckssyitfruy9w-horp4-526xuudkb9kjexqxj8": {
    "status": "pinned",
    "path": ".vexor-skills/skill/WEB/OWASP_WSTG_4.2/wstg-inpv-15/SKILL.md",
@@ -24639,6 +24731,16 @@
    "commit": "6425dbfcabb755fb25722330aa020e91972f4ed6",
    "name": "api-design",
    "description": "REST API design: resource names, status codes, pagination, errors, versioning, rate limits. Use when designing or reviewing endpoints."
+  },
+  "is21-oaa3hmgth9ly7xbbwzp8zfkjv_iaojbv0haizo": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/investigate/SKILL.md",
+   "archive_path": "other/investigate-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:4d94a527aba31b91ae67905fff8a91c7cae43aa8d1cedcaf01dbd06bdf5d7092",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "is417mta71raz7medyaljyqysdycgx6v9by47faxfqw": {
    "status": "bundled_files",
@@ -24873,7 +24975,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:afea811a1990adae944b111c5e4b93138afe2b60a126f5caadd8a7c235fbb3dc",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-check-license",
    "description": "Invoke as `/iru-check-license` (whole repository) or `/iru-check-license <path-or-glob>`. Checks the repository's license file (LICENSE, COPYING, etc.) and verifies every source and test file carries a consistent header, learning the format from existing headers or generating a standard one. Use for license-header compliance checks or backfills."
@@ -25319,6 +25421,16 @@
    "digest": "sha256:a96e4461bbe73dd4fa6eccced4e32da6c0ee0e42bdaaa1a994058a48536edc72",
    "checked_at": "2026-12-18T09:05:24+00:00"
   },
+  "j6do-uugd9vamahdbn7uixw6cxnpfxhzimxfidoel6a": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/gstack-upgrade/SKILL.md",
+   "archive_path": "other/gstack-upgrade-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:4cf0eb8e195eadfa3d64e042a4d782002627f0ca8bf5dde141bcb4c9313601f4",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "j6y8tkgbl92pflf5rkhwqdu9osv0pochk3jjpkeacnc": {
    "status": "ambiguous",
    "archive_path": "forensics/building-threat-intelligence-platform-yanacuti1121-yana-ai/SKILL.md",
@@ -25400,7 +25512,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:b00339935669763d6ae0556880c3a03c84f887890f2531b1cecb07233587c52e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "j9wea-if_fulhd8xcxll-9ebt0xjwhegop_a9b2sbbi": {
@@ -25556,7 +25668,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:80c7e03c79c206ebf3d8190793226b3bdfe035a7ca15014acfed0d9d4e702c60",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-update-change",
    "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
@@ -25568,7 +25680,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:39dc97eea41f19c2901a983c22c15eb3e34f900ae9c300f2c771d7433d541e00",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-php-gitignore",
    "description": "Invoked as /iru-setup-php-gitignore, optionally with args on-existing: ask|keep|update|replace. Creates or updates the root .gitignore of a PHP/Composer project (Laravel, WordPress, PrestaShop, plain package), never overwriting an existing one without a diff and approval."
@@ -25912,7 +26024,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:80112923f9d8e593a896cd6a5033e66610a6eb0eb088b26b48f7382eb4cf3c4b",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "jjam1znqtqrjhv48uuvm-xoctnos8vr3l2tvhafkm7g": {
@@ -26262,14 +26374,6 @@
    "digest": "sha256:90d8af9d442ffa05646cd7c6503093cb2ae564f2c65fb88327f1ee2d1c0389fa",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "jr-5hye1kju63in8r-kprjblvfpfqrhxy5wn-2tav74": {
-   "status": "upstream_changed",
-   "archive_path": "data/user-onboarding-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:07281dbb9e595abf18bad7ba11ba993df6eda508e4e7bd877ba9c77fc23b763f",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "jr2poo-n4jojpg9e49dwotmb-qvpgj_fz4z0amfqi9s": {
    "status": "upstream_changed",
    "archive_path": "data/llm-streaming-response-handler/SKILL.md",
@@ -26449,14 +26553,6 @@
    "digest": "sha256:045d18fb0f3d8fae4df4f388d190455fb484d1fe34f1bdabaffc7231f41d0272",
    "checked_at": "2026-12-19T10:32:55+00:00"
   },
-  "jtwjc2sfo2mw-btbrtuak8ldndbt3vftwee4inykad0": {
-   "status": "ambiguous",
-   "archive_path": "ai-llm/vercel-ai-sdk-expert-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:7003a787bb9aa0030979044188e5e23a486841ed05ce81163c103734d9f571a3",
-   "checked_at": "2026-12-19T13:17:27+00:00"
-  },
   "jtxihdb4izdr_t9nqrovx9y9fr9r3ondht5zyt3t_9s": {
    "status": "invalid_frontmatter",
    "archive_path": "development/v3-core-implementation-proffesor-for-testin-agentic-qe-3e38d17b/SKILL.md",
@@ -26597,7 +26693,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:d8fd91fc8187235a7236049ef8ef67ece42fd70fcd9a407a1b694aa0396dfaee",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-java-bump-version",
    "description": "/iru-java-bump-version <new-version> sets a Java or Kotlin Maven/Gradle project's version to the literal value given (pom.xml, mvn versions:set for reactors, or Gradle version literals); Android is out of scope, see iru-android-bump-version. Args: sync-files, next-version, dry-run. Reports old/new version, build tool and files touched."
@@ -26797,7 +26893,7 @@
    "repo": "risingfish/myjobbot",
    "branch": "main",
    "digest": "sha256:9f93c1d573592f146670202210128ed24a9d75c92133951b19a2bb0e34eac13b",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "965e0a2823956b4f047e1cb55e4472e1c6ec3a78",
    "name": "speckit-converge",
    "description": "Assess the current codebase against the feature's spec, plan, and tasks, then append any remaining unbuilt work as new tasks to tasks.md so implement can complete it."
@@ -26837,16 +26933,6 @@
    "digest": "sha256:ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
    "checked_at": "2026-12-16T14:19:11+00:00",
    "commit": "215343691c26fc9369220eb693ac20df0981ccdd"
-  },
-  "k1nozw7xf2q4ub8z64myqud28nz7gye1o_kdfaw3vyg": {
-   "status": "bundled_files",
-   "path": ".claude/skills/awesome-design/skills/vintage/SKILL.md",
-   "archive_path": "design/vintage-mrwyvernnn-project-morro/SKILL.md",
-   "repo": "MrWyvernnn/Project-Morro",
-   "branch": "main",
-   "digest": "sha256:4581e10a639b4f21c8a5f200ca028c444d68e37fb4edca11e5780e33ad45e13f",
-   "checked_at": "2026-12-22T09:05:23+00:00",
-   "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
   },
   "k1roougvha9vforzz8bdpjoccoen3ywra_wdfhfwy0s": {
    "status": "pinned",
@@ -27038,7 +27124,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:c6d41d828083331836777f641632969284dd7cdd3261585a1d54bdad155ba583",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "k8prtjre3uinl61933mw66b0l_2jwvst6lxlzvdvbd8": {
@@ -27076,6 +27162,18 @@
    "branch": "main",
    "digest": "sha256:fa2c6707cc852f60e54f56505a979abece8ef546e7ba8a7538d6101b44bae283",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "k__lz2n2gfjawh9gu9utzl7gwesl8tbnu6tylne7zvq": {
+   "status": "pinned",
+   "path": "skills/podman/SKILL.md",
+   "archive_path": "devops/podman-huytran1120-vietnam-agentic-skil/SKILL.md",
+   "repo": "huytran1120/vietnam-agentic-skills",
+   "branch": "main",
+   "digest": "sha256:525afbfc982be257cb36b1f202a945804b751d76b27fd8f1e0d7f6b0c2bd749a",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "816da5094af301b1536fde76c204a6d2c0506159",
+   "name": "podman",
+   "description": "Manage containers using Podman, the daemonless container engine."
   },
   "k_gerecybrzwepluucoqk4uyrlvox3bghiivjnxhskc": {
    "status": "tree_truncated",
@@ -27429,7 +27527,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:5c019c33aa5b7ef864206311cb415232e80d18728fa0bafbdadbca56a6d2d2b9",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "khpuqwjox6olhiaor0nwhbleljz0bf3hegu635k5o0k": {
@@ -27451,7 +27549,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:958cb3be7fc48dd562b0115f84701cee9c64cde7af41c019e1ee8d94307d4c3d",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-dotnet-bump-version",
    "description": "/iru-dotnet-bump-version <new-version> sets a .NET project's version (library, service or Windows desktop app) to the literal value given: Version/VersionPrefix+VersionSuffix in Directory.Build.props or the non-test csproj files, plus the four-part MSIX Identity version. Args: sync-files, next-version, dry-run. Reports old/new values and files touched."
@@ -27550,7 +27648,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:5f34e07509d685346142e64f3a535fa45b6f0b15efb4c4c99cee5c3f7f241a71",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "kkhvog7ozk9mw8ve7ugw8mzoaovvjm44bhu4einqa1s": {
@@ -27694,7 +27792,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:521b53cc700d7f37f8f9949bd05f4ddccd1c4cc8f31071fb4da76c1007046ab6",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "kn-ehxse17rdhkdkldcxweamys8su8ygfsgx3fnvkmc": {
@@ -27708,6 +27806,16 @@
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "cred-omega",
    "description": "CISO operacional enterprise para gestao total de credenciais e segredos. Descobre, classifica, protege e governa TODAS as API keys, tokens, secrets, service accounts e credenciais em qualquer..."
+  },
+  "kn45sxo74zkkiwfe5zkikf0ewo7tmum-q1es1bhi3ne": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/benchmark/SKILL.md",
+   "archive_path": "performance/benchmark-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:b07fae14a4dd1abe2631e6f22d22276bb1a71ba62b2855e8b3a9a375664b2b2b",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "kncorve2v4zl2hb9kks03kkcsar_5qgr0a5vgm2u9qy": {
    "status": "bundled_files",
@@ -28164,6 +28272,16 @@
    "checked_at": "2026-12-16T14:19:11+00:00",
    "commit": "af7a2a9a0010566ec1248df6d920facc125fb06a"
   },
+  "kvqhqs1tq9fkn6galr9e1iuwdrqfy7-bvjbsuxpnyai": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/office-hours/SKILL.md",
+   "archive_path": "development/office-hours-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:dc0ca24b12313e799fec8b9ac4ac1cbc88f6e0e117d42cea8caec830e9d35c26",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "kw5qjxpqucjn2wxony3n7wun3pfasew-pfluspbg0wk": {
    "status": "tree_truncated",
    "archive_path": "data/tailwind-patterns/SKILL.md",
@@ -28181,18 +28299,6 @@
    "digest": "sha256:f8ae0fc6137448bce51f689a13513a0a8742b1cbffa1b9f32ac723b46309e6e0",
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
-  },
-  "kw8vqhvqunsxb2mf7j0zqtzfvo4iaii9k3szw60gasg": {
-   "status": "pinned",
-   "path": ".vendor/skills/cursor-verify-this/SKILL.md",
-   "archive_path": "other/cursor-verify-this-h3y6e-agent-skills/SKILL.md",
-   "repo": "h3y6e/agent-skills",
-   "branch": "main",
-   "digest": "sha256:7de2fa0a6ee53eeb147e9d96626332490f316955f3ded2bc8a7b6e2a4f09b72d",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "af7a2a9a0010566ec1248df6d920facc125fb06a",
-   "name": "verify-this",
-   "description": "Verify a claim with fresh local evidence: restate it falsifiably, capture baseline and treatment, compare artifacts, and return VERIFIED, NOT VERIFIED, or INCONCLUSIVE."
   },
   "kwaao048llwlm7azuu295wach48p69azi8skvapa5zo": {
    "status": "pinned",
@@ -28791,14 +28897,6 @@
    "digest": "sha256:fab04b31f946573b00a8559db1fc070f8ea5825254d491c2b13156e5661a86d7",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
-  "lb83wnsarzx6btjhekijzefda6tujvvlhpi14apmg5a": {
-   "status": "ambiguous",
-   "archive_path": "performance/vector-index-tuning-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:d2a72bc107da7c1f2b1fca59377adb88cb8468dfb8bc0c6ab6c86355ea6e596e",
-   "checked_at": "2026-12-22T09:05:23+00:00"
-  },
   "lbbkwmdczrfaoxuwnqf9fndyqkhz_g4xg1rhbncqbmq": {
    "status": "ambiguous",
    "archive_path": "quality/skill-writer-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
@@ -29321,8 +29419,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:3b008c143f0fae0a801a40fd9350a4cca7d5ccd405d233b84fb2c3998600b7cc",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "1bcb4f7e0d56629f7aa0d2fa1742938b0d0413ac"
   },
   "ll3hl0_p1e5qfbmrcuwkr2lfkb7ptjwqigbylrtld00": {
    "status": "bundled_files",
@@ -29469,7 +29567,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:613b2be65fd8775e6c55807db77a324b5313d16fae5e63d5e0d150c7752a900e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-android-bump-version",
    "description": "/iru-android-bump-version <new-version> sets an Android library/app project's version to the literal value given: libraryVersion in lib/build.gradle.kts, versionName/versionCode in app/build.gradle.kts, optionally README/Antora mentions. Args: sync-files: yes|no, dry-run: yes|no. Reports old/new version and files touched."
@@ -29552,14 +29650,6 @@
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "d567c9becda67115d380bb6be3f9197db0a5b78f"
   },
-  "lp2zukgscxjxzbpn7faspo0uqezh9ezyyhi317eyaee": {
-   "status": "tree_truncated",
-   "archive_path": "other/unslop-commit-salimipuria-blip-megaskillclaude/SKILL.md",
-   "repo": "salimipuria-blip/MegaSkillClaude",
-   "branch": "main",
-   "digest": "sha256:61ed6174406e743b0177600570486f61a732a8368f71b7b61fde426c221b7dfb",
-   "checked_at": "2026-12-19T13:17:27+00:00"
-  },
   "lp8xspe8y7yknt2i5kfllyjkd6cepwe9utjtfunqgd4": {
    "status": "pinned",
    "path": ".claude/skills/iru-dotnet-docfx/SKILL.md",
@@ -29567,7 +29657,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:0a22f9581ed90b8a5df539cd8e38e717dcd0b9f83298274aa2ae8622378445ff",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-dotnet-docfx",
    "description": "/iru-dotnet-docfx [TypeName1,TypeName2,...] audits C# types for complete XML doc comments, generates missing ones, and attempts a DocFX report (installing the docfx tool if needed); none means types touched by uncommitted and branch-only changes. Handles Windows desktop apps via the root docfx.json; WinUI reported unverified off Windows."
@@ -29700,7 +29790,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:2dbf976bc8aa362a38ed99136ce4376957c60685adbfd4bd54ce87ac0db136df",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "lrjlwffugeguvh5jh_s0fi0orydpjxfjanhmetlt5sg": {
@@ -29971,7 +30061,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:aed4fbd217094c07c3bc62f578cb4bbcaaa7b6b016e3e7b7dc17f73b9eb62841",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-swift-code-quality",
    "description": "/iru-swift-code-quality [scope] - runs the Swift linters that are wired (SwiftLint, swift format or SwiftFormat, Periphery) on a package or app, optionally narrowed to a path or type name, and reports issues per tool and rule id; with a baseline in the prompt, only the new-vs-baseline diff. Never installs a missing tool."
@@ -30048,14 +30138,6 @@
    "repo": "RefoundAI/lenny-skills",
    "branch": "main",
    "digest": "sha256:480049ebeb78d2667a773fe47d4263f8a7af414f28a27d06686e1f15734be351",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "ly3mbv5xkhiub6opfjljtgcxurz6i7o8i3i1a2da9go": {
-   "status": "upstream_changed",
-   "archive_path": "design/ux-audit-jezweb-claude-skills/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:1a58b1935326a8a80958dd979ac101df7f16c900ebfa0cc75908cf4c044a034d",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "lynbfvzvjz7i4uo7nkcgapmnrgjz-zhbtpym0uoeu_w": {
@@ -30208,14 +30290,6 @@
    "name": "seo",
    "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\"."
   },
-  "m21qzlotis-0w3q8omdidgltdjpahzs_rmcpcryepdg": {
-   "status": "ambiguous",
-   "archive_path": "other/vitest-8eeth0ven-skillfit/SKILL.md",
-   "repo": "8eeth0ven/skillfit",
-   "branch": "main",
-   "digest": "sha256:d0c470a07b90936ca77fea9fbe25ab657a5bc1f386eb45b18bb70899df7e6baf",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "m22mqjxa-pwqslzybyngxedkvvn7omodqlbn-biirz4": {
    "status": "ambiguous",
    "archive_path": "development/filament-development/SKILL.md",
@@ -30243,14 +30317,6 @@
    "branch": "main",
    "digest": "sha256:5fb6b8f9e5b7690dcb0d783ff1e07c6d3f6b950b8f1238e0672e1f3c53bad57f",
    "checked_at": "2026-12-19T13:17:27+00:00"
-  },
-  "m2arefdahjqirc-nxxip-ddckcl3jyd1ocy6njfqioo": {
-   "status": "upstream_changed",
-   "archive_path": "development/vertex-agent-builder/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:d9ceaf5c8028b29c39685554e7e5cdc32277672b807437c33bf9411b8c044be9",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "m3tjyhojj1m7acwuflx903bxvdw9uyfx4xo2jqmqoaw": {
    "status": "bundled_files",
@@ -30592,7 +30658,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:c9eafd57ccbc301668e68d4d02492c60b7f3ac8857f68f20ae40b928df0d095b",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "mbvajyrshracvfqs_1vkidy77objpvauo44sb9oqcve": {
@@ -30863,7 +30929,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:3e3628462264761bac33b084797cc05e6f9dfb342d1ff09447ed0d9adc36a281",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "mhspbtj0m7sxxsqklhlebfc11rgdiruolpnlpfhggh8": {
@@ -30921,7 +30987,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bfd449ecd3f6d1f00ec5a6a36588089adf57b6a61e77b69bddf521edc0c29bd0",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "miywadcctl18jaev9zql81xsaffjh6jsornvfjnavam": {
@@ -31771,7 +31837,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a5f41222979c0a697d3f687e923b33215c2f03398dff4bfc7932e1d5b01cfc6f",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "mzihebq0zofa1ip9yszvq4z39kuc8qumz_wx2qjq_ue": {
@@ -31827,7 +31893,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:53731ec8352481a6a5173d5fb5d65f11eaf21185a65db69eed01ab095881ed55",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-archive-change",
    "description": "Archive a completed OpenSpec change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete. Also use when the user says \"openspec archive\" or \"opsx archive\"."
@@ -31906,16 +31972,6 @@
    "checked_at": "2026-12-19T13:17:27+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
-  "n1c8hyrxlc8b07i4mvyihbpjwhn8-37jwfnfprkd6s0": {
-   "status": "bundled_files",
-   "path": ".claude/skills/unslop/SKILL.md",
-   "archive_path": "design/unslop-prabaharshyam-xplaind/SKILL.md",
-   "repo": "prabaharshyam/xplaind",
-   "branch": "main",
-   "digest": "sha256:19afd7f1841316ddff3f854ea8ead675c738e08b30c41e51a8f1822fa0111947",
-   "checked_at": "2026-12-19T10:32:55+00:00",
-   "commit": "8ebe95695b50d5df480aae593cf7e8ef0d53649e"
-  },
   "n1v-22koenujc3bw-eqgmx5maecp-ph02l7z_v-y-ny": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-build-and-test/SKILL.md",
@@ -31985,6 +32041,18 @@
    "commit": "615d69ab2dbb42c5921eaf62198dea8876f031af",
    "name": "quick-design",
    "description": "Lightweight spec for small changes — tuning adjustments, minor mechanics. Embeds directly into stories; skips full GDD."
+  },
+  "n3r1wec7_t2nnwpots63g8z1t1qmyogxfvcwa66-dyu": {
+   "status": "pinned",
+   "path": "home/.agents/skills/cloudflare-one/SKILL.md",
+   "archive_path": "devops/cloudflare-one-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:f629e62f9a3d8e195b44ddf1b80cdd69e79542beebb064ed90b58e60921bd49e",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772",
+   "name": "cloudflare-one",
+   "description": "Guides Cloudflare One Zero Trust and SASE work across Access, Gateway, WARP, Tunnel, Cloudflare WAN, DLP, CASB, device posture, and identity. Use when designing, configuring, troubleshooting, or reviewing Cloudflare One deployments. Retrieval-first: use current Cloudflare docs/API schemas instead of embedded product docs."
   },
   "n41pizorjqt9yrg_nuytx_4slgzxgejmf9d2e0ro1g8": {
    "status": "tree_truncated",
@@ -32060,14 +32128,6 @@
    "repo": "raktim-mondol/academic-harness",
    "branch": "main",
    "digest": "sha256:cfd05eaa75922feab873fb2024fae75d9a1ab776c4bf67312713b93326d21de0",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "n7bjz0cubtjomgtkmbpjkiroafjo9qkhdagoemrp8r4": {
-   "status": "upstream_changed",
-   "archive_path": "data/venue-templates-k-dense-ai-claude-scientific-sk/SKILL.md",
-   "repo": "K-Dense-AI/claude-scientific-skills",
-   "branch": "main",
-   "digest": "sha256:51d8d99fcd9bcd19218e72d2df9002624cb421ffb413c1aeb5f9034409661a20",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "n7gkt9tbqi_m-hv7wfrfs_nhx-rrw6hny8lym7uvrly": {
@@ -32279,7 +32339,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:6f88464ebc741f1b3d578d9acecef7180cdf3e9ab3dcefea6a4929d3cac63093",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-rust-bump-version",
    "description": "/iru-rust-bump-version <new-version> - sets a Rust crate or Cargo workspace version to the exact SemVer value given in every Cargo.toml place that must agree (plus path-dependency requirements and Cargo.lock). Optional args: sync-files, next-version, dry-run. Reports every location and file touched."
@@ -32769,6 +32829,16 @@
    "digest": "sha256:8af98a133c20117e30fc2b2f2185b0141ebfd9ab68e3c519961724294a817dc7",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "nkje0yyiogo_mz3uczenlruraxdqtxp7tyb7rgvnbxy": {
+   "status": "bundled_files",
+   "path": "home/.agents/skills/remotion-maps/SKILL.md",
+   "archive_path": "other/remotion-maps-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:ae913b1813ee4082c880fba0e954fa25efe5dc1b8fec0e7cb34df201a13e1ec8",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772"
+  },
   "nkunp9q9t9ycyaivgfrqjwm3thyx42nryowniousdni": {
    "status": "bundled_files",
    "path": "cli-tool/components/skills/development/task-execution-engine/SKILL.md",
@@ -32898,7 +32968,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:67bf9cb447d359a86dabc5081a76a09a520852329dbe9f814573190085d5f797",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "nmvntix3mrmhynly5wcqrccd2is6i9rftmmsjqsya9w": {
@@ -33944,7 +34014,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:87666f864531a9d4d4bbc8c9aebb76e0f474176c8f5ddacd47ece5ac1137db3b",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-propose",
    "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
@@ -34004,7 +34074,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000",
    "name": "openspec-sync-specs",
    "description": "Sync delta specs from an OpenSpec change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change. Also use when the user says \"openspec sync\" or \"opsx sync\"."
@@ -34093,7 +34163,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f44ddc4af1a18c9789a713b591e29904058ebd97bde4e74f31f4f1e842349b78",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-rust-code-quality",
    "description": "/iru-rust-code-quality [file-or-dir,...] - runs Clippy, rustfmt --check and (when deny.toml exists) cargo-deny on a Rust crate or workspace and reports issues per tool and rule id; with a `baseline:` line, only the new-vs-baseline diff. Report-only; a missing tool is reported as skipped."
@@ -34160,14 +34230,6 @@
    "digest": "sha256:c202c6bfe6c98a6842b2e2c99c0bf030d82200fccf1f9fdb0143d7b51f0a3d13",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "ocnxarbl7ielwgwdahrkxlejzixi84rlgxictcfdbt0": {
-   "status": "upstream_changed",
-   "archive_path": "devops/vercel-deployment-erichowens-some-claude-skills/SKILL.md",
-   "repo": "erichowens/some_claude_skills",
-   "branch": "main",
-   "digest": "sha256:16334e9d22aa36cbed4d342ec9711ef0eb25c2ef4b226500dc09f1c29928170a",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "ocslpkgl1r3mqj66xxue1sb9ljgtxletvzpnoxtesec": {
    "status": "ambiguous",
    "archive_path": "other/building-c2-infrastructure-with-sliver-framework-yanacuti1121-yana-ai-2/SKILL.md",
@@ -34201,16 +34263,6 @@
    "branch": "main",
    "digest": "sha256:cd967910f51cd285cad56925bd4d2b699f6fc2f7d48b53822b89a032b75ae8db",
    "checked_at": "2026-12-22T09:05:23+00:00"
-  },
-  "oec8ub8kqxo056nrcgwyjccwlwqecyco14civ6di-7a": {
-   "status": "bundled_files",
-   "path": "skills/web-perf/SKILL.md",
-   "archive_path": "analysis/web-perf-carloscape-octorato/SKILL.md",
-   "repo": "CarlosCaPe/octorato",
-   "branch": "master",
-   "digest": "sha256:0b10cbe08c30eddbe280982465db20432ac897e4625da210bf78d0c61142d50a",
-   "checked_at": "2026-12-21T15:02:36+00:00",
-   "commit": "1aad6d7e8c51907b076d01fc9475683215e67132"
   },
   "oeg_n4n4k7rs9wjw-g85fty8cqqezxdo_zpfbhkgyz4": {
    "status": "upstream_unavailable",
@@ -34845,7 +34897,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bfd343d42655ca44aa5a13e3d463934081dcedc0d02e64e85b4177ad36765e90",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-pr-description",
    "description": "/iru-pr-description [base-branch: <name>] [evidence: handled] - drafts a brief pull request description (sparing emojis, Mermaid where useful) from the current branch's actual diff. Detects the host (GitHub, Bitbucket, Azure DevOps, TFS) and uses its tooling. The base branch comes from the base-branch arg, an earlier iru-issue run, a Base branch line in implementation_plan.md, else the default branch. If a PR exists for the branch it offers to update its body; otherwise it offers to commit and open a new PR, asking branch name, destination and title. With evidence: handled the evidence step is skipped. Use to generate a PR description from the diff instead of writing it by hand."
@@ -34911,7 +34963,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:840ecab3e1604db4cd312a2a9625cd98aada330425cde71350e3a2c43be1e7bd",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "orjdpswzdrbu7zpawnuknxiztfflskyqnrkkmkoyzku": {
@@ -35852,8 +35904,8 @@
    "repo": "fahadaldoseri/mda-marine-system",
    "branch": "main",
    "digest": "sha256:a123aff5731f1e22a8951273f5089782fb58b03c52a2ad18b77d3296fb45d997",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "8b85f8e4c17b40ebf6704ea42c03eaf6b5688db3"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "56ef9adb68b6f250ec40ea1f36bcae9b159bb2ff"
   },
   "pcotecgygkicoje1gcf0cdpl-_m7-wsvr9uhev8uaaq": {
    "status": "upstream_changed",
@@ -36978,8 +37030,8 @@
    "repo": "huajar/huajar-stack",
    "branch": "main",
    "digest": "sha256:19ca50020d0b7a92a78e0cb12626bef0d485a2fabe5d2a8bb69356764df97ad4",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "3b4839e09faca89a3051da58d7c78a3b260e0e4f",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "199a1a0ba1ce549b400774fc4d7c4d9f09a440da",
    "name": "sharpen",
    "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /huajar-stack:sharpen."
   },
@@ -37259,7 +37311,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f51e1049c4e82ccecd1361570645b856f35be5832acc70b1ed950052a28bb8eb",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-php-phpdoc",
    "description": "/iru-php-phpdoc [path-or-glob] audits PHP code for complete PHPDoc (types, methods, properties, constants, generics, array shapes, @throws), generates the missing docblocks without repeating native types, and verifies with the project's PHPStan/Psalm, PHPCS and phpDocumentor. Flavor-aware (Laravel, WordPress, PrestaShop). No argument means uncommitted and branch-only changes."
@@ -37435,16 +37487,6 @@
    "commit": "b94b8bb7157e993118dea9d6f4ce0ea67ef8b707",
    "name": "effect-resources-scope",
    "description": "Resource safety with acquireRelease, Effect.scoped, and finalizers. Use when opening files, sockets, servers, or external handles."
-  },
-  "qb5u5dlo_ufvxkszrvmfd_sgyaljobbi_vlqjidkycs": {
-   "status": "bundled_files",
-   "path": ".claude/skills/awesome-design/skills/vibrant/SKILL.md",
-   "archive_path": "design/vibrant-mrwyvernnn-project-morro/SKILL.md",
-   "repo": "MrWyvernnn/Project-Morro",
-   "branch": "main",
-   "digest": "sha256:695e0fe7686ee8871853e3127af6a54a44b2536dcd6d91eafe83c5952b31e13f",
-   "checked_at": "2026-12-22T09:05:23+00:00",
-   "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
   },
   "qb7rdsegvu-5ogja8fq-zakvvmzirggy1ha6fieujii": {
    "status": "bundled_files",
@@ -37725,6 +37767,16 @@
    "branch": "main",
    "digest": "sha256:dd7a34c53c932cf54a9f75e43a5f0cb03181c564c1a441d384742bff8180dfb5",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "qgpyzaipkboz1l5dsjrn3qgvlwdqysiqlkymjc9h2kq": {
+   "status": "bundled_files",
+   "path": "home/.agents/skills/remotion-upgrade/SKILL.md",
+   "archive_path": "bash/remotion-upgrade-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:93c8164202169bf1cf451a58e6fe8eb4e42f708a398430dd44f4486da3db2d67",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772"
   },
   "qgq_eyuai3eoyq_pkuezalyxomahjqrwiglsmpwsc3k": {
    "status": "tree_truncated",
@@ -38297,6 +38349,18 @@
    "digest": "sha256:d15564ce73681e7572c214cf9e8aacc46ee9fae528cc4c4f03f2fb052e6fb6eb",
    "checked_at": "2026-12-18T09:05:24+00:00"
   },
+  "qswnukbyuzxbrxzih0em_ehd3oldc-vsvjvrznokusi": {
+   "status": "pinned",
+   "path": "home/.agents/skills/web-perf/SKILL.md",
+   "archive_path": "other/web-perf-lars-hagen-dotfiles/SKILL.md",
+   "repo": "lars-hagen/dotfiles",
+   "branch": "main",
+   "digest": "sha256:d324200433fcbdf9804cef4e7110c11686a807b4a17ac2b864ce44ed104baaae",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "91dbd549c334c6b63af0f4e5b164d919972f8772",
+   "name": "web-perf",
+   "description": "Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (LCP, INP, CLS) and supplementary metrics (FCP, TBT, Speed Index), identifies render-blocking resources, network dependency chains, layout shifts, caching issues, and accessibility gaps. Use when asked to audit, profile, debug, or optimize page load performance, Lighthouse scores, or site speed. Biases towards retrieval from current documentation over pre-trained knowledge."
+  },
   "qsxdcweaxvnsw-jqbvhfjlvqnknoxeb_dv0d2agal2a": {
    "status": "bundled_files",
    "path": "skills/@openai/notion-meeting-intelligence/SKILL.md",
@@ -38374,7 +38438,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:54af65765f8d8675d9cdfb23ffe82a8a033398df69913c0b8c1c4c9badf172be",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "qutmjq-jnvy7w_nmr0iip4w1fxrox-wiwuacycry5jo": {
@@ -38532,7 +38596,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:af70891d8e62b095e5d86353f6c667847f014ab3613b534f8751905c686f6dac",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "qxuuwy9gt-3naosdqcgaeq2yeysduikocsfqr0jazl8": {
@@ -39655,14 +39719,6 @@
    "digest": "sha256:1a8b0f39cc4be3ed3d834b89672e4ae2f151b901dc3450bebf10bbc45379fe02",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "rotgnuhboblrmcel_zrqnnofdulnbyyjj0dy06gbxni": {
-   "status": "upstream_changed",
-   "archive_path": "security/variant-analysis/SKILL.md",
-   "repo": "trailofbits/skills",
-   "branch": "main",
-   "digest": "sha256:5578470dbbcfdbeca524aa6e8e24b4284ea75900d5d7aaa8e368695665961745",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "rowqd4wjcijupp10bql5hqv8dyygycv1po2cvwrgi5y": {
    "status": "ambiguous",
    "archive_path": "other/leiloeiro-ia-bennercas-antigravity-os-v2/SKILL.md",
@@ -39973,7 +40029,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:d27caac7f2620a7bd74af86cc09ad6dad6eb8f2058559472b2dd403abacaf507",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-go-godoc",
    "description": "/iru-go-godoc [packages-files-or-identifiers] audits Go code for complete doc comments per go.dev/doc/comment (package comment, every exported identifier), generates the missing ones, and verifies with golangci-lint (revive, godot), go vet and go doc. Comma-separated scope; none means uncommitted and branch-only changes. Never edits code, generated files or tests."
@@ -40396,7 +40452,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:889f9bb87c7d6b69c4afce26fba5c1fcfea79efc8d2211ba5fc071af063a3b8e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-swift-coverage",
    "description": "/iru-swift-coverage [scope] - reports Swift line and function coverage for a package (swift test plus llvm-cov) or an Xcode app (xcodebuild plus xccov), scoped to comma-separated files or type names. Optional key: value lines: package-path, kind, xcresult, scheme, destination, target. Reports \"coverage not wired\" instead of a false 0%."
@@ -40455,14 +40511,6 @@
    "digest": "sha256:15cb5979cab5263ede902a830e03342869256ece17905bff240eef498e27cde1",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
-  },
-  "s2tnv2rwu0qdbrc-v-l2qzi1ee9dyjfxqo_wga7up10": {
-   "status": "upstream_changed",
-   "archive_path": "data/vibe-coding-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:6f00b27b99375a7925a5365cae4bb4ad1dc754ce75389a25faf8da422fe5c7a1",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "s2xkxmgtwo1gdo_5uyx20u6deehuuo2gbdyurwhn5_8": {
    "status": "bundled_files",
@@ -40734,6 +40782,16 @@
    "name": "speed",
    "description": "Launch RSVP speed reader for text"
   },
+  "sam4wwvuhqglsv_nzx2fi3rdipr2zms4n7wc2xcuhii": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/health/SKILL.md",
+   "archive_path": "other/health-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:705bc00a8369d7fd1809698be8a0c729055550c2f44d83d5d2e0874bef204d16",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "sb7tirapdz4sywjhjhizprlnyewn7fyfhjimtnxjzvs": {
    "status": "bundled_files",
    "path": "01-model-architecture/torchtitan/SKILL.md",
@@ -40856,16 +40914,6 @@
    "commit": "dda4de4c075158757e8d54b0cb03224f2f57f037",
    "name": "get-pr-comments",
    "description": "Fetch and summarize review comments from the active pull request"
-  },
-  "sdqugtvctcskd_zeknzbzolrwuwuuahgnbjkf7qxy0u": {
-   "status": "bundled_files",
-   "path": ".claude/skills/external/vercel-agent-skills/claude.ai/vercel-deploy-claimable/SKILL.md",
-   "archive_path": "data/vercel-deploy-claimable/SKILL.md",
-   "repo": "changoo89/claude-pilot",
-   "branch": "main",
-   "digest": "sha256:31a4a5b49db791207d3e23c68cb43bb4c5e68712db9ed1454cfa0d1ba33ce261",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "99b54abb3f587b529de594858aa73be0010d0ff2"
   },
   "sds3v9-ukskphkp9oq16mlsdus4tawdm1tpht0dbsnm": {
    "status": "pinned",
@@ -41180,7 +41228,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:cc3c4016b0ab3706e641f221506eb0118c950221e7ea8b967d9de28933ff3942",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-go-code-quality",
    "description": "/iru-go-code-quality [file-or-dir,...] runs a Go module's golangci-lint v2, go vet, gofmt -l and govulncheck, and reports issues per tool and rule id; scope only filters the report. Unwired tools are reported as not configured; optional `baseline:` reports only the diff. Report-only: never fixes, formats or edits config."
@@ -41244,7 +41292,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:79dea360d33fdf4c8c27fdcac904274032fe7e042a4b24aef43aadff1f8632cd",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "sipbyirqezdxgslh2sergdjzji9ius4km711mcoqlyo": {
@@ -41304,7 +41352,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:ae305df6cb378046d3f31e56aaa31640f38c44ce3c53cee99033efaa9d45ca54",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "sje9g3bftcnlsipdouqtf6m7ozy9q9yaql0j_2-qs1k": {
@@ -41571,7 +41619,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:626f5233882931e9539be6338fe38503edc08998b6d0debe930fc0eb33bd9390",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "sq74fwjkvctziwfcu5pie99uzcpgtp8dh6wawmphgpa": {
@@ -41873,6 +41921,16 @@
    "digest": "sha256:79975227a9c56bdcc4bf66c207eea116173a941ecbaf399b4237466ead2d4c9c",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "sui1j2zpv4ea0pixvsrhkop-bnljcsnuuxb78ljrwym": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/design-shotgun/SKILL.md",
+   "archive_path": "other/design-shotgun-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:248a9e2eb33c0aa78e98c6bed12f8e94cbd51098e89a701d153b973b0d0ace72",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "supig_fde0umcofvo0smuna2p3l47dha5-bdge69skq": {
    "status": "bundled_files",
    "path": ".standards/sources/i-have-adhd/SKILL.md",
@@ -42103,18 +42161,6 @@
    "name": "aidlc-functional-design",
    "description": "Run the AI-DLC `functional-design` stage (construction phase) in isolation, without advancing the main workflow. Packages `/aidlc --stage functional-design --single`: the engine emits one run-stage directive for functional-design and its gate, the conductor runs it, then the single-stage run commits a synthetic-id pair and stops. The main workflow's Current Stage is never touched."
   },
-  "syz7mds9tvqoqsndljps96i6dkk-wkoa6qnpn61eonm": {
-   "status": "pinned",
-   "path": "skills/01-devops-basics/version-bumper/SKILL.md",
-   "archive_path": "devops/version-bumper/SKILL.md",
-   "repo": "flight505/skill-forge",
-   "branch": "main",
-   "digest": "sha256:3054c1295310ef04c7c8976810157c083853e82a3ff20a2dd5333daf7d9583fa",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "a8d8ca2cde01b847b6a98d74c2c5aebddca94c71",
-   "name": "version-bumper",
-   "description": "Manage version bumper operations. Auto-activating skill for DevOps Basics.\nTriggers on: version bumper, version bumper\nPart of the DevOps Basics skill category. Use when working with version bumper functionality. Trigger with phrases like \"version bumper\", \"version bumper\", \"version\"."
-  },
   "szdummkajsmp7fmjdmxhnb-o4zkc0tobvgaetn51tyg": {
    "status": "upstream_changed",
    "archive_path": "design/hypothesis-generation/SKILL.md",
@@ -42194,7 +42240,7 @@
    "repo": "andrmaz/cortex",
    "branch": "main",
    "digest": "sha256:92fc6ac94c5cabdcd13c7dc7aabd6a4d04921e6295dfc00dd9888e375fd1ff4c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "29fc0bf04f1971597d4f6e6e2ceab702339348ba",
    "name": "next-cache-components",
    "description": "Next.js 16 Cache Components - PPR, use cache directive, cacheLife, cacheTag, updateTag"
@@ -42701,7 +42747,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:0d330724f0fe84891bd9e24138b65ae6e70404f18297ebe7d373a1d263e5acc7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kotlin-code-quality",
    "description": "/iru-kotlin-code-quality [path-or-class] runs a JVM Kotlin project's wired detekt and ktlint (Maven or Gradle) and reports issues by tool, file, line and rule id; the argument only filters the report. Not for Android (iru-android-code-quality). Unwired tools are reported as not wired; a supplied baseline reports only the diff. Report-only."
@@ -42841,7 +42887,7 @@
    "repo": "esscott1/job-search-assistant",
    "branch": "main",
    "digest": "sha256:1a4ca74d2376103246dfedab0cfa0d852a59d1a9a62d8964c75a59301fbbc4ac",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "c4083c59cf88e42f3ae80cf4fe4b1ef36bfc7000"
   },
   "tia3xhmrjrsefveskv8q-wz9xy7gdd8mlq7ylyfgb0c": {
@@ -42988,6 +43034,16 @@
    "commit": "2bc2d877613613708788783887d567a10f167f55",
    "name": "fastapi-python",
    "description": "Expert in FastAPI Python development with best practices for APIs and async operations"
+  },
+  "tk_za_jcygh6cltlpj1wrtngtpudtatr8vfknkdfybq": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/browse/SKILL.md",
+   "archive_path": "testing/browse-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:1f9e4f4f0d5c9ea1e2b72d9f9ff8c3ad9d6a8f50294bc5e8bc4c98fc4dbf3d8b",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "tkajbmph_wbmolr6z3zrfxl2ontbfzrrkb9h6r7anx0": {
    "status": "pinned",
@@ -43174,6 +43230,16 @@
    "branch": "main",
    "digest": "sha256:9d78bcd2c3b52abdb6fb29162f289b9c709547de264ad064b12e00bedb031907",
    "checked_at": "2026-12-21T07:47:10+00:00"
+  },
+  "tougly4mpt5xqqmxw5absnwx3qlz1k6oahwlq7gxfti": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/autoplan/SKILL.md",
+   "archive_path": "other/autoplan-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:553be874057a3acc9a2c59ef987c3febb81fa8679ea9d7e3069f1fc0e8ffeebd",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "tp-3k6golfywrgaemnzgs9t5lntrslu2p35pdnfxrrw": {
    "status": "upstream_changed",
@@ -44220,7 +44286,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:3deef6f2ecebf7f8854ac5b9ea685c735c03fb501b35a557bf0952f0dc17085e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-go-gitignore",
    "description": "Invoked as /iru-setup-go-gitignore, optionally with args bin-name, vendor, mode and on-existing. Creates or updates the root .gitignore of a Go repository (including the layout iru-setup-go-cli produces), never overwriting an existing one without a diff and approval."
@@ -44600,6 +44666,16 @@
    "digest": "sha256:ab77eb3fb8de75e0db615b4499cbae9bf7dc5dcd51f52bcf3c9eb54262d2e69d",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "ugaczdbtql3iso2xfm1rvcxjwxr9namxslr26zzrqzg": {
+   "status": "bundled_files",
+   "path": "skills/geometry/pipes/SKILL.md",
+   "archive_path": "development/pipes/SKILL.md",
+   "repo": "wolffe/three.js-skills",
+   "branch": "master",
+   "digest": "sha256:da7d587202378888b00ed1d91a5dd90153fd02746f271aba4285381e463a4071",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "b4ad4ad9a7e2f7958f3ef9ba8b3f39ebf0939ff6"
+  },
   "ugcldu8mgcjw4kl2ud_6y6yczqqiyxvbszrzepdydxe": {
    "status": "bundled_files",
    "path": ".claude/skills/iru-update-antora/SKILL.md",
@@ -44607,7 +44683,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:1cf58fc340efc8e58b48b278a475a6b9ae59d5ce00f1020c5c1cfdffdf4f7921",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "ugnf91ngc2o0hgr_fkgjfockr6ekrew-_ba33o_eg6s": {
@@ -44731,14 +44807,6 @@
    "digest": "sha256:37fa83ce8193ed5053a209281b0eeeccf4241dfe53f35f898310e832e7dfcaca",
    "checked_at": "2026-12-19T13:17:27+00:00"
   },
-  "uipboljcy8uzaewktro2bhehqq-zmx3mh_gpdlckbqq": {
-   "status": "tree_truncated",
-   "archive_path": "data/vega-shivamchopra7-claude-skill-directo/SKILL.md",
-   "repo": "shivamchopra7/claude-skill-directory",
-   "branch": "main",
-   "digest": "sha256:efae4b1cf7cfc8be7d3a8d219d72a3279b62530e681c6dac90ce8aaf93de55a7",
-   "checked_at": "2026-12-19T10:32:55+00:00"
-  },
   "uiw4t5ucipjykp64gzzcgly02ryemjdefkez8td7idu": {
    "status": "tree_truncated",
    "archive_path": "testing/agent-evaluation/SKILL.md",
@@ -44756,14 +44824,6 @@
    "digest": "sha256:0b12117db8320f3307f9f3769d5038179eea41b5142da8c400e3b1d4ae4fb1ab",
    "checked_at": "2026-12-19T10:32:55+00:00",
    "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
-  "ujatd4th96r-q41wfvuvwy6qg1xpaymol9qvrqpwykm": {
-   "status": "ambiguous",
-   "archive_path": "other/using-git-worktrees-ratnesh-maurya-cursor-claude-person/SKILL.md",
-   "repo": "ratnesh-maurya/cursor-claude-personas",
-   "branch": "main",
-   "digest": "sha256:1cd75c08bafbef2853ccf2b7acd8bd75627070f311caa786fd364aab0202a975",
-   "checked_at": "2026-12-17T07:57:45+00:00"
   },
   "ujehztmk8iiwk73kmc68zafznpezfwyi72s8sdvvs2c": {
    "status": "ambiguous",
@@ -44937,8 +44997,8 @@
    "repo": "m3taz-ahmed/aizee",
    "branch": "main",
    "digest": "sha256:cebc391c9aac4c6c62208bd8e93828abf98f33ca62554bc8416f1b1d7502ff11",
-   "checked_at": "2026-12-15T21:35:39+00:00",
-   "commit": "9984c660ecc8f04537db35ce36ec8e716be64c7f"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "84544961c7f4224ea748a34692a2a452b30bab1c"
   },
   "umhszf1npvsvlk3on8q7yej6z2be9evkgr2gssf_o_i": {
    "status": "ambiguous",
@@ -45086,7 +45146,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:bbb3d662dffb70676019e1d59751684a560a78501224f36f6d70dd3824978cbb",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kmp-dokka",
    "description": "/iru-kmp-dokka [scope] audits Kotlin Multiplatform code for complete KDoc across every source set (expect carries the doc, actuals inherit), generates the missing KDoc, wires Dokka module.md includes and runs the Dokka build. Scope is classes, paths or a package glob; none means uncommitted and branch-only changes. Swift in iosApp is out of scope."
@@ -45368,7 +45428,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f9f9f9990ceafe3c14aaf6a20ced56cb6d6733345ed3a5264ab07b7f97c56a83",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "utpattvqfmpexkefpceiurqluwuegvj247jiwgm51-4": {
@@ -45640,14 +45700,6 @@
    "digest": "sha256:b47245a09c6a7274b56a338bcbdc906230f8d9d3404ef64dfd10b636710c6f49",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "uyccvfabjqje-uxmhzckzhars5yuipqit2-ddecsjbw": {
-   "status": "upstream_changed",
-   "archive_path": "design/ux-spec/SKILL.md",
-   "repo": "rshankras/claude-code-apple-skills",
-   "branch": "main",
-   "digest": "sha256:a4b73250a863aa08311ce5f3845a880a0e77eb33c2e376dc5806e8309017283e",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "uycp-pkuiolcbn2kavhpwi3g83ge_3vohi0wqml2jqc": {
    "status": "tree_truncated",
    "archive_path": "bash/hf-cli/SKILL.md",
@@ -45842,7 +45894,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:624b3ab426025b7a5fa06c86c98650959d1feec0262f8ddae01cdccd1b1c4a9e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "v5jzwz1t5mplj6zicnydrabujcg_07qassxjnh-7aga": {
@@ -45900,7 +45952,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:ac7ee061e348f943e85fb8f5c8a5661cd2791ea70188ca243225aed7380f00b7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kmp-bump-version",
    "description": "/iru-kmp-bump-version <new-version> sets a Kotlin Multiplatform app's version to the literal value given: gradle.properties VERSION_NAME and, for a release only, VERSION_CODE plus the iOS MARKETING_VERSION and CURRENT_PROJECT_VERSION (never a SNAPSHOT in iOS files). Args: sync-files, next-version, dry-run. Reports old/new values and files touched."
@@ -45980,7 +46032,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:c1e6dfdf617f7d2dc43ab71e9adf5b0d1d416c9262021941fef5eb244315bf7a",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d",
    "name": "clerk-testing",
    "description": "E2E testing for Clerk apps. Use with Playwright or Cypress for auth flow tests."
@@ -46191,14 +46243,6 @@
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "aafaefe16b4fb133ec2f55962b6222755a846109"
   },
-  "vdzt7hbkyxrzjqfdxacyq0i8qsrinluufjsu-dkk1gk": {
-   "status": "upstream_changed",
-   "archive_path": "data/usability-testing/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:3f164351d172077ceb23e918d77651bbfd392714a1fab18e19290b28d7aa9b49",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "vecrq2710jd_tfsotupiu9tl52ecgdinjzowcws2vag": {
    "status": "bundled_files",
    "path": "skills/cf-scientific/aeon/SKILL.md",
@@ -46254,7 +46298,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a0684d5081ec9e0a35f715fa729bc3281de121d0cc1fdccd5a0b44631c99c090",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-code",
    "description": "Invoke as `/iru-code` once `implementation_plan.md` exists (e.g. from `iru-plan`). Executes the plan one task group at a time via `iru-code-one-task-group`, validating each group once and checking off tasks as it goes. Runs autonomously, then updates docs via `iru-update-docs`, archives the plan to `.archive/`, offers follow-up tickets and asks for a final review. Warns if a plan already exists (resuming)."
@@ -46420,6 +46464,16 @@
    "digest": "sha256:191b522adfbd8ad7b9b231bb7393ac44865e25bc449e44d4239673c1e41f2b02",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "vicuiojv8b5we7ln_3dk-ke8bc9db-koftxj6kh3goc": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/canary/SKILL.md",
+   "archive_path": "other/canary-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:84a6760cfdaffd5f07a20567ae6c96bcdad9df632d273378ddd641f2b01c33df",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "vid4omuc2yffbnerxzscszdyx3dp_4btlil38bwbwyu": {
    "status": "pinned",
    "path": "apps/desktop/skills/video/SKILL.md",
@@ -46459,14 +46513,6 @@
    "branch": "main",
    "digest": "sha256:6b3cceaf675afd4cc92f020ed8e2c49ae2f0d362a72f50f07e280a48e6463258",
    "checked_at": "2026-12-19T10:32:55+00:00"
-  },
-  "viwgu3wptih_rsw4aekr0d3bdyekpp-m2n0ocukz-fq": {
-   "status": "upstream_changed",
-   "archive_path": "design/user-research-planning-melodic-software-claude-code-plugins/SKILL.md",
-   "repo": "melodic-software/claude-code-plugins",
-   "branch": "main",
-   "digest": "sha256:a9d47423aa76805754edee553af526f77034e98aec31c0980d2003b81a360afb",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "vj3riordvxzdawe85gcnfngt9mtt6-p9miuponfbopw": {
    "status": "bundled_files",
@@ -46809,7 +46855,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:78410362362fd37f30f66d6097396cb11625c5dd3346fb1de11aa8c2213a4a0e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "vof2kgr7pz4t9ul-1n_n1g097rdlxl8at5sjzy3g_f4": {
@@ -46966,7 +47012,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:d053be8da95bbbe48d689bf43f0aef7d6a68083326281569ffab3b48e49c017d",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kmp-coverage",
    "description": "/iru-kmp-coverage [scope] reports a Kotlin Multiplatform project's line/branch coverage from Kover (JVM and Android host runs only; iOS source sets are not measurable) with uncovered lines; scope is class names, source paths or a module. Optional lines: tests:, bar: (default 80), module:, ios-app: yes. Reports 'coverage not wired' rather than a false 0%. Report-only."
@@ -46990,7 +47036,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:1a6cbfc41c3fa17c8882034d4e67ca00506a4e8213bf28dc49e2280254dc8a0f",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-kmp-gitignore",
    "description": "Invoke as `/iru-setup-kmp-gitignore`, optionally with `args` (`mode`, `modules`, `on-existing`); normally called by `iru-setup-kmp-repository`. Creates or updates the root `.gitignore` and per-module `.gitignore` files for a Kotlin Multiplatform Android + iOS app, never overwriting silently."
@@ -47230,7 +47276,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:a9a462d349a67f155b4bd62ddeaef638e2bb7232ffa89595f22331192b8f5207",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-python-bump-version",
    "description": "/iru-python-bump-version <new-version> sets a Python project's version (FastAPI, Django or library) to the literal PEP 440 value given, following the X.Y.Z.dev0 convention: pyproject.toml, setup.cfg/setup.py, __version__ literals and Django/FastAPI literals; VCS-derived versions change nothing. Args: sync-files, next-version, dry-run. Reports files touched."
@@ -47324,7 +47370,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:eaa7cdf7e54f47b9701951a366172c830213aa2e4fb63605f0143bda3a68c86e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "vwl0lilscq-8sughhrgpfkabxuygzqmzuulmoaxyh1u": {
@@ -47523,7 +47569,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:2969a7391ef084db9335233120087f2d2e2ab7137f156c4d396f77b64a5773d3",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "vzk9tfcl6r8q_u6vmi7wi44fyj3ox7-l94jmpx0xbxq": {
@@ -47918,18 +47964,6 @@
    "digest": "sha256:30ee63ad5132dbfd760a86d0b5e626299c297100bc6d2fc7ca0a93ce037cbb02",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
-  "wawuhxfwtimvkyvu2esfvbda4k8aiyupbgmkpylemlc": {
-   "status": "pinned",
-   "path": "skills/plugins/saas-packs/vercel-pack/vercel-load-scale/SKILL.md",
-   "archive_path": "performance/vercel-load-scale-helixdevelopment-helixagent/SKILL.md",
-   "repo": "HelixDevelopment/HelixAgent",
-   "branch": "main",
-   "digest": "sha256:747bf463b7fe23ef7e15e2972048e3fa2c89123b2f5506b301f9bb29cbcaab07",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "2fca246d93eb2b643eb88fb2a91a1d3b0071ae02",
-   "name": "vercel-load-scale",
-   "description": "Implement Vercel load testing, auto-scaling, and capacity planning strategies.\nUse when running performance tests, configuring horizontal scaling,\nor planning capacity for Vercel integrations.\nTrigger with phrases like \"vercel load test\", \"vercel scale\",\n\"vercel performance test\", \"vercel capacity\", \"vercel k6\", \"vercel benchmark\"."
-  },
   "wayxl6vvkny5rsnmiqo8nafiijrltyum6vxjss_bt98": {
    "status": "tree_truncated",
    "archive_path": "other/codex-fable5-salimipuria-blip-megaskillclaude/SKILL.md",
@@ -48013,7 +48047,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:586233ad292a89708652c4170a98dda57f652b1e971db0a07774ae2338069ee9",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-kmp-code-quality",
    "description": "/iru-kmp-code-quality [scope] runs a Kotlin Multiplatform project's wired detekt, ktlint, Android Lint and SwiftLint (iosApp) across every source set and reports issues per tool and rule id; scope (file, path, module, source set) narrows the run and the report. Unwired tools are reported as not wired; a supplied baseline reports only the diff. Report-only."
@@ -48069,7 +48103,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:336d15b13f917dd715025d44715660b874904fd165eafd4b57f5e6cf457fa9ff",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "we6xbkqinczdxulm6m-1fej69xxtghvwesx0hwblon4": {
@@ -48226,6 +48260,16 @@
    "digest": "sha256:14f3fc8e958c5fb65540255eda49aa828c5ba8ef92f257389011e04a3cfcc1d9",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "wgzjqhx5ysignsbxxoidboxxwb2_vjjjnhbwt1st82y": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/learn/SKILL.md",
+   "archive_path": "other/learn-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:af7fd773a2ddab321cd6d922e71e955411ffe290cde4e277724545f5e7655ced",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "wh0e0xt2rufaw2knku4cxtfudzbro0_tw1qrmwnasdy": {
    "status": "bundled_files",
    "path": "skills/ascii-animation/SKILL.md",
@@ -48263,7 +48307,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:626fca491d4f46c8b8849015e70fe25b89d0f80b55b762c76696c2f0a916699c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "whzjcffyg8yb4ntnluyvv9gp7aavtgc5_35twgdt0hy": {
@@ -48346,7 +48390,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:64d73490a5678e63a8a430c905de0f99afa8cb1d95a328eebdd91e3ecf60f962",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-java-code-quality",
    "description": "/iru-java-code-quality [path-or-class] runs a Java project's Checkstyle, PMD and SpotBugs (Maven or Gradle) and reports issues grouped by tool from their XML reports; the argument only filters the report. Kotlin sources use iru-kotlin-code-quality instead."
@@ -48546,6 +48590,16 @@
    "digest": "sha256:c5078a947471a5f9e9376dbf92792980b851b5a6ae196a1af6d4196fc46ab0c3",
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "36cfa807518f48e4210fac2a5afc6adafad4c53e"
+  },
+  "wms28klhbbla0tmzhmpbvgtvwknk2qlmdrtrxb51nh0": {
+   "status": "bundled_files",
+   "path": "skills/design/SKILL.md",
+   "archive_path": "design/design-huytran1120-vietnam-agentic-skil/SKILL.md",
+   "repo": "huytran1120/vietnam-agentic-skills",
+   "branch": "main",
+   "digest": "sha256:e93fe3683b7fa18a9bfcd00c0dc6e12c6859be07b7bfe20145f96ea49b72da13",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "816da5094af301b1536fde76c204a6d2c0506159"
   },
   "wmv9lsmqyv9mqjsglvcrhiscmwjnamlps4qq_gsr52k": {
    "status": "bundled_files",
@@ -48751,6 +48805,16 @@
    "digest": "sha256:3beff60009897224019de2c0b33a348c9645a4eae52ebc3f39ecc2b694ab4301",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "wqwhzveonjuqktdknpnyfjibuqj66dvo4qdlq2ce8ue": {
+   "status": "bundled_files",
+   "path": "skills/brand/SKILL.md",
+   "archive_path": "other/brand-huytran1120-vietnam-agentic-skil/SKILL.md",
+   "repo": "huytran1120/vietnam-agentic-skills",
+   "branch": "main",
+   "digest": "sha256:1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "816da5094af301b1536fde76c204a6d2c0506159"
+  },
   "wsax8pthacuw7mjzndg1wnahql8jh7yhciiiyeivuky": {
    "status": "pinned",
    "path": ".vendor/skills/cursor-how/SKILL.md",
@@ -48854,6 +48918,16 @@
    "branch": "main",
    "digest": "sha256:1a10c6fa5c10ae9766566c3b4510b7cecef5ce89dd95369d1e068bba62e97120",
    "checked_at": "2026-12-18T09:05:24+00:00"
+  },
+  "wusc5jwh6r8d3ew_g9lcwdqfd-nzkxrlzjlzis0lafk": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/plan-design-review/SKILL.md",
+   "archive_path": "design/plan-design-review-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:dc591212ec86fb9e64bac8032ba2697b2ec79e2441dcffe0a6b325dac0dbf754",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "wuzmyw1nusehory0a7tha2x6cll48oi_jq31tk2itqu": {
    "status": "pinned",
@@ -49488,16 +49562,6 @@
    "digest": "sha256:9663fe1f1db631328e571bf176462eac7010fa677af8f21473616665f006790d",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "xcmniasqrg1-008jiy3aamwr_dxi2n0naajmxxiu7h8": {
-   "status": "bundled_files",
-   "path": "skills/verify-and-stop/SKILL.md",
-   "archive_path": "other/verify-and-stop-sant1jmnz-claude-code-kit/SKILL.md",
-   "repo": "sant1jmnz/claude-code-kit",
-   "branch": "main",
-   "digest": "sha256:4330f9a1724144c809ed9b93fee96800ad06432f15f4a2ddc3808e37e3b564e1",
-   "checked_at": "2026-12-20T05:15:35+00:00",
-   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
-  },
   "xcuu7q2srzwfyarc4tgy3jg-5myy4kzr_4tgpxtnkaa": {
    "status": "upstream_changed",
    "archive_path": "data/codeql/SKILL.md",
@@ -49641,7 +49705,7 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:01c2da913702dcc3f944b93fe92cdc67d594c9126a6c919653d3fb353a5b8e48",
-   "checked_at": "2026-12-15T13:34:23+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
   },
   "xglw_ghiy_fbyheorrsfgn4rvq9fwkoj9ud34siktc8": {
@@ -50140,16 +50204,6 @@
    "digest": "sha256:f0e200f33e926196a582ac57edab226aabf01914a70a7d46e00d8dcdfc5890f3",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
-  "xqjck8ogh1nlxrdccpgpkd-xbxkb02ldflcgk9_hw3q": {
-   "status": "bundled_files",
-   "path": "skills/cf-database/using-neon/SKILL.md",
-   "archive_path": "documents/using-neon-pauldx-claudifying/SKILL.md",
-   "repo": "pauldx/claudifying",
-   "branch": "main",
-   "digest": "sha256:4cf5d1b5f591d86562cfccb404809df0a4f964e2d32abcff28472a6f9a1332f7",
-   "checked_at": "2026-12-19T10:32:55+00:00",
-   "commit": "cd9e8b2689b5327098bae2582b1c0282d1e521b9"
-  },
   "xqjs3vkm9xs72bbjey0hfed4j6m5ikjtajbj9txunc8": {
    "status": "bundled_files",
    "path": "skills/@itsmostafa/sqs/SKILL.md",
@@ -50305,7 +50359,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:30208880af12f3aff331570254c25b3f2dc9c3cc2f2095b3bbb76d7b724cf28c",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-jira-custom-context",
    "description": "Invoked as `Skill({skill: \"iru-jira-custom-context\", args: \"<task purpose>\"})` by `iru-create-jira-ticket` (also runnable as `/iru-jira-custom-context`). Customization point for organization-specific Jira context (custom fields, team, customer, environment, classification); ships with one open-ended question and is meant to be edited in place."
@@ -50539,16 +50593,6 @@
    "branch": "main",
    "digest": "sha256:18d6ed3e98994d2afb81317f23f05fcf7755b5d81158f23a54feb89ee81dfa06",
    "checked_at": "2026-12-19T10:32:55+00:00"
-  },
-  "xyentla5xhi5snnvipesclc212rxqlxlszgc6datczi": {
-   "status": "bundled_files",
-   "path": ".vendor/skills/antfu-vitepress/SKILL.md",
-   "archive_path": "other/antfu-vitepress-h3y6e-agent-skills/SKILL.md",
-   "repo": "h3y6e/agent-skills",
-   "branch": "main",
-   "digest": "sha256:8d3d6fe1f3ef6f93070d8b719e1873bb375f3e058a71f28474d11b4f0b3d9c97",
-   "checked_at": "2026-12-16T14:19:11+00:00",
-   "commit": "af7a2a9a0010566ec1248df6d920facc125fb06a"
   },
   "xyhxsvxagouodxijpdgjmhivxva3tadpnuv6zj_ew7o": {
    "status": "ambiguous",
@@ -51331,7 +51375,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:8f78c2acfc577f98634d5dc3a3d3fa5bc61dad40a97ee3e2ba27ec789ea99e19",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-go-coverage",
    "description": "/iru-go-coverage [targets] reports a Go module's statement coverage from container-free tests (go test -coverpkg=./... profile): total and per file with uncovered ranges; targets are files, package dirs or import paths, none means whole module. Optional lines: bar:, coverpkg:, tags:, run:, profile:, lock: held. Branch coverage not available; report-only."
@@ -51579,7 +51623,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:6513585b205a2fc95ad70a967c2d56f8127f57de6247c001e89bef45c96ab7f0",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "ynrytsk7_gutt2xjfzhr6ztnymqc4ajstjn-a45me9k": {
@@ -51976,6 +52020,16 @@
    "digest": "sha256:6fb9ecf9cf3d8d7ed3246c50bac72181e2e7747794a2a121ccdf47a409d9f5ec",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
+  "yunz_cqtd1yvl251v3cfdobmbuh1qivacdokb3is-ne": {
+   "status": "bundled_files",
+   "path": ".claude/skills/gstack/checkpoint/SKILL.md",
+   "archive_path": "other/checkpoint-marshall90weis-rgb-memojuice/SKILL.md",
+   "repo": "marshall90weis-rgb/memojuice",
+   "branch": "main",
+   "digest": "sha256:bd6aa4aa0d4c67d3a3ef734f8f57f47b1e61ccbfef4f5590ded33a81bff0d2d3",
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
   "yuq7lcpqwod845ben3oewinwcplx7rnzjeszino6q9s": {
    "status": "ambiguous",
    "archive_path": "development/reversa-image-prompt-json-pabloprogramador23-loja-2/SKILL.md",
@@ -52081,8 +52135,8 @@
    "repo": "beginwithu/agent-skills",
    "branch": "main",
    "digest": "sha256:697e0e949f97621c6fc1784169eb3ccbf673747d6bb8299a52962d3d84d93dc6",
-   "checked_at": "2026-12-15T13:34:23+00:00",
-   "commit": "ea1e234801c14f26c00904044a3ad4f4363eeb00"
+   "checked_at": "2026-12-23T08:09:23+00:00",
+   "commit": "1bcb4f7e0d56629f7aa0d2fa1742938b0d0413ac"
   },
   "yw19tl5tthkkencniwizl5m9vvtjkwjj5pxkhrzdkv8": {
    "status": "upstream_changed",
@@ -52315,7 +52369,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:dd011a6b381682731d60e54494d6dae84f5781d76a93778e5563c1753c32823e",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "z3iijwc-o2eldhyj57tnwk-wprnp2or8kjncvd4qdem": {
@@ -52337,7 +52391,7 @@
    "repo": "dabielf/ai-team",
    "branch": "main",
    "digest": "sha256:ceff5d17b752afb7e14457633c5d9c344abe638ba275da1ba0aa6671fd3b74d5",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
   "z3pzql1scef0sf4pwd3jzd4rvh4j58ogqphxt7g2v_i": {
@@ -52347,7 +52401,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:09e19aef870ae290117ca76b111dc1a8e154fb16d7d665ba6a07accfd6e1a969",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-setup-changelog",
    "description": "Invoked as /iru-setup-changelog, optionally with an args line on-existing: ask|keep|update|replace. Backfills a root CHANGELOG.md in Keep a Changelog format from the repository's git tags and GitHub Releases; if a changelog exists it asks Keep, Update (append missing releases) or Replace."
@@ -52941,7 +52995,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:ec36f178d0c57102d5a2d2e27d29c51aef5a722d3076ba16f8264ebaf160b65d",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "zftaf0oy3xjfhmfjoiulzbfujychmmgv7lnfnglra9k": {
@@ -53149,7 +53203,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f6a800ec9743e584439d651d5f49db49312087338db87b9b7a7b3b47e8f43b82",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "zjjd2j18ixzel_xvjnkognjcpyopchoutt12frh_hjo": {
@@ -53287,7 +53341,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:2382ea2e26810cec1991eb32455fc6eabd68106a991d5244f188e30b67bd9eb7",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d",
    "name": "iru-go-bump-version",
    "description": "/iru-go-bump-version <new-version> sets a Go module's in-tree Version string literal (e.g. internal/version/version.go) to the value given, without a v prefix, and checks -ldflags -X references. Args: sync-files, next-version, files, dry-run. Library versions come from git tags (nothing changed). Reports locations, old/new values and files touched."
@@ -53446,7 +53500,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:f1ba1db462ef4d65e731571c180d3aa40d55559a150ded06a75b6f50c0aec971",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "zoi7andtzq4j4m2v6m05-1evwnm1odobiy8scxd6jiw": {
@@ -53642,7 +53696,7 @@
    "repo": "albertoirurueta/irurueta-units",
    "branch": "master",
    "digest": "sha256:04a7e2e03a2e6f6eb67b5212faf6910d619074b53912d561ebedf723d7aa1955",
-   "checked_at": "2026-12-15T21:35:39+00:00",
+   "checked_at": "2026-12-23T08:09:23+00:00",
    "commit": "58a8e6e4f2f45f7282f47706ccf8df03ea89882d"
   },
   "ztjzbdr0zysdudm2j8614vg2r5l0itytmtj90nl5ws0": {

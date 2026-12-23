@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T08:11:36.234998Z",
+  "updated_at": "2026-12-23T08:55:51.429533Z",
   "archive_skill_md_count_raw": 112801,
   "archive_metadata_count_raw": 438621,
   "indexed_skill_count_scan_shape": 395175,
@@ -285,7 +285,7 @@
   "quality_largest_shard_bytes": 8388721,
   "quality_largest_shard_gzip_bytes": 1534740,
   "security_index_size_bytes": 368,
-  "security_index_gzip_size_bytes": 237,
+  "security_index_gzip_size_bytes": 238,
   "security_shard_count": 23,
   "security_largest_shard_bytes": 8388699,
   "security_largest_shard_gzip_bytes": 1994046,

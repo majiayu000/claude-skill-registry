@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T08:39:54.733659Z",
-  "total_count": 1871,
+  "updated_at": "2026-12-23T06:44:18.430996Z",
+  "total_count": 1872,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11227,8 +11227,14 @@
       "repo": "jeffreymooiweer/account-cleanup-skill",
       "branch": "main",
       "relative_path": "account-cleanup/SKILL.md",
-      "commit_sha": "21a9da3672dc5cf74fcd98fef0cb0e7e6a68d07c",
       "updated_at": "2026-12-21T08:39:46.829201Z"
+    },
+    "taskade/skills:plugins/taskade/skills/taskade-launch-app": {
+      "repo": "taskade/skills",
+      "branch": "main",
+      "relative_path": "plugins/taskade/skills/taskade-launch-app/SKILL.md",
+      "commit_sha": "084b80616795efbfc5fa12cc6e378c64b6ada86c",
+      "updated_at": "2026-12-23T06:44:08.380974Z"
     }
   }
 }

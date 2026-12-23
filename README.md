@@ -424,7 +424,7 @@ Third-party skills under `skills/**` keep their original licenses and copyright 
 ---
 
 <p align="center">
-  Made with ❤️ for the Claude Code community
+  Thanks to everyone who builds and shares skills.
 </p>
 
 ### Author requests

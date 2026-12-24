@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T08:26:25Z",
+  "generated_at": "2026-12-24T09:07:50Z",
   "core_repo": "majiayu000/claude-skill-registry-core",
-  "core_sha": "ac00982c8eef877f21f092029cc0a1c1872e1111",
+  "core_sha": "ee561d9e0c81c00210dc599119dba071532f2962",
   "data_repo": "majiayu000/claude-skill-registry-data",
   "data_sha": "96f657b0dcfa01698f5af908677718a9661691df"
 }

@@ -336,6 +336,7 @@ def build_search_index(
             **asset_fields,
             "_asset_ranking_penalty": asset_penalty,
             "_description_length": len(description),
+            **({"_listed_description": description} if listed else {}),
         }
         if archive_path:
             lite_record["archive_path"] = archive_path
@@ -587,6 +588,10 @@ def build_search_index(
     detail_shards: Dict[str, List[Dict[str, Any]]] = {}
     for skill in all_lite_skills:
         detail_record = {field: skill[field] for field in detail_fields if field in skill}
+        if skill.get("tier") == "listed":
+            # Only the on-demand shard gets the full winning metadata description.
+            key = f"{skill['install']}|{skill['branch']}"
+            detail_record["listed_description"] = records_by_key[key]["lite"]["_listed_description"]
         if skill["is_canonical"]:
             detail_record["source_copies"] = canonical_sources[skill["canonical_id"]]
         detail_shards.setdefault(skill["id"][0], []).append(detail_record)

@@ -181,7 +181,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6326b37fa0bab7dc8ef49be8720cadcbd69bf7c528016ac36a5d3bb49600e42e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "-begxiznhkyyzisdf4ibxwfnwyzlq8fhida__hng720": {
    "status": "ambiguous",
@@ -241,8 +241,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:ab7029cb91c498c6469137f7b8b1575fdc7a97db3cc338c5cd2f0edc2ac2888a",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "-e_2hklycaizes8hisxubyhbgrw37fyc8c0ij8ic7rs": {
    "status": "upstream_changed",
@@ -499,8 +499,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:74417889d310a0c62cf0be65a88e056ee4709b8fcea20c73e33b323f39e8956c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "-oufcrxwhec9y96_2vwyj2hcn25twfrquvkpabc5fck": {
    "status": "bundled_files",
@@ -671,7 +671,7 @@
    "repo": "errorproofdev/skills",
    "branch": "main",
    "digest": "sha256:3a03a5a3e638ee72ce27485135f2224ce9a66d7afea93b6ea149a93958c1d9f7",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "2498b64acce470c3ba754b621556f39e7ef27c08",
    "name": "testing-qa",
    "description": "Comprehensive testing and QA workflow covering unit testing, integration testing, E2E testing, browser automation, and quality assurance."
@@ -931,7 +931,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d35e2b865bdea4e6539ad541f0dc11a59dd3e24ea82d731a17534e60479325be",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "08deetjmujzirkcnthrs0oc29amdpd9grtkqycqk6he": {
    "status": "upstream_changed",
@@ -1019,8 +1019,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:ffc1f17ed69d34dd5e8130cf1fc4adf9f3ea27410e8aa90f0cc1e5385f315ce2",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "0bkqjflsucfubp-u21vb4ebzcneczvgwt9mkympsums": {
    "status": "upstream_changed",
@@ -1147,7 +1147,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:282de36b0e30e145797b846f3643e4d1157b0d8892d6f365277fc2616d66dbef",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "0ffyrsmjwzxjbpqsdmtrjabdbp0c8qewz1vpmx4qruq": {
    "status": "bundled_files",
@@ -1273,7 +1273,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:91ef301b3783010d23df10ddc23c071cf0626ce0c90b26ecd425039c9840346d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "0m0_ct865v2slz3pnulmjxdzpybzzgywqa56vxxb1kk": {
    "status": "tree_truncated",
@@ -1391,7 +1391,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:87466bfa8d9519e8b2e424b81d18bdb4827bbbc9834414873ec9452a619012ed",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "0rqm9b_lq0zoyurk1txdrumsdokhamrhulxytzgzofc": {
    "status": "tree_truncated",
@@ -1829,7 +1829,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e95dfcc0ae8d492ffa35d1920890d44e4548e9af5d4a43f9249cde6447b181a8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "1_pl9d8q98tc68hpcczkely008a6jyi6plcgxcun5zo": {
    "status": "bundled_files",
@@ -2067,7 +2067,7 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:544e773afd7eb6d22b7768f8932a150f6767becb61b34608060d0f11bcb722f3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "1hhrltcmzkxlilybf6tpjjvndfuy6pxsb81wmmpng7q": {
    "status": "bundled_files",
@@ -2109,7 +2109,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:edcd695215fe9a30d2180ec2e19e4142ac3cc0b07b1da9e90ee0ed35a6138577",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "1hshdwu2ungbz9uinsuvxxhxiuzuslgkcv8c-tvfpiq": {
    "status": "ambiguous",
@@ -2199,7 +2199,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6403d8612c2174ea20844822bded87ad50a21c3c0f6c9c457e39477c57030228",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "1kycol00c1hvmz7chth4kw8m3kchuns9rec7-keepn4": {
    "status": "ambiguous",
@@ -2443,7 +2443,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ac7c1988dac99c5a9546a3f686e4ad0f54cb2df575ec215799851e7dcca6ff55",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "1u5ydys7jc1rmivzjlrowcbsw4d8jblbmfbazywnotm": {
    "status": "upstream_changed",
@@ -2671,7 +2671,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7bd7b6103682be898c01f20b591e5bd7ef44d4b26353f4839ed0a3b70b14509f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "25cowarhvdepdfl1dbjmuphlgkwyjaphdzdgazar8o0": {
    "status": "tree_truncated",
@@ -2765,7 +2765,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4d5b0036ba947b32f8948b0e94111078b2adbec6b04541edc36edd890f58a40c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2bbj_ghtbb9yhybinnfzgv0txxfaz1nj7sqyhgoyxac": {
    "status": "bundled_files",
@@ -2813,7 +2813,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e170f2fb41a08f31ac350789c6ada53199100eba9ec2587c0789654f0a92f6a4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2ct0jgdpj2kxnqw29bs6w2utnng8tksoe-svv9phauc": {
    "status": "tree_truncated",
@@ -2821,7 +2821,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:00580a04f7da49448dc6c94da74eaaa24e232a0b436f1bf3f8bcd64f8560aae2",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2cvaoiexh3ujph6-edpd8vsiwl4yg6feogfe2xelhn4": {
    "status": "pinned",
@@ -2911,7 +2911,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:8370bfdbfc5339fe4ba9b200410b4d3ab41dd005ceed70b6ce99b2cf852b5d95",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2ezuzydtlrdwoosf7xoniatiu-gpzyfe0hgwewvm_0m": {
    "status": "ambiguous",
@@ -2965,7 +2965,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:d1345afa02230b3b8db8f94024f12f3f88eb826891ece158978950e3283b1848",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2h4qr5atujbgf1y5cpa3ur1nlfqn4ye20eoxrpciq-e": {
    "status": "ambiguous",
@@ -3011,7 +3011,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:621fe92fa30ced853394ea180416f1583974112a61ff9217dfd14ce8e4d3d084",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "2iuz_aa0rtxhu4zfmdhghymgw_bh3xn4ptmwoeldxwi": {
    "status": "bundled_files",
@@ -3533,7 +3533,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:49d6ac38f5d14b388069f7a4cbb52b12e7ec8319e8e92a068897c75d44ac7e4e",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159"
   },
   "32gof3xyzmu-geibachx_exo9a2kz_2qq2f8hq_8pzs": {
@@ -3948,8 +3948,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:c9819d7f1e3b198064edc1faa3154224ed67395e9f07f5d3cea4b67cf0a11a98",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "3q_pmb29g_ixnz4c76gab0mvdeaaxqgfjepxolcawfc": {
    "status": "pinned",
@@ -4156,7 +4156,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:94bd0aec3fbb2f45c1afb27191b3cfc720efabbe4a58732543cc7ed3c543c52c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d"
   },
   "414pezqnjofwolvgvzi774f4gv0pu-nznxaxedj763c": {
@@ -4165,7 +4165,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7cdc5bc224ce4ed781152669ef93a1dc8e3db9407947cc8cf8b6e2acef676760",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "41iijv8tat8-dcthlhgsfwxiwzgitgo4izkrumvxqji": {
    "status": "upstream_changed",
@@ -4363,7 +4363,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0674372cd5c4ab2b93c30fb957f45e55ffe2b2d39ac1524e7b383de94ae04f6b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "4au0mp6v9kkhlagrxgnnnjrxj-5hwfkynrkoetkum2g": {
    "status": "ambiguous",
@@ -4371,7 +4371,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ff5d6e691df90e2c90ee557dbf04d79e39b0c8c359b2f4b1cd2cba051aeddabb",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "4bgndofhiow5jhly1r_nmlogee0ovyrcfpyrtiq_r2s": {
    "status": "bundled_files",
@@ -4409,7 +4409,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:798a138612ba726c879545685e621488203e04d20d2c56d4ff654e7f46a470c7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "4c1u6svmqutitstpf-ogxhkg4ifsghaq5g1hk1b8zws": {
    "status": "tree_truncated",
@@ -4661,8 +4661,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "4lc6ouivx2kpbe_gtlq9qwjbwlg1znsdeoqkwtc1ozs": {
    "status": "ambiguous",
@@ -5040,7 +5040,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:0a967dbfc8b244a9eca351a8e8e52cd29a71ad510ffb5293dcc6fdce76c3071c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "4zbous9acqnq7_addisichcnawubzze-wgm5afm_aic": {
    "status": "ambiguous",
@@ -5056,7 +5056,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1bf595e8a16c0e8880174e7b63ec0af4c9e1a09854f230ad258ec967a17ff277",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "4zr8ryslkekx81h0nmzx9njq8_ouukrbhhew8cas0cg": {
    "status": "upstream_changed",
@@ -5419,7 +5419,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:48f7cd512432288ea875f73c797cdca422317183e65edbc408a12515cbde544a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "5hkcthqa-6cfs_pnvpqwrxxbvehkggkjbz8q0pnnos8": {
    "status": "bundled_files",
@@ -5557,7 +5557,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:784440aedb733f43149266afbf56e86a82a6e08bb472151f133b6d966798419f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "5kbgpiehashiamw5zj71oiejfwp2vp-i-rf7-lvhufo": {
    "status": "tree_truncated",
@@ -5601,7 +5601,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:08968698ddfed5547d264d20fa11a4021a9e1a408dbb9fb6bc1dab83058e9408",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "5m4tk2bs7yyahas4hno-_x24wsjjj5oqvo0l3ipbff0": {
    "status": "ambiguous",
@@ -5849,7 +5849,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:0f340fbd333532203cfa9283e3a2dd22052ff1c2469f314fc3163ad8bc856ed1",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d"
   },
   "5yrd7feg-6_tvazrmitbpjkw3wbb4yxf_6yskaobygm": {
@@ -6168,7 +6168,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:41415dbf66baefa4768513c63608b13940ca30e61d772c0c1cf2dfca5fc24c5b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6dlx9n6z11uc994b1sac5dxr7fc5zgon2spdlnppz5q": {
    "status": "upstream_changed",
@@ -6266,7 +6266,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:16c26328106d291403908fcb21f9ce09006d59db9cde090b8dd18533e73c319f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6jinpkj_7yotjd4mchfcef3dzzi7ivoh3r6r7vrrge4": {
    "status": "bundled_files",
@@ -6497,7 +6497,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:c1cee2e5d85a28f2c316b6144c61ac197c4f239c0175cc20ef5df0f45d23362a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6rf_pvuu2d9h7xy8uqahtajtkpxxzwf2f1q5wajmgqk": {
    "status": "upstream_changed",
@@ -6551,7 +6551,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:50c6a57256911eeebff84dacf2d018d3b9fc9889397d8eb864ac9ad6e2396e5c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6tx61litj6xm56alfrfzrb96l4rax5_segfry_vuie8": {
    "status": "ambiguous",
@@ -6567,7 +6567,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:075e53c1953132f097ee92a188707d835b8cfd7ca30aa1f66283670ee29dec56",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6umhgurtwm9xmilf2izpaukbip8gmapcv7yatkx_rki": {
    "status": "bundled_files",
@@ -6613,7 +6613,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e640d40138f2504c0da45936ddd5521dc9fc8db1990ac89f8b1e8290a2f64075",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6viybjx31m5byw1j_b9jxj2qgh3pcepaoo9kn200eta": {
    "status": "ambiguous",
@@ -6669,7 +6669,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4ac6a1f2cb660dc860672a42f6c7e1a72342c16e2fc3c2bdde99b27eb9691758",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "6yrjxjyjqndg_f4lghfo2l9eun2vtr0gaobxhvlfzhe": {
    "status": "bundled_files",
@@ -6721,7 +6721,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9e021227b67ff742b03a1e4b166359a5cf31f013e2c41cc44e6a57bc26676263",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "70reccdd15ghwwj4ewxsqulehhadzcucoue_tvx4l6w": {
    "status": "pinned",
@@ -6792,8 +6792,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "73ixxflqdgeu62ox9w82jvxgy--k63cwo36phoi8vwg": {
    "status": "pinned",
@@ -6821,7 +6821,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a2c2080447fa2988ef13e4c22b70f90e875bd69cadb12376ab6966830e37856f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "74wnvxpxcp-zqt1ygvoaqzcuxoc34tleftpoqfsxey4": {
    "status": "bundled_files",
@@ -6954,7 +6954,7 @@
    "repo": "lilinji/GeneTind-Life-Skills",
    "branch": "main",
    "digest": "sha256:0567d1899bd7fa7530f9a4ac78f38ae597c3ca5adc27958efda4d0052bc03304",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "908229c955510a1841b216e8bf58f6b22818d4dc"
   },
   "7ersqejxcp8gbcfgt-4o2adj7abdts165j5qlqwzrd0": {
@@ -7008,7 +7008,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:27e074b939d3e1701a4e8be21dceb3d9fdc487abcc74edec7a9861f6596e5677",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "eval",
    "description": "Evaluate and rank agent results by metric or LLM judge for an AgentHub session."
@@ -7086,7 +7086,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:0efdd3ac03b2bec1b328e066e1dfdf53e459ab835f2d85f18869ba453f92aee2",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159"
   },
   "7k7vlbyyubaduud96o5vfren4cchck0cycoy5bxykpc": {
@@ -7132,8 +7132,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:be148f51894085055710f424f7c8a6d5e6dade7045afcfa633b84629f19cc84f",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "7lswx4cq38gym68buwyr7dwz0i5m2dbewuxsipxunso": {
    "status": "bundled_files",
@@ -7197,7 +7197,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8d4c4620e8749f70545932c72f6d819fd027d57a6b31861a5cdbd08f608d82f3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "7mqjc2itbvnqiyrkibvdgekejselpanig9kq8uub9tm": {
    "status": "tree_truncated",
@@ -7395,7 +7395,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3d6f77cfa0a8d0b1beaa68e2ba81b8ced24f535eaf054f840e772762820ec6a8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "7v4i2makirpkcobpzn1geczlrozp9ng4swwbjynma9c": {
    "status": "ambiguous",
@@ -7447,7 +7447,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7fb9287c34e94e8da86b49fe472a23ef348083d3ac9e2e3fdfbd4cae5b71ca19",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "7x5j99dq8kglhpsdxblmwjslxnajg30901kyt2_r2sy": {
    "status": "upstream_changed",
@@ -7715,7 +7715,7 @@
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
    "archive_path": "other/seaborn-hitayush-artswapy/SKILL.md",
    "digest": "sha256:5a301fcbc105d1f159edcb5b6fe5dfccfe30f1b15f5d00f3984b3b77efde211e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8cgsovuvcuh3htz9ja66-gavrcg8qkbznma3-9ki6rw": {
    "status": "ambiguous",
@@ -7723,7 +7723,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a75338fda30cbb16ff460e13a33e68edce5a7334545c88a7477148eeea57bac3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8ch2fbwezvuci96tinjkf12q1gjewypuusjwispi-_a": {
    "status": "pinned",
@@ -7814,7 +7814,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:5daea20179a3f93c7ef7ead465d77f3471e827b7640959dabccea6ddfb62f6b2",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-new-change",
    "description": "Start a new OpenSpec change using the experimental artifact workflow. Use when the user wants to create a new feature, fix, or modification with a structured step-by-step approach."
@@ -7985,8 +7985,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:b4f16d368d4c22972e2523c9f5bf7e24f1d6230224899b18ff7d6001b10c6bf4",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "8immeu74chjwarovnrwj8io0xpw3r-tatmiwnoh-2zk": {
    "status": "upstream_changed",
@@ -8156,7 +8156,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c2099c778c96231081b3445de5a8050329646d958daa78cab487e985f8dc0762",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8p__y7odymgictzvizbkko8giftjj0izqbb-jsr35ei": {
    "status": "pinned",
@@ -8214,7 +8214,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8ebb100072c1da305f4df493c06a8eb9576ecd9da071f163dfae752381e4b774",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8qqimjjuz2adh2iuboht7woqueojcditbcsmsrh-1ja": {
    "status": "ambiguous",
@@ -8222,7 +8222,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9b3b7c288df6c8ec328e90ece1d16eb0df08b61732160f8ad5ea4a980f8a48ae",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8r1p8hsa3ifva-x5xvroa1taohxyiz-pjpxkzwsvyro": {
    "status": "tree_truncated",
@@ -8259,8 +8259,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:d808edcda16776cf9b9772e818ab7bb0592d8ca09ea887de97178fa066c8d122",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "8tvtdh2wwkhdqdsju4xfjdx0tmewnkhwr33k2br-ktg": {
    "status": "pinned",
@@ -8280,7 +8280,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0a10633df0115f453069b95c617f934cc3be660fadc61d00d4da86fd453a2997",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8uiii02inbtiy2zddkv229kzeek7ekaywhc6f0tnkho": {
    "status": "bundled_files",
@@ -8298,7 +8298,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:1c3e83638e51e83a3699ee66cc14e808aecbf98d8a8d94491d93bd7219b405a3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8vddphjnj3jgf_ziarbc6nywywq4jt-kmt7zbnjxnzq": {
    "status": "upstream_changed",
@@ -8322,7 +8322,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:abcd653814853f884f550884038e60d19944fc172afaf57bffadf2045d678636",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "8vsqnmj1mv8ukjgbpmp7ftcnygi6w0lz0llqgi--cau": {
    "status": "ambiguous",
@@ -8446,7 +8446,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ac180bf433e2331d210ba8d5c52eae586fdb31d2433740a696b20ee0e3ed52ca",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "9-2duv5z-de7h2h8gd_mpjb2cgctfm7wedtto7wnecq": {
    "status": "bundled_files",
@@ -8485,8 +8485,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:5cfa7e0a750c202ce81dde7aef8ebbd6e9954ece42ce47ed1619163d217a48c3",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "90sbcje5cnujcxtg7yvn0vnup-453ximxf-63shv3_0": {
    "status": "bundled_files",
@@ -9045,7 +9045,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:ba60ee5a49a4e8e50f056cdb05a62584500099d8ca2a668e97e97a9bfab1eed9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "9ol3qjyfeuqj6ku-ucoooo-an_yco6ifrt0poc-jcjw": {
    "status": "pinned",
@@ -9431,7 +9431,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3f67aae2547cbda1cf6a1f76fe9431553439f3a22d0e0b99f30fa1fc19617347",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "_52cxpdfbjkw1w00l9nv_zpfn6a-lejpnwnpghkceu8": {
    "status": "tree_truncated",
@@ -9447,7 +9447,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5c65537b76f39f86a25cf182d252860394d39a4828dea11ead0f97fed7f53402",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "_5kqy9sigka1rz4m0c8lldjru-p0youk7_slbi4o4la": {
    "status": "bundled_files",
@@ -9532,8 +9532,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:dd5f8b02216bc52b073d02d718100a44d04b76d99465579c8e3e6ae6288057d9",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "_asdtfppifdmmk9urf6ghm6rqe7wj_l9dhycvoqoiwk": {
    "status": "bundled_files",
@@ -9782,7 +9782,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5f158194b598bc16a8e7f7a594fec771775bb3cddf235ce1207860900f02c3f9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "_loircyyw6k6svho1ybl7yjszuks8ed_mvwjtyehggu": {
    "status": "tree_truncated",
@@ -9938,7 +9938,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:96cef716f69a2cf587f27eb4f03a4adfbafbe58d0f1277cccaffdb67ba35c072",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "_twl5q5e_96mqxlmkpnqoi2vdpbznpv9-kjakdmnaau": {
    "status": "bundled_files",
@@ -10148,7 +10148,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:99be98993ac0ec7f4081430f7911ea58fd8fc9ac2a204f907a709a3535a45bcb",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "a3jiqgvcq3vqgvk-ngrg2nb8lvjeu4qufio8wktnyom": {
    "status": "pinned",
@@ -10157,7 +10157,7 @@
    "repo": "restierecon/tbv",
    "branch": "main",
    "digest": "sha256:92d9846321fab624eded7ac55d19a7738cfd2321c2be2e35eb153dcacf7359de",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "8212abf969c70c27da025a0411dc1e15f39dde38",
    "name": "deprecation-and-migration",
    "description": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when deciding whether to maintain or sunset existing code."
@@ -10168,7 +10168,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cdb143b3d4fbfea25b790c03691d2200de86e3632979363a8ec5b5986f83478d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "a4qnoavfdbpksqvmqakxtg3bjrhgbvqnj6pxtdckqkk": {
    "status": "bundled_files",
@@ -10294,8 +10294,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "a9wgjuevs88vstbmtwbaigavo3p4kclmh8-1lm49sem": {
    "status": "pinned",
@@ -10377,7 +10377,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:093672ca7df5956b5143f4bce37be9c658bf69a16885fb874f8ec73011ec97f4",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "merge",
    "description": "Merge the winning agent's branch into base, archive losers, and clean up worktrees."
@@ -10505,7 +10505,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cbd2280ea6e6beb5999fb392576ef76119d901c9053bca9e2db7cdb4dceecca5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "acoyh9jntw7eo0qbgr3avc5gw5v0tlklx_p4eeaziko": {
    "status": "pinned",
@@ -10525,7 +10525,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b6b13f0ebfc8e12fb555d7bad44a11c6b1d86134deb57b946d4229ec25805f34",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "acxstxh3kwrwkrm--picahwev5pppqnhsbho0k5im5w": {
    "status": "tree_truncated",
@@ -10911,8 +10911,8 @@
    "repo": "jleechanorg/jleechan-skills",
    "branch": "main",
    "digest": "sha256:e113612095b14178e680022153f2409fb14ea8b992e55d59ad8ce94071ffaf49",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0c49ba76e0d0d451302d6a96f3c4393bd85f1b3a"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "6b687780d13ae23160f5f4c4f85f8c659815b5a7"
   },
   "aixrk1_gnt5j4wqn5n93ztgc2fssz4xdabwqooxbgfu": {
    "status": "pinned",
@@ -11223,7 +11223,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6149a611f2441c0eae2daf7051faa26278aff8f46d9670f33902924452505c0e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "aoxkiw3addqnejevoouu7vx5txjlf71dlmotsat8uoe": {
    "status": "bundled_files",
@@ -11274,7 +11274,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c9839c6854a302b3e0d41034f1f1256595ce90409ef244c7eee1da54905808ca",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "apsiv6axkwazrvqlk18rct6ut0uuz0ak94e4rk8jwsi": {
    "status": "upstream_changed",
@@ -11367,7 +11367,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f0000f22fa2cb6473145a10a35ed07436a70faa0d409bae5b17f23ef55bd5e5c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "askllkuyv7f8omh3yiowsmv2ruqjreh7rjlynic-ong": {
    "status": "pinned",
@@ -11759,7 +11759,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:3186e6cee8dd468514558f6893fcf88b2cfdfa9a7539c13296c81fcc7063b193",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "aypymejownwjf81tdwoiu54pcyo_ejwbykoew_hwltm": {
    "status": "ambiguous",
@@ -11967,7 +11967,7 @@
    "repo": "hancrafted/markdown-harness",
    "branch": "main",
    "digest": "sha256:0394a15eea8da7fbeb63068b137ae8c23f853b8b9d38f96dc7c2bf8df9e7dc0c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "a10f6760a31276a88a22d9f196bd8a5f7f995aa5"
   },
   "b4xzs3tih_oqqozaqnlz0ei04_benb_cvhi3vimlof4": {
@@ -12082,7 +12082,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:8656ca15499459c1f64e1006028e9e397622065e1fc244a048c857fc2456b239",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "b_fgiytmmbeeoildw0lr3plafbxatgxrchnr2vvuhn0": {
    "status": "ambiguous",
@@ -12172,7 +12172,7 @@
    "repo": "iart-ai/motion-design-skills",
    "branch": "main",
    "digest": "sha256:8c7fcf06c25eee669756f4d7e9213875aa0b59a9e4f7c23611c0a1c086ab796c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476"
   },
   "bb6p9cc-uxyxgcbjbkzsc3aps1sijz0bw2dwgc8qycs": {
@@ -12367,7 +12367,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:4b18f34288c81944e3e1515acb6dd87b59906f5ab42eec08228e74c13acb550a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "bejtyjxn76r4jt5if4qjrd8kjqniavihoh2bcqlro7q": {
    "status": "upstream_changed",
@@ -12399,7 +12399,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f7cf0589055285e6945f055ef0cc31ea4f9361fb50b91fc9c124aec362562320",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "bez8iolbf279f95-bnlyifvpiitffyeqm4hpbgak-aq": {
    "status": "upstream_changed",
@@ -12488,7 +12488,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:689947e18e7841dd8293f9084a5225940a5c51932d96118f80c13d038b4962dc",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "behuman",
    "description": "Use when the user wants more human-like AI responses — less robotic, less listy, more authentic. Triggers: 'behuman', 'be real', 'like a human', 'more human', 'less AI', 'talk like a person', 'mirror mode', 'stop being so AI', or when conversations are emotionally charged (grief, job loss, relationship advice, fear). NOT for technical questions, code generation, or factual lookups."
@@ -12697,7 +12697,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:56e81046665c6296bdcaad4b6f6506faa9caf7165e71a0e29cb73c95987b592a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "bkq9wepzgxa5648vbjfrenqm0pyi4zhtstnj_ateso8": {
    "status": "ambiguous",
@@ -13022,7 +13022,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:c4724d6e8ba6d775bd20ef4ba1072a4b9062bc6524700c603530622c1696b2cd",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "brtknezvtm9-r_djzx78byc4gumqnwfyojuyh1w2vxg": {
    "status": "pinned",
@@ -13381,7 +13381,7 @@
    "repo": "hancrafted/markdown-harness",
    "branch": "main",
    "digest": "sha256:d919173a4b9e467a9c908a4d116f2f2536ec0c06f1568465bcc8e51c1c54084b",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "a10f6760a31276a88a22d9f196bd8a5f7f995aa5"
   },
   "c1l8rzegkztxu6f7yw9n-dmqofcxcuj4tdypx9439jw": {
@@ -13390,7 +13390,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:44a03e236a806276252ea5f324b08d1fca9b01cfda03d2d1dd0ad372c04176f3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "c1muh83d6pdukijqwqecrqa2qtmy_9l0d6tu6w41578": {
    "status": "ambiguous",
@@ -13820,7 +13820,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6a2e6bd69aa5391710ffdf05be2dbd195ec0bb2a4bd3d10c8101aabe95b6d8ad",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "cejpoaxar7qqhtsmle9_bjzmaf1gebdzqeuepqmidx0": {
    "status": "pinned",
@@ -13840,7 +13840,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:73cb617afc784ff98ea11ff265a215d040e0e4461c73d74ad8230e1913b80df5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ceria-dnhwnm1_iyhtjpfl7hyzxvcvvfpuwsnm2yrhu": {
    "status": "ambiguous",
@@ -13991,8 +13991,8 @@
    "repo": "jleechanorg/jleechan-skills",
    "branch": "main",
    "digest": "sha256:03074862d4b6e4eaf472aa75146e1d193dd9e3bba0e4303a9b2425562d1d44cc",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0c49ba76e0d0d451302d6a96f3c4393bd85f1b3a"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "6b687780d13ae23160f5f4c4f85f8c659815b5a7"
   },
   "chdzbsujwvz0csulpozzdlgktuf0v7f9pu1djklcejc": {
    "status": "tree_truncated",
@@ -14092,7 +14092,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f8d6355d771e7dfccd0829b4ee5a83318b56d3ef76442d504829b14b09e52b67",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "cjs5uzgerbqtapkhzhlh2rqmm2stmvj8tavuiyt4txw": {
    "status": "upstream_changed",
@@ -14135,7 +14135,7 @@
    "repo": "hancrafted/markdown-harness",
    "branch": "main",
    "digest": "sha256:3c8103d9a94eacce4bbc4a97055a66d6ddc9f22fc55f8dcfcf30c59da2df2732",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "a10f6760a31276a88a22d9f196bd8a5f7f995aa5"
   },
   "cksm9t0md3u9ls1oqw7amvnkl_n87l8sr7g00u2jeuc": {
@@ -14145,8 +14145,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "cl1lvcj8wrx_3vnrrjskbiim3rz8kgzkmdi0rav5eu4": {
    "status": "bundled_files",
@@ -14192,7 +14192,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9eab27bdad6f98263a6b39435e1320438da16060da6634067894caead8eaa22e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "cmr6df22mhajxrxxsx6jibm6d9ftsu6xgzx-sfwc_8w": {
    "status": "pinned",
@@ -14236,7 +14236,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:08e552f3c73d04683df182fc75a39c6cc06f0cceef5f8053763c1484bf08cb48",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "coav85dc6h8a4f8dsv1ivn3eukrq1a_g9xd6zln5t7y": {
    "status": "pinned",
@@ -14546,7 +14546,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7c2c1132bfe4734e517807b5d2bf917ef2af1e82f45bee2d77bf56d3a6fbbd13",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "cvyaaaogeerozfftmuisarjkphanujtubjfmypkamn4": {
    "status": "ambiguous",
@@ -14593,7 +14593,7 @@
    "repo": "getedgehq/skills",
    "branch": "main",
    "digest": "sha256:078f6f5c2eb349b52ebe6111fbc0079f5cc96158406f5337aab170878d39a2e1",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "25f1ee2564531904f1a66bdbf78dd3ed1bd6113f"
   },
   "cxe4gtxkfdandt1xq4pzaeeq6q-us01ivny7r6jwk5y": {
@@ -14828,7 +14828,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7096f8e59b14460a9bfe935fb72696c44e2d191fa11ef77b0fce249c05ddc10f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "d-rtbjwk3k-e1uoe62_6-oayyqbls0sroaqvz-3zzqw": {
    "status": "ambiguous",
@@ -14836,7 +14836,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6496e9cd41873bf30fa54a4cedabc06eef74ae21815507e5da6374f0d70a21df",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "d0mj-2ynfvhbfo1xhskpcuz1p2q38h2g76hkeytfcms": {
    "status": "pinned",
@@ -15271,7 +15271,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9748923ba8386f48fee4514daa295967b14e9379b4321bf2ce31b81c20d56621",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "dczleix1jboaazohl9pqxryv5tl7ordaodmyfnrfxie": {
    "status": "pinned",
@@ -15806,7 +15806,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1b0b24458f80c5c88058561e2e6459ff9daa06008532000a47902ace33dec778",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "dno6rsdyieuwwwxex7smwbqpukmrhcrwcstcwnk4xiy": {
    "status": "upstream_changed",
@@ -15822,7 +15822,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b0f7adc44d617e43ad339c99d9f8a0582be4b6917b75ca1fe41b89517b7c2ffe",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "dnqefipngzxfmudugdr2j_7izoajm8ms140h2akcuj0": {
    "status": "pinned",
@@ -16163,7 +16163,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:341eaef9d551ff3e6132d30f171586c01217c530f7ec0fa5878164e8259c1736",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "duamq-zul8tboridx8yqobyt_ckxwvzydhncra7dnkc": {
    "status": "pinned",
@@ -16351,7 +16351,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:66dc9ac44d679fc0bae199481d426dd7564cb0928708490ae968e6a15a177c59",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "dy3rkbuqqjjpibn7dx5gyoftdivwwtg4uunrn5x8bf0": {
    "status": "pinned",
@@ -16601,7 +16601,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:67fe211e9fb3de32f5dc74863284f9d39f3ddfbc5e0c5e81bade501935c561a0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "e6gtdidyou_hya3qhj3j2oengqv-ny9ualauwxsoeyq": {
    "status": "bundled_files",
@@ -16867,7 +16867,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:db58f77fef2af8d5ba76e7adcd09b24bdc1f36e67d6dd92ef08cdf6ebd72533f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "edczufrun8s8_1rlyo-x4sh1xdz0-j_w4knscthjaa8": {
    "status": "ambiguous",
@@ -17177,7 +17177,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:812aceced1bca775cd8b5333899c293d27c6b41dba0216b9f11f8400b0056236",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "eilx_zy_2xoelhklyfeqj2rf7ily6kb_y5dmsbl1pb8": {
    "status": "ambiguous",
@@ -17221,7 +17221,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fe5b0aa9cb2a85400db9869f39cb907fdf830c04363fe6aeb90b9ce34fc26f8a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ejsh0lorxctcmeecek4u4fhl9whl6gx0zsd0jwhc1dm": {
    "status": "pinned",
@@ -17269,7 +17269,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:836c15a9a590dc4f432bc70f5bd35bfac8535523ebf699d043fb681d140dd5ca",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "el0l0rsrydxfd5rmililelokzxr4niu_wqnpl45i_f0": {
    "status": "bundled_files",
@@ -17328,8 +17328,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:298b0edd23df229183630de592ed8aa4289233560f2040691f6eb77caeaad4ea",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "elqyscq1yzwn5n7z2kkqzxeljdrvbsdu8k9fmpztink": {
    "status": "ambiguous",
@@ -17483,7 +17483,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a4e551bee3a3bc04077bd2c32c9091f34db5501e8e85dc4fde69d08461d8d80d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "epdpiinxd0s2bfllovjeypcexjatztg-veuopli33y4": {
    "status": "upstream_changed",
@@ -17904,7 +17904,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5dfca76021c71920f22357746753782fdd729f89e661f28e813b254278ff8f12",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "evvcciluo2tq-ujzen-cb1ljg1fmfuvulvvrppaeqje": {
    "status": "ambiguous",
@@ -17953,7 +17953,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:7151a8a0a5e546ea3a927a6b940c9dfa506e5a86b19e446dd8b826ee648ad71b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "exsepunsm87qtush_ga5nyby_hkbysxe4rlp4kpvzoo": {
    "status": "upstream_changed",
@@ -17987,7 +17987,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:1b359b09dead735fb3ce663df4b0cbb21a4c9ebe6d608ea3127288fa51f7a70d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "eyjdcdykhwtlxukplvfdjg639zjiq5c81wawud26y3q": {
    "status": "upstream_changed",
@@ -18544,7 +18544,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:53e0d5d01d2e77e394b8aeade9cc472e607f0ad49651ebb5562069787228e163",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "spawn",
    "description": "Launch N parallel subagents in isolated git worktrees to compete on the session task."
@@ -18635,7 +18635,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:b08632e2b8d63b0b6dfb7a25769a15a982ee06bca9ef100897a336a5f330869a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fentgqeititsl_tdt39oudfpg-owqa0c1hccdtemwss": {
    "status": "pinned",
@@ -18687,7 +18687,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:31c69deb9406d21be01b283cabf193e824b2b4270bc495e2b63d7503a0900970",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "run",
    "description": "Run a single experiment iteration. Edit the target file, evaluate, keep or discard."
@@ -18789,7 +18789,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c1e323b5061c00320c3453a86c18212f0fb29d01b798b7d0a1a95df44cec022d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fhrhbsbktcy2ylz2ok5hnba1uigpfht1iyelsbii1ms": {
    "status": "ambiguous",
@@ -18797,7 +18797,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:59cfb04025bf17eb21e10f48067a68f5b152c86e16d458768af39b806744418e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fi2iqef7lpw5idwcnngvfpr_hyyqiwqbo4kho5pcaje": {
    "status": "bundled_files",
@@ -18867,7 +18867,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ffdbf01f13e2b04d93805e8a67b3d7b3bb9d87aae7e753271c0008b8e1cd93af",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fiydcojjketja719hddacz7lrlyrzrc0zspmgyzvymm": {
    "status": "upstream_changed",
@@ -19046,7 +19046,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3bd60106c96afb95e4e48c8640e1e0ed83936c67ff330d97d085645949b1aaa9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fna-c_ejpdtdeglbtnq-cng2ktbkk4id4pdrauyx-iy": {
    "status": "upstream_changed",
@@ -19354,7 +19354,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:73788a8cadca3094137224d39ef1388069a53afb1d8b3c06aad5b1579cb140ed",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fu6ftxpvbgyovebygm8le3vuz_mwml0jrh4xho-y1de": {
    "status": "upstream_changed",
@@ -19406,7 +19406,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:dc39f58de300ec478168a373a2c885407196076d50ab375025bd349bcbb929a7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fvgsnpectj8g79tz79fi1e_gqyhvrx1k3ye4rsatfli": {
    "status": "pinned",
@@ -19494,7 +19494,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:65d48b57068c6f321a02815f7dcc049d13cfedeaca163febe49399d91478fc20",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "fx6kwkhhzq0ro2bzbotpe3qet-21zyeayb_nhjbbals": {
    "status": "upstream_changed",
@@ -19868,7 +19868,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7b247115cd3061b1357f205c582e4244ee6a143838ecd7b17ed6b69ea6027760",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "g1hfezdueh6l9eq1nw9dd2qkqthrlry_4xpzpr35ixi": {
    "status": "pinned",
@@ -19877,8 +19877,8 @@
    "repo": "jleechanorg/jleechan-skills",
    "branch": "main",
    "digest": "sha256:239e4875f511124fab06e94ff21511fd8f857554c6ffd82dfb796ed275b4ff32",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0c49ba76e0d0d451302d6a96f3c4393bd85f1b3a",
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "6b687780d13ae23160f5f4c4f85f8c659815b5a7",
    "name": "yuanbao",
    "description": "Yuanbao (元宝) groups: @mention users, query info/members."
   },
@@ -20206,7 +20206,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f17820f6c28fcf0ca632dadda90040dca1d1ccccfdee90598698e29cbf4ad9b7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "g8rkexwxok56hger-ticlfwfbvymke7nzbrrwpw6uq0": {
    "status": "bundled_files",
@@ -20264,7 +20264,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9c9fecca7f509ff5b0d1b40f9ab349bcd4d18536b02dd179f177eb46d210ef93",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "g_oawc4is1yhb4muxipql4ad2f2tqpl_zlfsgqawvnm": {
    "status": "pinned",
@@ -20399,7 +20399,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:44351860eb460301eb9a973cb19aa03d84c5469b141971d4af5d0a23917d3ce6",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "gbxnkcpqvmfatducv32j_spjugefkjscvrqp01-5ch8": {
    "status": "upstream_changed",
@@ -20661,7 +20661,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:70593d1f324a8c7343cf6c83c3c210610add65c2844824759cec5aac3c258d18",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ggvqlpcsv03xxyokhclupe_fq3dyjcjpfdrfoan9yj8": {
    "status": "bundled_files",
@@ -20737,7 +20737,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:92c04cbcf29ac79243a074644422eb1eeb139f33934ccef2038d7e5e6b384d72",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "gidiqwuqxbrprhx3k-5phszeh-greyu7jijn6rva7di": {
    "status": "ambiguous",
@@ -20912,8 +20912,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:4453b4aa9bf923a911ee0c44249e74a95b91b5da7daee16c61652a8a7c8595ae",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "gktpvaynczr_rx0t2dtyczffcz8v1ft05ym0h0wd1p8": {
    "status": "ambiguous",
@@ -21151,7 +21151,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c51e8e3c653e1d6370914f22874e0839429f9b9edeca756ad433720d22e87b80",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "gocy1nvcfotgymbp1yzcdsmvklkm_pckypjh2kpkequ": {
    "status": "upstream_changed",
@@ -21177,7 +21177,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b90afab5d775bb841589cf4febfc32022343a4c6836b2b35e656c9c6e10e1ce4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "gp-5ehvyrwa6d7wz685el_1_py6qzex6hg7m-p5-7te": {
    "status": "pinned",
@@ -21557,7 +21557,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:82ca69d5ea3cb0d259c92021db745ec965087e9d084db6f1d797bfde363a251b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "gxbbu43vuun7vx6qfu2kz4gckq6q2au9h7orm0vb1eo": {
    "status": "bundled_files",
@@ -21710,7 +21710,7 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:deb5d78aabae2289cbe161733be81aca6c3b4cd0940c0df3acf10196efdfe962",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "gzygu1a-dro8hvr2oejshxbeidafo8jlu91gt6xqwve": {
@@ -21802,7 +21802,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:de1337416fc03d4ef53577264a4fde1d823593a6c2583f5384d5465b41b56cda",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "h26lmcmrgtkmb33_stpiobfcesfajybe-9dkwmgbefu": {
    "status": "bundled_files",
@@ -21838,7 +21838,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6126ff255ae600fae622e56ad332af12070640881923d8891a2270448784f120",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "h3azb7awxi_qwtsnzoy1bnwymgsdy2fpydz8dwcqgaq": {
    "status": "ambiguous",
@@ -21903,7 +21903,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:15d27fa91dbeccbe79c4ba0e0a8d9b6fc3a44e85b2fda6de5d3fa44a9ec2d649",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "h4gcaglv2uu-s-7vqgillwpcwc_dfwysfeguofvivmi": {
    "status": "upstream_changed",
@@ -22180,8 +22180,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "hbe_unbgpd0e-c8iwgxmlfipqwxf0uhtsck_vyzmjtu": {
    "status": "ambiguous",
@@ -22221,7 +22221,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1c9644c9f7dc845e295e6eab49e4a81e7b0977c2fe29a222163cf108b0856922",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "hckdzpgwvzqz5jq8unmebnlzei8kfdpazz_xvjqupwi": {
    "status": "pinned",
@@ -22241,7 +22241,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1e57ff9eeda90cf66271231eb5407d903e802bd70d4d3f79649be07efc5c515f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "hcw8l2qsxve7s3deocfn4lfnyesyouss4g3ndwrlye0": {
    "status": "ambiguous",
@@ -22493,7 +22493,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:25173e949192ea29a27101452022d1f635901be47498fe910ec07aac64685c19",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "hibzpzpqafl_v9m_miejbwbl8uh4mk66u67kvi1ccwi": {
    "status": "tree_truncated",
@@ -22533,8 +22533,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:2d6e33d9d0437fa8c626d875e725bf39a495501d092fb7ab62faa50088ac7dbb",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "hj2bvhpvyfkigdvtg4l7_ik9c9bbywof4xtnbljvkto": {
    "status": "bundled_files",
@@ -22571,7 +22571,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:8d9dc79d6cfca654f54ad17ceafa62b323d4164395c0b1afd05f59f7095b9272",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "resume",
    "description": "Resume a paused experiment. Checkout the experiment branch, read results history, continue iterating."
@@ -22783,7 +22783,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fd766977676ce72553f72ce4a3ffad44ce38bb633b2081cc4502b1eff7eb7cd9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "hoymwse4wtaynptpv6_gvanlzu6oj1abuc7ocd7hulq": {
    "status": "bundled_files",
@@ -23095,7 +23095,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3b28119d36e266e8f174748b629bac03d597b76a37e47c875afc3c7088b15d5c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ht14ttcf5qtonmlw6jkrsqgbbl-swkwz1hjtcdkoomq": {
    "status": "upstream_changed",
@@ -23160,7 +23160,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:547f7c54048a107632344007812c87b5be8674da31378c0d9e4f3616476e9277",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "setup",
    "description": "Set up a new autoresearch experiment interactively. Collects domain, target file, eval command, metric, direction, and evaluator."
@@ -23170,7 +23170,7 @@
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
    "archive_path": "platform/ima-dai-sdk-mhyahya854-ai-second-brain-univ/SKILL.md",
    "digest": "sha256:be916bf1758c7b0fd68c742831ccaa45d274bb7c1458e59f52ab2f0bba0e55d6",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "hu_u_yzb-7oynbyjlskbilpcyw4xv3lb3trm6q8ptfk": {
    "status": "upstream_changed",
@@ -23730,7 +23730,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:90d0e190681deef94adddbc5754ccdacdf5a5a5c4e2f0d9ca920cdb782b4de9a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "i_mckxsf8vmcrsq77xcl7zolh-ovmiynetaimbad-cg": {
    "status": "upstream_changed",
@@ -23765,8 +23765,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:a96abafa2372eede8267d770138b322d6125da8adaa7ccf0a5e08e4ee13ee71e",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "ia5tdkf6vybjdljdpqkqf_scz-f3zrwgk6mbukg8jde": {
    "status": "ambiguous",
@@ -23790,7 +23790,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8a6799d80eaa399c4f12bc3740474fd4d8fd31d2e993b475b0e1d388db489b24",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ial60epm5bqdp59tlpibvvi34inirox2uwsre0omuue": {
    "status": "tree_truncated",
@@ -23991,7 +23991,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:f1a58d753f152daf71b78e58df13f414415540409ea2dcd139b7ec52ad542238",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "extract",
    "description": "Turn a proven pattern or debugging solution into a standalone reusable skill with SKILL.md, reference docs, and examples."
@@ -24332,7 +24332,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8e1e44d32d0b8ff03de5e3ad8d55ad2b5dcd5b2fa0c69a66a89cb99afa1b4a7b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ij4jjs4uucwz5mlw33lzmrrhrxg93xfbbagieu5bkwm": {
    "status": "tree_truncated",
@@ -24380,7 +24380,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:adb4e85c9d56bbb7b6efd4b94ddf99cb09f01a8162667242d578c8efa0c9a199",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ijywcwqamyauinyyhm-mt82mfsoxgaplawhvuln7v6i": {
    "status": "ambiguous",
@@ -24388,7 +24388,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:775a83f25eb6cb95aed5947fbe59609e06866e17d88b978f37041389af4b131a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ikdlty7ohhujclokhqmsu1i1vl0ipy_zccyoylydax0": {
    "status": "bundled_files",
@@ -24434,7 +24434,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:58286cc1650d0c7f7cfca1371bdc0cc577a5053595e1b31e67e9ee7848ce77b9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "iksv4cvw216_a1qu50dr2qptgex3nhqkfhi7qswms_8": {
    "status": "tree_truncated",
@@ -24458,7 +24458,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:370fdd739b5ec2905063c9e504c46240e50819ea169af76c20ec380cdbbce76f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ilvysd5dkd7erdxuuctymbprjdm7lsewnzzxjdgjaie": {
    "status": "pinned",
@@ -24516,7 +24516,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1407c2ac0d16b9ba501fc766b85124cefa64089df55d42d53d134d32e259fbf9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "in7zg6jujriydpjri2rgvzuzpmhim2nkgregr5j1wro": {
    "status": "bundled_files",
@@ -24562,7 +24562,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d55f205e797099635c516bb01b9c66f28f5c209af9a8dbd211c757be770a9ccd",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "inzy729q9ex9lwrrowuvrwp--t4_1i3fhxte2kdfgcc": {
    "status": "ambiguous",
@@ -24677,7 +24677,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:59e7728386ea17d7da98bb42254dd0e41fe2d33e17431d345ebd011c693d11d9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "iowyhtgwhaaeueh7gtaocmxyafp1j5vyu-i88s7mkva": {
    "status": "pinned",
@@ -24790,7 +24790,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:1a1ccf89e3dd94bfcce5869459499d3cb6f11eb888ad023fe7675e024664b430",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "migrate",
    "description": "Migrate from Cypress or Selenium to Playwright. Use when user mentions \"cypress\", \"selenium\", \"migrate tests\", \"convert tests\", \"switch to playwright\", \"move from cypress\", or \"replace selenium\"."
@@ -24821,7 +24821,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b7dc53f4077dfe7b3a41ceadb0ed7e807b1f9711a511dfad89af8ca2f01c001f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "iqxzfocz46o8xwsufyhchilm2-cqkztdcfiypsuy_jk": {
    "status": "tree_truncated",
@@ -25093,7 +25093,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6acbf85fba2ae4dcfc8ab8a9791f2f29acd03c6ef59daf6fab9a8f7eda4fce6a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ivklwqmx74hy98knovjn9d6dethqgg6krdhgcgydlmw": {
    "status": "ambiguous",
@@ -25157,7 +25157,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:94f711a29b716c4361ea20934a264964b94b85c970d35f5a43bf61e8423605b1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "iw4ztrp_laycb2d34jnftbziqvo4kozoqjxdi4meeto": {
    "status": "bundled_files",
@@ -25193,7 +25193,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5b52babf355829123d308e9b7f56b7a4dac1fa731189216e2f189eb09b1cc399",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "iwxkcsrim4m2-whsrigx4l4vg_syi4xasqejymnpmu8": {
    "status": "upstream_unavailable",
@@ -25558,7 +25558,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9e85d6f75fcac2be17acdde2d63d0b77f4afa0fb3c3a290840f8867aa1976285",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "j5qxlerb6kkxcz5oeu0n7mnejqsd2axzrlr4hic7b0s": {
    "status": "pinned",
@@ -25594,7 +25594,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a96e4461bbe73dd4fa6eccced4e32da6c0ee0e42bdaaa1a994058a48536edc72",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "j6do-uugd9vamahdbn7uixw6cxnpfxhzimxfidoel6a": {
    "status": "bundled_files",
@@ -25612,7 +25612,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d139d873acc4b659deedf05d4ec6885caf9a59b8825d866bd97e5859da9af853",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "j6yb_cev6cg720namlmyuhiyto6yyudu4ukmomdaxmu": {
    "status": "pinned",
@@ -25642,7 +25642,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:973279a6509878d6f1b619f0c9b686679b59305380149ade7d2e04b7d107a33e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "j7mfjfrz3veztqz4nt8gyqlo5tvuca4ssozwhbhph9a": {
    "status": "ambiguous",
@@ -25898,7 +25898,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:eb0980c94a2d11e53c8bf0de5832af694d085d36c4022eea76f3a373795f8f9e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "jdu_av5ba1fj56xdfosv7w6w0emxphknz0jk-cgvwaw": {
    "status": "tree_truncated",
@@ -25965,7 +25965,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4d50330020afc99c1a33bc2fa0826179ef6c2a9b45ebfac7aa99e3ce2defdde5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "jetemxutateybl4oxazskmnky9xsukjifb7itrmsx_4": {
    "status": "pinned",
@@ -26043,7 +26043,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:594e0cea342f8dc5794e6d3c0dbb0a91d2f3ad8a9514bf365b1f74cbeaf9f1d1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "jh9goj23z-zn7sdjzebffiog9pcdv6boqaaghjnur0k": {
    "status": "pinned",
@@ -26382,7 +26382,7 @@
    "repo": "hsynozdamar-byte/claude-skills-edited",
    "branch": "main",
    "digest": "sha256:4b3430abae8f5c4be0cf8c1fe4d9ded419f9064cc19b95cd088d12b88dfab1f0",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "87bb414848cf64dd06dbe5dc50ca269164db08b3"
   },
   "jocr_wj55awlckaggwfbjt7g7kr55v_cnvz2qr_0meq": {
@@ -26539,7 +26539,7 @@
    "repo": "luokai0/ai-agent-skills-by-luo-kai",
    "branch": "main",
    "digest": "sha256:0ede7a0cca1031f4799e8f798672e6d70d47dd412666c9f63fbb4d813dc3e732",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "jrhv0bs8986w_6s_wrwppagoeo71uyvoxzl9pcz8xsq": {
    "status": "upstream_changed",
@@ -26667,7 +26667,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:6681249cbcc47f9c787b6188d6457410c3b7070ddd33ff60b498308d17253753",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159"
   },
   "jtmqkmxgvo9ry9htv9otsixi1rwxmayj_5muqitbdby": {
@@ -26676,7 +26676,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:1338e1f927f30fb5d83410c69e60bf258d9e756adf11b62985f5cdf24af43f65",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "jtv0c2tbijc_chvxsmhk_lgvxlyclob2lklwb7pscxk": {
    "status": "ambiguous",
@@ -26724,7 +26724,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:063f2243a2e3e58022189c8528c35494a2acc3cec01d05d385640b60e7c99698",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "juqko6pym9mhnn9yag2lxh9zcfmhgyszi_oua2_suzm": {
    "status": "bundled_files",
@@ -27011,7 +27011,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b8e984144063e010ed4d484425ce1ff4113c9e2b065aa48ca25764ee031e449f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "k02qlfizr_lb7_hmnvgtnhbt8dar3vrjaosyvlmubdi": {
    "status": "upstream_changed",
@@ -27055,7 +27055,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:555555fcda34c6a8deeac43adb8e408618b5bdf905b23f6a39539037f68717e1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "k0lttoa4lbfbspodfsdcsg5fkziuavzfjtvu9bgw188": {
    "status": "bundled_files",
@@ -27226,7 +27226,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:236f17b3864ddd7df0ecb93a42923ab1700ad146dee7296fb728fb4cb39c545f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "k5a6uejhardhozbwykuupdptuqsc9l8mccrjczsdhsy": {
    "status": "tree_truncated",
@@ -27338,7 +27338,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cfdad988dc19b1992bb36bb141607d34f1dd230df18e5e5849777a2d626ad1c4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "k_zhm-em_ilzs8td7pbeqrscequlyl9sgvvudiokzsy": {
    "status": "upstream_changed",
@@ -27549,7 +27549,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9dbf0888be731b4796e58f28421e60b07719129d7fd047cef32af48a2c41c66a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ketmuwcd51wiszhmf3nc8mozmdsnp6bwsvkayujehhc": {
    "status": "bundled_files",
@@ -27618,8 +27618,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:6f74a763c06d94ee401fc2ca141f7e7c82f8b46f7a08f463c00e2784dc7d2f5a",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "kfq5odpwaegh9sdi9d1cdvkvh1rzez9lu-y8qe_mi4o": {
    "status": "pinned",
@@ -27825,7 +27825,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ab83fe86045d0c91124544bb2a0639ac976b19a09c6ad22126acf4191fb30bea",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kjigtvbzhnkcwub2u5rltjdv3oceh77cna6i36uuvuu": {
    "status": "upstream_unavailable",
@@ -27878,7 +27878,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:725e6d2a56ddd7d2b264710f4e51b9255d2b532b3391b835a9be74847c70368c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kldmlmaowy3cfrgdlmfotbbgiy8uase2j2d5sy8n61c": {
    "status": "pinned",
@@ -27915,7 +27915,7 @@
    "repo": "hancrafted/markdown-harness",
    "branch": "main",
    "digest": "sha256:3f1b85b8a48dc4abf34a65a37e51f82c7bdd34218ba42d87fa309b1cada41991",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "a10f6760a31276a88a22d9f196bd8a5f7f995aa5"
   },
   "klxc_ndta3qwchzvi6i3ywrd_np_gj_2rktpgupigha": {
@@ -27936,7 +27936,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:4f6bacd262f0e9159afda29560842e38df13aff508141b327513fe4186107d79",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "km7earsw7zkabqtslh5zsvksretmintai0jrdqvx-pm": {
    "status": "ambiguous",
@@ -27944,7 +27944,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:bd07041199a3371088efa51b7625adc85ea651bde7b5a23c0ecf760ea81e81b1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kmdchtqvmk7iswjhmhj0lspzz8qjyjt6e8bkof7cyf0": {
    "status": "ambiguous",
@@ -28177,7 +28177,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6199600a15b06c5ccfd2ee87dd9d8f496ecf5e0431f582bf803c93af487fbf2d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kpk7lbtuerbzvbqurvk2eka4u6cq7njk5tkq-ete5fw": {
    "status": "ambiguous",
@@ -28231,7 +28231,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:33926da0312382e32a2d411d21d19f49682fa0b5b2dbaf9df853721b603e42d4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kqyvdvxo4zikzvim1a06os-4lnqq0vmu-vmnqiniqqe": {
    "status": "bundled_files",
@@ -28343,7 +28343,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cbd5f86290efc0a34ea6c20ce265debe0f601a85684cf02273bfabfa5c23d432",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ktc1zi3hmlvn25k0cxzuzufcxc4iemiucbhf8n3rhs0": {
    "status": "bundled_files",
@@ -28361,7 +28361,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:1280b12817b56edd7b0f24c0fd44f9dcd98569ca7ce5718fcdb32dc8ef71f492",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ktfgkqgy0mwywipjhpqjnrenwghknjrpjtu8p01gh3o": {
    "status": "bundled_files",
@@ -28559,7 +28559,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c4f4d0dd6b844215a2173d6c28801fe7875bf6c21c7d83ed7b2038cd1d844fe8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "kwmcntboxw6e8suseo30uusrmmcj40uqklnapb160rk": {
    "status": "bundled_files",
@@ -28620,7 +28620,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:d04d93f3357343dd85ebf9619439e1c79431517e3d31da6fc0fc45b38afece51",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "decide",
    "description": "/cs:decide <memo> — Log a decision to two-layer memory via decision-logger. Approved memo becomes durable; raw transcripts kept for reference."
@@ -29072,7 +29072,7 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:96659fc0ea92b133445cf5d356f4ee710396fc4da22aaa515ad7a6f7ef39a5dd",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "laqohfkpxlsz4mykn9x1e1bxh4yfft33jqr_5ykg-7a": {
    "status": "ambiguous",
@@ -29196,7 +29196,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:0cd36d7b34d5182bb663f68df421a51117355d438223a8eabd08043e59f9fe4c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lenntbdivzvfqefifkqaznnb7v8zzo6j9vaht9tmsb8": {
    "status": "ambiguous",
@@ -29559,7 +29559,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d94f6c69361533edfe57bf6d0c50d419de39520c31ea35f3f7deb39116b62683",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lkergeumew2hiitc1lxal8e0mf1hfuvvpxfu6qlzynk": {
    "status": "pinned",
@@ -29765,7 +29765,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d60baf59c7fa75157a24a65a1644397cb8e0e27a4d94697a007ede94d32ed8b0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lnts_zgzlnrvjm4pas-udytrr-2tvhkklfcinrny1ga": {
    "status": "ambiguous",
@@ -29773,7 +29773,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:08945b92706ddbe1035c281e8713fd9a6842c294faab373dbace850f658bd23e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lo0y4zvctflk_nt_mmkxmrb3okrazn_sfzh3h3qcx9c": {
    "status": "pinned",
@@ -30072,7 +30072,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:77da1d8ac6008e5c09dfa1d8838f8bcc287fa828ef85eb366b08b552c7bfe4e0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ltjzsrxfy_umxb6fa0b92ocdkdojsro53wftxgh8qxo": {
    "status": "pinned",
@@ -30102,7 +30102,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7f94727a06950f0df70abe83f1528bb83b62361124effdb6dafda8e0e4aafa4f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ltwp0a1ywfz6wmwmcaqy7lcwq822jcexejphkzw-wbo": {
    "status": "bundled_files",
@@ -30185,7 +30185,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:60c0d20cb6534acff4f18941369e59294f4994dbbc922a67672d3999eff4de73",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lvfuvimqjcrsb6osur1lsvsitc8392t2vhd0exi4fpg": {
    "status": "ambiguous",
@@ -30193,7 +30193,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c1f7e8364183718f5f47df1f065f041aeb876419ffc24410581c2fc881d9defc",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "lvnoz3lboh3iwbkzz8ikynxmxyne9d78s3qv37uttnu": {
    "status": "ambiguous",
@@ -30425,7 +30425,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:2d046484899b1ca383e5cd674b8212c0dac32e8390db7c2d51179c9a680ab1bb",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "m1h8iqnojg_xqsq8dacsi4ttub5js1qt8nz7iwwgw-g": {
    "status": "bundled_files",
@@ -30455,7 +30455,7 @@
    "repo": "drg-tools/karl.gg",
    "branch": "master",
    "digest": "sha256:0e7943179794ce0e8015914778fc6fc2735bfd63d55c70d752b34934a4268c7e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "m290xzfpl6xhmynjy8cfqscw_v2egqkcr8xwq4mznry": {
    "status": "pinned",
@@ -30549,7 +30549,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5b6023deb6f1927452a78a16be9cfa2349f1b4ccb57ac27ac8caff8a8ed41049",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "m6libsc-om66ersa-crjd0l0wmiycmthmrywmhfr_b8": {
    "status": "pinned",
@@ -30577,7 +30577,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:04075eec42dca53df44cbcdb00970ce91f395dbc5406ee6f773568fba84ac114",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "m7qd4psawaufdxdsjtu4agmw2_uqhzgutwjnnbdrreg": {
    "status": "pinned",
@@ -30738,7 +30738,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:e134218f656f07ab2643d007c3e4e2c30835bdab8d0aa8a7696c49334f41abc0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mb399l0aqooq9i-nbeoxvxrklgttvzye532wzuhtqrm": {
    "status": "bundled_files",
@@ -30794,7 +30794,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:b2c1c7ef01ecf580e059187af11c9715d59de485b7b13e3b449bdc2574b6f4fc",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mbp0gunjgj2foork2daou0dsfxg5leppn3l2pxrerbc": {
    "status": "bundled_files",
@@ -30967,7 +30967,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f3d88556572ad83c8e8a65f1902b17b260166d71abf788084574c1271d8b0d0d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mfjuoitzwuaqjw_y1biuceeqbzw2wbir34u7tp8qddi": {
    "status": "pinned",
@@ -31107,7 +31107,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1ac7f51b50c18ebc20853da20c86406e3bcfb7a1367bd88c36ce32cb2cef8118",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mik-lokxftt4dtsj7ifm9y91iakic1gi2iuic6wvypa": {
    "status": "pinned",
@@ -31202,7 +31202,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:49170550ada71c59522729d3e99bd2acfb3b610a8126a4ad0eedd9c2736264ec",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mkw884hur3_nrxridwdu9peqbcfq4kf4k82my-huhae": {
    "status": "upstream_changed",
@@ -31267,7 +31267,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:4f534b22c2e04839f965186a9dd49129dcef318752260f5d67468d0a8d649826",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-explore",
    "description": "Enter explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements. Use when the user wants to think through something before or during a change."
@@ -31592,7 +31592,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:bbef63a32a9cc10a531fcd4b1dd082a5d890f36f61555b5a7fbc0f53a20c5ebf",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mqtuvz-xx45luig-gvwbgsj0v-1ekxap5czsyuega2o": {
    "status": "ambiguous",
@@ -31702,7 +31702,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4207fa714c904e3a62d2356cdf4eabe29549af27449e3fbe495e86ab60f26917",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mtdjbycjzs_i0mkly1mizi1rfho6u0ttcjspf2nsbte": {
    "status": "upstream_changed",
@@ -31794,7 +31794,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c7fc48bf44148a3ae52b356e5ed6b57166417c66d2483a9e08712d7312ae9833",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mvhir7gqmql6g_tc7xebfqj3hh_fzlm-zfgi9to164m": {
    "status": "bundled_files",
@@ -31824,7 +31824,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:290152461f1e90a4ba4afed53e3fa6d88cacb51464d64bf0a79c92399576c7a7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "mvrkmdin48fl9k-cwnacjeyjfl0cn1umxiw_nj8xwdm": {
    "status": "upstream_changed",
@@ -32038,7 +32038,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:b0eecbd9841e8f0ab2fd8d91ebede698c66b1bf3ab6b235417ae1ee53b5e2aa1",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d"
   },
   "mzfeb-meq9-l_71w591aka93feggeiyzqsmo9i3vokc": {
@@ -32238,8 +32238,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:a2bab6b973292e2e0833b47257cfdb7354777dbdff5669db67ea6874c453bd09",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "n3r1wec7_t2nnwpots63g8z1t1qmyogxfvcwa66-dyu": {
    "status": "pinned",
@@ -32389,7 +32389,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:b1ddffca7322d172c2b6ab57cd72b943afacdb08d7738dd8bc5dab9b2b87d1d8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "n94t-rkyl1jz-spbwe8e6erwjbj7vda-uomdc_11ynm": {
    "status": "upstream_changed",
@@ -32696,7 +32696,7 @@
    "repo": "guccid0nut/PKV",
    "branch": "main",
    "digest": "sha256:f072e0ea9f10f46c007402c8f0e2b19a5ba1d402462a84bfa506d5be443a8978",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "90bfb9b93bbd35e6ee767ff5fc06cbc40ffa4531",
    "name": "observability-and-instrumentation",
    "description": "Instruments code so production behavior is visible and diagnosable. Use when adding logging, metrics, tracing, or alerting. Use when shipping any feature that runs in production and you need evidence it works. Use when production issues are reported but you can't tell what happened from the available data."
@@ -32746,7 +32746,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0bd8b254896a97182d18da1d3f06418969ed2722b60a2223ca3286506b8f9ca4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "neu79smetii4u7uyjm2i_n_1xmyjohgg6j5bawczf1a": {
    "status": "upstream_changed",
@@ -32818,7 +32818,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:2ca0e7fea376cb8b4090125942e72df37adbe40122028cdadb59ef07bead160a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nft5wc9koopxxxevbpdv5_aib3gpaf5l32dtuludjag": {
    "status": "pinned",
@@ -32961,7 +32961,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:107161f1948f4b2dff754a614d52adb000506568e88559246fd0d5ef2ecf55fc",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-ff-change",
    "description": "Fast-forward through OpenSpec artifact creation. Use when the user wants to quickly create all artifacts needed for implementation without stepping through each one individually."
@@ -33009,7 +33009,7 @@
    "repo": "guccid0nut/PKV",
    "branch": "main",
    "digest": "sha256:4b828623fedddf3f9701082dcf32ff650629c29b1599966c656f83f0c862520e",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "90bfb9b93bbd35e6ee767ff5fc06cbc40ffa4531",
    "name": "doubt-driven-development",
    "description": "Subjects every non-trivial decision to a fresh-context adversarial review before it stands. Use when you want every assumption cross-examined before proceeding, when stress-testing a plan for hidden failure modes, when correctness matters more than speed, when working in unfamiliar code, when stakes are high (production auth, security-sensitive logic, a high-stakes migration, irreversible operations), or any time a confident output would be cheaper to verify now than to debug later."
@@ -33236,7 +33236,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b501853d0844f62903e356c75bbb9be1e923feeace1c3b396c711505e30f9d27",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nndtkikkzkl2ampcltkk_xdei0qedsxc3xilnsv_y7q": {
    "status": "tree_truncated",
@@ -33357,8 +33357,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:4b8133592b9b302dfeb079d8dd778e61a8e36b370490448c70f0a58a9a4b6c04",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "npnz5iisdhhrflmyv44dtpzg1ahklcyyyjx3tipwdki": {
    "status": "bundled_files",
@@ -33462,7 +33462,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:de0654defde4317575e1bc2f8c34a0bee0a8689aca791029613da630344bdc71",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nsgr8hwzltujzbipdhimkz4amhzrgsmomeyju28rswa": {
    "status": "pinned",
@@ -33699,8 +33699,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:fa2888f4a2200985df1802469a2eea8652510276c188fa31878047bf9c63957e",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "nwcp2s_hporypxduhevcmvmcfcj2r8ouaf3kxcs9hoi": {
    "status": "bundled_files",
@@ -33768,7 +33768,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5fc1993c191db6ab784a69a2a86db9fedc242ad4c42aa6292d8cab03490169de",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nx2u7bv09oclf2lklboj5m1fsbeqigwm76p_8vk0_n4": {
    "status": "pinned",
@@ -33812,7 +33812,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:905b779209ae4483a217cf70d266e69b4c79c4a97efe8aac8549ee19cb85fa1e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nxyygfkjj44dstdqwhdny5vlnhayniee8afm8t0_1ty": {
    "status": "invalid_frontmatter",
@@ -33836,7 +33836,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0614ae0a18f55c730990f610e4dba51b0dbeb3fff50052f70702bedd1d1d8603",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "nz-u_cl8c-62u__fqqfynyoglhnj3hiwx8nnmeeng3c": {
    "status": "upstream_changed",
@@ -34100,7 +34100,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:680e98af74f89c2f12d29a1c4f772f0e8dcc479e221665875c52d69eff4dfde5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "o4c0wrcn9qbw4bgusxviqnqf_rnko6aykigpv0lkyl0": {
    "status": "ambiguous",
@@ -34459,7 +34459,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:32e161f4a73b55d762befbd60a08b7c009bf22b0f0432b6c6b76e3e6cc35b030",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "odh3vlploxlc4g6dlkf6suzh74ocpfdougck8bx7m4a": {
    "status": "bundled_files",
@@ -34590,7 +34590,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9d3ca12ebaa8821670d86203791e4e5870d61bec82d7231b3eb96afcb4a7eca4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ogwiu-0vyn2l39cvxhe98v6pyztkayijcv_5ewqivh0": {
    "status": "upstream_changed",
@@ -34606,7 +34606,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:36a792425aee6db60986631d96a17faca38f366ca25218f5acb62613ce73812f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "oh4p1tmw1ww9k4ewypdynn1zkvkyjt3emmqpokb3bk0": {
    "status": "upstream_unavailable",
@@ -34679,7 +34679,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:3114b756cd1521c2d869cf98aab459e929081a804b9882a5d47ea50ce7a563bf",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "oic375dcv5eujjgyq6t_n8lx_oj6oydtl5ypekkgtzy": {
    "status": "upstream_changed",
@@ -34906,7 +34906,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e1bb42de009212f875caee036e4434c40829198bd1bed2493ab7b3914d7bb236",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "olxkaq1nn7b-vux9s160pjlqzm0njozo0icwsqpw2n4": {
    "status": "upstream_unavailable",
@@ -35069,7 +35069,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:9f47ef79323e7ebd0d54a8d6c43fec9dfcede725e31efac83c7c0fe1f1986080",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "onovsxhhy6kssib4qjwt6pufmitp1mb3tyjoogk9v84": {
    "status": "ambiguous",
@@ -35085,7 +35085,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:415bbe8484bd95f3183158d112d02164f54cb4f00a117d0156fa218c0d32e8db",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "onvapbybjlo2ermcvol4u-cnvf-hpxfxg-q4awtcepe": {
    "status": "ambiguous",
@@ -35193,7 +35193,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:dd68e3894caba0aa3ac3e7e55e859b60c57340bb2e759e3df250b64b880b4988",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "oqogcp7olaaswyog9haioekrzemrhu7dmd3ebmajz9g": {
    "status": "upstream_changed",
@@ -35261,7 +35261,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6c8dc81f8fee3818516b6dc84d100e4b34c32a8acab7ee44ece3388feffd8172",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "orkhwpoxm_ugtiedvx1edisofp_cwcu3aw_ku1ybgas": {
    "status": "pinned",
@@ -35357,7 +35357,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:5203e548fb5e55513336c6e7b2ad05f40773228fa6e1d2cc990c63724b447f60",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "otduemu-m2y7npq9vngaovfzyouhyr02tytuotfe1l4": {
    "status": "upstream_changed",
@@ -35638,7 +35638,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:383848c3fa732a8545b4e5aeb3bd8e83179410c48e47abd1db4afd8b7ddfb6cd",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-continue-change",
    "description": "Continue working on an OpenSpec change by creating the next artifact. Use when the user wants to progress their change, create the next artifact, or continue their workflow."
@@ -35713,7 +35713,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0939c159f42a99211c6e87360423aa7c20df1cbad1677eb6d81978da34faf3ca",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "p1ifftwker7saqojihhcknqugoffu8khcbaurpd_wdw": {
    "status": "ambiguous",
@@ -35777,7 +35777,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fc071ecee73a9be02faf1a2c1f576cd5d6c8d51db24028e47f22d4aae3099840",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "p4rb5vmkl-sztkcpacqpzoeu_ov-_pkadsmgxdpio4s": {
    "status": "bundled_files",
@@ -35957,7 +35957,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4e2d98d5f20432b945fd563cefcdeeebb402f9cd0becbc5bebc2b562ca12210e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "p92oqgkt9kciwkreyqlryzeiaikydyxorfwetaiphpe": {
    "status": "bundled_files",
@@ -36103,8 +36103,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:79357a18425d66d4c24048bedf83dceb79d3bba356f38014950f764a7fab4026",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "pcj9ewtxiikpkwpbiuuaxmbxemmbh1fevmgs4-hybs4": {
    "status": "bundled_files",
@@ -36130,7 +36130,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0b3eb394f2504576184bb16ce6d05bea47c832c2e5359ce3e4c9e9365f49c354",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "pdakd5vpkv7sqjmhlubfpo6xsnpdhnckxki4ipydcom": {
    "status": "bundled_files",
@@ -36234,7 +36234,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:558bd2e61bc511ec04df7212c51c0408061939d8fc806c6036594c40a2a20c5a",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "ai-seo",
    "description": "Optimize content to get cited by AI search engines — ChatGPT, Perplexity, Google AI Overviews, Claude, Gemini, Copilot. Use when you want your content to appear in AI-generated answers, not just ranked in blue links. Triggers: 'optimize for AI search', 'get cited by ChatGPT', 'AI Overviews', 'Perplexity citations', 'AI SEO', 'generative search', 'LLM visibility', 'GEO' (generative engine optimization). NOT for traditional SEO ranking (use seo-audit). NOT for content creation (use content-production)."
@@ -36288,8 +36288,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:69b291d655626a01602b998a1836fcb93c058ede68dfafddfd71e87f17074764",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "pgdm4kcciinuit7cjvgiyqdigwlwflu8fxhqmg7ovue": {
    "status": "pinned",
@@ -36464,7 +36464,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:3dcdceded59538ef424516c780a80dbfbdac5efce15d33b11f3a0625e9876f50",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "seo-geo",
    "description": "Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-level citability."
@@ -36658,7 +36658,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:4a29af3ff52565829c53dc3349458e37e1f4cf96fbaade10d3a81cd77dbd9a17",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "pnlpit5elwqsrhjpqyjdxq6xw_a46yh0imizteorp_w": {
    "status": "upstream_changed",
@@ -36905,7 +36905,7 @@
    "repo": "guccid0nut/PKV",
    "branch": "main",
    "digest": "sha256:f60480fb9ca345459a1084858a6a8b28e6018807fa729ab4dd9589e65c70a1af",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "90bfb9b93bbd35e6ee767ff5fc06cbc40ffa4531",
    "name": "debugging-and-error-recovery",
    "description": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing."
@@ -37184,7 +37184,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a0ab2a5263ec6d34df2f0583970cd15de3c5eb193464591ce6ab94226626d840",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "pwe4z8yc0enxnlsptrsze-legps9gdildmcjrtafzks": {
    "status": "ambiguous",
@@ -37192,7 +37192,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:184b1c1119c219e11a142b144f0ed834145cb5a580486251c6f9545d5ce92bb7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "pwkouhs1ve5s2clshyngy4pbblcwa2zierslludo5fw": {
    "status": "upstream_changed",
@@ -37306,7 +37306,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5363ac82611a3fbb43c6924823c17b15852527f43446166ea021848d1c3814bd",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "pzgms9au-fpnsy9ryulp2dfeaickvwrsksdevlexjws": {
    "status": "upstream_changed",
@@ -37517,7 +37517,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:0c60078192dd9759921aa5979d5872e5d814db3b5d79c45f13ab801455cafa04",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "q5ahom_w4qt8vekd6f4r_beyatldr_vqt9nsp_wxlr0": {
    "status": "pinned",
@@ -37797,7 +37797,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:f53dc5d31725d88c1895b5a950a65635276ba321458ae2711ec97c4e82531e0b",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-verify-change",
    "description": "Verify implementation matches change artifacts. Use when the user wants to validate that implementation is complete, correct, and coherent before archiving."
@@ -37975,7 +37975,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:dec3b067e8b23d9b216bb63c25b687bc91a927cf881f552fe1850c56c7dd1fad",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "qgl-efqelgolcb_9eyy-ivhphqjy0wxokvvjagrwa2o": {
    "status": "upstream_changed",
@@ -38600,7 +38600,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d15564ce73681e7572c214cf9e8aacc46ee9fae528cc4c4f03f2fb052e6fb6eb",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "qswnukbyuzxbrxzih0em_ehd3oldc-vsvjvrznokusi": {
    "status": "pinned",
@@ -38686,7 +38686,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:2a542140dbfa7a673dd92f8663c39966860414781643d95396aa2fbc98c3b9bb",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "qtxvigcj6nfhwaxt0twwokbgvegy-vm2ez-3bxas60k": {
    "status": "pinned",
@@ -38743,8 +38743,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:d97a2bc221b5044184ad0af51376b07bcb94f259622f2af254fb3701e6f01861",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "qwcwrekuceqmh-omvsxaegs-0ylslqhrjm_k3d7st58": {
    "status": "pinned",
@@ -38786,7 +38786,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8be8428b7b7a515ac1bffbca83d64b3fa41329229ef2bfb6ef5f50a525444e28",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "qx7w4qdnjemkcjhcrzixys78weiirzvxeimp3abtwk0": {
    "status": "pinned",
@@ -38935,8 +38935,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:b5eb929842ee0e93d867c5e906d183d350f2f2d149eaeaa86967d94d8eda1d3b",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "r-itsiy-jzfc7dyazczf0ac_ihojsxtqql4ju6equr8": {
    "status": "bundled_files",
@@ -39090,7 +39090,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:688944f792093457da36c864f123a762e29c63e9f624f08658b908258d5be43b",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "r89eidelx4z6pbk8kqnm2swcf4hu2vqxcxbklsfulcs": {
    "status": "upstream_changed",
@@ -39198,7 +39198,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:e40dd4501521442b5c223dca7cd316a450ecc8c13d3c3cf9815d4d7378019f28",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "hr-pro",
    "description": "Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations."
@@ -39484,8 +39484,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "rg-r5h4mvtm7ap3lxgigpl-18n2jqmhdedwc824b4_c": {
    "status": "pinned",
@@ -39645,7 +39645,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ccdb9d8865e88d1addc24d93f38c49a80cb0beb93bf71f0e1cc53e3904de5bf4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "rj15mubjnnrtppzbqvkpa8zz3_p3i-ijcjw2_f8kiya": {
    "status": "bundled_files",
@@ -39993,7 +39993,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:d1ba6caafa62ec1f117cce2ad9abd132c7f54a702acba6fee581d9318a83bc3c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "report",
    "description": "Generate test report. Use when user says \"test report\", \"results summary\", \"test status\", \"show results\", \"test dashboard\", or \"how did tests go\"."
@@ -40613,8 +40613,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:7a92e9777c96424ae5d85db792199ef20bc89c3e48bab271091b0ecf0f10a2fe",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "s-wqqa83a0zpmxhd7xnmjh6k1-guyhephvdpchfugye": {
    "status": "ambiguous",
@@ -40843,7 +40843,7 @@
    "repo": "igorferreira/agentstookit",
    "branch": "main",
    "digest": "sha256:7513da40fbbbf899bc94ffdf05921a8187866745e67e2d81a55790b70daca72c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "s7a3ohscpsz7p1e0xri9zbhxvnejf_wvmcpsz8laopy": {
    "status": "bundled_files",
@@ -40852,8 +40852,8 @@
    "repo": "gbencke/dotfiles",
    "branch": "master",
    "digest": "sha256:3e35025119ba03efe7983dfdec3c8b96918142e3978512f3c2bf66d428310c7e",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "3118d3e13dcffcbe3c8d31516cbefa11d19a3e7d"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "befb51295264e3075526a735c5cd51448b5ec31b"
   },
   "s7gjcguuz5xgn_dvtbauyicf2rh07tgczahkdqxjzjo": {
    "status": "tree_truncated",
@@ -40940,7 +40940,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:f915f4de2f94dc27d6a5b5c6cbf3d1de20cdb1f72b6b03fc9b1ad2f33e471a2c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "seam-craft",
    "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark films), when reasoning about why a transition opacity dip shows through, or when verifying the render-side mechanics of how overlapping scene wrappers blend. Covers the opaque stage-ground (#root background) white-flash guard and how the injector overlaps wrappers, holds final frames, ping-pongs tracks, and stamps lint-clean template code onto the master timeline. Does NOT contain the per-transition catalog — see the transition registry for individual transition entries."
@@ -41019,7 +41019,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:43a9e184cdc8c22253d2634018fd42dfea1d2ce01851362f46e3d9f9266112b2",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "sbgtdhjmc9embdwque_xfa6tnbo0wgr7oysrwetcrg4": {
    "status": "upstream_changed",
@@ -41088,7 +41088,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:ffa64b32e03202ff98d4f3ebd261a98253bc1b48eb5dfb43e8e5c0088486712d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "scye4nfzfyxaeqtf1lqf1w892ufwsf7pp5kvaukjcgy": {
    "status": "upstream_changed",
@@ -41246,7 +41246,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:5fe935f62569f4d1292e35cd1091efe4dee53b39f87eb78d92909d2babbad2a3",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "sfkjh4zyjlcxyzycf-ijrvjgnbblyo0505mgal_8ui4": {
    "status": "bundled_files",
@@ -41360,7 +41360,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ba044a01ab9d0fe30ce8bd9289f110f449202fe803bc68342ad2088c73a33332",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "shjqeyh-ir82pj83lsqmwcspnszn24mlpevmspfkyqq": {
    "status": "bundled_files",
@@ -41600,7 +41600,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d1f63139a5e0e7ef85f086fc1ed0fa5dd53aaf29960f840ce7cf89241c18a8a9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "slqrapc3_tchflpvlqxpwpbsgas7jjtx-kpvnv_ls80": {
    "status": "pinned",
@@ -41900,7 +41900,7 @@
    "repo": "iart-ai/motion-design-skills",
    "branch": "main",
    "digest": "sha256:161bbd861954779670609cc71cee9edc75e0b63d39ef861ed99b55681156ecc8",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476"
   },
   "src2xqap8zq7dhsn5ebgivnycnjtk3lm4-ky-rphpag": {
@@ -41937,7 +41937,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:9c3b1f66bb0f9168156eacb525e1139e9770462452d4586b8ba7e91d40c3df69",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ss4mhqtvfauqz0ahdh3wteniyyrwplshwj1ndyh9nvi": {
    "status": "bundled_files",
@@ -42008,7 +42008,7 @@
    "repo": "id-2/old-one",
    "branch": "main",
    "digest": "sha256:de584ccb27c47eb50b3863431178d1369167ec8f7f613d79626c196d4a2f0c1c",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "board",
    "description": "Read, write, and browse the AgentHub message board for agent coordination."
@@ -42312,8 +42312,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:18142d09c48a47d4b15979a768d151ab68cc812308e2e056d9dc9ccbe6424d74",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "syb5pvedg5js8zsbgeixkkbxph1pqr8rundp4h7yhoc": {
    "status": "tree_truncated",
@@ -42429,7 +42429,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:84dbcaddb4bef6adcaaad2d7b2abf9f0b066856316c7e6161739ddf796d85305",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "t28mg5k9st8blthtlstdlk6fdnwdyuye76rt6jtedru": {
    "status": "bundled_files",
@@ -42499,7 +42499,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:a3d07a7f03a1bdfbebf11a6132bba4e39d1b161e50f6873bb4c01ed614023f1c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "t3yo9iz68b7suubqa1wwbabteofya-m80svad-ahdtc": {
    "status": "ambiguous",
@@ -42532,8 +42532,8 @@
    "repo": "gbencke/dotfiles",
    "branch": "master",
    "digest": "sha256:1e85f6f9686e145aca4a124e3b704b9bbea9aa87e08515c1e352eee70f6e6e7a",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "3118d3e13dcffcbe3c8d31516cbefa11d19a3e7d"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "befb51295264e3075526a735c5cd51448b5ec31b"
   },
   "t7_sbtxzxkov4zp2d1gjte_liyspc1mzi0x03zk9mbw": {
    "status": "pinned",
@@ -42572,7 +42572,7 @@
    "repo": "iart-ai/motion-design-skills",
    "branch": "main",
    "digest": "sha256:92118cd6a5821974aa084a9838f263b46ee65fa1f48aaded8e676861f8c2de28",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476"
   },
   "t91ek9w2ja9xbguqfcx3loysnummcxyqsiitin1_gbq": {
@@ -42687,7 +42687,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:18f9acd31fcfa911bec11fef45176fe2b5e385f010d79e6b384ee911b2df6e1e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tc1ufpzhtx--sjpmlfkdamx3tcwf03bpkkzqlfcf3k4": {
    "status": "tree_truncated",
@@ -42695,7 +42695,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:7119993a8fe5841c498ddf6c9a0a65b8d7675a3b497aeca5b212c7d97bedb98a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tc2yikovvw_ixscww99xhuuhpss0x6oyyyledpmgev4": {
    "status": "bundled_files",
@@ -43061,8 +43061,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:ebf891082d3384579d9099950a87eb84896263e8f9a0705779b6aecf9d3201d1",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "ticiukwmj8diaxtzdnhzweqisqtzkq6wg8eca8ddjjk": {
    "status": "ambiguous",
@@ -43107,8 +43107,8 @@
    "repo": "huytran1120/vie-agentic-skills",
    "branch": "main",
    "digest": "sha256:154b54ded3b088e8b6e6a5cd38a811747015286d3d622b67457f2b4fb67d9b99",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "04b5edacfc66df38b6f8bd27019fc18595ffa712"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "face36fc74a3977df0ce6599699ef7d23200c7f0"
   },
   "tirdc9m8kcpkvqnshtjpbhsicfmg6woewwjf5sakgk0": {
    "status": "upstream_changed",
@@ -43124,7 +43124,7 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:bc9a0fdfcf92fd51d3b8ce70bf57f26c91594a77f9646bd50e283772d746b669",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tj-1ochdilgyotmpslclgq409hssxayaltlmbnddu1s": {
    "status": "ambiguous",
@@ -43361,7 +43361,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:bd96308f9b0691cae5e9ac21b04d0af3896077dba97669d02f300f517e8b268f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tobmkcpbhfznadwelzfaga9t2lfptmpch7iwjvycvoq": {
    "status": "ambiguous",
@@ -43427,7 +43427,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:bda0a68b41c773ee26fb9708c4e7b5298720c825aeaa7935f0da42851df946d1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tpeweb65oyedwvthnvdevpssmkewpj5eyz-2kbhseaw": {
    "status": "bundled_files",
@@ -43463,7 +43463,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3a6ae0b35cca794c8f955b963d4eeeede22ca5fde2feeb2a136abd73462e0a8c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tq_fkweed89br3v1re4473ux_e91eofv8smtpm7hk0o": {
    "status": "bundled_files",
@@ -43604,7 +43604,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:668a20e36f74d7fe1c2a4749a504559379fafaa26f7b8304b23cba5468a458fa",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tsbnjgndfhuooznkqgt3yhnd530agi43jab8io52ryu": {
    "status": "ambiguous",
@@ -43889,7 +43889,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ebc64221bc34d5832baa772877b55f9a7186cb2d67742057026a546c0d4e942c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "tvploek8tukbopnpgax3xzskx97achuydqi1rxkuso0": {
    "status": "ambiguous",
@@ -44000,7 +44000,7 @@
    "repo": "rust-util-collections/vsdb",
    "branch": "master",
    "digest": "sha256:fa150f5dfecb0a6ebdc02a647153f310438101ac6230505995cffd2f5db821d8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "txbv19lsqbdc_7uwms42qn3fc6ordz4yvt0xmhijgaw": {
    "status": "bundled_files",
@@ -44009,7 +44009,7 @@
    "repo": "kbarbel640-del/skills",
    "branch": "main",
    "digest": "sha256:40c9831e0a6d8e8eacc0dbc1755712dc30a8919997e461ac1dd2ee52ca0d712b",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "e7e336ac628c3e3bd771aff1aaa469c93778f94a"
   },
   "txh-x9jwtjwa9iffjpco4dosuo5bfihekserh2lacvm": {
@@ -44137,8 +44137,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:58bf5dd817d4871fdeea0137cdc7cdf2d7f6bab9182b229fdd478fe4c36059a9",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "u0llxg4pyvvs75e4wsy7u42r3ng1y4brdcf2a7ingkg": {
    "status": "pinned",
@@ -45432,7 +45432,7 @@
    "repo": "itsmeshafat/saasitude",
    "branch": "main",
    "digest": "sha256:a0ecb6b908bf358271623ea0579a84b3012664a0506c0d58287e16f701502687",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "0c36f9b6ca74b920eeb030ebe0cd171093fa011c"
   },
   "urkaegicwpjvbev6uw4jp0iiyzkknw7jjnefse5pioo": {
@@ -45490,7 +45490,7 @@
    "repo": "errorproofdev/skills",
    "branch": "main",
    "digest": "sha256:56f3b1a66b3eb5b946c10996df6b6fddbff625bcbf61ff110a37a9f3a31ed708",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "2498b64acce470c3ba754b621556f39e7ef27c08"
   },
   "usq9qzndksba6uolwczivy24cydctdxahdtqbm494ie": {
@@ -45499,7 +45499,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:35e18ba57da698a8ff320aedaf6ec6daf22a2b42e91c637666f07cb33180fee0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "usuvkpebxipyvwih0jl_nhs_lvhpvcm-s0_ppt36cy0": {
    "status": "bundled_files",
@@ -45614,7 +45614,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:e29048dfd0d65432c591a6c5f3e8a37db7d3132abe9fc3390e1a029a6a222874",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "uugrfl_w1ezseilpxywd5ldmrc2etgyeg18mb3pnjli": {
    "status": "ambiguous",
@@ -45678,7 +45678,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:4da82d7cb2fce2e165dfa0fb72b2e4d163bace56f140c5992ff8010ca008e7dc",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "uvhba-9agkq1clkn4uisdtpvkdk2moo5a1ve6u_3mse": {
    "status": "bundled_files",
@@ -45912,7 +45912,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fa7e770859cea57d2d1f0f068c4404cebcf948549acb16f32518bfa8f5bbdaa0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "uzzizyp8oegawq65kx3uc2vsx4xmgzng_jd646yxdbq": {
    "status": "pinned",
@@ -46050,7 +46050,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e43ece7d74351d80b0faa39bd5cc58297b79685a5bc23c88aaea16637120f8c9",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "v2tyof5wgndzoy8ivphvb-inlbsc-kl0sc05zqay0i8": {
    "status": "upstream_changed",
@@ -46143,7 +46143,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f961ccb4f4600cb7cbae48be698e662a8a70168285916800fd554527c5d29630",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "v6kbiyykkwbtfnsehatsjenvszmv6vsehj7mxgrhcum": {
    "status": "pinned",
@@ -46216,7 +46216,7 @@
    "repo": "jimmynotjames/simple-recurring-budgets",
    "branch": "main",
    "digest": "sha256:eb8e97b97a50a2d7b72252b2c702b07b714b3f6101ae031dcfa086ba9f92eadb",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "71a8f29bebdb847f1191db184ba593715904b1b7",
    "name": "openspec-sync-specs",
    "description": "Sync delta specs from a change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change."
@@ -46240,8 +46240,8 @@
    "repo": "lithqube/klubhub",
    "branch": "main",
    "digest": "sha256:f5e6c57bdd85178ace4a260c92f46da6b64ddee18215b461d875739c68976f72",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "0d7c287c5935affcc1a38ed513d98448bc96d498"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "vapi1aitqoykrjis89bfc7vtlveacbxow5f36q-sjus": {
    "status": "bundled_files",
@@ -46342,7 +46342,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3cc199a78e94fb6c73448db7693f0579d0f1968eee1e1b991e51d4a5d31cb95a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vccyzcjocphbtmbyf_9rpfm99db8a-ntkq8zye5enaq": {
    "status": "bundled_files",
@@ -46538,7 +46538,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8cd8c3ec4b99597b007be8103b6ec660bb299d7e6dfd76e9491006c757670cd0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vgdqr8jhsfr5kszgkivzachdxutxxw0ssbsz6ro0urm": {
    "status": "pinned",
@@ -46736,7 +46736,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1ad7bb73506656a73673ef7ddb2d6f742ea758a2506249aa36dab5c8a6d739ab",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vk_21v6vml1hbqrpwnln-i1p1ienmalouuxwknetsma": {
    "status": "ambiguous",
@@ -46762,7 +46762,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:02acd1a564558cc30849ebdaab706ba74d2b57135592b2e4296d9e967c4f08c4",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vkkcyxawr0jmljg5zlni99ecxve5ic6n9m0xgn-b_40": {
    "status": "upstream_changed",
@@ -47042,7 +47042,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:1c0ae2b23472da72dd970337b98a061cb4501602746a45a68f71b6e761895d90",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vogxygx3rqeybdzz7httqmiichw4xkj4xehox4nrp78": {
    "status": "pinned",
@@ -47119,7 +47119,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ab69bdf3403de22c50b2c3c960dbe17fcf6d91e5eaffe1a0251c6c82357682bd",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vq3cekoes6dmsxi4qzaadwz6vpwzck3nbci3sektukk": {
    "status": "bundled_files",
@@ -47213,7 +47213,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:5f004de0bc8327a4f37aaf2fcabe83d2d1043470f54a9d1a9ea21cbc5c58e146",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vsaxymafkw9y3bmnej3jktjmdpgm7g7etbxwyyn9s9c": {
    "status": "pinned",
@@ -47479,7 +47479,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5c2df9efad61eb210e6b39e27925c6aff67bd3dbfab672b01d843055fba97014",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vwh-zrtpnulf1cerqe84emarw_1mzg_yc8nloa7kf3a": {
    "status": "tree_truncated",
@@ -47521,7 +47521,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c6e1efb7339ad9277d7ef72b124bcf250d3a3ea75ed51a69282d071e9156e193",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vwua7tcxfxzzvrekqb6wntjdyvrf45s_s2n68uellzm": {
    "status": "pinned",
@@ -47563,7 +47563,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:f36f3a8c040548496202ecb04e2e44f106b1b7ae7bc02fcfab78c9ff62450192",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vx8rm6pi9piwqcrkzgiji90ry-e0vxkwa5dwwbp_tnu": {
    "status": "pinned",
@@ -47598,7 +47598,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:3b4e275a42e30052f89031584e67c0c8fe9057bf19b011b4914400d8922354a0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "vxonf1gxufojbben0jrim0eowfog9lznqhfwn7kxpw8": {
    "status": "ambiguous",
@@ -47746,7 +47746,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8e42575e77138538167b14fa4e5b9f69e3b3216f568e72cda4232d84f8cd3524",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "w0murqcx1azu97fskhnfi8mja4hl6is-uktauef3wcs": {
    "status": "tree_truncated",
@@ -47808,7 +47808,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:de5104676db7b6aac517f1cf67a8efb4a1a82c0b204b94c2dbb64ccfe051ba6a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "w2oehr5cx3znn3aqfneot3qv5c0wvvjvbwupemu-xpw": {
    "status": "ambiguous",
@@ -48000,7 +48000,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:1d03699bdb0c3058fb9fdab281f532e2f79d6f8a3522bd3a11e5dfc3fa8824d0",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "w9k1wud6lvrgzk9mnnqdtpwtek_wj1ytvilf1g2ugqi": {
    "status": "bundled_files",
@@ -48279,7 +48279,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:733c83f29e8c0b2e12a3115f1caf061038f46047994921d2530983fd910832b6",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wetiibem1jmwvt3lqvq6_km6lp-lumr-7icqhowqjym": {
    "status": "pinned",
@@ -48356,8 +48356,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:4efb2e7d17717bd796082a52431b182708b68ce0c7ca6ca067eb5d63a7728ba8",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "wfmzmdfwcjqoizv_bzh3ehkjfcrb8g2mbflloph6eso": {
    "status": "pinned",
@@ -48441,7 +48441,7 @@
    "repo": "iart-ai/web-animation-skills",
    "branch": "main",
    "digest": "sha256:a2f45a09e0e6e7582da27ee509e3350fa5dd1b8492fdb3411d80bee7a15c4eea",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "4aeef54b92e68befcc13c78474921daffb879e81"
   },
   "wh9naqkorouf9reahys3odpxmax-ergorwhsaj8x50y": {
@@ -48577,7 +48577,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ca5335fbd3fb64192ef94f9431ee97446eca203baa9894946490e406118d8c17",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wjfw6yxjzhxgtwbskzejknrhba26x4tyueph_uwd9ro": {
    "status": "bundled_files",
@@ -48785,7 +48785,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4d898b7b49a6534dc4b661fc66792ee0f1bbf970528676aaa2492f8f18f53668",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wnmruz8vfudkhrv3znzwnae1pelmpyuge78lclepeus": {
    "status": "pinned",
@@ -48817,7 +48817,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:763d40a65cb43092d813020e2b83525b320f953fb85a9824909d6993de0a05b5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wo0j4xxoqafodm7e2slj4w0cdwgbwqzltjwwocn5wpi": {
    "status": "ambiguous",
@@ -49035,7 +49035,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1e8db2bc8d29438da716611a7684e970381799a1c3bcbe7bbbca8ead78810abe",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wtxsgapuwdpt43zurcrwn1o2zsvmb-1izu3cmknwfyo": {
    "status": "tree_truncated",
@@ -49071,7 +49071,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1a10c6fa5c10ae9766566c3b4510b7cecef5ce89dd95369d1e068bba62e97120",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wusc5jwh6r8d3ew_g9lcwdqfd-nzkxrlzjlzis0lafk": {
    "status": "bundled_files",
@@ -49245,7 +49245,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8d52254502cfdf23dbd54b8dae02d13b309feff68e0aebdea2b6a5e14245b366",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "wygsk3eh-3dwyyd-vy3rqwcnllidajcwde-kyofsy8g": {
    "status": "ambiguous",
@@ -49262,8 +49262,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:20bddfc0d23d4b759abb1603a65c6ee488be631fdc2a2e6144c7b31e82480669",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "wyy-iiob0itlj-vkmeqa-osxy0myw5vwv7pttceqtoq": {
    "status": "tree_truncated",
@@ -49570,7 +49570,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:323ccf753d7dd9c003f559e15c8103049ff92f54c36650a8c271597e86e4f6d7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "x97yoyrfyoehjqblab-sxc9o48rmhfx4dafsw2qjp3k": {
    "status": "pinned",
@@ -49620,7 +49620,7 @@
    "repo": "lucaspmarie-a11y/claude-skills-vault",
    "branch": "main",
    "digest": "sha256:ffec0f6324ba5d4e9449da5d77e2612b2a3b059f807672238eab015772f81406",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xa7tvgitarxor-w26arfqa8nwjkfibvyhstrykiofd8": {
    "status": "upstream_changed",
@@ -49808,7 +49808,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:895d1dc537954042faa97a5dea5bcabfc1cde3bf1031df6a8772b6678aa08f6a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xevhmvdg43ronwu4p3l9sbt3vx6zsnugxzd-px4dahy": {
    "status": "upstream_changed",
@@ -49964,7 +49964,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:505eb57f23bc6b89ae275242f5b5090a995573b0be2bac52409d250a661ce57c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xhktzmzsvjjic0jymckhispmjf_evfkf6zgij9dn86i": {
    "status": "bundled_files",
@@ -50116,7 +50116,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:2666abd0ab93dff0349b69ee0ea1cd81b63c569e8255b93149befe092c355930",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xkj3h7mmvzex0h-mzmacuf5qs29d-0ixqvok-yoid84": {
    "status": "pinned",
@@ -50452,7 +50452,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c4161b46fa48813237f33f67645bfa571137d57c1d717397e8509dd5eba7b05a",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xrovn8stsgqel-xdex_sodb3ut7e6wboxjbjqncmghs": {
    "status": "pinned",
@@ -50587,7 +50587,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:12aefaad53fd3d49c0a13bbed2c0e9eab69520d6a0821dd0f3bf2d9bf14a27d8",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xv_u6fnmoxklqc10rx2xzfd5grarc-k73bq6jg04i9a": {
    "status": "tree_truncated",
@@ -50611,7 +50611,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6e0ea6bc0efa64fb643f93b4ca11578563ea7eccd70eac8e419c33f8f8217e16",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "xvpj1kr_drecgkjevm5j6mv71qztqjdudsdxcnqgmmc": {
    "status": "bundled_files",
@@ -50791,8 +50791,8 @@
    "repo": "gbencke/dotfiles",
    "branch": "master",
    "digest": "sha256:7faca08b51b643b2ddd0836f92af15574444024685dcc1e677dbbb39ae8c9e8f",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "3118d3e13dcffcbe3c8d31516cbefa11d19a3e7d"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "befb51295264e3075526a735c5cd51448b5ec31b"
   },
   "xzew1vqxyhvuzzbepzsf8c0oziu3fnt7t3rx_chfdek": {
    "status": "bundled_files",
@@ -50852,7 +50852,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0e03e957bbd474d301b63246d7797b67a0da4b5b2aa0cd5c1d455a41c56adb8f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "y0ur0yijfowdigguespjzpl67yrc8ougdaz9z5_5mja": {
    "status": "pinned",
@@ -51084,7 +51084,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:98db3225c69794da21192b74143e6dee64a409af0ce83080d7b603dce2528a95",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "y9zo9qll7jhijlgbhls9lvopxqewe2lujqw1wiml4ls": {
    "status": "ambiguous",
@@ -51248,7 +51248,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:aa06d03775881fef3debcd204863d655b6f6909d490bcebe8f043a4b95feabe7",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ybye2vgxa4t9n5g2sclmobdir7sgcjmbfmfdq2q8e_a": {
    "status": "ambiguous",
@@ -51410,7 +51410,7 @@
    "repo": "johnalbertini14-glitch/openclaw-skills",
    "branch": "main",
    "digest": "sha256:f759b59fc69a3922a4087fb1acfba14b977dc7beabb40f34f7f5fe1f41c09376",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "yg0t4uctyijzo4sbyxfvwgh1x0ti16n5rce8f79oqx4": {
    "status": "ambiguous",
@@ -51589,7 +51589,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:ed130ebdeb412690e146481ae539e3d1608f3fc9d11dd9157d3afc756e9c542f",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "yk_cjfresgtwjefsrgvs9mrnxevmuiv8ipwuukodet0": {
    "status": "ambiguous",
@@ -51722,8 +51722,8 @@
    "repo": "hackernoon/cuttlefish-agent-skills",
    "branch": "main",
    "digest": "sha256:a4bcad9e69af08b4bc7296ab168627ecd19c070f94007858d05daff0d8dce099",
-   "checked_at": "2026-12-18T09:05:24+00:00",
-   "commit": "9df2c7a21ed50110ce045de3a8b60f45492b92dc"
+   "checked_at": "2026-12-25T16:33:42+00:00",
+   "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
   },
   "ymbnn1qzlr65uvo-jxdjhuoit6mwi9pbgjkjir3ol0k": {
    "status": "upstream_changed",
@@ -52023,7 +52023,7 @@
    "repo": "huytran1120/vietnam-agentic-skills",
    "branch": "main",
    "digest": "sha256:7abc791075bc43057db24f4e81c76bdd36fcd16275bb5c530246efa21d4c5488",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "816da5094af301b1536fde76c204a6d2c0506159",
    "name": "issues",
    "description": "Interact with GitHub issues - create, list, and view issues."
@@ -52150,7 +52150,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8c4d73a08bfe4dd3cdbc6fbf8e13c69339f59ec9ace82462638b8416745acfbc",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "ytrt8gfutb3_dia9y4lgoh477zpc-1ycbg80gfd-8f0": {
    "status": "tree_truncated",
@@ -52803,7 +52803,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c645eddc168743664b977684cfde1dcbcf85e444d690ec78f63c90a85ba9917c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "z9h-fpxiv_gdgyag02ojaghfnjl1adkxqyrn4z2p86e": {
    "status": "bundled_files",
@@ -53008,7 +53008,7 @@
    "repo": "microsoft/skills",
    "branch": "main",
    "digest": "sha256:f12534556fb21c0e4e6c2e658c15e928c4ba8f909404b66929854451346e7b83",
-   "checked_at": "2026-12-18T09:05:24+00:00",
+   "checked_at": "2026-12-25T16:33:42+00:00",
    "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73"
   },
   "zd5fxeyapdd0szoiymvqjvmqtnhjtt3rm1uboddmpzq": {
@@ -53222,7 +53222,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:046cb4f99433071b53d0a5fc89b07f8f72b4ba795bbc7bc856de33bf2d6c62bf",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zgv6lb54gwjtgx96xsxxdxth7jwknnla8xlok57ew9u": {
    "status": "pinned",
@@ -53552,7 +53552,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:35ca81c201745423c57c857095636078e85f0a56a10558f4940eb605104efbc1",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zmblvwvanzfisqphyv9vdwipxfkkvh0_2sq8bkimdvm": {
    "status": "upstream_changed",
@@ -53737,7 +53737,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:32d3e9231247701691056874799097e2678033c54e06c3f9dd27fe2d535d4b5e",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zprvufbo-l93vie1ovnmvzizf0a7gzi5cq1qi9y7pi4": {
    "status": "upstream_changed",
@@ -53861,7 +53861,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:54d37506e3427e942b02ababed59d4055fd62ec7fd43860a114a35beb311cb40",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zsz5grjmoyk1df4ymeidak7r32w4busxtrov0lhtckw": {
    "status": "upstream_changed",
@@ -53915,7 +53915,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:e0002270ff9849c5e4f6630a7ea5cb3039b38a72a4ad1ddb0f2a5ff46dde84e5",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zuhbwkidvbcb9zwmgcokwqzc_pw0ohkq79j-8rqeozc": {
    "status": "upstream_changed",
@@ -53931,7 +53931,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:20ef68748de2d3cb1b45a5fb63028b70c327067a936bad72f826cd8ca2f2fd9c",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zuq0c1dixxurauy9ugd_4eimd5mpgg1m2fpaz1op9fc": {
    "status": "pinned",
@@ -54095,7 +54095,7 @@
    "repo": "plin-code/laravelday-runner-hexagonal-example",
    "branch": "main",
    "digest": "sha256:20467fdb9198b08314b6b4a181057a6a127a7a4aac6157a2adac807fc1f6d46d",
-   "checked_at": "2026-12-18T09:05:24+00:00"
+   "checked_at": "2026-12-25T16:33:42+00:00"
   },
   "zyc8rrtny6b9dfyw-kfi4xm3q425ca8gqwekthw3igs": {
    "status": "ambiguous",

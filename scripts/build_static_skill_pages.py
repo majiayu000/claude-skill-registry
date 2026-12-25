@@ -545,6 +545,10 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     license_notice = "Check the original repository for permission and license terms before reuse. Registry metadata does not grant a license."
     scan_details = _render_security_scan(record, slug)
     source_record = record
+    # The resolver can find a matching file after a move. A cached pin from a
+    # different branch still verifies the download, but not a path on this branch.
+    if verified and verified.get("branch") == (record.get("branch") or "main"):
+        source_record = {**record, "path": verified["path"]}
     source_commit = None
     if pin and pin["status"] == "bundled_files":
         # The resolver can match the archived bytes after the skill moved upstream.

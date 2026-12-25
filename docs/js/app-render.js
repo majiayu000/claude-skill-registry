@@ -665,6 +665,7 @@ async function showSkillDetail(card) {
 
     const isListed = skill.tier === 'listed';
     const installCommand = isListed ? '' : getInstallCommand(install, branch);
+    const needsListedDetail = isListed && skill.d?.endsWith('...');
     const isFavorite = state.favorites.includes(install);
     const isOfficial = skillSourceKind(skill, state.officialOwners) === 'official';
 
@@ -699,6 +700,7 @@ async function showSkillDetail(card) {
             </button>
         </div>
         <p style="margin-bottom: 1rem; color: var(--text-secondary);">${escapeHtml(skill.d)}</p>
+        ${needsListedDetail ? '<p id="listed-skill-requirements" role="status">This is a shortened description. Check the upstream source for the full requirements.</p>' : ''}
         ${isListed ? '<p>Listed only · Content stays upstream; not archived or verified. Review the source and its requirements before use.</p>' : ''}
         ${skill.u ? `<p><a href="${escapeHtml(skill.u)}">Open full skill guide →</a></p>` : ''}
         <section id="skill-source-copies" aria-live="polite"></section>
@@ -766,6 +768,7 @@ async function showSkillDetail(card) {
     }
     elements.modal.classList.remove('hidden');
     elements.modalClose?.focus?.();
+    if (needsListedDetail) loadListedDescription(skill);
     if (!isListed) loadSkillSourceCopies(skill);
     // Similar navigation replaces only the body. The two scroll containers survive.
     elements.modal.scrollTop = 0;
@@ -773,6 +776,24 @@ async function showSkillDetail(card) {
 
     // Load community stats and comments
     if (hasCommunity) loadCommunityData(install);
+}
+
+async function loadListedDescription(skill) {
+    const notice = document.getElementById('listed-skill-requirements');
+    const description = notice?.previousElementSibling;
+    const id = skill.canonical_id;
+    if (!description || !/^[a-z0-9_-]{43}$/.test(id || '')) return;
+    try {
+        const shard = await fetchJson(`skill-detail-shards/${id[0]}.json`);
+        if (notice !== document.getElementById('listed-skill-requirements')) return;
+        const record = shard.skills.find(row => row.id === id && row.tier === 'listed'
+            && row.install === skill.i && row.branch === (skill.b || 'main'));
+        if (typeof record?.listed_description !== 'string' || !record.listed_description.trim()) return;
+        description.textContent = record.listed_description;
+        notice.remove();
+    } catch {
+        // Keep the shortened-description notice and upstream link if data is unavailable.
+    }
 }
 
 async function loadSkillSourceCopies(skill) {

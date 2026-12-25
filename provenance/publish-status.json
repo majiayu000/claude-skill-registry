@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "status": "passed",
-  "generated_at": "2026-12-25T08:37:51Z",
+  "generated_at": "2026-12-25T17:12:11Z",
   "core_repo": "majiayu000/claude-skill-registry-core",
-  "core_sha": "d96cf6109460c660c51e5832f874f5697a74560c",
+  "core_sha": "60f288ff20776e347165ba9ba7d0f760c98dcbbb",
   "data_repo": "majiayu000/claude-skill-registry-data",
   "data_sha": "3bb097b4af088057e73c0c13afcb28fb18fe6b0a",
-  "github_run_id": "51748281770",
+  "github_run_id": "51815712478",
   "github_run_attempt": "1",
-  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/51748281770",
+  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/51815712478",
   "promotion_gate": {
     "mode": "pre-commit canary validation",
     "result": "allowed"
@@ -60,7 +60,7 @@
     {
       "name": "stats shard summary",
       "status": "passed",
-      "detail": "largest_generated_file_bytes=12514812"
+      "detail": "largest_generated_file_bytes=15044844"
     },
     {
       "name": "archive source counts",

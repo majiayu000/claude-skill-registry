@@ -104,6 +104,23 @@ async function start(raw, fault = '', featuredResponse = null) {
         assert.deepEqual(Array.from(state.favorites), []);
     }
 
+    // Storage is optional: two clicks must switch the page and accessible label
+    // in both directions even when getting storage or writing to it throws.
+    for (const fault of ['', 'access', 'write']) {
+        const { node, writes } = await start(null, fault);
+        const root = node('root'), toggle = node('theme-toggle');
+        const initial = root.getAttribute('data-theme');
+        const opposite = theme => theme === 'dark' ? 'light' : 'dark';
+        for (const expected of [opposite(initial), initial]) {
+            toggle.listeners.click();
+            assert.equal(root.getAttribute('data-theme'), expected);
+            assert.equal(toggle.getAttribute('aria-label'), 'Switch to ' + opposite(expected) + ' theme');
+        }
+        assert.deepEqual(writes, fault === 'access' ? [] : [
+            ['theme', opposite(initial)], ['theme', initial]
+        ]);
+    }
+
     // Removing a focused favorite should move to the next heart, the last
     // remaining heart, or the Favorites tab. A modal must keep its focus.
     for (const [paths, index, expected, inDialog] of [

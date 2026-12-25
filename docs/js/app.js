@@ -1098,8 +1098,12 @@ function initTheme() {
 
 elements.themeToggle.addEventListener('click', () => {
     state.theme = state.theme === 'dark' ? 'light' : 'dark';
-    localStorage.setItem('theme', state.theme);
     initTheme();
+    try {
+        localStorage.setItem('theme', state.theme);
+    } catch {
+        // The theme still applies for this page when preferences cannot be saved.
+    }
 });
 
 initTheme();

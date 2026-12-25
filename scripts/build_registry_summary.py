@@ -9,12 +9,14 @@ import argparse
 import json
 from pathlib import Path
 
+from artifact_api_records import is_int
+
 
 def load_registry_totals(registry_path: Path) -> tuple[int, str | None]:
     """Read total_count and updated_at from registry.json."""
     payload = json.loads(registry_path.read_text(encoding="utf-8"))
     total_count = payload.get("total_count")
-    if not isinstance(total_count, int):
+    if not is_int(total_count):
         raise ValueError(f"registry total_count is missing or invalid: {registry_path}")
 
     updated_at = payload.get("updated_at")

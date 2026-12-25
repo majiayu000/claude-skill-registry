@@ -1,4 +1,5 @@
 import json
+import subprocess
 import sys
 from pathlib import Path
 
@@ -58,3 +59,38 @@ def test_write_summary_writes_expected_json(tmp_path):
     build_registry_summary.write_summary(output_path, summary)
 
     assert json.loads(output_path.read_text(encoding="utf-8")) == summary
+
+
+def _run_summary_cli(tmp_path, count):
+    registry = tmp_path / "registry.json"
+    plugins = tmp_path / "plugins.json"
+    output = tmp_path / "registry_summary.json"
+    registry.write_text(json.dumps({"total_count": count}), encoding="utf-8")
+    plugins.write_text('{"plugins": []}', encoding="utf-8")
+    return subprocess.run(
+        [
+            sys.executable, str(SCRIPTS_DIR / "build_registry_summary.py"),
+            "--registry", str(registry), "--plugins", str(plugins), "--output", str(output),
+        ],
+        capture_output=True,
+        text=True,
+    )
+
+
+def test_cli_rejects_invalid_counts_without_replacing_summary(tmp_path):
+    output = tmp_path / "registry_summary.json"
+    previous = '{"total_count": 5}\n'
+    output.write_text(previous, encoding="utf-8")
+    for count in (True, False, -1):
+        result = _run_summary_cli(tmp_path, count)
+        assert result.returncode != 0, f"accepted invalid total_count {count!r}"
+        assert "registry total_count is missing or invalid" in result.stderr
+        assert output.read_text(encoding="utf-8") == previous
+
+
+def test_cli_accepts_zero_count(tmp_path):
+    result = _run_summary_cli(tmp_path, 0)
+    assert result.returncode == 0, result.stderr
+    summary = json.loads((tmp_path / "registry_summary.json").read_text(encoding="utf-8"))
+    assert type(summary["total_count"]) is int
+    assert summary["total_count"] == 0

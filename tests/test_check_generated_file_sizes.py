@@ -126,3 +126,30 @@ def test_main_rejects_invalid_scan_root(tmp_path, monkeypatch, capsys, file_exis
     assert str(root) in captured.err
     assert "not a directory" in captured.err
     assert "No generated files" not in captured.out
+
+
+def test_main_scans_checkout_beneath_ignored_ancestor(tmp_path, monkeypatch, capsys):
+    root = tmp_path / ".pytest_cache" / "publish"
+    write_bytes(root / "registry.json", 200)
+    write_bytes(root / "docs" / "search-index.json", 200)
+    write_bytes(root / "docs" / "__pycache__" / "ignored.pyc", 200)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "check_generated_file_sizes.py",
+            "--root",
+            str(root),
+            "--warn-mib",
+            "0.0001",
+            "--fail-mib",
+            "0.00015",
+        ],
+    )
+
+    assert check_generated_file_sizes.main() == 1
+    output = capsys.readouterr().out
+    assert "Failures: 2 file(s)" in output
+    assert "registry.json" in output
+    assert str(Path("docs/search-index.json")) in output
+    assert "ignored.pyc" not in output

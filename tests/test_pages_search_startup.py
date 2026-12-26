@@ -26,7 +26,7 @@ const lite = {
 };
 
 async function check({ url, categoryIndex = ok({ categories: [] }), unavailable = false,
-    categoryCount = 0, leaderboard = false, edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
+    categoryCount = 0, tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     const hidden = new Set();
     function node(id) {
@@ -59,7 +59,7 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
             requests.push(url);
             if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
             if (url === 'categories/index.json') return categoryIndex;
-            if (leaderboard && url === 'featured.json') {
+            if (tab === 'leaderboard' && url === 'featured.json') {
                 return ok({ count: 1, skills: [{ name: 'Starter', install: 'acme/starter', category: 'other', stars: 7 }] });
             }
             return ok(url === 'category-taxonomy.json' ? taxonomy : {});
@@ -71,9 +71,10 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
             };
         }
     });
-    if (leaderboard) {
-        node('nav-tabs').listeners.click({ target: { closest: () => ({ dataset: { view: 'leaderboard' } }) } });
-    }
+    const open = view => node('nav-tabs').listeners.click({
+        target: { closest: () => ({ dataset: { view } }) }
+    });
+    if (tab) open(tab);
     for (const value of edits) {
         input.value = value;
         input.listeners.input({ target: input });
@@ -98,10 +99,11 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
         if (!ime.duringLoad) endComposition();
     }
     if (slow) flush();
+    if (navigateAfter) open(navigateAfter);
     assert.deepEqual(queries, []);
     finish(ok(lite));
     await loaded;
-    if (leaderboard && !edits.length) {
+    if (tab === 'leaderboard' && !edits.length) {
         assert.equal(hidden.has('featured-section'), true);
         assert.equal(hidden.has('leaderboard-section'), false);
         assert.match(node('leaderboard-list').innerHTML, /Starter/);
@@ -122,15 +124,28 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     flush();
     const shouldSearch = edits.length > 0 || new URLSearchParams(url).get('q');
     assert.deepEqual(queries, shouldSearch && expected.trim() ? [expected.trim().toLowerCase()] : []);
+    if (tab || navigateAfter) {
+        const view = navigateAfter || tab;
+        assert.equal(hidden.has(view + '-section'), Boolean(expected.trim()),
+            'the latest tab click or query should control the visible section');
+        if (expected.trim()) assert.equal(hidden.has('search-results'), false);
+    }
     assert.equal(requests.length, expand ? 7 : 6);
     if (expand) assert.equal(requests[6], 'search-index.json');
 }
 
 (async () => {
     const url = '?q=stale';
-    await check({ url: '', leaderboard: true, expected: '' });
-    await check({ url, leaderboard: true, expected: '' });
-    await check({ url, leaderboard: true, edits: ['Review'], slow: true, expected: 'Review' });
+    await check({ url: '', tab: 'leaderboard', expected: '' });
+    await check({ url, tab: 'leaderboard', expected: '' });
+    await check({ url, tab: 'leaderboard', edits: ['Review'], slow: true, expected: 'Review' });
+    for (const tab of ['plugins', 'favorites', 'featured']) {
+        // The selected tab wins over a deep-link default and older submissions.
+        await check({ url, tab, edits: ['Sample'], slow: true, expected: 'Sample' });
+        await check({ url, tab, edits: ['Sample'], enter: true, expected: 'Sample', expand: true });
+        await check({ url, tab, expected: '' });
+        await check({ url, edits: ['Sample'], enter: true, navigateAfter: tab, expected: '' });
+    }
     const row = { code: 'oth', count: 1 };
     const link = { url: '?q=Sample', expected: 'Sample' };
     await check({ ...link, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });

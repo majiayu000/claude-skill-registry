@@ -445,22 +445,23 @@ async function init() {
             showFavorites();
         } else if (state.currentView === 'plugins') {
             showPlugins();
+        } else if (state.currentView === 'leaderboard') {
+            void showLeaderboard();
         } else {
-            if (state.currentView === 'leaderboard') void showLeaderboard();
-            else showFeatured();
-            // Treat ?q= as a default, not permission to replace a restored value
-            // or text the visitor has edited (including an intentional clear).
-            const initialQuery = new URLSearchParams(globalThis.location?.search || '').get('q');
-            const input = elements.searchInput;
-            if (state.currentView !== 'leaderboard' && state.startupInput === 'untouched' && initialQuery) {
-                if (!input.value) input.value = initialQuery;
-                search(input.value);
-            } else if (['elapsed', 'submitted'].includes(state.startupInput) && input.value) {
-                runInputSearch(input.value, state.startupInput === 'submitted');
-            } else if (state.currentView === 'search' && hasActiveFilters()) {
-                // Apply any Stars or Tags choices made while the index was loading.
-                runFilterSearch();
-            }
+            showFeatured();
+        }
+
+        // A tab click dismisses the linked default. Typing or submitting
+        // afterwards still requests a search, whichever tab was selected.
+        const input = elements.searchInput;
+        const initialQuery = new URLSearchParams(globalThis.location?.search || '').get('q');
+        if (['elapsed', 'submitted'].includes(state.startupInput) && input.value) {
+            runInputSearch(input.value, state.startupInput === 'submitted');
+        } else if (state.startupInput === 'untouched' && initialQuery) {
+            if (!input.value) input.value = initialQuery;
+            search(input.value);
+        } else if (state.currentView === 'search' && hasActiveFilters()) {
+            runFilterSearch();
         }
 
         const statsTab = document.getElementById('stats-tab');
@@ -819,6 +820,7 @@ elements.navTabs.addEventListener('click', (e) => {
         searchAfterTyping.cancel?.();
         searchComposition = null;
         pausedSubmission = null;
+        if (!state.fuse) state.startupInput = 'navigated';
         const view = tab.dataset.view;
         switchView(view);
         elements.searchInput.value = '';

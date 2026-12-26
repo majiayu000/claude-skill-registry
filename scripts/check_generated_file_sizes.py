@@ -57,15 +57,15 @@ def is_ignored(path: Path) -> bool:
     return any(part in IGNORED_DIR_NAMES for part in path.parts)
 
 
-def iter_files(path: Path) -> list[Path]:
+def iter_files(path: Path, root: Path) -> list[Path]:
     if not path.exists():
         return []
     if path.is_file():
-        return [] if is_ignored(path) else [path]
+        return [] if is_ignored(path.relative_to(root)) else [path]
 
     files: list[Path] = []
     for child in path.rglob("*"):
-        if is_ignored(child):
+        if is_ignored(child.relative_to(root)):
             continue
         if child.is_file():
             files.append(child)
@@ -89,14 +89,15 @@ def scan_generated_files(
     if warn_bytes >= fail_bytes:
         raise ValueError("warn threshold must be lower than fail threshold")
 
+    root = root.resolve()
     records: list[FileSizeRecord] = []
     for include in includes:
         include_path = (root / include).resolve()
-        for file_path in iter_files(include_path):
+        for file_path in iter_files(include_path, root):
             size_bytes = file_path.stat().st_size
             records.append(
                 FileSizeRecord(
-                    path=file_path.relative_to(root.resolve()),
+                    path=file_path.relative_to(root),
                     size_bytes=size_bytes,
                     status=classify_size(size_bytes, warn_bytes, fail_bytes),
                 )

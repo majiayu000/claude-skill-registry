@@ -799,33 +799,31 @@ def test_meta_description_keeps_complete_first_sentence_before_install_text():
     )
 
 
-def test_sitemap_lastmod_uses_history_then_scan_date(tmp_path):
+def test_sitemap_lastmod_tracks_content_changes_not_repeat_checks(tmp_path):
     record = skill("pdf")
+    record["security_scan"]["scanned_at"] = "2026-12-26T03:00:00Z"
     history = {record["id"]: [
-        history_entry("pinned", "2026-10-17T00:00:00+00:00", "2026-10-19T00:00:00+00:00"),
-        history_entry("upstream_changed", "not-a-date", "2026-13-40T00:00:00+00:00"),
+        history_entry("pinned", "2026-10-17T00:00:00Z", "2026-10-19T00:00:00Z"),
+        history_entry("upstream_changed", "2026-11-02T00:00:00Z", "2026-12-26T00:00:00Z"),
     ]}
     build_static_skill_pages([record], tmp_path, content_history=history)
     sitemap = ElementTree.parse(tmp_path / "sitemap.xml")
-    namespace = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    by_loc = {
-        node.find("sm:loc", namespace).text: node.find("sm:lastmod", namespace)
-        for node in sitemap.findall("sm:url", namespace)
-    }
-    slug = skill_page_slug(record)
-    assert by_loc[f"{PUBLIC_SITE}skills/{slug}/"].text == "2026-10-19"
-    assert by_loc[f"{PUBLIC_SITE}skills/category/development/"].text == "2026-10-19"
+    by_loc = {node.findtext("{*}loc"): node.findtext("{*}lastmod") for node in sitemap.getroot()}
+    assert by_loc[f"{PUBLIC_SITE}skills/{skill_page_slug(record)}/"] == "2026-11-02"
+    assert by_loc[f"{PUBLIC_SITE}skills/category/development/"] == "2026-11-02"
     assert by_loc[PUBLIC_SITE] is None
 
-    scan_only = skill("scan-only")
-    build_static_skill_pages([scan_only], tmp_path)
+
+@pytest.mark.parametrize("history", [
+    [],
+    [history_entry("pinned", "not-a-date", "2026-12-26")],
+    [history_entry("pinned", "2026-13-40", "2026-12-26")],
+])
+def test_sitemap_omits_lastmod_without_a_known_change(tmp_path, history):
+    record = skill("scan-only")
+    build_static_skill_pages([record], tmp_path, content_history={record["id"]: history})
     sitemap = ElementTree.parse(tmp_path / "sitemap.xml")
-    by_loc = {
-        node.find("sm:loc", namespace).text: node.find("sm:lastmod", namespace).text
-        for node in sitemap.findall("sm:url", namespace)
-        if node.find("sm:lastmod", namespace) is not None
-    }
-    assert by_loc[f"{PUBLIC_SITE}skills/{skill_page_slug(scan_only)}/"] == "2026-10-15"
+    assert sitemap.find(".//{*}lastmod") is None
 
 
 def test_archive_readme_links_category_hub_and_guide_pages(tmp_path):

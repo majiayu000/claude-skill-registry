@@ -354,13 +354,9 @@ def _iso_day(value: Any) -> str | None:
     return day
 
 
-def _page_lastmod(record: dict[str, Any], history: list[dict[str, Any]] | None) -> str | None:
-    """Latest calendar day from content history, otherwise the registry scan day."""
-    days = [day for entry in history or [] for day in (_iso_day(entry.get("last_seen")), _iso_day(entry.get("first_seen"))) if day]
-    scanned = _iso_day((record.get("security_scan") or {}).get("scanned_at") if isinstance(record.get("security_scan"), dict) else None)
-    if scanned:
-        days.append(scanned)
-    return max(days) if days else None
+def _page_lastmod(history: list[dict[str, Any]] | None) -> str | None:
+    """Each history period starts with a content or pin change. Rechecks only extend it."""
+    return _iso_day(history[-1].get("first_seen")) if history else None
 
 
 def _json_script(payload: dict[str, Any]) -> str:
@@ -816,7 +812,7 @@ def _write_pages(
         pin = _current_install_pin(record, pin, archive_source)
         history = (content_history or {}).get(str(record.get("id") or ""))
         history_count += bool(history)
-        lastmods[slug] = _page_lastmod(record, history if isinstance(history, list) else None)
+        lastmods[slug] = _page_lastmod(history if isinstance(history, list) else None)
         (detail_dir / "index.html").write_text(_render_detail_page(record, slug, related, pin, history if isinstance(history, list) else None), encoding="utf-8")
         if pin and pin.get("status") == "pinned":
             index_path = detail_dir / WELL_KNOWN_DIR / "index.json"

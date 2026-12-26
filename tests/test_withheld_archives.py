@@ -3,7 +3,12 @@
 import asyncio
 import json
 import sys
+import time
+import urllib.error
+import urllib.request
+from io import BytesIO
 from pathlib import Path
+from unittest.mock import Mock
 
 import pytest
 
@@ -212,6 +217,44 @@ def test_refresh_applies_upstream_license_and_current_file(tmp_path):
     withheld_archives.main(["--skills-dir", str(tmp_path), "--apply"])
     assert (current / "SKILL.md").exists() and (older / "SKILL.md").exists()
     assert [p.name for p in bundled.iterdir()] == ["metadata.json"]
+
+
+def test_overloaded_raw_host_uses_same_ref_and_path_on_contents_api(monkeypatch):
+    url = "https://raw.githubusercontent.com/anthropics/skills/release%2Fone/a%20b/LICENSE"
+    busy = urllib.error.HTTPError(url, 503, "Backend.max_conn reached", {}, None)
+    request = Mock(side_effect=[busy, busy, BytesIO(b"license")])
+    delays = []
+    monkeypatch.setenv("GITHUB_TOKEN", "test-only")
+    monkeypatch.setattr(urllib.request, "urlopen", request)
+    monkeypatch.setattr(time, "sleep", delays.append)
+    assert refresh_official_licenses.fetch_raw(url) == "license"
+    assert delays == [1, 2]
+    first, second, alternate = [call.args[0] for call in request.call_args_list]
+    for raw in (first, second):
+        assert raw.full_url == url
+        assert not raw.has_header("Authorization")
+    assert alternate.full_url == "https://api.github.com/repos/anthropics/skills/contents/a%20b/LICENSE?ref=release%2Fone"
+    assert alternate.get_header("Accept") == "application/vnd.github.raw+json"
+    assert alternate.get_header("Authorization") == "Bearer test-only"
+    assert "Authorization" not in alternate.headers
+
+
+@pytest.mark.parametrize("statuses", [(403,), (404,), (503, 503, 403), (503, 503, 404), (503, 503, 503)])
+def test_license_fetch_preserves_failure_and_missing_file_semantics(monkeypatch, statuses):
+    url = "https://raw.githubusercontent.com/example/repo/main/LICENSE"
+    errors = [urllib.error.HTTPError(url, code, "failed", {}, None) for code in statuses]
+    request = Mock(side_effect=errors)
+    monkeypatch.delenv("GITHUB_TOKEN", raising=False)
+    monkeypatch.setattr(urllib.request, "urlopen", request)
+    monkeypatch.setattr(time, "sleep", lambda delay: None)
+    if statuses[-1] == 404:
+        assert refresh_official_licenses.fetch_raw(url) is None
+    else:
+        with pytest.raises(urllib.error.HTTPError) as error:
+            refresh_official_licenses.fetch_raw(url)
+        assert error.value.code == statuses[-1]
+    assert request.call_count == len(statuses)
+    assert not request.call_args.args[0].has_header("Authorization")
 
 
 def test_refresh_dry_run_writes_nothing_and_cli_fails_on_fetch_errors(tmp_path, monkeypatch, capsys):

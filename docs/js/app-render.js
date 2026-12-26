@@ -481,31 +481,43 @@ function favoriteLabel(name, install) {
     return escapeHtml(`Favorite ${title}`);
 }
 
-// Toggle favorite
+// Keep failed writes as per-path edits; a later retry may also find changes
+// saved in a different tab. Startup storage denial stays session-only.
+const pendingFavoriteChanges = new Map();
+
 function toggleFavorite(event, install) {
     event.stopPropagation();
     install = install || event.currentTarget.getAttribute('data-install');
 
     if (typeof install !== 'string' || !install.trim()) return;
-    const index = state.favorites.indexOf(install);
-    if (index > -1) {
-        state.favorites.splice(index, 1);
-    } else {
-        state.favorites.push(install);
-    }
+    // The clicked heart expresses the action shown in this tab. Do not
+    // invert another tab's newer stored value for the same path.
+    const desired = !state.favorites.includes(install);
+    let favorites = new Set(state.favorites);
+    if (desired) favorites.add(install);
+    else favorites.delete(install);
 
     if (!state.favoritesSessionOnly) {
-        try {
-            localStorage.setItem('skillFavorites', JSON.stringify(state.favorites));
-        } catch {
-            // Keep the in-memory list and update the UI even if storage is full.
+        pendingFavoriteChanges.set(install, desired);
+        const stored = readFavorites();
+        if (stored !== null) {
+            favorites = new Set(stored);
+            for (const [path, wanted] of pendingFavoriteChanges) {
+                if (wanted) favorites.add(path);
+                else favorites.delete(path);
+            }
+            try {
+                localStorage.setItem('skillFavorites', JSON.stringify([...favorites]));
+                pendingFavoriteChanges.clear();
+            } catch {
+                // Still show the merged list and keep pending edits for the next click.
+            }
         }
     }
+    state.favorites = [...favorites];
 
-    // The detail dialog covers existing cards without rerendering them on close.
-    // Match the stored path directly, never interpolate it into a CSS selector.
-    const isFavorite = state.favorites.includes(install);
-    const updateButton = button => {
+    // Refresh covered cards too: another tab may have changed a different path.
+    const updateButton = (button, isFavorite) => {
         button.classList.toggle('active', isFavorite);
         button.title = isFavorite ? 'Remove from favorites' : 'Add to favorites';
         // Unresolved rows remain remove-only buttons with their own action label.
@@ -514,11 +526,9 @@ function toggleFavorite(event, install) {
             button.setAttribute('aria-pressed', String(isFavorite));
         }
     };
-    updateButton(event.currentTarget);
+    updateButton(event.currentTarget, desired);
     for (const button of document.querySelectorAll('.favorite-btn[data-install]')) {
-        if (button !== event.currentTarget && button.getAttribute('data-install') === install) {
-            updateButton(button);
-        }
+        if (button !== event.currentTarget) updateButton(button, favorites.has(button.getAttribute('data-install')));
     }
 
     // Rerendering removes the focused heart. Follow its old position only

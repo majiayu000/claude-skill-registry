@@ -288,7 +288,9 @@ async function checkDetailTriggers() {
     assert(favorites.innerHTML.includes('Indexed entry'), 'the index takes precedence');
     assert(favorites.innerHTML.includes('not in the current catalog'));
     assert(!favorites.innerHTML.includes('Search all'));
-    let persisted;
+    // The manually seeded in-memory list represents this storage snapshot.
+    let persisted = Array.from(saved.favorites);
+    context.localStorage.getItem = key => key === 'skillFavorites' ? JSON.stringify(persisted) : null;
     context.localStorage.setItem = (key, value) => { persisted = JSON.parse(value); };
     const button = element();
     button.getAttribute = () => missing;

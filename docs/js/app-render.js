@@ -148,11 +148,11 @@ function showStats() {
         ? 'Repositories in highlights' : 'Repositories';
     if (chartTitle) chartTitle.textContent = highlightsOnly && !hasRepositoryRanking()
         ? 'Top repositories in highlights' : 'Top repositories';
-    const categoryCount = state.categories.length || readNumericStat('categories', 0);
+    const categoryCount = state.categories.length || readNumericStat('categories', state.categoryIndexAvailable ? 0 : null);
 
     document.getElementById('stat-total').textContent = totalSkills === null ? '—' : totalSkills.toLocaleString();
     document.getElementById('stat-repos').textContent = uniqueRepos.toLocaleString();
-    document.getElementById('stat-categories').textContent = categoryCount;
+    document.getElementById('stat-categories').textContent = categoryCount ?? '—';
 
     renderCategoryChart();
     renderReposChart();

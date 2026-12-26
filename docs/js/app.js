@@ -86,6 +86,7 @@ let state = {
     plugins: [],
     pluginStatus: 'loading',
     categories: [],
+    categoryIndexAvailable: false,
     stats: {},
     results: [],
     displayedCount: 0,
@@ -396,16 +397,37 @@ function setFeaturedSkills(payload) {
         (payload.count !== undefined && payload.count !== rows.length);
 }
 
+function applyCategoryIndex(categoriesData) {
+    // Navigation is optional. Reject partial breakdowns without blocking search.
+    const categories = categoriesData?.categories;
+    const usable = Array.isArray(categories) && categories.every(category =>
+        typeof category?.code === 'string' && category.code.trim() &&
+        Number.isSafeInteger(category.count) && category.count >= 0) &&
+        new Set(categories.map(category => category.code)).size === categories.length;
+    state.categories = usable ? categories : [];
+    state.categoryIndexAvailable = usable;
+    for (const select of [elements.categoryFilter, elements.leaderboardCategory]) {
+        select.disabled = !usable;
+        if (!usable && select.options?.[0]) select.options[0].textContent = 'All Categories (filter unavailable)';
+    }
+    populateCategoryFilter();
+    populateLeaderboardCategoryFilter();
+    updateHeroStats();
+    if (state.currentView === 'stats') showStats();
+}
+
 async function init() {
     elements.sourceFilter.disabled = true;
+    elements.categoryFilter.disabled = true;
+    elements.leaderboardCategory.disabled = true;
     try {
         // The optional catalog must not hold up search when its response stalls.
         void loadPluginCatalog();
-        const [rawIndex, taxonomyData, featuredData, categoriesData, statsData] = await Promise.all([
+        const categoryIndex = fetchJson(CONFIG.CATEGORIES_URL).catch(() => null);
+        const [rawIndex, taxonomyData, featuredData, statsData] = await Promise.all([
             fetchJson(CONFIG.INDEX_URL),
             fetchJson(CONFIG.TAXONOMY_URL),
             fetchJson(CONFIG.FEATURED_URL).catch(() => null),
-            fetchJson(CONFIG.CATEGORIES_URL).catch(() => null),
             fetchJson(CONFIG.STATS_URL).catch(() => ({}))
         ]);
 
@@ -414,21 +436,6 @@ async function init() {
         state.index = normalizeSearchIndex(rawIndex);
         state.taxonomy = taxonomyData;
         setFeaturedSkills(featuredData);
-        // Category navigation is optional. Do not leave a working search index
-        // behind a fatal loading message, or show a partial category breakdown.
-        const categories = categoriesData?.categories;
-        const usable = Array.isArray(categories) && categories.every(category =>
-            typeof category?.code === 'string' && category.code.trim() &&
-            Number.isSafeInteger(category.count) && category.count >= 0) &&
-            new Set(categories.map(category => category.code)).size === categories.length;
-        state.categories = usable ? categories : [];
-        if (!usable) {
-            for (const select of [elements.categoryFilter, elements.leaderboardCategory]) {
-                select.disabled = true;
-                const all = select.options?.[0];
-                if (all) all.textContent = 'All Categories (filter unavailable)';
-            }
-        }
         state.stats = statsData || {};
         configureSourceFilter(state.stats);
 
@@ -438,8 +445,8 @@ async function init() {
         updateHeroStats();
         elements.lastUpdated.textContent = `Updated: ${state.index.v}`;
 
-        populateCategoryFilter();
-        populateLeaderboardCategoryFilter();
+        // Labels depend on the taxonomy, but search does not need navigation.
+        void categoryIndex.then(applyCategoryIndex);
 
         if (state.currentView === 'favorites') {
             showFavorites();

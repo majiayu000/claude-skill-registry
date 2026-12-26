@@ -26,7 +26,7 @@ const lite = {
 };
 
 async function check({ url, categoryIndex = ok({ categories: [] }), unavailable = false,
-    categoryCount = 0, tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
+    categoryCount = 0, delayCategory = false, viewBeforeCategory = '', tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     const hidden = new Set();
     function node(id) {
@@ -43,7 +43,7 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
         });
         return nodes.get(id);
     }
-    let finish, timer;
+    let finish, finishCategory, timer;
     function flush() { const fn = timer; timer = undefined; fn?.(); }
     const input = node('search-input');
     input.value = restored;
@@ -58,7 +58,9 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
         fetch: async url => {
             requests.push(url);
             if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
-            if (url === 'categories/index.json') return categoryIndex;
+            if (url === 'categories/index.json') {
+                return delayCategory ? new Promise(resolve => { finishCategory = resolve; }) : categoryIndex;
+            }
             if (tab === 'leaderboard' && url === 'featured.json') {
                 return ok({ count: 1, skills: [{ name: 'Starter', install: 'acme/starter', category: 'other', stars: 7 }] });
             }
@@ -102,7 +104,31 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     if (navigateAfter) open(navigateAfter);
     assert.deepEqual(queries, []);
     finish(ok(lite));
+    if (delayCategory) {
+        // Complete every other fetch, leaving only category navigation pending.
+        await new Promise(setImmediate);
+        assert(hidden.has('loading'), 'a stalled category index must not block first search');
+        assert.deepEqual(queries, ['sample']);
+        assert.match(node('search-results').innerHTML, /acme\/sample/);
+        for (const id of ['category-filter', 'leaderboard-category']) {
+            assert.equal(node(id).disabled, true);
+        }
+        if (viewBeforeCategory) {
+            open(viewBeforeCategory);
+            if (viewBeforeCategory === 'stats') assert.equal(node('stat-categories').textContent, '—');
+        }
+        finishCategory(categoryIndex);
+        await new Promise(setImmediate);
+    }
     await loaded;
+    if (viewBeforeCategory) {
+        assert(!hidden.has(viewBeforeCategory + '-section'));
+        assert(hidden.has('search-results'));
+        if (viewBeforeCategory === 'stats') {
+            assert.equal(String(node('stat-categories').textContent), String(categoryCount));
+            assert.match(node('category-chart').innerHTML, /Other/);
+        }
+    }
     if (tab === 'leaderboard' && !edits.length) {
         assert.equal(hidden.has('featured-section'), true);
         assert.equal(hidden.has('leaderboard-section'), false);
@@ -123,7 +149,7 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     if (edits.length && !slow && !enter) assert.deepEqual(queries, [], 'respect the typing delay');
     flush();
     const shouldSearch = edits.length > 0 || new URLSearchParams(url).get('q');
-    assert.deepEqual(queries, shouldSearch && expected.trim() ? [expected.trim().toLowerCase()] : []);
+    assert.deepEqual(queries, viewBeforeCategory ? ['sample'] : shouldSearch && expected.trim() ? [expected.trim().toLowerCase()] : []);
     if (tab || navigateAfter) {
         const view = navigateAfter || tab;
         assert.equal(hidden.has(view + '-section'), Boolean(expected.trim()),
@@ -149,6 +175,10 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     const row = { code: 'oth', count: 1 };
     const link = { url: '?q=Sample', expected: 'Sample' };
     await check({ ...link, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
+    await check({ ...link, delayCategory: true, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
+    await check({ ...link, delayCategory: true, viewBeforeCategory: 'stats', expected: '',
+        categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
+    await check({ ...link, delayCategory: true, categoryIndex: { ok: false, status: 503 }, unavailable: true });
     for (const categoryIndex of [
         ok(null), ok({ categories: {} }), ok({ categories: [row, null] }),
         ok({ categories: [row, { code: 'dev' }] }), ok({ categories: [row, row] }),

@@ -171,10 +171,28 @@ responses.set('search-index-lite.json', {
     firstPartPayload.updated_at = badTimestamp;
     await assert.rejects(loadCategoryLeaderboardSkills('dev'), /identity\/count mismatch/);
   }
-  firstPartPayload.updated_at = '2026-07-11T00:00:00Z';
-  state.categoryCache = {};
-  state.categoryCache = {};
   const categoryManifest = responses.get('categories/development/manifest.json');
+  for (const [content, publish, valid] of [
+    ['2026-02-30T12:00:00Z', '2026-03-02T12:00:00Z', false],
+    ['2026-02-01T00:00:00Z', '2026-02-29T00:00:00Z', false],
+    ['2026-07-10T24:00:00Z', '2026-07-11T00:00:00Z', false],
+    ['2024-02-29T23:59:59.999999Z', '2024-03-01T01:00:00+01:00', true],
+    ['2026-07-11T02:00:00.123457+02:00', '2026-07-11T00:00:00.123456Z', false],
+    ['2026-07-10T23:30:00.123455-00:30', '2026-07-11T00:00:00.123456Z', true],
+    ['2026-07-11T00:00:00.1Z', '2026-07-10T23:00:00.100000-01:00', true],
+    ['2026-07-11T00:00:00.1234569Z', '2026-07-11T00:00:00.123456Z', true],
+  ]) {
+    state.categoryCache = {};
+    firstPartPayload.updated_at = content;
+    categoryManifest.updated_at = publish;
+    if (valid) assert.strictEqual((await loadCategoryLeaderboardSkills('dev')).length, 60);
+    else {
+      await assert.rejects(loadCategoryLeaderboardSkills('dev'), /identity\/count mismatch/);
+      assert.strictEqual(state.categoryCache.dev, undefined);
+    }
+  }
+  categoryManifest.updated_at = firstPartPayload.updated_at = '2026-07-11T00:00:00Z';
+  state.categoryCache = {};
   delete categoryManifest.part_strategy;
   const invalidCategoryStart = requests.length;
   await assert.rejects(loadCategoryLeaderboardSkills('dev'), /shape mismatch/);

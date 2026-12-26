@@ -239,15 +239,24 @@ function validateCategoryPartEntry(entry, seenPaths) {
 // part's updated_at may be older than its manifest's publish time but never
 // newer. Matches content_timestamp_ok in scripts/check_artifact_api.py.
 function contentTimestampOk(contentAt, publishAt) {
-    const utc = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(\.\d+)?(Z|[+-]\d{2}:\d{2})$/;
-    if (typeof contentAt !== 'string' || typeof publishAt !== 'string' ||
-        !utc.test(contentAt) || !utc.test(publishAt)) {
-        return false;
+    function parse(value) {
+        if (typeof value !== 'string') return null;
+        const match = /^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})(?:\.(\d+))?(Z|[+-]\d{2}:\d{2})$/.exec(value);
+        if (!match) return null;
+        const [, wall, fraction = '', zone] = match;
+        const local = new Date(wall + 'Z');
+        // Reject normalized wall times (February 30, 24:00) before applying the offset.
+        if (wall.startsWith('0000-') || !Number.isFinite(local.getTime()) ||
+            local.toISOString().slice(0, 19) !== wall) return null;
+        const instant = Date.parse(wall + zone);
+        if (!Number.isFinite(instant)) return null;
+        // datetime.fromisoformat keeps six fractional digits; Date.parse keeps only three.
+        return [instant, fraction.slice(0, 6).padEnd(6, '0')];
     }
-    const contentTime = Date.parse(contentAt);
-    const publishTime = Date.parse(publishAt);
-    return Number.isFinite(contentTime) && Number.isFinite(publishTime) &&
-        contentTime <= publishTime;
+    const content = parse(contentAt);
+    const publish = parse(publishAt);
+    return content !== null && publish !== null &&
+        (content[0] < publish[0] || (content[0] === publish[0] && content[1] <= publish[1]));
 }
 
 function validateCategoryPartPayload(payload, entry, manifest, categoryCode) {

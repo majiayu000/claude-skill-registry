@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:44:18.430996Z",
-  "total_count": 1872,
+  "updated_at": "2026-12-26T12:53:41.952578Z",
+  "total_count": 1874,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11233,8 +11233,21 @@
       "repo": "taskade/skills",
       "branch": "main",
       "relative_path": "plugins/taskade/skills/taskade-launch-app/SKILL.md",
-      "commit_sha": "084b80616795efbfc5fa12cc6e378c64b6ada86c",
       "updated_at": "2026-12-23T06:44:08.380974Z"
+    },
+    "DattaDhebe/ape:skills/agent-prompt-engineer": {
+      "repo": "DattaDhebe/ape",
+      "branch": "main",
+      "relative_path": "skills/agent-prompt-engineer/SKILL.md",
+      "commit_sha": "27f8a07a7dd1c76cfc0bf84d5e9477b9c6a9ea6f",
+      "updated_at": "2026-12-26T12:53:29.956879Z"
+    },
+    "Orkas-AI/Orkas-VideoStudio:packages/skills/composition-design-review": {
+      "repo": "Orkas-AI/Orkas-VideoStudio",
+      "branch": "main",
+      "relative_path": "packages/skills/composition-design-review/SKILL.md",
+      "commit_sha": "3bedf938fa23e3cbaa62791accc55853d61dbf7e",
+      "updated_at": "2026-12-26T12:53:31.596334Z"
     }
   }
 }

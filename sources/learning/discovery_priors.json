@@ -1,7 +1,7 @@
 {
   "version": 1,
   "runs": 253,
-  "updated_at": "2026-12-25T06:08:11.834586Z",
+  "updated_at": "2026-12-26T12:53:41.961656Z",
   "repo_priors": {
     "shanraisshan/claude-code-best-practice": {
       "seen_runs": 206,
@@ -80610,9 +80610,9 @@
     },
     "correo940/Quiova:.agent/skills/wordpress-penetration-testing/SKILL.md": {
       "reason": "not_found",
-      "count": 20,
-      "last_seen_at": "2026-12-19T12:00:16.572495Z",
-      "cooldown_until": "2026-12-26T12:00:16.572495Z",
+      "count": 21,
+      "last_seen_at": "2026-12-26T12:53:27.408676Z",
+      "cooldown_until": "2027-01-02T12:53:27.408676Z",
       "repo": "correo940/Quiova",
       "path": ".agent/skills/wordpress-penetration-testing/SKILL.md"
     },
@@ -80714,9 +80714,9 @@
     },
     "Uniswap/ai-toolkit:packages/plugins/uniswap-builder/skills/viem-integration/SKILL.md": {
       "reason": "not_found",
-      "count": 8,
-      "last_seen_at": "2026-12-19T12:00:14.191319Z",
-      "cooldown_until": "2026-12-26T12:00:14.191319Z",
+      "count": 9,
+      "last_seen_at": "2026-12-26T12:53:26.214600Z",
+      "cooldown_until": "2027-01-02T12:53:26.214600Z",
       "repo": "Uniswap/ai-toolkit",
       "path": "packages/plugins/uniswap-builder/skills/viem-integration/SKILL.md"
     },
@@ -80842,9 +80842,9 @@
     },
     "syahiidkamil/Software-Engineer-AI-Agent-Atlas:external_information/claude-plugins-official/plugins/plugin-dev/skills/skill-development/SKILL.md": {
       "reason": "not_found",
-      "count": 3,
-      "last_seen_at": "2026-12-19T12:00:16.410415Z",
-      "cooldown_until": "2026-12-26T12:00:16.410415Z",
+      "count": 4,
+      "last_seen_at": "2026-12-26T12:53:26.669483Z",
+      "cooldown_until": "2027-01-02T12:53:26.669483Z",
       "repo": "syahiidkamil/Software-Engineer-AI-Agent-Atlas",
       "path": "external_information/claude-plugins-official/plugins/plugin-dev/skills/skill-development/SKILL.md"
     },
@@ -80858,25 +80858,25 @@
     },
     "vamseeachanta/workspace-hub:.claude/skills/tools/optimization/optimization-topology/SKILL.md": {
       "reason": "not_found",
-      "count": 2,
-      "last_seen_at": "2026-12-22T07:30:42.858253Z",
-      "cooldown_until": "2026-12-25T07:30:42.858253Z",
+      "count": 3,
+      "last_seen_at": "2026-12-26T12:53:26.245172Z",
+      "cooldown_until": "2027-01-02T12:53:26.245172Z",
       "repo": "vamseeachanta/workspace-hub",
       "path": ".claude/skills/tools/optimization/optimization-topology/SKILL.md"
     },
     "vamseeachanta/workspace-hub:.claude/skills/tools/optimization/optimization-benchmark/SKILL.md": {
       "reason": "not_found",
-      "count": 2,
-      "last_seen_at": "2026-12-22T07:30:42.885677Z",
-      "cooldown_until": "2026-12-25T07:30:42.885677Z",
+      "count": 3,
+      "last_seen_at": "2026-12-26T12:53:26.109300Z",
+      "cooldown_until": "2027-01-02T12:53:26.109300Z",
       "repo": "vamseeachanta/workspace-hub",
       "path": ".claude/skills/tools/optimization/optimization-benchmark/SKILL.md"
     },
     "ivannxbt/config:.codex/skills/better-auth-best-practices/SKILL.md": {
       "reason": "not_found",
-      "count": 1,
-      "last_seen_at": "2026-12-24T06:49:31.232922Z",
-      "cooldown_until": "2026-12-25T06:49:31.232922Z",
+      "count": 2,
+      "last_seen_at": "2026-12-26T12:53:26.029195Z",
+      "cooldown_until": "2026-12-29T12:53:26.029195Z",
       "repo": "ivannxbt/config",
       "path": ".codex/skills/better-auth-best-practices/SKILL.md"
     }

@@ -651,7 +651,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:b0ae91ae5404a7ccb2e0be274ced8e828f65e6e477e56f25193b1195c05259d2",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "manifest",
    "description": "Install and configure the Manifest observability plugin for your agents. Use when setting up telemetry, configuring API keys, or troubleshooting the plugin."
@@ -915,7 +915,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5dddb18187c7bbbcb91bcbed07eff1bf739ffa20b91668e09f89743c4255a230",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "05xri2nmntyss0dnqiu1skrz2qvje_bq9bspapkwmi4": {
    "status": "ambiguous",
@@ -980,7 +980,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:6f02101110dab50dfea97019b43d84d039d88543cdc362aaf52c3bbd51f3c670",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "0aculs69uwrxgvimo2xjkmxwlxiv8u7jpwjokoodjlo": {
    "status": "bundled_files",
@@ -1064,7 +1064,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a39c2d91f58cc61117dcb9304997985ac42425884ab1e217ba6c6111a69eda2b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "0dpo1cpaothlk4dkmcmcwumsgn6zbyc00deno1zwcew": {
    "status": "tree_truncated",
@@ -1090,7 +1090,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:ea474e5dc5fc63ad813fabf8292259e7ed4cf3fffa83aac660ecd53340e4f253",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "0drxjoll3dxeji-mmq_m4pyyzkwwegzlunruqvovng8": {
    "status": "bundled_files",
@@ -1156,8 +1156,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:6fa451943c116e4d8254e6bb6acab2d7d2c734a2401f8f115de3c952c1ddea08",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "0fgzrjp6q9wnonfbdmlh4jdpzl6va-jmyqifabl4iq4": {
    "status": "bundled_files",
@@ -1383,7 +1383,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:ef0bb88e26edbd25ccabc941568da59e773b5379780315e84f64ea459bec87f8",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "0q7iekxw_vv0oy-osnrye4cpah7otymcqa90eeye5ag": {
    "status": "ambiguous",
@@ -1518,8 +1518,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:838e89ee6b63537ba65b9b5dd6214334a5ab3af7cdc3569cf47a83c935b976a3",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "react",
    "description": "Expert in React development with modern patterns, hooks, and performance optimization"
   },
@@ -1537,7 +1537,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:bb902427db0c501db4187aafd3433eea67fa1071348cf07adcea2558ed49debb",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "0wiu9sx7zu9srssn8ftbnmn7bdcabe_pgasnbazagfi": {
    "status": "upstream_changed",
@@ -1689,7 +1689,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:85acd756fafee4b32ca6b44313ad57f75e6e48d26d85076e03330c4985efeca4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "11ehugv-t1ekkviskx9q7m46lgmp4ule0ka8mts9p2i": {
    "status": "upstream_changed",
@@ -1893,7 +1893,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:82fea79f46cc908d5e67402223c4e17c81f223dda6000954d04aaf504f212b0d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "1bqbfxpt8vzcoaoanyqckvcer733qjfrkzhuccgft1a": {
    "status": "pinned",
@@ -2048,8 +2048,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:0ab1b79cb977a1b5b03b247f9ef677acc76c3ee80d42904afb1b66838a19c481",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-animation",
    "description": "Keyframe, skeletal and morph-target animation, procedural motion and clip blending, on WebGL or with WebGPU and TSL. Use when animating objects, playing glTF animations, posing bones, driving morph targets, or mixing and crossfading clips."
   },
@@ -2174,7 +2174,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:bc5152f58681a49517e52135b4838d1f0cb31ec94ce38c67eb752785aa5f564a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "1jskrjqrbfb00-lzs_9jlufejnb-gffjcqhyjeiuubq": {
@@ -2289,7 +2289,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:f890e56e668624048eb752b0bb3f93332bbb941855221fce9f7c7327583c406f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "1ovkrd6lgtn9juewq0obmnfgdaftmo-dnob1idzsnb8": {
    "status": "pinned",
@@ -2354,8 +2354,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:3f85524525fd7c9cb8ebc98ec639b3ff991012b84e647064db3d12d64f27ca62",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "1r2d7zxjwll9hrzorckqrjk38_epn3fkhd33dzc7t1u": {
    "status": "ambiguous",
@@ -2411,7 +2411,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:47c4dcb907dc6ec15daa4bdf1855e9c96860ef1a558507bef0084d79c2d1c57c",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "1slzqi6bavsqn1wal9dpnacj3ze7ifkwmozo5bpspg8": {
    "status": "upstream_changed",
@@ -2476,7 +2476,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:d1500d1e3d9db1db4c72cd272861378d1b98b0b5a5a98e8a3fca5a45bc0c6b2e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "1vczcgyzt-p2zes5hz1w8lk4-ge3rtonum1loibowpi": {
    "status": "pinned",
@@ -2539,7 +2539,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:aacc61d874d6747c9c3dc07d9567cea59c8a5649575f0c62a998ee06dd00715d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-02",
    "description": "Test Application Platform Configuration"
@@ -2600,7 +2600,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1bcf7234170333fd6cbe994061e80b26952508c2f2e513313fd87ac693fd3b87",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "2-umjopygrdzvfw3ls5ooy6lcdjracshh4p44jp7fqi": {
    "status": "pinned",
@@ -2628,7 +2628,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:291e32076ca059db578832eede6ab35ae1b8b070efa46e42a30747f8154e0941",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "20uhqzwy6vur3hq2c4fcg3ac0igvdfh8rwyndkptqee": {
@@ -2679,7 +2679,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:4df24f75eca466b8d228622500c38df94e84da1aa1a6f08c4ee554021505906d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "25e1c_sq6j4fv_auxr9pbz8brv6yq0wgwb-zwnmupc8": {
    "status": "pinned",
@@ -3142,7 +3142,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:3e2970f41cdf955886ccfa3949ec9426d43de47c8312887d57734e5c638933c7",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "2m6lelik371dj7wxnn0rwanoa7l5t298ukdvrpyeiag": {
    "status": "ambiguous",
@@ -3180,7 +3180,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:43be842ce4c6a025c33375712cdc21347ec8209836a2b1596dae236c42257894",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "2nzkjtwgdxmhf6r2xr3wf-ckfmy6zaqgb6tmw2rfh2y": {
    "status": "ambiguous",
@@ -3423,8 +3423,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:bda92e92769f3180a0a86b9db83dbf578ca0ff57250fa92b2806b23af153f236",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "seo",
    "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\". Do NOT use for accessibility (use web-accessibility), performance (use core-web-vitals), or comprehensive site audits covering multiple areas (use web-quality-audit)."
   },
@@ -3468,7 +3468,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:cb6bb8548b124cf0f7926df4889760f69fadcae9fc34b7ef405220fe11ee7c39",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "2wznudlhlsr3fh3-b5dc2lp1kb-v6poocbqrhopqocw": {
    "status": "ambiguous",
@@ -3878,8 +3878,8 @@
    "repo": "stellakamikaze/arturo",
    "branch": "main",
    "digest": "sha256:d37e924caf07ae2b70d6d6ea595ffa47a3e9ad0ee28b71a86563f3cb1181cd9b",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "bb38096b46f56c5ab0148221cad6a32cbe798964"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "b1293ce86794434c840072b4ff2c59f60afe9b66"
   },
   "3lvjonnphyxrup2h6m5bszcgndegremrtgqgsoru9ai": {
    "status": "bundled_files",
@@ -3898,7 +3898,7 @@
    "repo": "shahinkarimov/claude-skills",
    "branch": "master",
    "digest": "sha256:4e9a0875e0c56f2fbe272402cdf95827b85f850353953fa20ec4641fbd21116d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "eabf4db2b55538bda05ff8b220c4ae14971bdf4e",
    "name": "power",
    "description": "High-end dark aesthetic with bold headings, monochromatic palette, and premium feel for premium brand experiences."
@@ -3910,7 +3910,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:060f50513003731e9c0e7f78e6a6a9b8cb178a74a2ec2a6ca75cdae804f0d564",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "ef588ab29148187a3843d23ebdb1ccafebcfcdb6",
    "name": "competitive-platform-analysis",
    "description": "Use when scoping a competitive landscape — identifying, categorising, and score-filtering a competitor set before any benchmarking begins. Decides who counts as a competitor, which tier they belong to, and which sources to mine. First step in the three-skill competitive pipeline; precedes benchmark-methodology."
@@ -4069,7 +4069,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:020e7392adbb000aaab4968ae9a803ca4bd97818ca35e9eebd3abc222766a48f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "3wk2uybcaizqwvpd3tj4nnooy5bkisxm0jasm6mv5cs": {
    "status": "pinned",
@@ -4423,7 +4423,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:16b5a5d81ec346628a3805893e3e780adcf84ac9ad47b2ca13206a8776986f54",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "4ck0vh-vv73jlpragmohy4p7d_yspd4qdlw_fwqz8ru": {
    "status": "pinned",
@@ -4560,7 +4560,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:04df4a236a6a9a2f8d99d2dd8c9a8cdc2b54e78cff8bca5396c5235b1a74d5e9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-06",
    "description": "Testing for Browser Cache Weaknesses"
@@ -4677,7 +4677,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:a83eda036414c88d6fe63d3f40dfc95e97e8f036295eb335a168f3c720c0502e",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-03",
    "description": "Testing for HTTP Verb Tampering"
@@ -4723,7 +4723,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:b378e2c3ba33c5e5d0456f15f5c2722718cc066bbe27aac5c269d1eb834ca802",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "blueprint",
    "description": "Turn a one-line objective into a step-by-step construction plan any coding agent can execute cold. Each step has a self-contained context brief — a fresh agent in a new session can pick up any step without reading prior steps."
@@ -4782,7 +4782,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:af0c6c98951d02cab64e904504a8ab97b815a461e99744134da0e7dd57189331",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "4rxmaqcmwdmmw8bd_gv0b0fqfwchkhix4qdqskqnlai": {
    "status": "bundled_files",
@@ -4886,7 +4886,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:6db81bfe0b932484b8b6136fa0b219086c0046f262287712dc3371e704b846bf",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-16",
    "description": "Testing for HTTP Incoming Requests"
@@ -5180,7 +5180,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:3c2aadcefaec89301503c955d383ef3dae329e0f8fac55a1be95c44d77b3e82f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "59fc74bzkifzfxzvn3wddcgvtsj9mhf-ox78crx8ife": {
    "status": "bundled_files",
@@ -5198,7 +5198,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:4ff404139d02174ca6151c3e0ee7f65b199fce7cf2afb16fe567709381ad390c",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "5agiwnafsxyf0nr39fxt7-zj4nawfv1tff0e-5jpyf8": {
    "status": "bundled_files",
@@ -5370,7 +5370,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:0fb2410c011862cdd6a094db9ccbc87ae2dd1a48684c4edd752e9bb12833edc4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "design-md",
    "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files"
@@ -5435,7 +5435,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:3fab0f09a4dfb7ecc54009308f5889f625aa3bdf3dc0fb14c020acad7a42ae92",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "5ip7pg_srwugwjripx3nyzpfchazt11sopvsijzy67g": {
    "status": "pinned",
@@ -5499,7 +5499,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:7bfabd0a87dd3abda4af572e913a84bd2470a876490799d3bf024e22a6870885",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "5jpz-bnanha4n9ncpjy4gscqj3-srgnfckoskhhn498": {
    "status": "bundled_files",
@@ -5563,7 +5563,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5017f078d779365a6f6b7326804270857475a24535f278eb1b1dc436ef5a343a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "5kpcnup0-zazmhuvznoqtflx0miclkz0jif0tz-h0mw": {
    "status": "upstream_changed",
@@ -5686,7 +5686,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:7908ee374ed9bef310bd7071a175d97e0428cec184cce3e36db9fe3ae8e77c52",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "5r-5sefnvihl6l4vthdmrvjzbz3-mbxdvd692numinw": {
    "status": "pinned",
@@ -5795,7 +5795,7 @@
    "repo": "iart-ai/kinetic-typography-skills",
    "branch": "main",
    "digest": "sha256:0e45dfdf8393137b61fcccf5c681c05dcde053076c5dd61f7b6ca0765290f77e",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "d87bc83a5f143e6277738d6745b238aae408751d"
   },
   "5ui1y_nqhhzad85a6aekyx7lrkapc0-ptft6zbx9kfq": {
@@ -5912,7 +5912,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:09bc1b382bc94670b8d4724fc8a204b0170121ebd1a5e091a0cc46a18787967e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "6-xzcdkssozm7hknd2wodg0wvv5e7crrj2odrgy6hfc": {
    "status": "pinned",
@@ -5995,7 +5995,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:46333c7e4fb2d41ce672a18d1ec31cb6feabdb9efd29fd370c2672ca17e3117e",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "fal-audio",
    "description": "Text-to-speech and speech-to-text using fal.ai audio models"
@@ -6006,7 +6006,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:d513fbf10bff343c9d641145e06876edb5f924fca0de4878ce685d3518b41010",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "64ewsjbgxqputgmar8-nuti8fxdaonhlt2knqwf77r4": {
    "status": "upstream_unavailable",
@@ -6280,7 +6280,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:8ad3f55669b7c5e8bbf1c70111259f2782fc26ec39826b011d51799de08b9da5",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "6juyfeo1bqrowuk87sidi3xonnrujlqymugtirztqq8": {
    "status": "ambiguous",
@@ -6372,8 +6372,8 @@
    "repo": "github/awesome-copilot",
    "branch": "main",
    "digest": "sha256:2087521d62e0f99d15db3a73389d0d8bcdf45b4913f3fcfc7ef2657eae6df4de",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74"
   },
   "6nyufg29vm1cxiqmtwa33o9xhwauafpk_zzsccofb-e": {
    "status": "pinned",
@@ -6412,7 +6412,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:b7ba1e35a97965e00c788b34e89b5153ed57caa5f5c54fb5b74eaae3b8958120",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "python-pro",
    "description": "Master Python 3.12+ with modern features, async programming, performance optimization, and production-ready practices. Expert in the latest Python ecosystem including uv, ruff, pydantic, and FastAPI."
@@ -6572,8 +6572,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:e874d7bde2f55a5f0687c938ea9d3c1f210a73ff948d58ba3ee0e08631587702",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "6unopvhbec5rsubhjwzwa78bpwjuuou00wknsgi7kxi": {
    "status": "upstream_changed",
@@ -7073,7 +7073,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:02f7480c64238595ad94b340c6fcefa1d4050dc3c562ea96de3a7be29a7b0f7a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "7jz7opcgrnhpwvjgtug86pal0tcdji77j-133j-k9ls": {
    "status": "bundled_files",
@@ -7364,7 +7364,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:ede9e57acfac8fbd0698b3077b541158919db6439e9fbfe0f0ddc661463dd672",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-06",
    "description": "Test Circumvention of Work Flows"
@@ -7586,8 +7586,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:4ddd01713b7ef3c3fb669fd3bb9a720641ee8db8b9ac327c35d6be3548a7f777",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "83jfvv7wmmm229eqx39eykjfaycpxmiyxdjtimk6mxc": {
    "status": "bundled_files",
@@ -7623,7 +7623,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1d053ab76ccaa06eb38546c73fedbab9ea1d293a3a0c4dc74d1a4d4db09dadb0",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "89yt0n0w2jle51vbfxtembf0h9t0oytrlnyzepfcvhw": {
    "status": "ambiguous",
@@ -8202,7 +8202,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:d69e917a7c84405a18b40bd6e41d5fae9aba966db903171028f86bb5c25f6f94",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "8qjx_tgn1jn4nkangrnmm0itbjz_wtk1va8eawnmsck": {
    "status": "ambiguous",
@@ -8335,8 +8335,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:bfb1e260e56fb11611bfac94236e7ebf79433e3350012ecce2379eef0af25af8",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "8vymj0map8dtwwif2l5muuqrawdhz4m7hl81cmi59vu": {
    "status": "ambiguous",
@@ -8368,7 +8368,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:2f9d43ae65766a9715112e3b56cb83fb9c12e4e8b6356c0c4c22131c6cfa536f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "8xhcatepn4gbmermknuabpiusudoq9qh228ykjqy0te": {
    "status": "pinned",
@@ -8434,7 +8434,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a4f87239ccb9d0b9ca53117c4afa16fbb378f1308001f75a8257485cbf654407",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "8zxpvjvi6j1nv72jvxppyhhbcj3rwsye6ppr2rtwnji": {
    "status": "ambiguous",
@@ -8673,7 +8673,7 @@
    "repo": "sinhoneyy/master-skills",
    "branch": "master",
    "digest": "sha256:f4faf08c2042a5ec0649b4a3e75a6941ff9d3704beb53231e248ea0119c5ea0e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "9au3kmklisq5qruos1rxyf20ueum4dapzei8vmifsvw": {
    "status": "bundled_files",
@@ -9178,7 +9178,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:fbb93459b2a0cd2170f637f95a850cf5049ea8300ee0b9921d3299ac28a8a8d1",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "9rmroezwuxoalrrdyijbt98lr5zj-yfmryiwzna5nps": {
@@ -9234,7 +9234,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:0d50ff0f389609d2394ea42192337f856907da21b23155efd8cc5c24a52dab80",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-01",
    "description": "Testing for Session Management Schema"
@@ -9497,7 +9497,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:7748a9413e22566316893d882596b5c2a321e9e03de93e6097c59a003e899a24",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "_afkmvz2s0mm7fr6p9mos977cgyttedbxjgxyqeq7ey": {
    "status": "pinned",
@@ -9547,7 +9547,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:b7efae1dd84de6f644daeac4e6f2f6a7f281b5edf68bb864fb79bb36cd3c4195",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "_bw78lgtevnzgbnacrxjwna-ddywwcfpxoelhvka9vw": {
    "status": "tree_truncated",
@@ -9803,8 +9803,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:199016bec3b44bc6a7507b111b6028f6550cc852cd54c7d0df789f15d6f814c4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "_nbtl16ycrbcvuxkljx_jk8t7rlk3ujbc9bzs2naabc": {
    "status": "ambiguous",
@@ -9861,8 +9861,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:9395aabae64891ebdac5f31d17c83b9d47546dc0c9b22654c7b89e9b04da7cf6",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "_qjrcceikn8vsqc-dieosokxwoh684riijitxqyvgce": {
    "status": "ambiguous",
@@ -9914,7 +9914,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:53017f862c526df6080210a1a00e6678c2cd5382b5d1a51026bf3b0bde7f7ed2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "_tmgu-q2ka4_8mmdire8qzdyulhtss8xkby4r1e2wzy": {
    "status": "pinned",
@@ -10300,8 +10300,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:8dc55ed6cc348abaad60851ae9f3f5ebcc6e3027dd7f7a55acc1832c73f11bca",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-shaders",
    "description": "Custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks, extending built-in materials, instanced attributes, plus the same effects as node materials with TSL on WebGPU. Use when writing a shader, a custom material or effect, moving vertices in a shader, or porting GLSL to TSL."
   },
@@ -10326,7 +10326,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:fc1f8c8001abe24c06fb64d2773e9c3296a6bd964d528db4abb766029eb317c5",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "aa0ev9zgzo7kvqlemoz1moxthqlralo1fpyaev4l7gy": {
    "status": "bundled_files",
@@ -10405,7 +10405,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:08664c3698f89116a4b04d12f699f95cff1aadb725da353b7f24f8ad73b02003",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "find-bugs",
    "description": "Find bugs, security vulnerabilities, and code quality issues in local branch changes. Use when asked to review changes, find bugs, security review, or audit code on the current branch."
@@ -10450,7 +10450,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:338abf29a7a4f0153ab9d8abf225848917f5eb060824a4f03ddf4764f41b396b",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "pr-writer",
    "description": "ALWAYS use this skill when creating or updating pull requests — never create or edit a PR directly without it. Follows Sentry conventions for PR titles, descriptions, and issue references. Trigger on any create PR, open PR, submit PR, make PR,..."
@@ -10481,7 +10481,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:15d52359bc4befe8ddac99c651cae61ee299fc0cd070466cb6ab28d7fb3ce54b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "acjsooeupnteny6c0usz5o2nuekqrjfo3wzppdlmpk4": {
    "status": "pinned",
@@ -10529,7 +10529,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5e19c630e98f5f339369db11e4c7234b117b6bb6a73143f724dc79168e96a49e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ad0jq047afm-nmesq1rk3bvyh-vaempbocadg2oyxxg": {
    "status": "upstream_unavailable",
@@ -10691,8 +10691,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:149a1f2722308662d19b4d383a13c6855cf624ffccc83f45d416c663221312ad",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "ag9pdsmkdoxg3kuyzhkasm4fiujpdjztduxlqxglgcc": {
    "status": "pinned",
@@ -10731,7 +10731,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:74bfd6da68618365a5e3ba40e0732e0f7419651841aadbc7e6c860175937413f",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "vizcom",
    "description": "AI-powered product design tool for transforming sketches into full-fidelity 3D renders."
@@ -10840,7 +10840,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:ead247f623212ca1560486d863a2d0a8c0555d8d20b975d55053eeb4ed043d37",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ahxujrey2eory7xfasagl8ho3lf9-m7mweiswzmd_1m": {
    "status": "bundled_files",
@@ -11054,8 +11054,8 @@
    "repo": "sebastianmkk/ARTIFEX",
    "branch": "main",
    "digest": "sha256:02c8452479461bd17f04ec3bc04ab61d7ed8ee9dd3dd830726ce5aeb2789f14a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "9bc9d4885e35faad69d2cf14091c7d8651e3073b"
   },
   "ale87nvdgrtalhrb4-dau-alrz7gnlrrcderr_5odki": {
    "status": "pinned",
@@ -11203,7 +11203,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:06b370a191887967c557dfda7aeadf5e35c3024f93314935b781c212956c31ad",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "aopr1xo-828hrprdvvzbeqghpwfus7pvwy1wu9t1vkw": {
    "status": "upstream_changed",
@@ -11674,7 +11674,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:5b0eecd54dcbfb352d46a69a9f42882073e5d9bc86326ea4dcf62bd4375b69a2",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "seo-audit",
    "description": "Diagnose and audit SEO issues affecting crawlability, indexation, rankings, and organic performance."
@@ -11693,7 +11693,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5cc141c785c8b6116f0d414239658dbfdee2d0f59687bdf1cd7e64c1e83dcd27",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ay7w2igtdgfqmtnp9fkyiyyko2bdep6lpzleecb_96m": {
    "status": "bundled_files",
@@ -11791,7 +11791,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:00f1246a7f59b6ec11ca119687ccc3ff384547f40d44f2140f557ac3ddd01b35",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "b-dy1omlbqckvtwfz2yba0-djvidq8_cxzaajqed0oi": {
    "status": "bundled_files",
@@ -11822,7 +11822,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:746b98e03e7c7f76f4f3aa8557cb25e693a8ece3e800080216fc394b685b00df",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "b0nxbays6fpa2tjt8xaleqy4j69xwp0iefqyexz85wu": {
@@ -11848,7 +11848,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:3c8d3a5880d5ce5ec739e4f8af749ac7c231e61ec2754e4366b220a85ad4f8ee",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "b1k4pkdy4lgmf1mst8p3kqoco6zzfff83_d8ucsrfzi": {
@@ -12310,7 +12310,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:87351be1779ec4f02c72543afc620ce1543865cfceaaf857d7488302eb5f0d45",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "bduobcqvnt7mmkn87aelpikw3bwd31hkifret8hucqk": {
    "status": "upstream_changed",
@@ -12411,7 +12411,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:9f3f7dd857e3064b92c47ed55eb689bbad46e586c422beb39ad82fa922cf22f3",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "bfmurs-zsf6hfvgvgnuc2s4zm1nann33dzaw8szqjko": {
    "status": "invalid_frontmatter",
@@ -12665,7 +12665,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:4522e2f516a4b43a466f13113dbd15747a10acee6baae9c324df392884b1f071",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "bk5kqqkhjhnle0y1mongcq9dg-bgv61ri1soygsup5s": {
    "status": "bundled_files",
@@ -13185,7 +13185,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:0f38232b4769e11962dc77c269638eb4787492b0c1293a4971ac55e2a5b0bc6b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "bxggoqrm-k3gh-8xqgcqjafuwl66m_kjzy28zvwsqbc": {
    "status": "tree_truncated",
@@ -13220,7 +13220,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:52f5132bc717b8454e3e637744a7f3a6c04634df9f6b02c76c540d528fef6892",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "byk218ribipfbjjp2-p-sjqrkplxyzri3266ddwqbpe": {
    "status": "pinned",
@@ -13314,7 +13314,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:aaac6a9031e4a7c72cf6c958c21f80941132527ed280af245b593ec3efa115c5",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "bzyptqxuiuvkzs0xpjpnny_vsjdfpzckxp_svtotn7k": {
    "status": "pinned",
@@ -13344,7 +13344,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e064122351672a46dd2de55b1d1c8eab4ee668a180651a6db28757a6529c3b20",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "c-k5wha2jcbcdruti0dokfgrn2bmswm4ju6myziwtiy": {
    "status": "pinned",
@@ -13450,7 +13450,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:30e6607332bef57f43802e05d353473022e6abc9cc245ec1794605a2901927f7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-01",
    "description": "Test Network Infrastructure Configuration"
@@ -13535,7 +13535,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a619c4088e1be6f6feaa5838c63ff8c4381fa21b4adee2a9276aa61464f3a034",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "c8texqde2eehhfeldp19qsbiemtwqvh2l61z84phefk": {
    "status": "pinned",
@@ -13864,7 +13864,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1f4338a9d8eee84bf9236e1377aae2d44fc067e10d7eb923bebe06d6c006d26f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "cfccn6ekglb1wuevbjwlehk0oclif9n-ertk5jazhbm": {
    "status": "bundled_files",
@@ -14169,7 +14169,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:03b4c52f6d47771c72dc6274f204bc9b1ad06dc8ca214f5ee37d35b58dc20cad",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-04",
    "description": "Review Old Backup and Unreferenced Files for Sensitive Information"
@@ -14260,7 +14260,7 @@
    "repo": "ibrdot/swe-re-expert",
    "branch": "main",
    "digest": "sha256:344c70919e581d83699dec7173e83a58906a9f9b90b29fdeb489581f3861eb4e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "cpslh23f50unhnjojnvqrdlcimyjgb5gl71xhwaafoa": {
    "status": "tree_truncated",
@@ -14358,7 +14358,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:552f9936c83baeda5f6e3cb37aa0727c3b082d187ec044e1b31ebb954d1728f9",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "crvgijkdejmwmet2bkzbhdkjr0ksintnxwiptwcu0oe": {
    "status": "bundled_files",
@@ -14433,7 +14433,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:f4a23f0108126e62fe1c325215f60e284fb12bad9d9b7411098c7cc1dc3e0ace",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-cryp-03",
    "description": "Testing for Sensitive Information Sent via Unencrypted Channels"
@@ -14487,7 +14487,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:bbf7b601a64d37db5c8eadd6578104940dc95b4e5b2aa86833fa826663eb9245",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "cuwuorfqcj1dmm4u7ldigh-dlmhfxm09lnl-zfnzbbc": {
    "status": "upstream_changed",
@@ -14580,7 +14580,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:d3d5b7d846d86d04dd426a62f23b4ef1a67bd9f74d1c7ff646176fe9192f474d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "cx5slszwdy4wsuk7babuwpnjcib17opkb2f5aiie8u8": {
    "status": "bundled_files",
@@ -14803,7 +14803,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:47530a1d2fcab396dcfb91bfe3b24cf95f9ecfae53d6edc1e9ba41061ba4371d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-10",
    "description": "Testing for IMAP/SMTP Injection"
@@ -14882,7 +14882,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e1d44197ca52cc4400672cf28a96b5adedf81ba39b6c5b0687744ba877448f14",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "d2_fbwji__cjg3tvs0r2nai48cbo0jz17dj_ile0-6m": {
    "status": "ambiguous",
@@ -14890,7 +14890,7 @@
    "repo": "iamanacarolinarezende/antigravity-awesome-skills",
    "branch": "main",
    "digest": "sha256:13b83f5e9b9059c616d14ac5c238bd728d6601d8a62273aca8de651d2e91bb84",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "d2fdv4tuqqdd1pjyebrsohfbitqyhhlyur64axxrbjg": {
    "status": "bundled_files",
@@ -15090,7 +15090,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a4ac232387a4dec4df2e28dae9578ea7f73f848925096f0c335753ca257934ec",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "ef588ab29148187a3843d23ebdb1ccafebcfcdb6",
    "name": "benchmark-methodology",
    "description": "Use after competitive-platform-analysis has produced a tiered competitor set. Scores each competitor across nine weighted dimensions (positioning, voice, visual craft, offer packaging, evidence, enterprise-readiness, thought leadership, pricing, client's strategic tension) with explicit 1–5 rubrics and a tension-plot. Precedes competitive-report-structure."
@@ -15154,8 +15154,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:8947fde8782d1632a96582e29ae05e43e4267155f56aa81a96312599f8d8bdca",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "dakyjbwvg5zbsqsd-js80xfdtvtypok4isnho6unzpu": {
    "status": "pinned",
@@ -15341,7 +15341,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:8383ae480e27163b9dbe1d9af822e05f0e85dd05b5bab1f6444588d57f569837",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "dekxrrdd7wyotgtvbgeyxbeqcdkxueswhhe193pkwny": {
    "status": "bundled_files",
@@ -15380,7 +15380,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:232265a8e38fdc0ccd72e9d1021163e18bbbeefc8a9cc3f225c270c1c4334562",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "firebase",
    "description": "Firebase gives you a complete backend in minutes - auth, database, storage, functions, hosting. But the ease of setup hides real complexity. Security rules are your last line of defense, and they'r..."
@@ -15627,7 +15627,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:daae890f609e2c04ada9c09d55dff5833130edb4c45d39d8af1136533bf43a92",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "appdeploy",
    "description": "Deploy web apps with backend APIs, database, and file storage. Use when the user asks to deploy or publish a website or web app and wants a public URL. Uses HTTP API via curl."
@@ -15669,7 +15669,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:7c152866ed44c1eb5ab455cc91e1b3758983da572851a31bf16999c3421222b9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-04",
    "description": "Testing for Exposed Session Variables"
@@ -15892,7 +15892,7 @@
    "repo": "sinhoneyy/master-skills",
    "branch": "master",
    "digest": "sha256:fb1b193f7efcfe36189cdfcb660294e1ed95413d92cab9dd084c0b417aaab3e0",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "dorwqbwnhunr3hx2smik_fccsrb-utpuces-8fticuw": {
    "status": "upstream_changed",
@@ -16095,7 +16095,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:c50a048f2a10378f4aaa9173ea1635e83e19b493d9413db2f8f6780d2f473dd9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "dsdyzgm-_1nc3ufjbnp0z0pxrknhnkahhygwtcwzy7s": {
@@ -16696,7 +16696,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:c607f70afbcbbf59b231d89136bdf7a0b57475a4ddcf4ba51726685a52782cc7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-apit-02",
    "description": "Testing for Broken Object Level Authorization (BOLA)"
@@ -16743,7 +16743,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:dc9aeeb18ef4b4832b9405c342ce40abbb09bc8162e35f2c659dd5814b07369a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ealqseac0ogsztvtonjsh5qr6lmnlwl_gxefaa4yhto": {
    "status": "ambiguous",
@@ -17072,7 +17072,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:a1a419327ad1fe26baeb2add75589e149c7290fefbcfe3bbe57545860b850c4d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "egoxqvgdwdzdiz6aokp3gfv-osgf7qxbpmc4abct5gw": {
@@ -17093,7 +17093,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:f2f14318547dd689dd617219d115cfc12a4c3a36f4118a9dae0bd717f17b0f09",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "eh2aytrnhmh1roxwnayme0c7wysxzkrsdm-hdgg64cy": {
    "status": "tree_truncated",
@@ -17101,7 +17101,7 @@
    "repo": "lisresearchgroup/math-rsi",
    "branch": "main",
    "digest": "sha256:725cef0195f0b5eebee5161e80c8aff68102a294d3c2a9fcbb327eac803eba15",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ehh5cftdj0r92zzcnz8itsywdfssm7syfoydcon8rxe": {
    "status": "pinned",
@@ -17370,7 +17370,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:c20d4dc71c9bce31ec4ee6787d599d0d74ccc207e614ef692b45963565017d19",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "c4-context",
    "description": "Expert C4 Context-level documentation specialist. Creates high-level system context diagrams, documents personas, user journeys, system features, and external dependencies."
@@ -17390,7 +17390,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:2df938b0affb1193ae397f6714f153b221bea9930109ce9c10fd41785eb19447",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "imagen",
    "description": "AI image generation skill powered by Google Gemini, enabling seamless visual content creation for UI placeholders, documentation, and design assets."
@@ -17463,7 +17463,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:5a557e4cbedf94ef3de77891541a01dad668097712c3fcc5b6ca6fbacad3e01e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ep-6s40u-kdyf4i2ki4yrd6sfpurr8ms6g64vwn_ekc": {
    "status": "ambiguous",
@@ -17471,7 +17471,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:60114c60db6a6153eafc667c4386e001ddbd06164480d86ee16887dfa10fbe54",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ep14_wlhy8dv9xmptyoywzhj-ecs_pq00obtlxk8ehg": {
    "status": "ambiguous",
@@ -17793,7 +17793,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:c04aa0274d487f28cde7e397305ece95899ac49752b5d7d603ad2a4ff605b68a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-info-01",
    "description": "Conduct Search Engine Discovery Reconnaissance for Information Leakage"
@@ -17884,7 +17884,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:926c50e112bc455133c9e92280867fad2f3aea911d234a9ba65a6c0ca48c8157",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "evelyhlujlgx0nsxi2p3w8obvqn5xqijg2iwzcxrxos": {
    "status": "tree_truncated",
@@ -18197,7 +18197,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:9dbf3da28e52220ca983f727361d36bd9302ab46556f340c2284a335445a6981",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "fp-async",
    "description": "Practical async patterns using TaskEither - clean pipelines instead of try/catch hell, with real API examples"
@@ -18510,8 +18510,8 @@
    "repo": "aspectly-labs/Mikka",
    "branch": "main",
    "digest": "sha256:1e27b0fac6d88a710cd925b831608ca202c40ade4f4e285a8e027dcf2f9a44ea",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "f100e8399590f74c2200fb0b7ceb2d2c6b341b63"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "4bfc7a6f22cf69ecd6994ed27455aaa7636ff880"
   },
   "fdftyao_wf9jinz-zcar3p06nzeiwipjjrol317a22a": {
    "status": "ambiguous",
@@ -18551,7 +18551,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:c42fcd0b2cbd3bfded844a990a6b8129118b63b5208b49a4b08806954a74a1b8",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "fdqxl7tyrsgmsr0grq5nrnq9frj8sr0e1oyr2e_dx7a": {
    "status": "upstream_changed",
@@ -18603,7 +18603,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:536161470752d40a2bfc3ec4b17ab5c34fd3593a8960bf8089b0ea59b6ddec1f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "fdzlcv-lvbzf7lvo3wx-tjnqiplrb0db9la42gjncdc": {
    "status": "pinned",
@@ -18694,7 +18694,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:8bfd83efc42a70cdb9d1e3d64ec305bd4d6f09e1753a03bbb7d3805d9bd13e53",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ffvtz-jsrnjp63ivy8cs6qvajcxdcfqiows91z9jzua": {
    "status": "upstream_unavailable",
@@ -19298,7 +19298,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:32e74639267e55de5525a2d368d1edef5f2aea09499a8d5fa7d3010fcc75568a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "fska-jchcmlup4fhpvzscwnf1rot-ov_a9utrrjgry4": {
    "status": "ambiguous",
@@ -19482,7 +19482,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1bdb8c3e96c115633d8b0269b48c5805870ad8e37f579f072eba782d813df26c",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "fwphymlt-uwhwgbau6qjag4qspvsogyk3vqfr14ocwc": {
    "status": "ambiguous",
@@ -19648,7 +19648,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:07508043c83606a8edc01217a1b4194dfe204952935c73b2ed5b55df2e67e456",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "fyjr-t3k-ggvgnwiug-jhoxp2cw8pajkeaetnqeyzsy": {
    "status": "upstream_changed",
@@ -20004,7 +20004,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:fd3a4b3686fa25745457a88c9b380610d5356d0062b23207fed2b9631ef8bf4e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "g4g8rdhhfhvkltxwgbf0kxptjrzngi3ou_jyqoxxgxe": {
    "status": "pinned",
@@ -20024,7 +20024,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:d9b882fc29e0170303a282bf1aaa1c79439006ff29f8b3803fd06657126c3b84",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "g4ldvnjj4zhyv0stap5re8pglbr2hyufc8hwag0nzqm": {
    "status": "bundled_files",
@@ -20269,7 +20269,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:fc89e0b05b73798c78b3c9170612ccbec40bdcaf77722245a58e2fd93ca9126c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-02",
    "description": "Test Ability to Forge Requests"
@@ -20560,7 +20560,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:824a023d82b2898eed41c68885eaba4432a582f78e1246e1f3ca701eee9dc764",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "vexor-cli",
    "description": "Semantic file discovery via `vexor`. Use whenever locating where something is implemented/loaded/defined in a medium or large repo, or when the file location is unclear. Prefer this over manual browsing."
@@ -20610,7 +20610,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:57f1ba7ba9e3de9a23e07b1d06c62fa4b83cada0aec84a005722e9c8c1fd82e9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-01",
    "description": "Test Business Logic Data Validation"
@@ -20722,7 +20722,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:c58856adbffbf796823f9120e60a2c4661f28f7a27f5ef6417e101f735f4894a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-14",
    "description": "Testing for Incubated Vulnerabilities"
@@ -20778,8 +20778,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:6d8bbd61449c48c458b20457c0b698386fe808e7063a7baadc197fc179bd94bb",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "gj21omtfwj4kguiihfbdgxzl8i-lacg7yr6zyr9stqy": {
    "status": "bundled_files",
@@ -20814,8 +20814,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:ecdaabca28863d1472f79ba637842fdf4ac2fd9acc92b215ab7f152e757b2a33",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "gjhuwgpgvobwlzvbdvbt-q9-6w1lnrsbqintmyygg5g": {
    "status": "upstream_changed",
@@ -21024,8 +21024,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:9b5a20be3dc5513c8f0b4f4c4960857e4d28ed83698a5b33c8dde9dc75a47bf6",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "gmjpyd1qk_oemxuji6px5qqzmgjz1tfswaphzmo0cqc": {
    "status": "bundled_files",
@@ -21202,8 +21202,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:c29c1568cb56e902999b6a50316cd5079c53ee620138148897d269e9716e8da7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-geometry",
    "description": "Creating and shaping three.js geometry: built-in shapes, 3D text, vertex buffers and attributes, merging, instancing, batching, point clouds and lines, on WebGL or with WebGPU and TSL. Use when building 3D shapes or text, custom vertex data, custom meshes, instanced meshes, or point clouds."
   },
@@ -21410,7 +21410,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a6b59c707849e55dd5df592ba2d55565c0c38b82ca3d9a3575a4b20c3bb6fcb5",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "guhtgc6vxzvtd74pk2fdoe1kny5pawae9vz4wgr6il0": {
    "status": "ambiguous",
@@ -21874,7 +21874,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:070b3dd6da1fcf3866747d815f84e454da45eb9a4228c984212a1f41f4bedbbc",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "h4ee1o6hlkegicv-pifwawwy-wjv8h5amuxxndl51vy": {
    "status": "upstream_unavailable",
@@ -21936,8 +21936,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:43b4fde95cf9fe42b05f38fe6a6c6d5f36eb062cb15b3fd21a0eed376a5d1d9b",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-textures",
    "description": "Three.js textures: image loading, color spaces, UV channels and transforms, texture types from canvas to HDR and KTX2, render targets, texture memory. Use when working with images on materials, UV coordinates, cubemaps, render targets or texture optimization; on WebGL or with WebGPU and TSL."
   },
@@ -22267,7 +22267,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:36c8ae9a3669ebac4450e5dcd3b7cc5d44b8fea69e767f1c68c6ab0de30c6b8a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "hd6__3jlhpdkbz6sshfdo31xi_ebnamemijupol2nsa": {
    "status": "ambiguous",
@@ -22556,7 +22556,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:dde98a935bea2f498567860dbb1577a3064b06a27178ee8ebbb76b48e79d26e1",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "hjnbihxfxkfbk3qainew75uagpz9bqpcnlszistrnrq": {
    "status": "pinned",
@@ -23004,7 +23004,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:d71c806231ffab3be9efcbdb362a27510228669d29aa3e009506b8a2fca5d401",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "hrrwfwpdxezanyx8d-2vgg7actvn_0yxyjk8jmtw3a0": {
@@ -23105,7 +23105,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:977d932cb4f85124d93c2cea15718f29b947fed3c9f6af7484aac8c811eb63c0",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ht8f5fbddfegmdveopwy12v9srjb_v-kujouhoirxo8": {
    "status": "ambiguous",
@@ -23250,7 +23250,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c81cbd0422f70719f8a9da87c653b0b484d02747d1c54d3467d332ccbedcecc9",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "hwxtueyccuz22jdzoaddbw1zjhnuoe0z6-xxvhzgbos": {
    "status": "bundled_files",
@@ -23329,7 +23329,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:457e078b7e82db83be71c660b9752780390e7513f5d77e47a62f35bd4ca07277",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "page-cro",
    "description": "Analyze and optimize individual pages for conversion performance."
@@ -23626,7 +23626,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:c990f9c02f47da992739d68773ce9d6a33ca7d4cdcc462d0adf9ca962a674c5d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "i6qw-epx8k3ntm2o9wyo_yygc0-87nohea2izmn1up4": {
    "status": "ambiguous",
@@ -23655,8 +23655,8 @@
    "repo": "sebastianmkk/ARTIFEX",
    "branch": "main",
    "digest": "sha256:b17b7b114bbbd4724781d69dd6825b22ff1cefdcc2be10966cd5db70d12c65e4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "9bc9d4885e35faad69d2cf14091c7d8651e3073b",
    "name": "scopesentry-mcp",
    "description": "Manage a deployed ScopeSentry security-scanning platform through MCP (projects, tasks, templates, assets and nodes). Use when the user mentions ScopeSentry, its MCP/API key, scan tasks or asset queries."
   },
@@ -23715,7 +23715,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:f19345234a4aab9f5279073ea4e26b3142f34f6a9e96562e1422e35d7fbfa525",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "i9iolujvwyf5aaqlnykm_agq57vpu5fkw99mjhc6gaq": {
@@ -24160,7 +24160,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:13c14f7e458bc75f60e931c20ffb01f75e95d4d964e30ecccd8fe5dccbd53127",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ifydvm1wrlq9ac5mpzv5d9-gwfccykaihinp60i6bsg": {
    "status": "upstream_changed",
@@ -24229,8 +24229,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:7fe1f79d008129c359f28ec733837693567a11f54bd578e1fd0d178ac69bbb8d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "ihsctnfiy55ycud2viqoltlxyyn1vsh2kt-u3jv8460": {
    "status": "bundled_files",
@@ -24307,7 +24307,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:faf89e34498e83b62331352b2b6daebf1346dcb447d128bf134a1a31473651ea",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-10",
    "description": "Testing for Weaker Authentication in Alternative Channel"
@@ -24343,7 +24343,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:bd52d37487376d3c4a360c38cbce162a8983498c47f6591fc6fad1a61be81c86",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-idnt-03",
    "description": "Test Account Provisioning Process"
@@ -24529,7 +24529,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:63986fdc981261ebc796428ec1dc31a5a1920b4291daec08ba99219758bfc245",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-07",
    "description": "Test Defenses Against Application Misuse"
@@ -24620,8 +24620,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:99e9ea715b1ac6dbaedda345a27358fb5e099f7d4fd5be63789d6e65cf2a6f46",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "ioeql3ues7ucb6g5oujrwh5bcbk9m2igddmzfmoys_m": {
    "status": "ambiguous",
@@ -24629,7 +24629,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:dc3ac3f3d3ae7e7fcfaec3c10065fa87b22562200b6e145440b7554c487b3942",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "iofy3d4gkkdjyrwocbcsgtd0k38mowda3ab6dih_rj4": {
    "status": "ambiguous",
@@ -24832,7 +24832,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:fe4dafca52b73f04066bc281f9847a0c0a1569839983c2d3f8458837cfd79d47",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-15",
    "description": "Testing for HTTP Splitting/Smuggling"
@@ -24903,7 +24903,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:d7399a6243565f233a89feaad47db924bee20271acbcb37608868dca3370997d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "is_2oeskkugpjqiblpch0am3nzz_7xdswqyyc-nfxvg": {
    "status": "ambiguous",
@@ -25254,7 +25254,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c1252ff27c7bf28d46a0d21ced288a063147225e0b92610409b405e90e3888dd",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ixtli7rj-cquigwds5c2utt1e_lelrxhwwlhpcua_3w": {
    "status": "upstream_unavailable",
@@ -25297,7 +25297,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5de115067c118609dc096f9d582c687fdf331150e3f21c54eedb2ade24d12846",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "iyvx5gbkppieep-cstgueit-tzjdrc4ftxisgcpatcm": {
    "status": "bundled_files",
@@ -25316,7 +25316,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:914875b75c4529b6fc7d33a342f08a32aed4d462e6df912b1c8d84a9c0e19136",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "graphql",
    "description": "GraphQL gives clients exactly the data they need - no more, no less. One endpoint, typed schema, introspection. But the flexibility that makes it powerful also makes it dangerous. Without proper co..."
@@ -25327,7 +25327,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e42c35688a3dc7e0faaf1d1e88c8883eabc60ad291d348bfe5aee89a64c95b01",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "iz7rp87lepu9ag6owxtq4-_egtb-f3e2rbajjfocj1u": {
    "status": "upstream_unavailable",
@@ -25407,7 +25407,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:25154438c30ce2847c5cd43eda99871379f065740d0a84557deb9ebdfe282d49",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-05",
    "description": "Testing for Cross Site Request Forgery (CSRF)"
@@ -25514,7 +25514,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:02008f95432fd0c9088bccd71a3358b3ead1f06ac6115f3fe3fe5f562fc2da37",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "j4zvsq09d84w37kx0wpd-rfsoixrgnfw5c6elobxixg": {
    "status": "bundled_files",
@@ -25615,7 +25615,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:ef32d8c4fe7b83433e085075e64087abb4e0b6529b232613f34a257202de214f",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "ai-ml",
    "description": "AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features."
@@ -25808,7 +25808,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:b11365507e183d8e153dd415df3a85a00f34b068bcf8edbad28c0580253564db",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jbrvnan92ylhg9jlx_1sztsxc3k5jjjk9uqobd0vrui": {
    "status": "pinned",
@@ -25841,7 +25841,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:485044995913de34d2c7d0640ea41931d1d895cc3a58c4b23fa522295102fd6c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "sam-altman",
    "description": "Agente que simula Sam Altman — CEO da OpenAI, ex-presidente da Y Combinator, arquiteto da era AGI. Use quando quiser: perspectivas sobre startups e fundraising (YC playbook completo), visão sobre..."
@@ -25900,7 +25900,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:c8af49f0c29b87c80b9e2d2f266f410d989a21ecee29b584e59e5e89a0d2f65f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jdvlllcetws70xdtgalakqhecxbwtniu3cztvcmsahi": {
    "status": "pinned",
@@ -25980,8 +25980,8 @@
    "repo": "github/awesome-copilot",
    "branch": "main",
    "digest": "sha256:f9fd64e6980ec2016956afa1dbc3997da9a5d3f3c80a5df0aa78f133a5a4fbb6",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "ccf3a00b8ff9e1f885aa0b6d6599d04ec11d226b",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74",
    "name": "snowflake-semanticview",
    "description": "Create, alter, and validate Snowflake semantic views using Snowflake CLI (snow). Use when asked to build or troubleshoot semantic views/semantic layer definitions with CREATE/ALTER SEMANTIC VIEW, to validate semantic-view DDL against Snowflake via CLI, or to guide Snowflake CLI installation and connection setup."
   },
@@ -26098,7 +26098,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cdc5afb9a126f1e1261229d0cb21ebb3b6597d83802694e7a3d91a045c6bfe0f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jiebtfbah3uice17rlwltjlegyac0om4v5raftr70x8": {
    "status": "pinned",
@@ -26310,7 +26310,7 @@
    "repo": "Badhon-00/MDCP",
    "branch": "main",
    "digest": "sha256:e80544c3d1eac5b14f22022146bd91a6b0ecc30e099cf5181894853aeb81dee1",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "14ee15e46f9434b8abea6cc7cfacaf135148c665",
    "name": "coding-standards",
    "description": "Baseline cross-project coding conventions for naming, readability, immutability, and code-quality review. Use detailed frontend or backend skills for framework-specific patterns. Use when reviewing code quality or naming with no framework-specific skill that applies."
@@ -26610,7 +26610,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:4a106d7682cd9881765700d534cb419458ba407935a59168547da1ae6ea4b6b1",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jstq65dylvcetz4ck5aqndbvijd7ucdlzrk5j79juz4": {
    "status": "pinned",
@@ -26652,7 +26652,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:a57faa527a53781d630118162c90f9d071f2cb09acdaea668c09eeaad4f25225",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jtcy02fa34ldi9qeu1hgc5grcfy2jrkzdfq0glrqlqa": {
    "status": "bundled_files",
@@ -26789,7 +26789,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:981a213f33ddca21ec327ecee13e8ef8b85b7986274b84a10268ee73310df5be",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jwbc2kqmckhrbdhhrxyyfdzpy88d79l6qgvq5xtb_hk": {
    "status": "pinned",
@@ -26817,7 +26817,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:7784bbf33615014f5965ff1db3d11bcc42e1bc4bb1f18f26208c62892b66df28",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jwqtk2yepku6gpfpsov4xolojqkoogdv2ufaiqg6g2s": {
    "status": "ambiguous",
@@ -26949,7 +26949,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:eddccd76f45054b529962ca7f2db6076211db431b7185f63ee205736e8a2d914",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jz2uhlvu6svbnv1m70q2rctjhognzaxfgkhe26ukdsm": {
    "status": "bundled_files",
@@ -26979,7 +26979,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:4f026f4099ea339090a5c83ed57792db37f112042fdfcabe459eaf513e018cc6",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "jzvj-gi2kaoekwjeu7iwnh47lh4hsiwj9vv332wfd3m": {
    "status": "bundled_files",
@@ -26997,7 +26997,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:2965735ee473cf70d63c6170f1c8867bd533539809d4535c162acacc07d0b17d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "k00hzek8qpflkuq9mn_i68btjycpj3jmwduwh09vyrk": {
    "status": "ambiguous",
@@ -27228,7 +27228,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:552e31c0c21cebea33a3f1334f937e4ec5a37325ad8899607fbf3ede2c842bdb",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "k5mmh-t9ctjvbwqy5wg5kieu0a0zwrdizkeefojo32c": {
    "status": "pinned",
@@ -27286,7 +27286,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:ee7000c1076a8c86eeae40aed0ab72fcda85ad7ee5f7dbbeba22a6fde78206fa",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "k9mxg4lk4hmtlq662qnlrmg4pqekc4hrw-pgg6urs5e": {
    "status": "bundled_files",
@@ -27409,8 +27409,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:548e1bd8f31fdef3ffb8edf4f3218a8162b4ac2f04b639affe547bee6dd0cba0",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "kblt0h7nxqu5evggcp4rjmcom7l1d9fmdnxvlebiuiq": {
    "status": "ambiguous",
@@ -27955,7 +27955,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:48d457e37e5fcdb4fa9137fd4254f369c1cd8a2d9913f7d7816fa33e66d56050",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-02",
    "description": "Testing for Stored Cross-Site Scripting (XSS)"
@@ -28009,7 +28009,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:9e8856747ba557acd051950e7b7b790ccd2e3a03a9c407f9a006130443a7c9d9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "cred-omega",
    "description": "CISO operacional enterprise para gestao total de credenciais e segredos. Descobre, classifica, protege e governa TODAS as API keys, tokens, secrets, service accounts e credenciais em qualquer..."
@@ -28059,7 +28059,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:8419784c1256c3fb0fc1c3e57df8cd0758b288b5721c37d637b5efe47e704023",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "knqkrs29gmt9diyrqsfapmif4czvjop0ltuqcawr0ny": {
@@ -28141,7 +28141,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:8b736cb9e55b82b265ab6ff78349c0e826e8a6df550deddf665b7fb3ff858b63",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "context-engineering",
    "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project."
@@ -28604,8 +28604,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:12b20a370ec824fd64b13d45fed5587aacfd9a447bc261881af6d464aa3affb1",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "kxq96pp0qahlsaikwjz-bbfla9mnesmfwndrieilwey": {
    "status": "pinned",
@@ -28697,7 +28697,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:07e44d0dc965278ab8e4fe9a325e89198bccd7e3ee26c1c454e788e1f4df9c2f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "kzvhfwkm2-995awkvitlhvlrx4mvzrcrb3jqhorcsee": {
    "status": "upstream_changed",
@@ -28801,7 +28801,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:570a5d9bf89c19f74449a9337030a829ab161801855f7a0cde3f6fd943ae5e00",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "fp-react",
    "description": "Practical patterns for using fp-ts with React - hooks, state, forms, data fetching. Works with React 18/19, Next.js 14/15."
@@ -29243,7 +29243,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:27def3cab3efab47c5c4a49c8773befa4036777312919c26e56390aa97879f50",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "database",
    "description": "Database development and operations workflow covering SQL, NoSQL, database design, migrations, optimization, and data engineering."
@@ -29491,7 +29491,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:b37fb0e2c81e15ad517e4ec06cf4e5ec90ff5e7fce634727ff880a65279a5205",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "lixtz5avf3wmwpwtbpyczrorwu8w8gnvsvh8e7vg-as": {
    "status": "ambiguous",
@@ -29864,7 +29864,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:7cf3ef5f14e3178f988f1aee4bced9a5b3758b1edbe99b81959c996a4377aebd",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "lq2xh-pzwq2u6icowdxzfdyoeghknkelftdijonshn0": {
    "status": "pinned",
@@ -29912,7 +29912,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:21e91394eba73ae19bea53225da04f9a5273be5cf42df847aea0f839959daf68",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "lrgrk2hlcfefl4fnvk2wij6caeuxd_ln8hfumglqny4": {
    "status": "bundled_files",
@@ -30010,7 +30010,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:9f5feff0c3957fa4f1a872833f5df9cef7d3b68ec4d94812e1e659e0aeb28d21",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ls-7l2nvz5lqbephyu9dpideth5bvsr_jqpng1ns96e": {
    "status": "bundled_files",
@@ -30136,7 +30136,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:b97cb9dcc36e9d36c004968f90eaafd31dd5c7dc25ded748c616e6628977fc1c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "lunwidy9zcsb0fiywysrmiduqdcbfz1ndpat9ssm4kw": {
@@ -30232,7 +30232,7 @@
    "repo": "yusukebe/ax",
    "branch": "main",
    "digest": "sha256:4acbbc5574e36a21c27fbc3099cc40638e074e7cada674e00d23698cef34d37c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "d97681ea17be17118ba1fd8d75613fa2749bfc93",
    "name": "ax",
    "description": "Use the ax CLI instead of curl + throwaway parsing scripts whenever you fetch a URL, explore an unknown web page, or extract structured data from HTML. Trigger whenever you are about to write an inline script (python3 heredoc, node -e, regex over HTML) or a bare curl for one-off web fetching, scraping, or page exploration."
@@ -30456,7 +30456,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:9a2c7577c3e07fc736fed3fe31661d19280cdfad53925ed2abb5edaa8f34e9f8",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-13",
    "description": "Testing for Cross-Site Script Inclusion (XSSI)"
@@ -30871,7 +30871,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1b64b8176a4e64a567c614685d462be2d621f035bb9bfa14860f8f1642c1865b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "md_mbjqcn3surjxcx_ulosf8tneob34tvllpddqmtq0": {
    "status": "ambiguous",
@@ -30887,7 +30887,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4895b880d86d5703f167f88ca376a55195b40c3b459ec228f5ec8f27bd1a704a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "mdns0zlby03wsljc7qzn1k7x6go36olhuugfviil7me": {
    "status": "ambiguous",
@@ -31108,7 +31108,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:265b2a7b777d094659806d809ad1774b4231b79d75fc258774470c961b080d4c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "create-pr",
    "description": "Alias for sentry-skills:pr-writer. Use when users explicitly ask for \"create-pr\" or reference the legacy skill name. Redirects to the canonical PR writing workflow."
@@ -31240,7 +31240,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:39bd4171c088862253310b91a5046f38bf9441da8d3fa78b60a04577949839e4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "mlrk03w5jyx9vk433mtx1bn7bdspyr92s5eiip5ppve": {
    "status": "bundled_files",
@@ -31431,7 +31431,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:781f3f824643177919c0e7df41211a2776ae4ffe1b50de544dd9260c2c988caa",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "paid-ads",
    "description": "When the user wants help with paid advertising campaigns on Google Ads, Meta (Facebook/Instagram), LinkedIn, Twitter/X, or other ad platforms. Also use when the user mentions 'PPC,' 'paid media,' '..."
@@ -31519,7 +31519,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:aaebdbdef994e593cc9879310abe97425fd20ba88eb8b809638ddae5f4560a4c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "favicon",
    "description": "Generate favicons from a source image"
@@ -31551,7 +31551,7 @@
    "repo": "iart-ai/tiktok-video-skills",
    "branch": "main",
    "digest": "sha256:12cf015a78bcd5e43c96afdecb67dcd5ad83e517ed457afada2a626bceb7e968",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5"
   },
   "mpzl3wlxiqwj3qsfnt2cqrbs9zz0tvfu59zbec3enqu": {
@@ -31601,8 +31601,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:ddf6ed2d7dfc809ce722482541fe88af7d349cd8066a4617fabaea865a2a831d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-loaders",
    "description": "Loading three.js assets: glTF with Draco, meshopt and KTX2 compression, other model formats, textures, HDR and EXR environments, progress, caching, cloning and disposal. Use when loading 3D models, textures or environment maps, or managing loading progress, on WebGL or with WebGPU and TSL."
   },
@@ -31647,7 +31647,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:0ead1f2d571986f4ff0f1c335c699dee96e127be6aeed4ac9561ad3afaefa62b",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-07",
    "description": "Testing for Weak Password Policy"
@@ -31683,7 +31683,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:4bd4517685230c5518ee94ab6317a1df0bf253aa37fe4e290e8fb74c294f7250",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-06",
    "description": "Testing for Client-Side Resource Manipulation"
@@ -31978,7 +31978,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:58a38edd230cdcdd866939906321c8ba6f47c98a70d0cda373360196ee2ca1a7",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "mykex25s3fbh7_gqszyhi8twugmtqjcv-y_ufwjdxlw": {
    "status": "tree_truncated",
@@ -32021,7 +32021,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:233b13dfc7a1c685e6fda9f966e78a93d3bebbc988574491c8bef1de044981ff",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "mze3ykfn71tyrpretpfzrhmxicgrew9dolietz-q2ye": {
    "status": "bundled_files",
@@ -32050,8 +32050,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:1fd229160f6014f3f2d7c92cc7d2f991fbf8dc9ed68aac9793c71b408a6d1144",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "mzj_stsehtozn7ymlwqpxzzdzlgyta6fgti1mgsl86y": {
    "status": "ambiguous",
@@ -32059,7 +32059,7 @@
    "repo": "ibrdot/swe-re-expert",
    "branch": "main",
    "digest": "sha256:13b927ff9ec017099254989bb7e144201e500ba0f93f661d06559671493b320a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "mzxarub9xfvmmunbvxnjsz-cyjsijbhysgtfzpo8_jy": {
    "status": "ambiguous",
@@ -32086,8 +32086,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:d83c3244dd8e2e64d585f1ff0d760eff181587f06b90ceaf8127a4ce618265dd",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "n-m-kdgvftonawsnd3fjo1splixbcsq13vor-3y-oba": {
    "status": "pinned",
@@ -32107,7 +32107,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1fd1ea95cf62a5b53676e07305463308a62e6a9ccc1094cc88c7e7c63a8afea4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "n-vh5chy1hj3zixxzf4m_60b7keeypynuylagxen9r8": {
    "status": "tree_truncated",
@@ -32115,7 +32115,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:cf35204daf2078d38fb8477bd6c26126772c86932d761c1d2a9587122bc4f7ba",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "n09kaexdhky4kys-vhwny1nnmh9t2bnmtqi0e8sjrzm": {
    "status": "bundled_files",
@@ -32124,7 +32124,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:f9cb1c71dd2d0f7e9cf03c7450028eafbacb38ad8c5abe754c5e92cbb62a77ba",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "n0dnsosdshvby1vxfhzutuzqmo7et5owo5krwkdmawq": {
@@ -32133,7 +32133,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:176910292f74aba87235fe04aabc36ee2f653c0b8eb0103691d4f243917af67e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "n0gnfg8ruq6y4lkk4umeduqhoqi_uemyjinbbdhxis8": {
    "status": "ambiguous",
@@ -32172,7 +32172,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:3c992361d8346b6947948a3ba5d5f1c4f1b75acd23d05e06da9d97f3cd357ed9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "n1v-22koenujc3bw-eqgmx5maecp-ph02l7z_v-y-ny": {
@@ -32193,7 +32193,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:de0b94c76c924c9eca9ca748c50a07ed99e84bdf878a4e1f900d7838e9b29e8f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "n2oz0v64beuubit-2a5ehxwihfasdmjbhrzyrcotmps": {
    "status": "bundled_files",
@@ -32221,7 +32221,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4a76cfeeb8df38378938d541779f1ebf4d553ed1e5ca1b6b625afad7028cb733",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "n2s7al_vzh3e_b_qgyee5srvpigv41jns9zde0vk0tq": {
    "status": "bundled_files",
@@ -32476,7 +32476,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:1033638884d968125a8639a95d24feb48a2f8e6d98326cfde198c2fc0430b5c7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "nb626fzrteuwlb7pxocxezxaernzjd7ylmj4g6ruwpy": {
@@ -32525,7 +32525,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:316894fad857377e743ab8616f1fd0eb67f1609d401ee9b5a41fca05ec100ca2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "nbtdbuwpumbmhhah56ozs3kaq0khymzhmf4hnyble2y": {
    "status": "bundled_files",
@@ -32601,7 +32601,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:0604f168fcac26cf12fb0259b7c2eb6c819b868a36a9f8797774f6efd8d5c8c5",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "convex",
    "description": "Convex reactive backend expert: schema design, TypeScript functions, real-time subscriptions, auth, file storage, scheduling, and deployment."
@@ -32754,7 +32754,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:892b425b9ac77642bf94237882fc5762c3ea03f950c7d27faa6d355ee888f1a7",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "neuze1chc5rnpsxjidfzs3us00ubtu_mhnvwnxzvv_g": {
    "status": "pinned",
@@ -32790,7 +32790,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1dcb22bba51475a69dc93bbefa7d2581f3dfdb6a03a6fc55f8637e398f733a51",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "nfjnvuxloe7kiiosku1xjxkbsgwjeaigiwjxpamn6dw": {
    "status": "pinned",
@@ -33013,7 +33013,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:18e627c3bc9a23be7da0a5d9632d65fa279223c45572d2677f8d383b0846de54",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-11",
    "description": "Testing for Concurrent Sessions"
@@ -33137,7 +33137,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:799d96d90df539931eec4cec0cf1012f2c32a9681e8c38a84851b4e96652cbc9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "julia-pro",
    "description": "Master Julia 1.10+ with modern features, performance optimization, multiple dispatch, and production-ready practices."
@@ -33359,7 +33359,7 @@
    "repo": "iart-ai/tiktok-video-skills",
    "branch": "main",
    "digest": "sha256:27a55d05cded4d39efad74220e8a17aed22cf4b5cac0804f50754f307283ce15",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5"
   },
   "npok19mks4cykwqkhkdi1fdcb6ved5u7alizmihyxoo": {
@@ -33463,7 +33463,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:e5585ed53da97c9fc3f45977caea2f3c33b0e087909e54c292a6a30a64a58706",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "crewai",
    "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, process types (s..."
@@ -33539,7 +33539,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:db3a811cc9303c5b943e97532b447da592c4e6378211e0e54923ebc059173b00",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-07",
    "description": "Test HTTP Strict Transport Security"
@@ -33649,7 +33649,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:34d97a9b7305e6d1876e6b554c95288ab150c455c0db5c8b6870775bac64c5c3",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "vexor",
    "description": "Vector-powered CLI for semantic file search with a Claude/Codex skill"
@@ -33711,8 +33711,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:f12faf79625a7f42952124a5456d338e8399a65e16326c1a6a3239aa8e5ce489",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-lighting",
    "description": "Light types and physical units, shadow maps, HDR environment lighting, light probes, and lighting performance, on WebGL or with WebGPU and TSL. Use when adding or tuning lights, fixing shadow acne, setting up image-based lighting, or dimming an environment map."
   },
@@ -33769,7 +33769,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:068d89046b66a41fae503c324f4246d5a23e0d0ff6098d510a503927dab13110",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-02",
    "description": "Testing for Cookies Attributes"
@@ -33883,7 +33883,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:d50e601b2ab362c2fc5597bc1b4fa54c8d4eafc1129957887773d8c0db3197b2",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-09",
    "description": "Test Upload of Malicious Files"
@@ -33937,7 +33937,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:364102401c4fa6bcf52db0de82adec614961481da096bf390a4fd295b8763fe8",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "commit",
    "description": "ALWAYS use this skill when committing code changes — never commit directly without it. Creates commits following Sentry conventions with proper conventional commit format and issue references. Trigger on any commit, git commit, save changes, or commit message task."
@@ -34001,7 +34001,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:2d6b833341ed68531b178d8a95df25fecfe064f8077df0ed3698555f377df7da",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-08",
    "description": "Testing for Cross-Site Flashing"
@@ -34162,7 +34162,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:7fb9ad57657b2fda7dbc3f234af5dab47915953c6678fbc066c9086c83eadd21",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "o5qkbo4ffcgrbosyz-5axo17jaht4noqe_tkibf6dny": {
    "status": "ambiguous",
@@ -34341,7 +34341,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:05175b397d612a357c46f37b2371e36e215ee6f1b6a98ead95dab3997246c423",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "remotion",
    "description": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays"
@@ -34613,7 +34613,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:bc985988f32e806f39e07ccfe7139ff57845939a14e69371d62866c705fc6d7d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ohaiiom6rtodcf83o9nxat7eyloqlaro3qsfqlzfk5e": {
    "status": "ambiguous",
@@ -34853,7 +34853,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:908a8e5e71d1c2124c81b6c60a6e28f850be2446966598b1e0e289fde93e7016",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "okytzw_03ja8e2rzxygrcu8ddd-z6yx3oee2bgmndrc": {
    "status": "bundled_files",
@@ -34862,8 +34862,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:9420a6c1ffcf7212766bcb618c28766ecb084631bed8045f3115d42b1230d368",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "ol0x8u5tseruasyqevjvgt0b0c6may4u6jkgaond3e4": {
    "status": "ambiguous",
@@ -35378,7 +35378,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:658a3ca4a167596fd5e8ab99cafa77165f0e2d19eddc6baf5bae5e39c89ba4d8",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "wordpress",
    "description": "Complete WordPress development workflow covering theme development, plugin creation, WooCommerce integration, performance optimization, and security hardening."
@@ -35642,7 +35642,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:4f9eab656528a63a3b9b3619bf1e976ebffec836ef63f8c23e26914ba83e7624",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "ozridkhge2tt64j-qj9qhnclehn3kttfdjh2zav4u0c": {
@@ -35741,7 +35741,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:4d2c39335d42e3a3d10cf2aa48f1c47f31a8dc22c33dfd8fc3b32342db80ea5f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "p3cm5kio0ede3cxtkoxwv436q9diivkx8sd0hdbp0tq": {
    "status": "upstream_changed",
@@ -35938,7 +35938,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:74a8a2cc7d53e51ce1244bfa67f3515bc4b6631929274e99c7e4d6d5a376cc65",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-05",
    "description": "Enumerate Infrastructure and Application Admin Interfaces"
@@ -36036,7 +36036,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:b9d8f1354c49b41289a00ae9b8809a9e804b47849ff3d21884f1f90085e50b1f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pavslsve6ofsotx-aw0jshnowkdup5sjjenwysuttxm": {
    "status": "ambiguous",
@@ -36167,7 +36167,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:f5fe9d1eda3e754d1c68660040fc3e440bb31d169ea7c5fbe8468dc2d730d4dd",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "auri-core",
    "description": "Auri: assistente de voz inteligente (Alexa + Claude claude-opus-4-20250805). Visao do produto, persona Vitoria Neural, stack AWS, modelo Free/Pro/Business/Enterprise, roadmap 4 fases, GTM, north..."
@@ -36401,7 +36401,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:ac8d8c9b09b2ad72544412279d03673c36b6e2fee024ccddc9463272d62c46ab",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pivxseb5infwnayrmccc2tyiddxu3f-agjoo4m_2hwi": {
    "status": "bundled_files",
@@ -36503,7 +36503,7 @@
    "repo": "iamanacarolinarezende/antigravity-awesome-skills",
    "branch": "main",
    "digest": "sha256:e2bebe32be85ad6381b8ba1cbbb331a6a750439c9c20a1f07719f0a9cb8d91c7",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pl2efpjgbr0jakxwweuxn5eh1tz6_vlpfrebucwgye0": {
    "status": "upstream_unavailable",
@@ -36622,7 +36622,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e6e9bb4272f4a72ccfcbb6a599f93fbeb0a3607a5ef080667b5554ce26453f06",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pncst-ige_tu9vmcqdj64y1aoo_kcktgqmapht2tbwe": {
    "status": "bundled_files",
@@ -36666,7 +36666,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:f06a9f5ece540c05bd8a8208bb3970d000b13cb1032abc9488cfbfe6106cd843",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pnqdltwfnzjypz6wc4nyfbpbnq5hyr72sbzibd2qzy0": {
    "status": "pinned",
@@ -36848,7 +36848,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:6bc3c336b58c8c7214042c5679cd793e655c15e703fa5d5ac34e09250d11df5e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "pq-rg8ygtqtdy2_w5q0ciss1jrlo5lyjxawdbmnx0gi": {
    "status": "ambiguous",
@@ -36909,7 +36909,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:dc91e2198b7ba777f74f071993f739ae857ecc735c78735ad9393a6b95252353",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "agentmail",
    "description": "Email infrastructure for AI agents. Create accounts, send/receive emails, manage webhooks, and check karma balance via the AgentMail API."
@@ -37024,7 +37024,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:c317493f9b94df59ccb48a6783492bcb48e7f1c3d5299ed44718bd568eb8cdb0",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ptjzhy2wu852uobi1hgyoprlz4eemftrlczjztpd3-s": {
    "status": "tree_truncated",
@@ -37419,7 +37419,7 @@
    "repo": "sinhoneyy/master-skills",
    "branch": "master",
    "digest": "sha256:6e812240f2b99e369cb1053dfe8b70567629696be1e10c6a87e076cdfb19fd73",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "q2u3e3hjocfc2a4nntpvz4qwrmegybp6jqd52r7vwh8": {
    "status": "upstream_changed",
@@ -37446,7 +37446,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:39ed3b4766caf0cdd69028474117f5b2a46d23a8131826a3744fc8a989cd3e74",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "q322de_lww-nm-rpsl4mj-qyz2vo5dd2ujhozib5kyw": {
@@ -37631,7 +37631,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:c31b80e0b8975fbf4bec4e3d42d1be2f4ee3f2e35b0ae0ddccbac82967040876",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "q9lh-2zy0k6hcupgjjh9dx2inexztbxar4nmpqeuy5o": {
    "status": "ambiguous",
@@ -37729,7 +37729,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8b8e345aba8cb6ee0825802ba8bb71889bfcf71569c768bf89cb75918fe314db",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "qcamb8mx87k_enc2ncirj7tf9ebaloaj6whl5hp-i44": {
    "status": "upstream_unavailable",
@@ -37816,7 +37816,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:15f9906096e802b1139d8668c2fc13b3764ea57ca886a085e3cd9978dabccc17",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "qeey1gguv7jbtx_xaaev_hftvqcp7zshy3gybllqgc8": {
    "status": "pinned",
@@ -37874,7 +37874,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:6ba7df5c45c135e15c39e37b87cfb41a173ac676e105a0ba313e4a6562b10a4b",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "hr-pro",
    "description": "Professional, ethical HR partner for hiring, onboarding/offboarding, PTO and leave, performance, compliant policies, and employee relations."
@@ -38070,7 +38070,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:6e1e3a128848a9cb4235dd4089a25f82f657458bc80b78b03808023bfbb0e4d2",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "qi4obqmfcjyc2ygca-d_vq7ls-5umfr19y6hgrsw2hy": {
@@ -38126,8 +38126,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:80aaa7babefecc8f14078788344e4df7c78c15f91af885b79be7d3c2599ad9de",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "qjgfxpudjmmyww1dukv4rso7vht24ppoafzm4n1zong": {
    "status": "ambiguous",
@@ -38306,8 +38306,8 @@
    "repo": "sebastianmkk/ARTIFEX",
    "branch": "main",
    "digest": "sha256:b7138dc2478030b0e453819a058e1d31cbb5baa707cfb53de5c629037feabce9",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "9bc9d4885e35faad69d2cf14091c7d8651e3073b",
    "name": "wstg-athn-09",
    "description": "Testing for Weak Password Change or Reset Functionalities"
   },
@@ -38358,7 +38358,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:4f9440111b2824d7acfd6e8dd77fd512e0169f8ce4d90faec2c60ab13a48ca2c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-11",
    "description": "Testing Multi-Factor Authentication (MFA)"
@@ -38540,7 +38540,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b3f84e98979fb517a4ba6e2ee44d5dd6045133285a51bbc2c892f165fb492563",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "qrow25bl_1z04lcninfykfo2shlxisovihapttyx8ci": {
    "status": "bundled_files",
@@ -38660,7 +38660,7 @@
    "repo": "BennerCas/antigravity-os-v2",
    "branch": "main",
    "digest": "sha256:84b5bd8d84a1c62b31dc4170fe94e620081f346a5d614609cc165485bd5b69f1",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "qtuxcjv5kkr6bts8wzteawndaoqppud-itlhdl39yl8": {
    "status": "bundled_files",
@@ -38745,8 +38745,8 @@
    "repo": "sebastianmkk/ARTIFEX",
    "branch": "main",
    "digest": "sha256:57f166c5d97ab7b52d2355e7fbf62979e15ff166bbf4fb1edc359516447455c0",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "a20c11ee92cc8fc9a1df2250ce2bc7456982d432",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "9bc9d4885e35faad69d2cf14091c7d8651e3073b",
    "name": "wstg-athn-02",
    "description": "Testing for Default Credentials"
   },
@@ -39036,7 +39036,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:2ac146eec71a7ffddff6d488118084cb8b3bc0368da7cff4c444485f8177c6a1",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "r69tr5joxbu1bva9s3pges95pynoyjkgn_k00gd99iu": {
    "status": "pinned",
@@ -39045,8 +39045,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:e7474aae6181c1ed3a246b22bc029c15f31c018da5ba95cee56406866c537c22",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "python",
    "description": "Expert in Python development with best practices across web, data science, and automation"
   },
@@ -39216,7 +39216,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:613b78af57e61291c106c34115b6f0da1618a644c1918d158bc66320a90c62d4",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "rbxs568ghem-wr_yck5dfe7bzje-mghszzc7vq8vsie": {
    "status": "upstream_changed",
@@ -39602,7 +39602,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:47cd1e7d253a38229ed3c8bede37469d7a4f784205aecaf116292bdf5c557cb7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "clerk-auth",
    "description": "Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync Use when: adding authentication, clerk auth, user authentication, sign in, sign up."
@@ -39724,7 +39724,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:48b086413d09bab714f61c35b5144ae41932f8178df9099c3fcd1993d64fb318",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "agents-md",
    "description": "This skill should be used when the user asks to \"create AGENTS.md\", \"update AGENTS.md\", \"maintain agent docs\", \"set up CLAUDE.md\", or needs to keep agent instructions concise. Enforces research-backed best practices for minimal, high-signal agent documentation."
@@ -40249,7 +40249,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:2f5649dcd1634a3793afbfcf8c9531a07f0eede8052e33fa68558ca32d643d50",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "rudnqex04pcoa8tssufa82fpy6jjvio0ozgwy3x2z_c": {
    "status": "pinned",
@@ -40270,7 +40270,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:f176643bc6335572528610c4772eb495352c45552f3b2e3a3df5fa1a8c3c6206",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "form-cro",
    "description": "Optimize any form that is NOT signup or account registration — including lead capture, contact, demo request, application, survey, quote, and checkout forms."
@@ -40326,7 +40326,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:d90468b97c4ed43ad1de717950dbb8c4ea10d6f3e463af289523147e21aef308",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "bash-linux",
    "description": "Bash/Linux terminal patterns. Critical commands, piping, error handling, scripting. Use when working on macOS or Linux systems."
@@ -40392,7 +40392,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:c52fa2c8ef196636714edecca8e80d9f1c87486060a8f416b6708fd5c83e47f2",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-01",
    "description": "Testing for Credentials Transported over an Encrypted Channel"
@@ -40710,7 +40710,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:0942cf06700afad2ffbfb925f192b1d1b1991d866cb64ebc565b1fd413b98a51",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "yes-md",
    "description": "6-layer AI governance: safety gates, evidence-based debugging, anti-slack detection, and machine-enforced hooks. Makes AI safe, thorough, and honest."
@@ -40822,7 +40822,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:2c60704ffda5a0fe6ff4b8a5e303af42a07b871e00332cd73f85337e565fabba",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-14",
    "description": "Testing for Reverse Tabnabbing"
@@ -40951,7 +40951,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:1bde0e20f69f99dfa44800b9e908b0f90aa1256cfdb1d88a36ed0b8064c447ec",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "sabs-6ttaauhmkcw91lrazm_sqlg__qcplvg9hg0cj8": {
    "status": "bundled_files",
@@ -40970,7 +40970,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:a074171a9f1b5304771c72aca8d2836a44d63487c12635bb0b9ddd6e8407a177",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "speed",
    "description": "Launch RSVP speed reader for text"
@@ -41126,7 +41126,7 @@
    "repo": "iamanacarolinarezende/antigravity-awesome-skills",
    "branch": "main",
    "digest": "sha256:02398922039009318a5055779684a27288c9beecdb45714ff2a3f18a1ba6dc03",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "sdyzxqunhstxbq_tjoata4ajn7k-i4beux2ws2p3gbq": {
    "status": "pinned",
@@ -41199,7 +41199,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:0624005a78ccbdf07920deed6a509c6b7f3e7fce3f563f10a6448bc7eb1cff4a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-info-03",
    "description": "Review Webserver Metafiles for Information Leakage"
@@ -41220,7 +41220,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:3a0d725456f37c650595a1bdf0cd104936acc5e2bf4146be6829d3fcd4ea6c59",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "sfh3vwdz703sjn7ff4vpxbejxbw1ge0i85n4ih5a1rk": {
    "status": "ambiguous",
@@ -41255,7 +41255,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:b41ee46052dbad5afd0698ca62faf8336941a87969b6fee2ee713d832e745c16",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "molykit",
    "description": "CRITICAL: Use for MolyKit AI chat toolkit. Triggers on:\nBotClient, OpenAI, SSE streaming, AI chat, molykit,\nPlatformSend, spawn(), ThreadToken, cross-platform async,\nChat widget, Messages, PromptInput, Avatar, LLM"
@@ -41274,7 +41274,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5d70892569c206c6756d709a1e595c79852d2a9de23aa1a63aeb6d5057417514",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "sgm2ymndftznm4tn4xmi-k7qz5amdkivah2obybh9dg": {
    "status": "ambiguous",
@@ -41571,7 +41571,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:fe3ad1b5b6caa4709b2a75e22772771946f36c9592c281012e5d2df087412800",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "ef588ab29148187a3843d23ebdb1ccafebcfcdb6",
    "name": "competitive-report-structure",
    "description": "Use after benchmark-methodology has produced scored competitor profile cards. Assembles findings into a decision-grade report: landscape map, competitor profiles, benchmarking matrix, white-space analysis, strategic recommendations, and team alignment trigger questions. Final step in the three-skill competitive pipeline."
@@ -41717,7 +41717,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:cdef26f0fc59be4320d3b8acc75a1084c06d7f8b58d635de51cd98e1d4343dbc",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "snqknns3lwrc4oe-ybyncw_nvv6w8kpygdfdykiwydq": {
    "status": "ambiguous",
@@ -41873,7 +41873,7 @@
    "repo": "sinhoneyy/master-skills",
    "branch": "master",
    "digest": "sha256:7a5866f7d3680bffc01850f601cf1c5db84139c24904383e0e165ee743478447",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "sr7mop_si0nqvt6ksoedjg5zvfyd34dxiehxfvu2a2u": {
    "status": "upstream_changed",
@@ -41908,7 +41908,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:68a144560857cdd268efed9f0c5c4c8a204805f763c3a6125271d9c0393bde28",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-08",
    "description": "Testing for Weak Security Question Answer"
@@ -42010,8 +42010,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:cde8b63afba27bcbbe22e46de64ed63287314233c331420bc33f50abdde06d1a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "st7c3uz51cd1n0bw0vlbb0b9rvxz6ydgf7yzfw8hrke": {
    "status": "ambiguous",
@@ -42060,7 +42060,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:89b85ee5ee95fbb3ac386c780004a522a33e4e9f7f23db0c3d188b9da6db67d7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-cryp-01",
    "description": "Testing for Weak Transport Layer Security"
@@ -42251,7 +42251,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:aa1b458f2614b4acd30c1747dc5ddc5ea5d5f50441e0ea1c2fcbaf2ff1320237",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "wiki-qa",
    "description": "Answers questions about a code repository using source file analysis. Use when the user asks a question about how something works, wants to understand a component, or needs help navigating the code..."
@@ -42311,7 +42311,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:16a9e85bcdcb9bb859e1646bf836e51b22900445ba2e367d8d75be05b5a5cba8",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "syy6hqt8ayqlbbk8vfpft6svfwjgej_sy2npkln_thg": {
    "status": "pinned",
@@ -42352,7 +42352,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:3789342cee5bcbb09814fc3d41bfa109df5c69da1a3697417928c0f75f9738b7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-info-07",
    "description": "Map Execution Paths Through Application"
@@ -42657,7 +42657,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:16a91ad8dc01aa773bb18cb0e109206423d37127416f06d9637bdf9b625fae96",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tbn9rfhwcppfr-5u4zfb3e_4kxarzuqnmc8wbucofbg": {
    "status": "pinned",
@@ -42775,7 +42775,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:042bdc73081b99a2a9cf6dfb84554b4b5f40b5845b4b83a89baeaf6114ca6c03",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tdjp8cyittdhzglgzh5dkdklo-plwamhqi1vnetd6yq": {
    "status": "pinned",
@@ -43168,8 +43168,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:cd00a58e397f688897b03de5771a3885cd55da6dc36752c8d9a566c1be574b3c",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "fastapi-python",
    "description": "Expert in FastAPI Python development with best practices for APIs and async operations"
   },
@@ -43201,7 +43201,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:c518402898f0be862b84a209c30728abd863a6dc773498cb67d05c366248e0c3",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tktm2dxopt_eau-tqfr30lqp0ulmzrkot-8wq7qpfac": {
    "status": "pinned",
@@ -43229,7 +43229,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a4a2a63c2dec21e9b795b50f7a315c4af2e2b204a3ecc37dff39e1ace1c59e57",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tmanxj7frbp5bdbj3zemg7pb4vw8adg_ybtzx9c40ju": {
    "status": "bundled_files",
@@ -43299,7 +43299,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e8274b245cb6e2edff07e7cf3b196f87ced48040d677d20b56bf385f1606d289",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tn0fcuob8weujob2q-xfa6wedckpe-90fopjlrttuvs": {
    "status": "ambiguous",
@@ -43328,7 +43328,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:946517065a9b15a397aa7bf469c4e60e9859af6b05740010c50b03a8ec2f8963",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-13",
    "description": "Testing for Format String Injection"
@@ -43401,7 +43401,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:538e5db262e7c237cff2bac191480f81688b8679167740af7405fcda1340511e",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tp3ecsd9-isbx2nqupdhycgq8paaufo8paczkxeprea": {
    "status": "tree_truncated",
@@ -43547,7 +43547,7 @@
    "repo": "sunyifeisb-art/legalwork",
    "branch": "main",
    "digest": "sha256:679533b52454c3ee7a105a542243f232ec9bc0c041814b67cc4c874f0776899a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "trhb4m5j60pozqt5vbvdnmzmhaoylmkcjg-9nn6zcqi": {
    "status": "upstream_unavailable",
@@ -43757,7 +43757,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:74e1d9266012254c6481c8702e9cc43662d037d05161772f06e39b4883436b47",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tu5ccezcdc3myd4vski7syrgmabh-suj7bas2xspyiw": {
    "status": "bundled_files",
@@ -43835,7 +43835,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:e112848726b3713267cac65e4e2c15491a0a26ee1ed628db01195f7e43f97997",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "tvgl2hgg1rwt4ln2zeeogqqn4q4qfjjo-mifjaxziou": {
    "status": "pinned",
@@ -44189,8 +44189,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:8cc93d9b361622cdb640e87969747b85603bed2d268e923179f8dfb4799ec8c7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "u3ne3wft4ml-5elybasttwvajf3u876h2n1uv3ralqw": {
    "status": "ambiguous",
@@ -44268,7 +44268,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:e95c23d6161c4117f8f72ee5c6a079b22a38f05f3f78b743f199e7a9c65ba850",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-07",
    "description": "Testing for Cross-Origin Resource Sharing (CORS)"
@@ -44438,7 +44438,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:473bf09de122f2d3cb9062fd6a9e801137be9e85d09ac230a4d9e6aa6b985081",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "plotly",
    "description": "Interactive visualization library. Use when you need hover info, zoom, pan, or web-embeddable charts. Best for dashboards, exploratory analysis, and presentations. For static publication figures use matplotlib or scientific-visualization."
@@ -44450,8 +44450,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:14fc8a965b6e0a8dc100ba4dffeab55cb94bbac112abbde7e014d5c15a35c202",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "humanizer",
    "description": "Rewrite AI-sounding text so it reads naturally without changing what it says.\nUse when editing or reviewing prose for inflated claims,\nsales language, vague sources, repetitive structure, stock AI words, passive\nvoice, filler, or chatbot artifacts. Based on Wikipedia's \"Signs of AI writing.\""
   },
@@ -44921,7 +44921,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:37fa83ce8193ed5053a209281b0eeeccf4241dfe53f35f898310e832e7dfcaca",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "uiqbbpkmp8zh6-mqwqkve-7kvt4u3xeuic25cs726w8": {
    "status": "pinned",
@@ -44968,7 +44968,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:1f83ca06573372ed6693aab8c3db5f507ac34a956a09bc429aef5b274ab70a4d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-sess-06",
    "description": "Testing for Logout Functionality"
@@ -44979,7 +44979,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:1c2125c955ddc950ee9faafa198568031c07beaf08a97412b90dccc23405615d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ujir33u6isonzkhkdlgqjyhxqqucd84elb0jbduzvsw": {
    "status": "bundled_files",
@@ -44998,7 +44998,7 @@
    "repo": "shahinkarimov/claude-skills",
    "branch": "master",
    "digest": "sha256:562d7e2cb2febef14ab722bc29cd33983b523da287fb02b64eadf18702d4a9d1",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "eabf4db2b55538bda05ff8b220c4ae14971bdf4e",
    "name": "mageck",
    "description": "Analyzes pooled CRISPR screen FASTQ reads and guide-count matrices with MAGeCK, validates guide libraries and contrasts, measures replicate and library QC, and produces gene hit rankings with effect sizes and FDR. Use for new knockout, CRISPRi, or CRISPRa screen analysis, enrichment or depletion contrasts, and MAGeCK count/test workflows; existing public dependency-score lookup belongs to DepMap."
@@ -45218,7 +45218,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:80e284b92da95884e2c22d32e0a7771830c2575d7b38c06ecd5bc131386ff67d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-info-06",
    "description": "Identify Application Entry Points"
@@ -45393,7 +45393,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:ea114abb2f03784afb587a494a90f699e3ce05c7c42e7a125d1dd5a7047b5e83",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "urf1nmmon-fv9aixiv8cy2tkoic1vfzydaflymrvsec": {
    "status": "bundled_files",
@@ -45412,7 +45412,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:578de750e30263c44e46d7f5930040929d22aefa0edd092ad122f86fd87a8e28",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "urivbjok5xviudhexuu0pehnjjuu2c2lozpsbebp340": {
@@ -45515,7 +45515,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:2c4bce4eaf394a76d6e0f81394c2b13078153408f56cf4b7fe46d3bbb88eacd2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ut4lkdnpbc85lstvj9p0lngngjdx9ber2rvcaqybpde": {
    "status": "upstream_changed",
@@ -45657,7 +45657,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:b907397f0a6ea2e4062a93e78682f8ada2ca8d42e38d3dcac099948835d93173",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-busl-05",
    "description": "Test Number of Times a Function Can Be Used Limits"
@@ -46012,7 +46012,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:96aef97e35d1becb1c669baa842ac8dd3d6c4ca598304331d6a65a5faa89db13",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "v1nea0azuvhtb0bk5ox6-k_1m3j86a9kcl61j8eovqu": {
    "status": "pinned",
@@ -46250,7 +46250,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:d5073c49112d15051346c32ee1c2b501a294be0ff51c8f7b45e3ed84cccf9d96",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "issues",
    "description": "Interact with GitHub issues - create, list, and view issues."
@@ -46307,8 +46307,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:1fbd54df4c59f48408057e7db0dfb1a53c033e6a4ca5cd1927a47c51ec28d8f1",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "vbziihkoksmo__omaojuskeehn0qsghu6n4jfqgrawc": {
    "status": "tree_truncated",
@@ -46789,7 +46789,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:9ef4ce4fc5d460df4cb97cdb5342ca3e923ba3b6ae82e3291ca68f9f14c1e5e4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-inpv-19",
    "description": "Testing for Server-Side Request Forgery (SSRF)"
@@ -46801,8 +46801,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:cdc291bdf93b9ce135c39f034283acaee136b453239b7fe712823fae4f2d5a12",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "vkzvpxb983uxzcyozo_pqcfcu55mbsbjit-9kw9s0fk": {
    "status": "upstream_changed",
@@ -47061,7 +47061,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:66dfe99b35d7ceff95bcbdb00f138b8b3ec8094629acf69efba1eeda1013aaf3",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "vp4niyxwt3p-jej_wg2m0so0tgxjszxzekuclmqlzrw": {
@@ -47118,7 +47118,7 @@
    "repo": "iart-ai/tiktok-video-skills",
    "branch": "main",
    "digest": "sha256:734b05774507cf841836293c1673984cd10159c5e15cf7e6d4fe3217bd7829be",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "51e1a78c4b9dd268fd2415e83a6db6d1892807e5"
   },
   "vq6fgr3tn8i4ndlfc9t6dkffqck4hyctwhyzbracnsc": {
@@ -47233,7 +47233,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:45040d96a04f4731aca5d7d1e8b9fbca79fd731ea1ac02593b439a16fc018d0a",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "vt_tur-4j-ctzyvvpvuexo0hnz0hn-cnsxqd9hbfzmu": {
    "status": "pinned",
@@ -47271,7 +47271,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:ed801572d6e8c24b795383950b2b20139a455d4d9f157d8a5d2383863ae2f499",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "vtxn4fxffwcyfmar5wuywtpp15xag5vorrup0_cp_ly": {
    "status": "ambiguous",
@@ -47420,7 +47420,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:fab3474f7b11ef9f41092cc722b1d64c2080c117e2225644548de2ddba99c2ce",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "vw-2ad2wh5wntld3roqdir8b0m3vpducwl57rvd7eb8": {
@@ -47477,7 +47477,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:b9e5fc4bfef17c55ee0197615d5c9476d82c733dcbbd9dabb9cd188c388f3905",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "vwj0tgfie8heshpqtbcyzkhwbzkf8-cca10w1p5b3ny": {
    "status": "bundled_files",
@@ -47562,7 +47562,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:8ece61e4b20f3ac6ef75e43a2c0ad700cc3f34886feae447cd852845f729f40e",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "ai-md",
    "description": "Convert human-written CLAUDE.md into AI-native structured-label format. Battle-tested across 4 models. Same rules, fewer tokens, higher compliance."
@@ -47605,7 +47605,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:ff870db110f224027d2bdfa15481c8dfc3bb0a96a3a510527809ceecc8eee415",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-clnt-04",
    "description": "Testing for Client-Side URL Redirect"
@@ -47617,7 +47617,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:cef5860c52630e8794d6f896091fa135eed91ca4250a5f8b4c3e52cf759983da",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d"
   },
   "vy16xs_wgxc2obkw3b0qsqqsmjqyq9-cprkrdmfkgas": {
@@ -47851,7 +47851,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:7793f8332946c2f1967555a69e632155f7998045b658631d7c54e469468be222",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "fp-errors",
    "description": "Stop throwing everywhere - handle errors as values using Either and TaskEither for cleaner, more predictable code"
@@ -48102,7 +48102,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:63ed22d4a7e008bc56d89a886c73e0106d44109920183778deef763df7f4cc74",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wb8a0i_xmyl9wziy0wgo-otws3tnxawy7nlxefltqze": {
    "status": "upstream_changed",
@@ -48278,8 +48278,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:7d17cefac80196f3dd5068e2042e66244073925d24a55b7ca77534d594c5bc81",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55",
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981",
    "name": "threejs-materials",
    "description": "Choosing and configuring three.js materials - unlit, diffuse, specular, PBR, toon, point and line materials - shared properties like blending and stencil, environment response, and the WebGPU node-material and TSL equivalents. Use when styling meshes or tuning material behavior."
   },
@@ -48334,7 +48334,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:f8df44dc6a5f4d49fa1af1b212c9880898405ff73b5e056630f994eec17e4206",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-conf-03",
    "description": "Test File Extensions Handling for Sensitive Information"
@@ -48395,8 +48395,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:3eda97d96b2329daa933b6fdb94bf81aaa1196e3e344e56a8805f972a7438404",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "wgmmijabl_xjm7v9k836-irvpy6wbrrgjoxu6gk3rz0": {
    "status": "upstream_changed",
@@ -48520,7 +48520,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:70919980c635f66db649b7eb1e426fb2098754ed6c9db22f1a7eee0935227d35",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wix1bs21b0ncvz02ndln8ejr87ajmtubnwmzdlcwbre": {
    "status": "pinned",
@@ -48607,7 +48607,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a49a97498721a76541da781f3a9e5d9d0403af90c9bbf2587fda21eb8b9b1ffe",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wk5hxleso2np3yp-ubvog2jl5d-d5ogvezp_boihsrw": {
    "status": "pinned",
@@ -48627,7 +48627,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:5fafc5d9f53fa35a47c498f1cf3bad20fbee7404f248226e76e62bb327749912",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wksbhxqzwpy6-y1oozj9bpcfj7ctqqy8frggwp4shzy": {
    "status": "bundled_files",
@@ -48645,7 +48645,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:0f314c1b618d86e64293c133bb5f7af93f55c3c8cdb8e19f48a7c6246b56c2dc",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wkzyqsx6cknkqsof8n2zat-jkratou-txk8kr67e_by": {
    "status": "bundled_files",
@@ -48784,7 +48784,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:e888bd0efbf70857b33b92e5f13764cc07a48b93288c772157001621b44cbdd3",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "llm-ops",
    "description": "LLM Operations -- RAG, embeddings, vector databases, fine-tuning, prompt engineering avancado, custos de LLM, evals de qualidade e arquiteturas de IA para producao. Ativar para: implementar RAG,..."
@@ -48921,7 +48921,7 @@
    "repo": "shivamchopra7/claude-skill-directory",
    "branch": "main",
    "digest": "sha256:0fb20fca928a48a95614da870ab0d8d9b5b95b6063bf861aa0fdabda0b8d387b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wq90y-m-57pylqg8um8lllofh-ionh0wzowbwdwvjug": {
    "status": "bundled_files",
@@ -49243,7 +49243,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:957ca6ade54e4c428221beef25fe23d59be8d41c6dfbd69021288d3af75b4cf2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "wysxasaomv7y5bumm4spi295_ivaao2vjaa505vsvlu": {
    "status": "bundled_files",
@@ -49415,7 +49415,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:aa9bb0aa10acefa52621acd9ba06604997ed2f3d20533359f47d4b24dfdc9494",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "x3lrbcu9brs4vdtdl57ydltv8enzhn_y7iuxeldwrea": {
    "status": "bundled_files",
@@ -49627,7 +49627,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:c75c8f5f227b1750a2f0703f9836e48388e95e207b362a1905f5a32d51d811f4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-errh-01",
    "description": "Testing for Improper Error Handling"
@@ -49771,7 +49771,7 @@
    "repo": "saswatdutta1310/Anti-Skills",
    "branch": "main",
    "digest": "sha256:d24e99cf9bd073675b8d58cbf5a2b4377f8bd79248eaa99a3aba622c6b776d35",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "518d844842614ce6f033bceb02f78e29712a9b41",
    "name": "agy-auto",
    "description": "Configure agy-auto PreToolUse security gate to run Antigravity CLI (agy) unattended with layered policy controls instead of --dangerously-skip-permissions."
@@ -50086,7 +50086,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:554d1a3c6d95f15bc1170160659ecdc9a9958b64f377f3988941b672c249b13f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "xjmpds_glazdxs-xuytev7icypprguuegxwnbqib18a": {
    "status": "pinned",
@@ -50210,8 +50210,8 @@
    "repo": "uizze/uizze",
    "branch": "main",
    "digest": "sha256:b49f2c89e4477a1da30be13c7cf5e8e5a3275e0b451be4e696d314266b467598",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "f313e5720d0f1c439f1733d66d48a5f71c6100c8"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "9295123326b889c968b5bea4913b99aef78cdc19"
   },
   "xmfgfm3n6cxiuv9vzyky7kp-oe-cffcsxgyhci7r5s8": {
    "status": "pinned",
@@ -50340,7 +50340,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:9ad874fca7c06b2981f52fd6ab708888506a49e4592078eb73adb3974df10071",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "xpptwogrbnwmmgspkobobji3fatw3vxmpxm4ywyi_ka": {
    "status": "upstream_changed",
@@ -50403,7 +50403,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:59eb1273c737d0c0348ed7aebc848f7118e987de2bb9a00065aebeda149be2d0",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "popup-cro",
    "description": "Create and optimize popups, modals, overlays, slide-ins, and banners to increase conversions without harming user experience or brand trust."
@@ -50585,7 +50585,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:3cfe28f377378220c571b8e8f093370d7947f524f57e4c1bc9e8ee2c0c9eb1b2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "xvfamidi0n0pdliunfialyz6c2gmj4rbif9qpoxt-ve": {
    "status": "tree_truncated",
@@ -50851,7 +50851,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:2be94c362b1a7fb8c13e2a9a8008b3ef8f6af2724431cc0d94efca3ed7075185",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "langfuse",
    "description": "Expert in Langfuse - the open-source LLM observability platform. Covers tracing, prompt management, evaluation, datasets, and integration with LangChain, LlamaIndex, and OpenAI. Essential for debug..."
@@ -51108,7 +51108,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:b9493e95155c0df4104835b8e185e81974484632a8bf4af520bc5fdc7de70a6f",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ya6uhnbagfgsesg4e6uggp262nqpnyywn__uefme_tm": {
    "status": "tree_truncated",
@@ -51116,7 +51116,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:98bea1ad5ebadadccc547998bb00148db8da8948a64515799f20d718aed5f37c",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ya_mtcsp2mst71rsl1jleaxgn7h8mbxidii2h11jggm": {
    "status": "pinned",
@@ -51125,7 +51125,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:4e41974765136ac58bccf44c9e278de34102a21aec9c395caa3d1876ae175495",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "agentfolio",
    "description": "Skill for discovering and researching autonomous AI agents, tools, and ecosystems using the AgentFolio directory."
@@ -51165,7 +51165,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:4e5daf2ff5f1867e43a6e3dee28ab5f9ad9ef58aa44c04169a8ba2cd33ef7955",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "ai-product",
    "description": "Every product will be AI-powered. The question is whether you'll build it right or ship a demo that falls apart in production. This skill covers LLM integration patterns, RAG architecture, prompt ..."
@@ -51185,7 +51185,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:ee48d35aeab3c7db33d5f7e287baaa663a497e66dc723b0bbacb5c74aa41088e",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "inngest",
    "description": "Inngest expert for serverless-first background jobs, event-driven workflows, and durable execution without managing queues or workers. Use when: inngest, serverless background job, event-driven wor..."
@@ -51354,7 +51354,7 @@
    "repo": "yanacuti1121/Yana-AI",
    "branch": "main",
    "digest": "sha256:8da8d0cd5ab9bcdfc3885818de04fbb7de18446b282138bb1b39b6863f335020",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "yfjpz4divvbuqj3po_o0exy33mdutpeos57guvaiidm": {
    "status": "ambiguous",
@@ -51473,8 +51473,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:7b5f98340ff5bcfb365a41ef006364c870f6dd3c04860e403a2fe760027752f4",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "yhzrth4hhhnslofpajulrg4mn_ynqfefrbr9ae3jfxc": {
    "status": "pinned",
@@ -51961,7 +51961,7 @@
    "repo": "errorproofdev/skills",
    "branch": "main",
    "digest": "sha256:b23e018f4a2656750d093469f2586e6dc3c180058c90966cf599acbc84fbcaf7",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "2498b64acce470c3ba754b621556f39e7ef27c08",
    "name": "monetization",
    "description": "Estrategia e implementacao de monetizacao para produtos digitais - Stripe, subscriptions, pricing experiments, freemium, upgrade flows, churn prevention, revenue optimization e modelos de negocio SaaS."
@@ -52148,7 +52148,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:daa37795b3fe13ebf1c980acafb8401c4d1d7749dae013acc948f76c50c7379c",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "ytve8llaolwtuyos90ty7xzrnqvyehxkam-r1aeobse": {
    "status": "ambiguous",
@@ -52173,7 +52173,7 @@
    "repo": "wlscksdjs-bit/skills",
    "branch": "main",
    "digest": "sha256:156bc720de44a5bb225d0c570b67273dbe6f920c774f7972b0eaec6086222d19",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
   },
   "yuflcrzyo1u_bcxhqnqdlyhr7zvn4reli1ggkzt1d_i": {
@@ -52283,8 +52283,8 @@
    "repo": "sonjari/sonjari",
    "branch": "main",
    "digest": "sha256:15a802ffb73828730aba90b740426fbb8d2070721ee92d6f8737de4704e8ff0f",
-   "checked_at": "2026-12-19T13:17:27+00:00",
-   "commit": "2bc2d877613613708788783887d567a10f167f55"
+   "checked_at": "2026-12-26T13:26:18+00:00",
+   "commit": "d1d17be537360f881809dd39ce3bb9d27c860981"
   },
   "yvqwkepnui1gbiappg58t_rhibvwo2rhf9r1pjap_fe": {
    "status": "upstream_changed",
@@ -52390,7 +52390,7 @@
    "repo": "alirezarezvani/claude-skills",
    "branch": "main",
    "digest": "sha256:f46e5d7da41013ea5fc6837e92d5ab3b7691db572bc2b81ef0fd42b641e71e90",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "yxcvhlqesugrveztko5ksww0d0-itf54zcz7i1821bq": {
    "status": "bundled_files",
@@ -52477,7 +52477,7 @@
    "repo": "sha25x/vexor",
    "branch": "main",
    "digest": "sha256:3bca9cae5dbafef7ad41a418269f1f27fb5fa8a92a650cce02c0491d7a96c9c6",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "abea65af590be1c2f6c765be3894250b1b9bd8b4",
    "name": "wstg-athn-03",
    "description": "Testing for Weak Lock Out Mechanism"
@@ -52516,7 +52516,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:358b5a5d64d20092e8631aeb8f4a06f11634a9fdeb8c594a93e6c1282b04b10b",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "z1qxqqiy-ay5mqegkold7cqqwg5jnsue6rwilrnalzw": {
    "status": "pinned",
@@ -52638,7 +52638,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:15fb276bfd4b21fcd9e755498fd9d5325527b185e68384a2761975cf5bec984a",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "bill-gates",
    "description": "Agente que simula Bill Gates — cofundador da Microsoft, arquiteto da industria de software comercial, estrategista tecnologico global, investidor sistemico e filantropo baseado em dados. Use..."
@@ -52737,7 +52737,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:a1765797d072ab40094522abe68fb04505d0881f66b7dfceeb8582422dbe488d",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "z7tancxjp6ouiikmshzgsmkbgtzu-sk5-n88wvg0sba": {
    "status": "pinned",
@@ -52767,7 +52767,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:d5b2073083f77b0393c720d8225543f2fa3333959335c6ef938bce05bb7ca0c5",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "z8a56d2-ilmt4mek6mj05arc6fa00e4c27vfezmkkqw": {
    "status": "bundled_files",
@@ -52857,7 +52857,7 @@
    "repo": "talosprotocol/talos-sdk-ts",
    "branch": "main",
    "digest": "sha256:e11f7acc3353537af4229b3fe97f0de0cc27ef6fa299b356cac5ef727941d6df",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "daily",
    "description": "Documentation and capabilities reference for Daily"
@@ -53181,7 +53181,7 @@
    "repo": "xaccefy/artex-oc",
    "branch": "main",
    "digest": "sha256:c604e9cc998c4fa928c4f043367cd6b5a50b65b81f34fe869ec1cad373863406",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "670c758ef32bee9225c1e3d9c76d59bc42a1e1fe",
    "name": "codeaudit",
    "description": "Invoke this skill when the task is a white-box audit of source code the operator provided or fetched (a plugin, an application, a repository). Attacker-first forward analysis from every user-controllable input to dangerous sinks, adversarial verification, PoC with measured impact."
@@ -53452,7 +53452,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:bd5013bac83cd715844aafd81e827adffa1aa9735c2a35296c679848c485b5f2",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "zkxnmjsrbh7j8te1nhoccinbutgbjtpb7bmqju_in0k": {
    "status": "bundled_files",
@@ -53608,7 +53608,7 @@
    "repo": "sinhoneyy/master-skills",
    "branch": "master",
    "digest": "sha256:0a06dd8a7db057c9bf3c3bcf054927e1e39f0e837fcb7867df4f2d6ac95c5f8d",
-   "checked_at": "2026-12-19T13:17:27+00:00",
+   "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "8e70b780359915a1f197ca37a1add2d4016115a2"
   },
   "znpeghko5zomg9fnz3sft0zurjlngge-7cd_nwbw4ws": {
@@ -53617,7 +53617,7 @@
    "repo": "salimipuria-blip/MegaSkillClaude",
    "branch": "main",
    "digest": "sha256:de8c413cb99916649eea3fbc9957ea8d5084aac7599a0fb8ad73e938b53d5115",
-   "checked_at": "2026-12-19T13:17:27+00:00"
+   "checked_at": "2026-12-26T13:26:18+00:00"
   },
   "znqkigjod4sddbwjudl6qz7yvgfkucnwgh6lt7cwsei": {
    "status": "ambiguous",

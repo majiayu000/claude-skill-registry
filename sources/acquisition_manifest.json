@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T13:40:27.046388Z",
-  "total_count": 1879,
+  "updated_at": "2026-12-26T14:59:37.461367Z",
+  "total_count": 1880,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11251,36 +11251,38 @@
       "repo": "AL-Global-Org/martllm-claude-plugin",
       "branch": "main",
       "relative_path": "plugins/martllm/skills/martllm-generate-video/SKILL.md",
-      "commit_sha": "5b1fbb5805e2643ff969c8e084e9f304d8f16e6a",
       "updated_at": "2026-12-26T13:40:17.458463Z"
     },
     "Nephtys000/federal-bid-watch:name:federal-bid-watch": {
       "repo": "Nephtys000/federal-bid-watch",
       "branch": "main",
       "relative_path": "SKILL.md",
-      "commit_sha": "a89d44e07ce15d1701ce81150024c081581a0593",
       "updated_at": "2026-12-26T13:40:17.581628Z"
     },
     "Nephtys000/routeproof:name:routeproof": {
       "repo": "Nephtys000/routeproof",
       "branch": "main",
       "relative_path": "SKILL.md",
-      "commit_sha": "e0aa4b00b4f379dbd7710a470b55b2af0d15ba05",
       "updated_at": "2026-12-26T13:40:17.587211Z"
     },
     "xfeedapi/xfeedapi-mcp:skills/x-timeline-search": {
       "repo": "xfeedapi/xfeedapi-mcp",
       "branch": "main",
       "relative_path": "skills/x-timeline-search/SKILL.md",
-      "commit_sha": "622c16a6805fad226ad83336df77100f0ec89f0b",
       "updated_at": "2026-12-26T13:40:17.641848Z"
     },
     "traxy-ai/traxy-plugin:skills/traxy-outbound": {
       "repo": "traxy-ai/traxy-plugin",
       "branch": "main",
       "relative_path": "skills/traxy-outbound/SKILL.md",
-      "commit_sha": "c5f5ab3aa01538ac025459f1831ea31a0a794f1b",
       "updated_at": "2026-12-26T13:40:18.481115Z"
+    },
+    "cooldk/kunavo-claude-plugin:skills/kunavo": {
+      "repo": "cooldk/kunavo-claude-plugin",
+      "branch": "main",
+      "relative_path": "skills/kunavo/SKILL.md",
+      "commit_sha": "857d64d58165c07b7395cc0f12d0a124024c8939",
+      "updated_at": "2026-12-26T14:59:26.248338Z"
     }
   }
 }

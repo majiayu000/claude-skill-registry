@@ -514,6 +514,27 @@ def test_validator_cli_collects_errors_and_writes_report(tmp_path):
     assert "artifact-api status=failed" in completed.stdout
 
 
+def test_publish_cli_rejects_boolean_schema_versions(tmp_path):
+    docs = build_generated_fixture(tmp_path)
+    # Both the initial lite index and the full-search pointer require numeric v1.
+    paths = {"search-index-lite.json", "search-index.json"}
+    for path in paths:
+        _rewrite(docs / path, lambda row: row.update(schema_version=True))
+
+    output = tmp_path / "validation.json"
+    result = subprocess.run(
+        [sys.executable, str(SCRIPTS / "check_artifact_api.py"),
+         "--root", str(tmp_path), "--output-json", str(output)],
+        capture_output=True, text=True,
+    )
+    report = _read(output)
+    assert result.returncode == 1, result.stdout
+    assert report["status"] == "failed"
+    assert {(e["code"], e["path"]) for e in report["errors"]} == {
+        ("unknown_schema", path) for path in paths
+    }
+
+
 def test_validator_cli_never_echoes_invalid_artifact_contents(tmp_path):
     docs = build_generated_fixture(tmp_path)
     sentinel = "SENTINEL_PRIVATE_ARTIFACT_CONTENT_12345"

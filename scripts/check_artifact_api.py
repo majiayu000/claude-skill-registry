@@ -164,7 +164,9 @@ class ArtifactValidator:
             return None
         return path, payload
     def require_schema(self, payload: dict, path: str) -> bool:
-        if payload.get("schema_version") != 1:
+        version = payload.get("schema_version")
+        # JSON booleans are distinct from numbers, even though True == 1 in Python.
+        if isinstance(version, bool) or version != 1:
             self.error("unknown_schema", path, "schema_version must equal 1")
             return False
         return True

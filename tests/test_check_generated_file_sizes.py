@@ -1,6 +1,8 @@
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS_DIR = ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
@@ -110,3 +112,17 @@ def test_main_returns_failure_when_any_file_exceeds_limit(tmp_path, monkeypatch,
     captured = capsys.readouterr()
     assert exit_code == 1
     assert "Failures: 1 file(s)" in captured.out
+
+
+@pytest.mark.parametrize("file_exists", [False, True], ids=["missing", "regular-file"])
+def test_main_rejects_invalid_scan_root(tmp_path, monkeypatch, capsys, file_exists):
+    root = tmp_path / "publish"
+    if file_exists:
+        root.write_text("not a directory", encoding="utf-8")
+    monkeypatch.setattr(sys, "argv", ["check_generated_file_sizes.py", "--root", str(root)])
+
+    assert check_generated_file_sizes.main() == 2
+    captured = capsys.readouterr()
+    assert str(root) in captured.err
+    assert "not a directory" in captured.err
+    assert "No generated files" not in captured.out

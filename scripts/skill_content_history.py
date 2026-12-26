@@ -54,11 +54,29 @@ def observation(pin: dict[str, Any], files: dict[str, str] | None) -> dict[str, 
     return entry
 
 
+def source_returns_404(entry: dict[str, Any]) -> bool:
+    """Match the HTTP status prefix emitted by the pin resolver, not the response body."""
+    return entry.get("status") == "upstream_unavailable" and entry.get("error", "").startswith("GitHub API 404:")
+
+
 def same_content(previous: dict[str, Any], current: dict[str, Any]) -> bool:
     """Equal scanned bytes and pin outcome; a moved upstream branch head alone is not a change."""
     if any(previous.get(key) != current.get(key) for key in ("status", "digest", "repo", "path")):
         return False
+    if source_returns_404(previous) != source_returns_404(current):
+        return False
     return "tree_digest" not in previous or "tree_digest" not in current or previous["tree_digest"] == current["tree_digest"]
+
+
+def observation_time(value: str) -> datetime:
+    """Interpret ISO observations as UTC instants, including existing offset timestamps."""
+    # Python 3.10's fromisoformat does not accept a trailing Z.
+    if value.endswith("Z"):
+        value = value[:-1] + "+00:00"
+    parsed = datetime.fromisoformat(value)
+    if parsed.tzinfo is None:
+        return parsed.replace(tzinfo=timezone.utc)
+    return parsed.astimezone(timezone.utc)
 
 
 def update_history(
@@ -67,6 +85,8 @@ def update_history(
     archive_dir: Path | None,
     observed_at: str,
 ) -> dict[str, int]:
+    instant = observation_time(observed_at)
+    observed_at = instant.isoformat()
     stats = {"appended": 0, "unchanged": 0}
     for record_id, pin in sorted(pins.items()):
         archive_path = pin.get("archive_path")
@@ -74,7 +94,7 @@ def update_history(
         entry = observation(pin, files)
         entries = history.setdefault(record_id, [])
         last = entries[-1] if entries else None
-        if last and observed_at < last["last_seen"]:
+        if last and instant < observation_time(last["last_seen"]):
             raise ValueError(f"Observation {observed_at} is older than recorded history for {record_id}")
         if last and same_content(last, entry):
             last["last_seen"] = observed_at
@@ -95,10 +115,7 @@ def summarize(history: dict[str, list[dict[str, Any]]], pins: dict[str, dict[str
         1 for entries in tracked.values()
         if entries[-1]["status"] == "upstream_changed" and any(e["status"] == "pinned" for e in entries[:-1])
     )
-    source_gone = sum(
-        1 for entries in tracked.values()
-        if entries[-1]["status"] == "upstream_unavailable" and "404" in entries[-1].get("error", "")
-    )
+    source_gone = sum(source_returns_404(entries[-1]) for entries in tracked.values())
     # Keep hash types separate: adding a tree hash to legacy history is not a change.
     rescanned = sum(
         1 for entries in tracked.values()
@@ -108,7 +125,11 @@ def summarize(history: dict[str, list[dict[str, Any]]], pins: dict[str, dict[str
     return {
         "schema_version": SCHEMA_VERSION,
         "generated_at": generated_at,
-        "history_since": min((entries[0]["first_seen"] for entries in tracked.values()), default=None),
+        "history_since": min(
+            (entries[0]["first_seen"] for entries in tracked.values()),
+            key=observation_time,
+            default=None,
+        ),
         "tracked": len(tracked),
         "files_tracked": sum(len(entries[-1].get("files", {})) for entries in tracked.values()),
         "status_counts": dict(sorted(statuses.items())),
@@ -158,9 +179,19 @@ def write_json(path: Path, payload: dict[str, Any]) -> None:
 
 
 def git_snapshots(repo: Path, rel_path: str) -> list[tuple[str, str]]:
-    """(commit time, file text) for every commit that touched rel_path, oldest first."""
-    log = subprocess.run(["git", "-C", str(repo), "log", "--reverse", "--format=%H %cI", "--", rel_path],
-                         check=True, capture_output=True, text=True).stdout.split()
+    """Replay available versions of the current pin artifact, oldest first."""
+    log = subprocess.run(
+        ["git", "-C", str(repo), "log", "--reverse", "--diff-filter=d", "--format=%H %cI",
+         "--", rel_path],
+        check=True, capture_output=True, text=True,
+    ).stdout.split()
+    # A historical deletion is not an observation. If the cache is still gone,
+    # do not report its last available version as the current pin population.
+    if log and not subprocess.run(
+        ["git", "-C", str(repo), "ls-tree", "--name-only", "HEAD", "--", rel_path],
+        check=True, capture_output=True, text=True,
+    ).stdout:
+        raise ValueError(f"Pin artifact is missing at HEAD: {rel_path}")
     snapshots = []
     for commit, committed_at in zip(log[::2], log[1::2], strict=True):
         text = subprocess.run(["git", "-C", str(repo), "show", f"{commit}:{rel_path}"],
@@ -176,7 +207,7 @@ def main() -> int:
     update = sub.add_parser("update", help="Record the current pin cache and archive")
     update.add_argument("--pins", type=Path, required=True, help="install-pins.json")
     update.add_argument("--archive", type=Path, help="Checked-out data repository")
-    update.add_argument("--observed-at", help="ISO timestamp; defaults to now (UTC)")
+    update.add_argument("--observed-at", help="ISO timestamp; timezone-less values are UTC (default: now)")
     backfill = sub.add_parser("backfill", help="Replay install-pins.json from git history")
     backfill.add_argument("--repo", type=Path, default=Path("."))
     backfill.add_argument("--pins-path", default="install-pins.json")

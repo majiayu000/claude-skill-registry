@@ -85,5 +85,49 @@ class ContentRescannedCountTests(unittest.TestCase):
         self.assertEqual(sch.summarize({}, {}, NOW)["content_rescanned"], 0)
 
 
+class SourceGoneCountTests(unittest.TestCase):
+    forbidden = "GitHub API 403: Forbidden"
+    not_found = "GitHub API 404: Not Found"
+
+    def record(self, history, error, when):
+        pins = {"guide": {"status": "upstream_unavailable", "digest": "same", "error": error}}
+        stats = sch.update_history(history, pins, None, when)
+        return stats, sch.summarize(history, pins, when)["source_gone"]
+
+    def test_unavailable_source_changes_between_403_and_404(self):
+        for before, after, counts in [
+            (self.forbidden, self.not_found, (0, 1)),
+            (self.not_found, self.forbidden, (1, 0)),
+        ]:
+            with self.subTest(before=before):
+                history = {}
+                first = "2026-10-20T00:00:00+00:00"
+                self.assertEqual(self.record(history, before, first)[1], counts[0])
+                stats, gone = self.record(history, after, NOW)
+                self.assertEqual(gone, counts[1])
+                self.assertEqual(stats, {"appended": 1, "unchanged": 0})
+                self.assertEqual([e["error"] for e in history["guide"]], [before, after])
+                self.assertEqual(history["guide"][0]["last_seen"], first)
+
+    def test_response_body_digits_do_not_count_as_the_http_status(self):
+        self.assertEqual(self.record({}, "GitHub API 403: reference 404", NOW)[1], 0)
+
+    def test_success_after_404_clears_the_count(self):
+        history = {}
+        self.record(history, self.not_found, "2026-10-20T00:00:00+00:00")
+        pins = {"guide": {"status": "pinned", "digest": "same"}}
+        sch.update_history(history, pins, None, NOW)
+        self.assertEqual(sch.summarize(history, pins, NOW)["source_gone"], 0)
+        self.assertEqual(len(history["guide"]), 2)
+
+    def test_reworded_404_stays_one_observation(self):
+        history = {}
+        self.record(history, self.not_found, "2026-10-20T00:00:00+00:00")
+        stats, gone = self.record(history, "GitHub API 404: Branch not found", NOW)
+        self.assertEqual(gone, 1)
+        self.assertEqual(stats, {"appended": 0, "unchanged": 1})
+        self.assertEqual(history["guide"][0]["last_seen"], NOW)
+
+
 if __name__ == "__main__":
     unittest.main()

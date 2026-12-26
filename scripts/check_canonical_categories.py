@@ -85,6 +85,7 @@ class CategoryGate:
         path: str,
         field: str,
         issues: list[CategoryIssue],
+        category: str | None = None,
     ) -> None:
         if not isinstance(value, str) or not value.strip():
             issues.append(
@@ -97,6 +98,14 @@ class CategoryGate:
                     "category-code-noncanonical",
                     path,
                     f"{field} {value!r} is not an active canonical category code",
+                )
+            )
+        elif category is not None and self.taxonomy.codes[value] != category:
+            issues.append(
+                CategoryIssue(
+                    "category-code-mismatch",
+                    path,
+                    f"{field} {value!r} belongs to {self.taxonomy.codes[value]!r}, not {category!r}",
                 )
             )
 
@@ -342,7 +351,9 @@ def _check_category_entry(
         return None
     slug = gate.check_category(entry.get("name"), path=path, field="category.name", issues=issues)
     if "code" in entry:
-        gate.check_code(entry.get("code"), path=path, field="category.code", issues=issues)
+        gate.check_code(
+            entry.get("code"), path=path, field="category.code", issues=issues, category=slug
+        )
     return slug
 
 
@@ -358,7 +369,7 @@ def _check_category_payload(
         return None
     slug = gate.check_category(payload.get("category"), path=path, field="category", issues=issues)
     if "code" in payload:
-        gate.check_code(payload.get("code"), path=path, field="code", issues=issues)
+        gate.check_code(payload.get("code"), path=path, field="code", issues=issues, category=slug)
     for index, record in enumerate(_iter_skill_records_from_json(payload)):
         _check_skill_record(
             record,

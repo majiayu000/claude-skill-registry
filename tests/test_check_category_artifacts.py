@@ -80,3 +80,55 @@ def test_category_artifact_guard_rejects_oversized_pointer(tmp_path):
 
     assert report["error_count"] == 1
     assert report["errors"][0]["code"] == "category-pointer-too-large"
+
+
+def test_category_artifact_cli_reports_malformed_pointers_and_continues(tmp_path):
+    guard = _load_module()
+    categories = tmp_path / "docs" / "categories"
+    categories.mkdir(parents=True)
+    (categories / "a.json").write_bytes(b'{"category":')
+    (categories / "b.json").write_bytes(b'{"category":"\xff"}')
+    _write_json(
+        categories / "c.json",
+        {"deprecated_full_payload": True, "manifest": "categories/c/manifest.json"},
+    )
+    _write_json(categories / "c" / "manifest.json", {"parts": []})
+    _write_json(categories / "c" / "part-000.json", {"skills": []})
+    report_path = tmp_path / "reports" / "category-artifacts.json"
+
+    assert guard.main(["--categories-dir", str(categories), "--output-json", str(report_path)]) == 1
+
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    assert report["pointer_count"] == 3
+    assert report["part_count"] == 1
+    assert report["error_count"] == 2
+    assert [(error["code"], Path(error["path"]).as_posix()) for error in report["errors"]] == [
+        ("category-pointer-invalid-json", "categories/a.json"),
+        ("category-pointer-invalid-json", "categories/b.json"),
+    ]
+
+
+def test_cli_rejects_cross_wired_and_non_file_manifests(tmp_path):
+    guard = _load_module()
+    categories = tmp_path / "docs" / "categories"
+    for pointer, target in (("a", "b"), ("b", "b"), ("c", "c")):
+        _write_json(
+            categories / f"{pointer}.json",
+            {
+                "category": pointer,
+                "deprecated_full_payload": True,
+                "manifest": f"categories/{target}/manifest.json",
+            },
+        )
+    _write_json(categories / "b" / "manifest.json", {"parts": []})
+    (categories / "c" / "manifest.json").mkdir(parents=True)
+    report_path = tmp_path / "report.json"
+
+    assert guard.main(["--categories-dir", str(categories), "--output-json", str(report_path)]) == 1
+
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    assert report["pointer_count"] == 3
+    assert [(e["code"], Path(e["path"]).as_posix()) for e in report["errors"]] == [
+        ("category-pointer-manifest-mismatch", "categories/a.json"),
+        ("category-manifest-missing", "categories/c/manifest.json"),
+    ]

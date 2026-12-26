@@ -296,3 +296,32 @@ def test_publish_gate_accepts_canonical_shapes(tmp_path):
     )
 
     assert report["error_count"] == 0
+
+
+def test_docs_gate_rejects_valid_code_belonging_to_another_category(tmp_path):
+    gate = _load_module()
+    docs_dir = tmp_path / "docs"
+    categories = docs_dir / "categories"
+    # The two codes both exist: "doc" belongs to documents and "dev" to development.
+    entry = {"name": "documents", "code": "dev", "count": 1}
+    payload = {"category": "documents", "code": "dev", "count": 1}
+    _write_json(categories / "index.json", {"categories": [entry]})
+    _write_json(categories / "documents.json", payload)
+    part = {"path": "categories/documents/part-000.json", "count": 1}
+    _write_json(categories / "documents" / "manifest.json", {**payload, "parts": [part]})
+    _write_json(
+        categories / "documents" / "part-000.json",
+        {**payload, "skills": [{"name": "sample", "category": "documents"}]},
+    )
+    _write_json(docs_dir / "stats.json", {"category_counts": [entry]})
+    report_path = tmp_path / "report.json"
+
+    assert gate.main(["--docs-dir", str(docs_dir), "--output-json", str(report_path)]) == 1
+    errors = json.loads(report_path.read_text(encoding="utf-8"))["errors"]
+    assert {(error["code"], error["path"]) for error in errors} == {
+        ("category-code-mismatch", "categories/index.json categories[0]"),
+        ("category-code-mismatch", "categories/documents.json"),
+        ("category-code-mismatch", "categories/documents/manifest.json"),
+        ("category-code-mismatch", "categories/documents/part-000.json"),
+        ("category-code-mismatch", "stats.json category_counts[0]"),
+    }

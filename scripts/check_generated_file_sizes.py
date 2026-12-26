@@ -9,6 +9,7 @@ pipeline stops with a clear diagnosis instead of failing during git push.
 from __future__ import annotations
 
 import argparse
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -150,9 +151,13 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
+    root = Path(args.root).resolve()
+    if not root.is_dir():
+        print(f"Generated artifact root is not a directory: {root}", file=sys.stderr)
+        return 2
     includes = args.include if args.include is not None else list(DEFAULT_INCLUDES)
     result = scan_generated_files(
-        root=Path(args.root).resolve(),
+        root=root,
         includes=includes,
         warn_bytes=mib_to_bytes(args.warn_mib),
         fail_bytes=mib_to_bytes(args.fail_mib),

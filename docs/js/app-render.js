@@ -684,7 +684,7 @@ async function showSkillDetail(card) {
     const matchesSource = skill => skill.i === install && (skill.b || 'main') === branch;
 
     // Cards may come from search, featured records, or a lazy-loaded category.
-    const skill = state.index.s.find(matchesSource)
+    const skill = state.index?.s.find(matchesSource)
         || state.results.map(result => result.item).find(matchesSource)
         || state.featured.map(normalizeSkillRecord).find(matchesSource)
         || Object.values(state.categoryCache).flat().find(matchesSource);
@@ -1110,7 +1110,8 @@ function findSimilarSkills(skill, limit = 4) {
     const tags = skill.g || [];
     const category = skill.c;
 
-    if (tags.length === 0 && !category) return [];
+    // Featured cards can open before the search index supplies related skills.
+    if (!state.index || (tags.length === 0 && !category)) return [];
 
     // Score each skill by similarity
     const scored = state.index.s

@@ -25,7 +25,7 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, delayedFeed = '', lateView = '', failFeed = false, categoryIndex = ok({ categories: [] }), unavailable = false,
+async function check({ url, earlyDetail = '', delayedFeed = '', lateView = '', failFeed = false, categoryIndex = ok({ categories: [] }), unavailable = false,
     categoryCount = 0, delayCategory = false, viewBeforeCategory = '', tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     const hidden = new Set();
@@ -74,8 +74,8 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
             if (url === 'categories/index.json') {
                 return delayCategory ? new Promise(resolve => { finishCategory = resolve; }) : categoryIndex;
             }
-            if (tab === 'leaderboard' && url === 'featured.json') {
-                return ok({ count: 1, skills: [{ name: 'Starter', install: 'acme/starter', category: 'other', stars: 7 }] });
+            if ((tab === 'leaderboard' || earlyDetail) && url === 'featured.json') {
+                return ok({ count: 1, skills: [{ name: 'Starter', install: 'acme/starter', branch: 'release/v2', category: 'other', stars: 7 }] });
             }
             return ok(url === 'category-taxonomy.json' ? taxonomy : {});
         },
@@ -90,6 +90,19 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
     const open = view => node('nav-tabs').listeners.click({
         target: { closest: () => ({ dataset: { view } }) }
     });
+    if (earlyDetail) {
+        // Featured has arrived. The highlighted index is still held by finish().
+        await new Promise(setImmediate);
+        open(earlyDetail);
+        const list = node(earlyDetail + '-list').innerHTML;
+        const card = list.match(/data-install="([^"]+)" data-branch="([^"]+)" onclick="showSkillDetail\(this\)"/);
+        assert(card, 'the tab already offers a detail action');
+        assert.equal(vm.runInContext('state.index', context), null);
+        await context.showSkillDetail({ dataset: { install: card[1], branch: card[2] } });
+        assert.match(node('modal-body').innerHTML, /Starter/);
+        assert.match(node('modal-body').innerHTML, /acme\/starter\/blob\/release%2Fv2\/SKILL\.md/);
+        assert.doesNotMatch(node('modal-body').innerHTML, /class="similar-skills"/);
+    }
     if (tab) open(tab);
     for (const value of edits) {
         input.value = value;
@@ -202,6 +215,10 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
         await new Promise(setImmediate);
     }
     await loaded;
+    if (earlyDetail) {
+        assert(!hidden.has('skill-modal'));
+        assert.match(node('modal-body').innerHTML, /Starter/);
+    }
     if (viewBeforeCategory) {
         assert(!hidden.has(viewBeforeCategory + '-section'));
         assert(hidden.has('search-results'));
@@ -243,6 +260,9 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
 
 (async () => {
     const url = '?q=stale';
+    for (const earlyDetail of ['featured', 'leaderboard']) {
+        await check({ url: '', earlyDetail, expected: '' });
+    }
     await check({ url: '', tab: 'leaderboard', expected: '' });
     await check({ url, tab: 'leaderboard', expected: '' });
     await check({ url, tab: 'leaderboard', edits: ['Review'], slow: true, expected: 'Review' });

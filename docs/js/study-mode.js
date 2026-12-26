@@ -186,12 +186,6 @@
         let pendingSearchTimer = null;
         panel.classList.remove('hidden');
 
-        function visibleResultCount() {
-            const text = globalScope.document.getElementById('result-count')?.textContent || '';
-            const match = text.replace(/,/g, '').match(/\d+/);
-            return match ? Number(match[0]) : 0;
-        }
-
         function currentSourceView() {
             const searchResults = globalScope.document.getElementById('search-results');
             if (searchResults && !searchResults.classList.contains('hidden')) return 'search';
@@ -223,9 +217,11 @@
                 pendingSearchTimer = null;
                 const recordOutcome = () => {
                     if (revision !== searchRevision || lastRecordedSearchRevision === revision) return;
+                    const count = globalScope.getSearchResultCount?.();
+                    if (!Number.isSafeInteger(count) || count < 0) return;
                     const recorded = recorder.track('search_submitted', {
                         query_length_bucket: queryLengthBucket,
-                        result_count_bucket: bucketResultCount(visibleResultCount()),
+                        result_count_bucket: bucketResultCount(count),
                         source
                     });
                     if (recorded) lastRecordedSearchRevision = revision;

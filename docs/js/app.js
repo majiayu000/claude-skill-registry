@@ -653,6 +653,12 @@ async function activateFullSearch() {
     return state.fullSearchPromise;
 }
 
+// Numeric count after ranking, filters and canonical deduplication; the
+// visible label is localized and is not a machine-readable count.
+function getSearchResultCount() {
+    return state.results.length;
+}
+
 async function waitForSearchCompletion() {
     const completed = await state.fullSearchPromise;
     const pending = state.pendingSearch;

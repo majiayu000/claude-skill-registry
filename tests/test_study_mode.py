@@ -126,6 +126,7 @@ const controls = {
   'search-results': makeControl('search-results'),
   'skill-modal': makeControl('skill-modal', ['hidden'])
 };
+let searchResultCount = 42;
 controls['result-count'].textContent = '42 results';
 
 const documentHandlers = {};
@@ -150,6 +151,7 @@ let nextTimerId = 1;
 const timers = new Map();
 const fakeWindow = {
   document: fakeDocument,
+  getSearchResultCount: () => searchResultCount,
   location: { search: '?study=1&cohort=2026q3' },
   sessionStorage: {
     getItem: key => stored.get(key) || null,
@@ -289,6 +291,7 @@ documentHandlers.click({ target: pluginCopyTarget });
   let completeSearch;
   const searchCompletion = new Promise(resolve => { completeSearch = resolve; });
   fakeWindow.waitForSearchCompletion = () => searchCompletion;
+  searchResultCount = 0;
   controls['result-count'].textContent = '0 results in highlighted index';
   searchTarget.value = 'old';
   documentHandlers.input({ target: searchTarget });
@@ -297,6 +300,7 @@ documentHandlers.click({ target: pluginCopyTarget });
   searchTarget.value = 'falsify';
   documentHandlers.input({ target: searchTarget });
   flushTimers();
+  searchResultCount = 8;
   controls['result-count'].textContent = '8 results';
   completeSearch(true);
   await Promise.resolve();
@@ -305,12 +309,35 @@ documentHandlers.click({ target: pluginCopyTarget });
   assert.strictEqual(searchEvents[0].details.result_count_bucket, study.bucketResultCount(8));
   assert.strictEqual(searchEvents[0].details.query_length_bucket, study.bucketQueryLength('falsify'));
 
+  // The UI formats counts with toLocaleString(); export the model's count
+  // rather than parsing grouping characters or non-Latin numerals.
+  fakeWindow.waitForSearchCompletion = () => Promise.resolve(true);
+  for (const [count, label] of [[1234, '1.234'], [1234, '1\u202f234'],
+                                [1234, '١٬٢٣٤'], [0, '٠']]) {
+    searchResultCount = count;
+    controls['result-count'].textContent = label + ' results';
+    documentHandlers.input({ target: searchTarget });
+    flushTimers();
+    await Promise.resolve();
+    const event = study.recorder.summary().events.at(-1);
+    assert.strictEqual(event.details.result_count_bucket, count ? '101+' : '0', label);
+  }
+
+  // An incompatible/missing search script must not turn an unknown count into zero.
+  const readCount = fakeWindow.getSearchResultCount;
+  delete fakeWindow.getSearchResultCount;
+  documentHandlers.input({ target: searchTarget });
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(study.recorder.summary().events.length, 5);
+  fakeWindow.getSearchResultCount = readCount;
+
   fakeWindow.waitForSearchCompletion = () => Promise.resolve(false);
   searchTarget.value = 'failed search';
   documentHandlers.input({ target: searchTarget });
   flushTimers();
   await Promise.resolve();
-  assert.strictEqual(study.recorder.summary().events.length, 1, 'failed or abandoned loads are not successful search outcomes');
+  assert.strictEqual(study.recorder.summary().events.length, 5, 'failed or abandoned loads are not successful search outcomes');
   // Two toggles before the next timer must keep their own outcomes and
   // remain on the correct sides of an intervening copy click.
   fakeWindow.showSkillDetail({ dataset: { install: 'owner/normal' } });

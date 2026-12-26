@@ -131,6 +131,7 @@ assert.strictEqual(node('search-scope').textContent,
     'Searching 2 highlighted of 10 source entries');
 context.search('review');
 assert.strictEqual(node('result-count').textContent, '1 results in highlighted index');
+assert.strictEqual(context.getSearchResultCount(), 1);
 assert(node('search-results').innerHTML.includes('href="skills/review-example/"'));
 assert(node('empty-state').classList.contains('hidden'));
 // A tab click bypasses the empty-query path. Never label Featured with
@@ -179,6 +180,7 @@ assert(node('empty-state').classList.contains('hidden'));
     await context.activateFullSearch();
     assert.strictEqual(node('search-scope').textContent, 'Searching all 10 source entries');
     assert.strictEqual(node('result-count').textContent, '0 results');
+    assert.strictEqual(context.getSearchResultCount(), 0);
     assert.strictEqual(node('search-all-btn').disabled, true);
     assert(!node('empty-state').classList.contains('hidden'));
     assert.strictEqual(heading.textContent, 'No skills found');

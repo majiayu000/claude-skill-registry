@@ -3,6 +3,7 @@
 
 import hashlib
 import re
+from contextlib import asynccontextmanager
 from pathlib import Path, PurePosixPath
 from typing import Any
 from urllib.parse import quote
@@ -216,6 +217,13 @@ def reviewed_commit_pin(skill: dict, repo: str) -> str:
     if url_repo.casefold() != repo.casefold():
         return ""
     return sha.lower()
+
+
+def reviewed_skill_path(path: str) -> str:
+    """A reviewed directory is authoritative, including over stale probe hints."""
+    if not path:
+        return "SKILL.md"
+    return path if path.rsplit("/", 1)[-1].casefold() == "skill.md" else f"{path}/SKILL.md"
 
 
 def exact_source_branch(skill: dict) -> str:
@@ -468,6 +476,22 @@ async def collect_pinned_tree_entries(
     return selected, truncated or omitted_eligible_file, source_blob
 
 
+@asynccontextmanager
+async def open_download(session: Any, url: str, timeout: Any, repo: str, blob: dict | None):
+    """On raw CDN overload, fetch the same tree object under the existing byte and ID checks."""
+    async with session.get(url, timeout=timeout) as response:
+        if response.status != 503 or blob is None:
+            yield response
+            return
+    api_url = f"{GITHUB_API_BASE}/repos/{repo}/git/blobs/{blob['sha']}"
+    async with session.get(
+        api_url, timeout=timeout, headers={"Accept": "application/vnd.github.raw+json"}
+    ) as response:
+        if response.status not in (200, 403):
+            raise RuntimeError(f"raw service returned 503, Git blob request returned {response.status}")
+        yield response
+
+
 async def read_response_bytes_limited(response: Any, max_bytes: int) -> bytes:
     """Read a response without buffering more than the allowed byte count."""
     advertised_size = getattr(response, "content_length", None)
@@ -596,7 +620,7 @@ async def download_bundled_files_to_directory(
             failed.append(rel_path)
             continue
         try:
-            async with session.get(url, timeout=timeout) as response:
+            async with open_download(session, url, timeout, repo, entry if pin_commit_sha else None) as response:
                 if response.status != 200:
                     failed.append(rel_path)
                     continue

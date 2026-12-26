@@ -75,7 +75,7 @@ def install_fake_aiohttp(monkeypatch, routes):
         async def __aexit__(self, exc_type, exc, tb):
             return None
 
-        def get(self, url, timeout=None):
+        def get(self, url, timeout=None, headers=None):
             response = routes.get(url)
             if isinstance(response, Exception):
                 raise response

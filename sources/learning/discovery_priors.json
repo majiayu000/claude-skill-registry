@@ -1,7 +1,7 @@
 {
   "version": 1,
   "runs": 253,
-  "updated_at": "2026-12-26T12:53:41.961656Z",
+  "updated_at": "2026-12-26T13:40:27.055747Z",
   "repo_priors": {
     "shanraisshan/claude-code-best-practice": {
       "seen_runs": 206,
@@ -80850,9 +80850,9 @@
     },
     "aeonfun/aeon:name:aeon": {
       "reason": "not_found",
-      "count": 3,
-      "last_seen_at": "2026-12-19T13:25:39.264947Z",
-      "cooldown_until": "2026-12-26T13:25:39.264947Z",
+      "count": 4,
+      "last_seen_at": "2026-12-26T13:40:12.662804Z",
+      "cooldown_until": "2027-01-02T13:40:12.662804Z",
       "repo": "aeonfun/aeon",
       "path": ""
     },

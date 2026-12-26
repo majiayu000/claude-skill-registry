@@ -94,6 +94,56 @@ def reviewed_pin_registry_row(repo, skill_path, source_url):
     }
 
 
+@pytest.mark.parametrize("directory", ["", "skills/demo"])
+@pytest.mark.parametrize("failure", ["none", "cdn", "wrong_blob", "wrong_script", "outage", "limit"])
+def test_reviewed_directory_only_reads_its_pinned_files(tmp_path, monkeypatch, directory, failure):
+    repo = "acme/demo"
+    prefix = directory + "/" if directory else ""
+    path = prefix + "SKILL.md"
+    script = prefix + "scripts/setup.py"
+    body = b"---\nname: demo\ndescription: A reviewed demo skill.\n---\n# Demo\nRun scripts/setup.py.\n"
+    support = b"print('reviewed')\n"
+    sha = REVIEWED_PIN_SHA
+    api = f"https://api.github.com/repos/{repo}"
+    raw = f"https://raw.githubusercontent.com/{repo}/{sha}/"
+    routes = RecordingRoutes({
+        api: FakeResponse(200, json_payload={"full_name": repo}),
+        api + "/branches/main": FakeResponse(200, json_payload={"name": "main", "commit": {"sha": sha}}),
+        api + f"/git/trees/{sha}?recursive=1": FakeResponse(200, json_payload={
+            "truncated": False, "tree": [git_blob_entry(path, body), git_blob_entry(script, support)]
+        }),
+    })
+    for filename, data in [(path, body), (script, support)]:
+        routes[raw + filename] = FakeResponse(200, body=data) if failure == "none" else FakeResponse(503)
+        corrupt = failure == "wrong_blob" or (failure == "wrong_script" and filename == script)
+        routes[api + "/git/blobs/" + git_blob_sha(data)] = FakeResponse(
+            {"outage": 502, "limit": 403}.get(failure, 200), body=data[::-1] if corrupt else data
+        )
+    install_fake_aiohttp(monkeypatch, routes)
+    row = reviewed_pin_registry_row(repo, directory, f"https://github.com/{repo}/blob/{sha}/{path}")
+    registry = tmp_path / "registry.json"
+    registry.write_text(json.dumps({"skills": [row]}))
+    output = tmp_path / "skills"
+    stats = asyncio.run(load_module().download_skills(
+        registry, output, manifest_path=None, cleanup_ci_untracked=False, pin_commit_sha=True,
+        failure_report_path=tmp_path / "report.json",
+    ))
+    assert [url for url in routes.requested_urls if url.startswith(raw)][:1] == [raw + path]
+    assert not any(".claude/skills/" in url for url in routes.requested_urls)
+    if failure not in {"none", "cdn"}:
+        assert stats["failed"] == 1 and not list(output.rglob("SKILL.md"))
+        reasons = json.loads((tmp_path / "report.json").read_text())["failure_reasons"]
+        expected = {"limit": "rate_limited", "wrong_script": "bundled_download_failed"}
+        assert reasons == {expected.get(failure, "internal_error"): 1}
+    else:
+        archive = next(output.glob("development/*"))
+        assert (archive / "SKILL.md").read_bytes() == body
+        assert (archive / "scripts/setup.py").read_bytes() == support
+        assert json.loads((archive / "metadata.json").read_text())["github_commit_sha"] == sha
+    if failure == "none":
+        assert not any("/git/blobs/" in url for url in routes.requested_urls)
+
+
 def test_reviewed_pin_archives_reviewed_commit_after_upstream_moves(tmp_path, monkeypatch):
     module = load_module()
     repo = "acme/demo"

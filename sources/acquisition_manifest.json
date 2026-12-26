@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:53:41.952578Z",
-  "total_count": 1874,
+  "updated_at": "2026-12-26T13:40:27.046388Z",
+  "total_count": 1879,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11239,15 +11239,48 @@
       "repo": "DattaDhebe/ape",
       "branch": "main",
       "relative_path": "skills/agent-prompt-engineer/SKILL.md",
-      "commit_sha": "27f8a07a7dd1c76cfc0bf84d5e9477b9c6a9ea6f",
       "updated_at": "2026-12-26T12:53:29.956879Z"
     },
     "Orkas-AI/Orkas-VideoStudio:packages/skills/composition-design-review": {
       "repo": "Orkas-AI/Orkas-VideoStudio",
       "branch": "main",
       "relative_path": "packages/skills/composition-design-review/SKILL.md",
-      "commit_sha": "3bedf938fa23e3cbaa62791accc55853d61dbf7e",
       "updated_at": "2026-12-26T12:53:31.596334Z"
+    },
+    "AL-Global-Org/martllm-claude-plugin:plugins/martllm/skills/martllm-generate-video": {
+      "repo": "AL-Global-Org/martllm-claude-plugin",
+      "branch": "main",
+      "relative_path": "plugins/martllm/skills/martllm-generate-video/SKILL.md",
+      "commit_sha": "5b1fbb5805e2643ff969c8e084e9f304d8f16e6a",
+      "updated_at": "2026-12-26T13:40:17.458463Z"
+    },
+    "Nephtys000/federal-bid-watch:name:federal-bid-watch": {
+      "repo": "Nephtys000/federal-bid-watch",
+      "branch": "main",
+      "relative_path": "SKILL.md",
+      "commit_sha": "a89d44e07ce15d1701ce81150024c081581a0593",
+      "updated_at": "2026-12-26T13:40:17.581628Z"
+    },
+    "Nephtys000/routeproof:name:routeproof": {
+      "repo": "Nephtys000/routeproof",
+      "branch": "main",
+      "relative_path": "SKILL.md",
+      "commit_sha": "e0aa4b00b4f379dbd7710a470b55b2af0d15ba05",
+      "updated_at": "2026-12-26T13:40:17.587211Z"
+    },
+    "xfeedapi/xfeedapi-mcp:skills/x-timeline-search": {
+      "repo": "xfeedapi/xfeedapi-mcp",
+      "branch": "main",
+      "relative_path": "skills/x-timeline-search/SKILL.md",
+      "commit_sha": "622c16a6805fad226ad83336df77100f0ec89f0b",
+      "updated_at": "2026-12-26T13:40:17.641848Z"
+    },
+    "traxy-ai/traxy-plugin:skills/traxy-outbound": {
+      "repo": "traxy-ai/traxy-plugin",
+      "branch": "main",
+      "relative_path": "skills/traxy-outbound/SKILL.md",
+      "commit_sha": "c5f5ab3aa01538ac025459f1831ea31a0a794f1b",
+      "updated_at": "2026-12-26T13:40:18.481115Z"
     }
   }
 }

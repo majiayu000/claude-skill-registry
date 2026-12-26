@@ -31,15 +31,16 @@ from sync_download_support import (
     download_source_label,
     exact_source_branch,
     fetch_repo_license,
+    open_download,
     read_response_bytes_limited,
     resolve_exact_commit_sha, resolve_reviewed_commit_ref,
     reviewed_commit_pin,
+    reviewed_skill_path,
 )
 from sync_pipeline_support import (
     DEFAULT_LEARNING_PRIORS_PATH,
     DEFAULT_MANIFEST_PATH,
     GITHUB_API_BASE,
-    ROOT_DIR,
     BundledListingError,
     build_branch_probe_order,
     build_manifest_key,
@@ -421,6 +422,8 @@ async def download_skills(
                 add_observation(skill, outcome="failed", failure_reason="invalid_exact_path")
                 return False
             relative_candidates = [path]
+        elif pin_commit_sha and reviewed_commit_pin(skill, repo):
+            relative_candidates = [reviewed_skill_path(path)]
         else:
             relative_candidates = build_relative_candidates(path, name, normalized_name)
             relative_candidates = build_relative_probe_order(relative_candidates, manifest_entry)
@@ -505,15 +508,12 @@ async def download_skills(
                                 attempts=attempts,
                             )
                             return False
-                        async with session.get(url, timeout=request_timeout) as resp:
+                        blob = pinned_tree_result[2] if pinned_tree_result is not None else None
+                        async with open_download(session, url, request_timeout, repo, blob) as resp:
                             if resp.status == 200:
-                                if pinned_tree_result is not None:
-                                    raw_content = await read_response_bytes_limited(
-                                        resp, pinned_tree_result[2]["size"]
-                                    )
-                                    if not content_matches_git_blob(
-                                        pinned_tree_result[2], raw_content
-                                    ):
+                                if blob is not None:
+                                    raw_content = await read_response_bytes_limited(resp, blob["size"])
+                                    if not content_matches_git_blob(blob, raw_content):
                                         raise ValueError(
                                             "pinned SKILL.md response does not match its Git blob"
                                         )

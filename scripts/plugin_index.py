@@ -58,6 +58,16 @@ def _validate_plugins(payload: Any, *, source: str, path: Path) -> list[dict[str
                     path,
                     f"plugins[{index}].{key} must be a non-empty string",
                 )
+        # Pages treats a malformed collection on one row as a catalog-wide failure.
+        for key in ("skills", "commands", "hooks", "tags"):
+            value = plugin.get(key)
+            if value is not None and not isinstance(value, list):
+                raise PluginIndexError(
+                    source,
+                    "invalid_shape",
+                    path,
+                    f"plugins[{index}].{key} must be a list or null",
+                )
         homepage = plugin.get("homepage")
         if homepage is not None:
             try:

@@ -25,7 +25,7 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, categoryIndex = ok({ categories: [] }), unavailable = false,
+async function check({ url, delayedFeed = '', lateView = '', failFeed = false, categoryIndex = ok({ categories: [] }), unavailable = false,
     categoryCount = 0, delayCategory = false, viewBeforeCategory = '', tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     const hidden = new Set();
@@ -43,7 +43,7 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
         });
         return nodes.get(id);
     }
-    let finish, finishCategory, timer;
+    let finish, finishCategory, finishFeed, timer;
     function flush() { const fn = timer; timer = undefined; fn?.(); }
     const input = node('search-input');
     input.value = restored;
@@ -51,12 +51,14 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
         document: { documentElement: node('root'), getElementById: node, querySelector: node,
             createElement: () => ({}),
             querySelectorAll: () => [], addEventListener() {} },
-        localStorage: { getItem: () => null }, location: { search: url }, URLSearchParams,
+        localStorage: { getItem: key => key === 'skillFavorites' && lateView === 'favorites'
+            ? JSON.stringify(['acme/late']) : null }, location: { search: url }, URLSearchParams,
         performance: { now: () => 0 },
         setTimeout(callback, delay) { assert.equal(delay, 300); timer = callback; return 1; },
         clearTimeout() { timer = undefined; },
         fetch: async url => {
             requests.push(url);
+            if (url === delayedFeed) return new Promise(resolve => { finishFeed = resolve; });
             if (url === 'search-index-lite.json') return new Promise(resolve => { finish = resolve; });
             if (url === 'categories/index.json') {
                 return delayCategory ? new Promise(resolve => { finishCategory = resolve; }) : categoryIndex;
@@ -104,6 +106,58 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     if (navigateAfter) open(navigateAfter);
     assert.deepEqual(queries, []);
     finish(ok(lite));
+    if (delayedFeed) {
+        await new Promise(setImmediate);
+        assert(hidden.has('loading'), delayedFeed + ' must not block first search');
+        assert.deepEqual(queries, ['sample']);
+        assert.match(node('search-results').innerHTML, /acme\/sample/);
+        const isStats = delayedFeed === 'stats.json';
+        if (isStats) assert.equal(node('source-filter').disabled, true);
+        const retrying = lateView === 'retry';
+        if (retrying) {
+            // The offline pointer is invalid. A late count must not dismiss the retry action.
+            await node('search-all-btn').listeners.click();
+            assert.equal(node('search-all-btn').textContent, 'Retry Search all');
+        } else if (lateView) open(lateView);
+        let replacement = '';
+        if (lateView === 'favorites') {
+            const list = node('favorites-list');
+            assert.match(list.innerHTML, /data-unresolved-favorite="acme\/late"/);
+            list.querySelectorAll = selector => {
+                assert.equal(selector, '[data-unresolved-favorite]');
+                return [{ dataset: { unresolvedFavorite: 'acme/late' }, contains: () => false,
+                    insertAdjacentHTML: (_where, html) => { replacement = html; }, remove() {} }];
+            };
+        }
+        if (lateView === 'featured') assert.match(node('featured-list').innerHTML, /Loading featured/);
+        if (lateView === 'leaderboard') assert.match(node('leaderboard-status').textContent, /Waiting/);
+        if (lateView === 'stats') assert.equal(node('stat-total').textContent, '—');
+        finishFeed(failFeed ? { ok: false, status: 503 } : ok(isStats ? {
+            schema_version: 1, independent_skill_count: 12, official_source_owners: ['example']
+        } : { count: 1, skills: [{ name: 'Late arrival', install: 'acme/late', stars: 3 }] }));
+        await new Promise(setImmediate);
+        if (isStats) {
+            assert.equal(node('source-filter').disabled, failFeed);
+            if (!failFeed) assert.equal(node('hero-stat-skills').textContent, '12');
+            if (lateView === 'stats') assert.equal(node('stat-total').textContent, failFeed ? '—' : '12');
+        } else if (lateView === 'favorites') {
+            if (failFeed) assert.equal(replacement, '');
+            else assert.match(replacement, /Late arrival/);
+        } else if (lateView === 'featured') {
+            assert.match(node('featured-list').innerHTML, failFeed ? /unavailable/ : /Late arrival/);
+        } else if (lateView === 'leaderboard') {
+            if (failFeed) assert.match(node('leaderboard-status').textContent, /incomplete/);
+            else assert.match(node('leaderboard-list').innerHTML, /Late arrival/);
+        }
+        if (retrying) {
+            assert.equal(node('search-all-btn').textContent, 'Retry Search all');
+            assert.match(node('search-scope').textContent, /Full search failed/);
+        }
+        assert.equal(hidden.has('search-results'), Boolean(lateView && !retrying));
+        if (lateView && !retrying) assert(!hidden.has(lateView + '-section'));
+        assert.equal(requests.length, retrying ? 7 : 6);
+        return;
+    }
     if (delayCategory) {
         // Complete every other fetch, leaving only category navigation pending.
         await new Promise(setImmediate);
@@ -174,6 +228,14 @@ async function check({ url, categoryIndex = ok({ categories: [] }), unavailable 
     }
     const row = { code: 'oth', count: 1 };
     const link = { url: '?q=Sample', expected: 'Sample' };
+    for (const failFeed of [false, true]) {
+        for (const lateView of ['', 'featured', 'leaderboard', 'favorites', 'plugins']) {
+            await check({ ...link, delayedFeed: 'featured.json', lateView, failFeed });
+        }
+        for (const lateView of ['', 'stats', 'plugins', 'retry']) {
+            await check({ ...link, delayedFeed: 'stats.json', lateView, failFeed });
+        }
+    }
     await check({ ...link, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
     await check({ ...link, delayCategory: true, categoryIndex: ok({ categories: [row] }), categoryCount: 1 });
     await check({ ...link, delayCategory: true, viewBeforeCategory: 'stats', expected: '',

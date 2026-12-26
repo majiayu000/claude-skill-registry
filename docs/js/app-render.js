@@ -6,6 +6,10 @@
 // Show featured skills
 function showFeatured() {
     elements.featuredSection.classList.remove('hidden');
+    if (state.featuredPending) {
+        elements.featuredList.innerHTML = '<p class="section-note" role="status">Loading featured skills…</p>';
+        return;
+    }
     const notice = state.featuredIncomplete
         ? '<p class="section-note" role="status">Some featured skills are unavailable. You can still search the catalog.</p>'
         : '';
@@ -24,6 +28,11 @@ async function showLeaderboard(categoryFilter = elements.leaderboardCategory.val
     elements.leaderboardStatus.textContent = categoryFilter
         ? 'Loading the first stars-ranked category part…'
         : 'Ranking the already-loaded featured catalog…';
+
+    if (!categoryFilter && state.featuredPending) {
+        elements.leaderboardStatus.textContent = 'Waiting for the featured catalog…';
+        return;
+    }
 
     let skills;
     try {

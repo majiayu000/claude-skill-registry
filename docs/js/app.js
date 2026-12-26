@@ -83,6 +83,7 @@ let state = {
     searchRevision: 0,
     featured: [],
     featuredIncomplete: false,
+    featuredPending: true,
     plugins: [],
     pluginStatus: 'loading',
     categories: [],
@@ -310,8 +311,8 @@ function updateHeroStats() {
     });
 }
 
-function updateRegistryCountDisplay() {
-    updateSearchScopeDisplay();
+function updateRegistryCountDisplay({ refreshScope = true } = {}) {
+    if (refreshScope) updateSearchScopeDisplay();
     const dedupedCount = getDisplaySkillCount();
     if (!Number.isFinite(dedupedCount) || dedupedCount <= 0) {
         elements.totalCount.textContent = 'skills';
@@ -416,28 +417,48 @@ function applyCategoryIndex(categoriesData) {
     if (state.currentView === 'stats') showStats();
 }
 
+async function loadFeaturedCatalog() {
+    const data = await fetchJson(CONFIG.FEATURED_URL).catch(() => null);
+    setFeaturedSkills(data);
+    state.featuredPending = false;
+    if (!state.index) return; // init() will render the selected view.
+    if (state.currentView === 'featured') showFeatured();
+    else if (state.currentView === 'leaderboard' && !elements.leaderboardCategory.value) {
+        void showLeaderboard();
+    } else if (state.currentView === 'favorites' && state.favorites.length) {
+        refreshPendingFavorites(state.featured.map(normalizeSkillRecord));
+    }
+}
+
+async function loadCatalogStats() {
+    state.stats = (await fetchJson(CONFIG.STATS_URL).catch(() => null)) || {};
+    configureSourceFilter(state.stats);
+    if (!state.index) return;
+    // Stats may arrive during full search or after an error. Keep its status and retry button.
+    updateRegistryCountDisplay({ refreshScope: false });
+    updateHeroStats();
+    if (state.currentView === 'stats') showStats();
+}
+
 async function init() {
     elements.sourceFilter.disabled = true;
     elements.categoryFilter.disabled = true;
     elements.leaderboardCategory.disabled = true;
     try {
-        // The optional catalog must not hold up search when its response stalls.
+        // Optional panels and their counts must not hold up the first search.
         void loadPluginCatalog();
+        void loadFeaturedCatalog();
+        void loadCatalogStats();
         const categoryIndex = fetchJson(CONFIG.CATEGORIES_URL).catch(() => null);
-        const [rawIndex, taxonomyData, featuredData, statsData] = await Promise.all([
+        const [rawIndex, taxonomyData] = await Promise.all([
             fetchJson(CONFIG.INDEX_URL),
-            fetchJson(CONFIG.TAXONOMY_URL),
-            fetchJson(CONFIG.FEATURED_URL).catch(() => null),
-            fetchJson(CONFIG.STATS_URL).catch(() => ({}))
+            fetchJson(CONFIG.TAXONOMY_URL)
         ]);
 
         validateCategoryTaxonomy(taxonomyData);
         configureCategoryTaxonomy(taxonomyData);
         state.index = normalizeSearchIndex(rawIndex);
         state.taxonomy = taxonomyData;
-        setFeaturedSkills(featuredData);
-        state.stats = statsData || {};
-        configureSourceFilter(state.stats);
 
         state.fuse = new Fuse(state.index.s, CONFIG.FUSE_OPTIONS);
 

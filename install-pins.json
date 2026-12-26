@@ -18185,8 +18185,8 @@
    "repo": "zeravrix/All-What-You-Need",
    "branch": "main",
    "digest": "sha256:9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb",
+   "checked_at": "2026-12-26T15:46:32+00:00",
+   "commit": "3d294dec776757e7336b69cf614c58c94d8164c3",
    "name": "ponytail",
    "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains about over-engineering or bloat. Levels: lite, full (default), ultra."
   },
@@ -22629,7 +22629,7 @@
    "repo": "anilsoylu/consigliere",
    "branch": "master",
    "digest": "sha256:a5eed4d371a44e9e1f530dd266d8ba047dafb6f1a5a4b17b1e4bd842a6c5ed9f",
-   "checked_at": "2026-12-19T14:56:43+00:00",
+   "checked_at": "2026-12-26T15:46:32+00:00",
    "commit": "e112bcec0e39d0a2b236a5f6d374ff704eb726c1",
    "name": "gestures",
    "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Base UI Drawer, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\"."
@@ -26641,7 +26641,7 @@
    "repo": "mdnaimul22/human-skills",
    "branch": "main",
    "digest": "sha256:2e44922a34d6f3567a1c8621c48058ba553b3fcad322e80ee7caeed63b54d850",
-   "checked_at": "2026-12-19T14:56:43+00:00",
+   "checked_at": "2026-12-26T15:46:32+00:00",
    "commit": "4f00a3a7022b6680be94fd6d7ba91627f2d56224",
    "name": "leanrea",
    "description": "Reverse engineers shipped software with bounded local CLI inspection. Covers PE headers, Electron archives, custom binary formats, SQLite databases, and JavaScript bundles while separating observed evidence from inference."
@@ -29562,8 +29562,8 @@
    "repo": "zeravrix/All-What-You-Need",
    "branch": "main",
    "digest": "sha256:58e34c3ccf60ee5155e3db74357b73770015a7aad3594649b6758ba8375ab6ff",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb",
+   "checked_at": "2026-12-26T15:46:32+00:00",
+   "commit": "3d294dec776757e7336b69cf614c58c94d8164c3",
    "name": "benchmark",
    "description": "Measure performance baselines and detect regressions across browser Core Web Vitals (LCP, INP, CLS, page weight), API endpoint latency percentiles, and build/test feedback times, with before/after comparison stored in git-tracked .ecc/benchmarks JSON. Use when checking page speed, responding to 'it feels slow' reports, verifying launch performance targets, or comparing stack alternatives."
   },
@@ -30166,7 +30166,7 @@
    "repo": "mdnaimul22/human-skills",
    "branch": "main",
    "digest": "sha256:9c51efcbeb9a9afe7bfe3007f111272f92f6ef734d6b73fc1e006de5f810dde1",
-   "checked_at": "2026-12-19T14:56:43+00:00",
+   "checked_at": "2026-12-26T15:46:32+00:00",
    "commit": "4f00a3a7022b6680be94fd6d7ba91627f2d56224",
    "name": "devfleet",
    "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports."
@@ -38901,14 +38901,12 @@
    "description": "Build Python agents with Agentica SDK - @agentic decorator, spawn(), persistence, MCP integration"
   },
   "qzigx1mkvag2kjrk8b0std0g0tf2rumfgaa57dtlfre": {
-   "status": "bundled_files",
-   "path": "skills/humanizer/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "writing/humanizer-zeravrix-all-what-you-need/SKILL.md",
    "repo": "zeravrix/All-What-You-Need",
    "branch": "main",
    "digest": "sha256:3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
+   "checked_at": "2026-12-26T15:46:32+00:00"
   },
   "qzsxri0rx7l97cjakbsl-jdvnydzqokhkeqpsyrdaag": {
    "status": "bundled_files",
@@ -39812,8 +39810,8 @@
    "repo": "nexu-io/openmotion",
    "branch": "main",
    "digest": "sha256:8727e6489d802edc50746c01a23c0169a2ae517913cb88c9280341ce0c711b71",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "056d8855a794922838407415eeeec470f2392a02"
+   "checked_at": "2026-12-26T15:46:32+00:00",
+   "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499"
   },
   "rmepmucaxtfn3cgfotk06ft9wlulnbdekmdmnnr1644": {
    "status": "bundled_files",
@@ -41611,8 +41609,8 @@
    "repo": "zeravrix/All-What-You-Need",
    "branch": "main",
    "digest": "sha256:aa24d1fee674123cb352550ab1be612ad5e02170b4960ebc7fd7d354512f86e4",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
+   "checked_at": "2026-12-26T15:46:32+00:00",
+   "commit": "3d294dec776757e7336b69cf614c58c94d8164c3"
   },
   "sm4dbzehhcmf3wbl5zvfq8qyqvo1fgkvbojje-sdd7i": {
    "status": "upstream_unavailable",
@@ -45817,8 +45815,8 @@
    "repo": "nexu-io/openmotion",
    "branch": "main",
    "digest": "sha256:a05a2cb84f7cb3457003859a08dfe9ae278f3cde32a75977e4a8048c11037a5d",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "056d8855a794922838407415eeeec470f2392a02"
+   "checked_at": "2026-12-26T15:46:32+00:00",
+   "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499"
   },
   "uy9mcszs0xdn5luj1pwnq_hqutige-ozfslmu4tikcg": {
    "status": "upstream_changed",
@@ -53648,14 +53646,12 @@
    "commit": "ea90492a0d1b95758d2a727975d51c907e7a953e"
   },
   "zo8oqszql3h9ehrwug903hf3qjxf0wdcf332grg0zvg": {
-   "status": "bundled_files",
-   "path": "skills/design/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "design/design-zeravrix-all-what-you-need/SKILL.md",
    "repo": "zeravrix/All-What-You-Need",
    "branch": "main",
    "digest": "sha256:ba43873f21e52763f9986458ae8bf28a855f728377a5cf71b263d9205e9d0080",
-   "checked_at": "2026-12-19T14:56:43+00:00",
-   "commit": "7dd65d7757f4b906ede8c1a773988ed74c0befeb"
+   "checked_at": "2026-12-26T15:46:32+00:00"
   },
   "zodj5yrih1dqs7pu548udd9ccohk8bbq3xkutrtsk4i": {
    "status": "upstream_changed",

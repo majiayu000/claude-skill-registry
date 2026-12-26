@@ -88,7 +88,7 @@ let state = {
     pluginStatus: 'loading',
     categories: [],
     categoryIndexAvailable: false,
-    stats: {},
+    stats: null,
     results: [],
     displayedCount: 0,
     currentQuery: '',
@@ -433,6 +433,10 @@ async function loadFeaturedCatalog() {
 async function loadCatalogStats() {
     state.stats = (await fetchJson(CONFIG.STATS_URL).catch(() => null)) || {};
     configureSourceFilter(state.stats);
+    // Update only the marker; the user may be focused in a result or editing a comment.
+    for (const marker of document.querySelectorAll('template[data-pending-source]')) {
+        marker.outerHTML = officialSourceBadge({ i: marker.dataset.pendingSource });
+    }
     if (!state.index) return;
     // Stats may arrive during full search or after an error. Keep its status and retry button.
     updateRegistryCountDisplay({ refreshScope: false });

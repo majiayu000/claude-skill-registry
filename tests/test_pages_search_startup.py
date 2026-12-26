@@ -47,10 +47,21 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
     function flush() { const fn = timer; timer = undefined; fn?.(); }
     const input = node('search-input');
     input.value = restored;
-    const loaded = vm.runInNewContext(app, {
+    const context = vm.createContext({
         document: { documentElement: node('root'), getElementById: node, querySelector: node,
             createElement: () => ({}),
-            querySelectorAll: () => [], addEventListener() {} },
+            querySelectorAll(selector) {
+                if (selector !== 'template[data-pending-source]') return [];
+                const markers = [];
+                for (const parent of nodes.values()) {
+                    for (const [markup, install] of (parent.innerHTML || '').matchAll(
+                        /<template data-pending-source="([^"]+)"><\/template>/g)) {
+                        markers.push({ dataset: { pendingSource: install },
+                            set outerHTML(value) { parent.innerHTML = parent.innerHTML.replace(markup, value); } });
+                    }
+                }
+                return markers;
+            }, addEventListener() {} },
         localStorage: { getItem: key => key === 'skillFavorites' && lateView === 'favorites'
             ? JSON.stringify(['acme/late']) : null }, location: { search: url }, URLSearchParams,
         performance: { now: () => 0 },
@@ -75,6 +86,7 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
             };
         }
     });
+    const loaded = vm.runInContext(app, context);
     const open = view => node('nav-tabs').listeners.click({
         target: { closest: () => ({ dataset: { view } }) }
     });
@@ -112,7 +124,14 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
         assert.deepEqual(queries, ['sample']);
         assert.match(node('search-results').innerHTML, /acme\/sample/);
         const isStats = delayedFeed === 'stats.json';
-        if (isStats) assert.equal(node('source-filter').disabled, true);
+        if (isStats) {
+            assert.equal(node('source-filter').disabled, true);
+            assert.doesNotMatch(node('search-results').innerHTML, /class="official-badge"/);
+            if (!lateView) {
+                await context.showSkillDetail({ dataset: { install: 'acme/sample' } });
+                assert.doesNotMatch(node('modal-body').innerHTML, /class="official-badge"/);
+            }
+        }
         const retrying = lateView === 'retry';
         if (retrying) {
             // The offline pointer is invalid. A late count must not dismiss the retry action.
@@ -133,11 +152,19 @@ async function check({ url, delayedFeed = '', lateView = '', failFeed = false, c
         if (lateView === 'leaderboard') assert.match(node('leaderboard-status').textContent, /Waiting/);
         if (lateView === 'stats') assert.equal(node('stat-total').textContent, '—');
         finishFeed(failFeed ? { ok: false, status: 503 } : ok(isStats ? {
-            schema_version: 1, independent_skill_count: 12, official_source_owners: ['example']
+            schema_version: 1, independent_skill_count: 12, official_source_owners: ['ACME']
         } : { count: 1, skills: [{ name: 'Late arrival', install: 'acme/late', stars: 3 }] }));
         await new Promise(setImmediate);
         if (isStats) {
             assert.equal(node('source-filter').disabled, failFeed);
+            if (!lateView) {
+                assert.equal(node('search-results').innerHTML.includes('class="official-badge"'), !failFeed,
+                    'the already-visible result should reflect the confirmed publisher');
+                assert.equal(node('modal-body').innerHTML.includes('class="official-badge"'), !failFeed,
+                    'the open dialog should also reflect the confirmed publisher');
+                assert.doesNotMatch(node('search-results').innerHTML + node('modal-body').innerHTML, /data-pending-source/);
+                assert.deepEqual(queries, ['sample'], 'do not replay search to refresh a badge');
+            }
             if (!failFeed) assert.equal(node('hero-stat-skills').textContent, '12');
             if (lateView === 'stats') assert.equal(node('stat-total').textContent, failFeed ? '—' : '12');
         } else if (lateView === 'favorites') {

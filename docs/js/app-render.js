@@ -94,6 +94,20 @@ async function showLeaderboard(categoryFilter = elements.leaderboardCategory.val
     ).join('');
 }
 
+function officialSourceBadge(skill, featured = false) {
+    if (skillSourceKind(skill, state.officialOwners, featured) === 'official') {
+        return '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>';
+    }
+    // Stats can arrive after the cards or the dialog. Keep an inert marker
+    // for the displayed source only, never a legacy display-name fallback.
+    const install = featured ? skill.install : skill.i;
+    if (state.stats === null && !state.officialOwners && !skill.missingInstall &&
+        typeof install === 'string' && install) {
+        return `<template data-pending-source="${escapeHtml(install)}"></template>`;
+    }
+    return '';
+}
+
 function skillDetailsButton(name) {
     // Let native activation bubble once to the card, alongside (not inside)
     // the existing guide link. The card itself contains other controls.
@@ -114,7 +128,6 @@ function createLeaderboardCard(skill, rank) {
     else if (rank === 2) rankClass = 'silver';
     else if (rank === 3) rankClass = 'bronze';
 
-    const isOfficial = skillSourceKind(skill, state.officialOwners) === 'official';
 
     return `
         <div class="leaderboard-card ${rankClass}" data-install="${escapeHtml(install)}" data-branch="${escapeHtml(skill.b || 'main')}" onclick="showSkillDetail(this)">
@@ -124,7 +137,7 @@ function createLeaderboardCard(skill, rank) {
                     <span class="skill-name">
                         ${skill.u ? `<a href="${escapeHtml(skill.u)}" onclick="event.stopPropagation()">${escapeHtml(name)}</a>` : escapeHtml(name)}
                         ${skillDetailsButton(name)}
-                        ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
+                        ${officialSourceBadge(skill)}
                     </span>
                     <span class="skill-stars"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> ${stars.toLocaleString()}</span>
                 </div>
@@ -585,7 +598,6 @@ function createSkillCard(skill, isFeatured = false, showFavoriteBtn = true) {
     const isListed = skill.tier === 'listed';
     const installCommand = isListed ? '' : getInstallCommand(install, branch);
     const isFavorite = state.favorites.includes(install);
-    const isOfficial = skillSourceKind(skill, state.officialOwners, isFeatured) === 'official';
 
     const tagsHtml = tags.slice(0, 3).map(tag =>
         `<span class="skill-tag">#${escapeHtml(tag)}</span>`
@@ -597,7 +609,7 @@ function createSkillCard(skill, isFeatured = false, showFavoriteBtn = true) {
                 <span class="skill-name">
                     ${skill.u ? `<a href="${escapeHtml(skill.u)}" onclick="event.stopPropagation()">${escapeHtml(name)}</a>` : escapeHtml(name)}
                     ${skillDetailsButton(name)}
-                    ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
+                    ${officialSourceBadge(skill, isFeatured)}
                 </span>
                 <div class="skill-header-right">
                     ${stars > 0 ? `<span class="skill-stars"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg> ${stars.toLocaleString()}</span>` : ''}
@@ -686,7 +698,6 @@ async function showSkillDetail(card) {
     const installCommand = isListed ? '' : getInstallCommand(install, branch);
     const needsListedDetail = isListed && skill.d?.endsWith('...');
     const isFavorite = state.favorites.includes(install);
-    const isOfficial = skillSourceKind(skill, state.officialOwners) === 'official';
 
     // Find similar skills based on tags
     const similarSkills = findSimilarSkills(skill, 4);
@@ -711,7 +722,7 @@ async function showSkillDetail(card) {
         <div class="modal-header-row">
             <h2>
                 ${escapeHtml(skill.n)}
-                ${isOfficial ? '<span class="official-badge" role="img" aria-label="Official source" title="Official source">✓</span>' : ''}
+                ${officialSourceBadge(skill)}
             </h2>
             <button class="favorite-btn large ${isFavorite ? 'active' : ''}" data-install="${escapeHtml(install)}" onclick="toggleFavorite(event)" title="${isFavorite ? 'Remove from favorites' : 'Add to favorites'}"
                     aria-label="${favoriteLabel(skill.n, install)}" aria-pressed="${isFavorite}">

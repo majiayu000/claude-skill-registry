@@ -72,21 +72,35 @@ def verdict_from_counts(counts: dict[str, int]) -> str:
 def fetch_repo_tree(repo: str, timeout: int = 120) -> list[str]:
     """Return all blob paths of the repo's default branch via `gh api`.
 
-    Raises RuntimeError with the gh stderr on failure so callers surface the
-    error instead of silently treating the repo as empty.
+    An incomplete tree cannot establish that a skill or its assets are absent.
+    Surface both API failures and incomplete inventories to the caller.
     """
     result = subprocess.run(
-        [
-            "gh", "api", f"repos/{repo}/git/trees/HEAD?recursive=1",
-            "--jq", '[.tree[] | select(.type=="blob") | .path]',
-        ],
+        ["gh", "api", f"repos/{repo}/git/trees/HEAD?recursive=1"],
         capture_output=True,
         text=True,
         timeout=timeout,
     )
     if result.returncode != 0:
         raise RuntimeError(f"gh api tree failed for {repo}: {result.stderr.strip()[:200]}")
-    return json.loads(result.stdout)
+    payload = json.loads(result.stdout)
+    if not isinstance(payload, dict) or payload.get("truncated") is not False:
+        raise RuntimeError(f"GitHub tree for {repo} is truncated or lacks a completeness flag")
+    entries = payload.get("tree")
+    if not isinstance(entries, list):
+        raise RuntimeError(f"GitHub tree for {repo} lacks an entry list")
+    paths = []
+    for entry in entries:
+        if (
+            not isinstance(entry, dict)
+            or entry.get("type") not in ("blob", "tree", "commit")
+            or not isinstance(entry.get("path"), str)
+            or not entry["path"]
+        ):
+            raise RuntimeError(f"GitHub tree for {repo} contains a malformed entry")
+        if entry["type"] == "blob":
+            paths.append(entry["path"])
+    return paths
 
 
 def iter_archived_skills(root: str):

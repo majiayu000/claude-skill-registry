@@ -21,6 +21,7 @@ from urllib.parse import quote
 
 from official_sources import is_official_repo
 from security_rules import SECURITY_CHECK_GROUPS
+from source_install_pins import current_install_pin as _current_install_pin, skill_directory as _skill_directory
 
 PUBLIC_SITE = "https://majiayu000.github.io/claude-skill-registry/"
 REGISTRY_REPO_URL = "https://github.com/majiayu000/claude-skill-registry"
@@ -57,6 +58,8 @@ STATUS_LABELS = {
     "bundled_files": "Matches the author's file; the skill ships extra files",
     "invalid_frontmatter": "Matches the author's file; frontmatter is not installable",
     "repo_root": "Matches a repository-root SKILL.md",
+    "root_source": "Matches a unique repository-root SKILL.md; source install pinned",
+    "root_source_unavailable": "Root skill source could not be selected unambiguously",
     "upstream_changed": "Author's current file differs from this scanned version",
     "upstream_unavailable": "Source repository or branch is not reachable",
     "ambiguous": "Several upstream SKILL.md files match this content",
@@ -176,13 +179,6 @@ def skill_page_slug(record: dict[str, Any]) -> str:
     return f"{base[:90]}-{suffix}"
 
 
-def _skill_directory(path: str) -> str:
-    """The CLI takes a folder; catalog paths can be folders or SKILL.md files."""
-    path = path.strip("/")
-    parent, _, name = path.rpartition("/")
-    return parent if name.casefold() == "skill.md" else path
-
-
 def _source_url(record: dict[str, Any], *, directory: bool = False) -> str:
     repo = quote(str(record.get("repo") or ""), safe="/")
     branch = quote(str(record.get("branch") or "main"), safe="")
@@ -205,28 +201,6 @@ def _install_source(record: dict[str, Any]) -> str:
 
 def _pinned_skill_url(pin: dict[str, Any]) -> str:
     return f"https://raw.githubusercontent.com/{quote(pin['repo'], safe='/')}/{pin['commit']}/{quote(pin['path'], safe='/')}"
-
-
-def _current_install_pin(record, pin, archive_source):
-    """Publish a cached pin only for the current archived bytes behind this guide.
-
-    ``pinned`` pins back the verified discovery install; ``bundled_files`` pins
-    only fix the source install command to the commit whose SKILL.md matched.
-    """
-    archive_path = record.get("archive_path")
-    if (not pin or pin.get("status") not in ("pinned", "bundled_files") or not pin.get("commit")
-            or archive_source is None or not archive_path):
-        return None
-    if pin.get("archive_path") != archive_path or pin.get("repo") != record.get("repo"):
-        return None
-    if pin["status"] == "bundled_files" and not _skill_directory(str(pin.get("path") or "")):
-        return None  # A missing or repository-root path cannot identify a bundle directory.
-    root = Path(archive_source).resolve()
-    source = (root / archive_path).resolve()
-    if not source.is_relative_to(root) or not source.is_file():
-        return None
-    digest = "sha256:" + hashlib.sha256(source.read_bytes()).hexdigest()
-    return pin if pin.get("digest") == digest else None
 
 
 def _discovery_index(pin: dict[str, Any]) -> dict[str, Any]:
@@ -546,7 +520,7 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     if verified and verified.get("branch") == (record.get("branch") or "main"):
         source_record = {**record, "path": verified["path"]}
     source_commit = None
-    if pin and pin["status"] == "bundled_files":
+    if pin and pin["status"] in ("bundled_files", "root_source"):
         # The resolver can match the archived bytes after the skill moved upstream.
         source_commit = pin["commit"]
         source_record = {**pin, "branch": source_commit}
@@ -560,7 +534,9 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     )
     install_details = (
         f'<p>Install with the <a href="{SKILLS_CLI_URL}">skills CLI</a>. It asks which coding agents to install into:</p>'
-        + (f'<p>The command is pinned to {esc(record.get("repo") or "")} at commit {esc(source_commit[:12])}, where SKILL.md matches '
+        + (f'<p>The command is pinned to {esc(record.get("repo") or "")} at commit {esc(source_commit[:12])}, matching the archived SKILL.md; '
+           'other repository files are supplied by the source install.</p>' if pin and pin["status"] == "root_source" else
+           f'<p>The command is pinned to {esc(record.get("repo") or "")} at commit {esc(source_commit[:12])}, where SKILL.md matches '
            'the version the registry scanned; the skill\'s bundled files come from the same commit.</p>' if source_commit else '')
         + f'<pre class="cmd"><code>{esc(command)}</code></pre><p>Or install globally for one agent:</p><pre class="cmd multi"><code>{esc(runtime_commands)}</code></pre>'
         if install_source else

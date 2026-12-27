@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import Counter
 from pathlib import Path
 from typing import Any
@@ -13,14 +14,24 @@ from category_taxonomy import CategoryTaxonomy, get_taxonomy
 
 
 def iter_registry_skills(shards_dir: Path):
-    for shard_path in sorted(shards_dir.glob("*.json")):
-        payload = json.loads(shard_path.read_text(encoding="utf-8"))
+    if not shards_dir.is_dir():
+        raise ValueError(f"registry shards path is not a directory: {shards_dir}")
+    shard_paths = sorted(shards_dir.glob("*.json"))
+    if not shard_paths:
+        raise ValueError(f"no JSON shards found in {shards_dir}")
+
+    for shard_path in shard_paths:
+        try:
+            payload = json.loads(shard_path.read_text(encoding="utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise ValueError(f"{shard_path}: invalid UTF-8 JSON: {exc}") from exc
         skills = payload.get("skills") if isinstance(payload, dict) else None
         if not isinstance(skills, list):
-            continue
-        for skill in skills:
-            if isinstance(skill, dict):
-                yield skill
+            raise ValueError(f"{shard_path}: expected an object with a skills list")
+        for index, skill in enumerate(skills):
+            if not isinstance(skill, dict):
+                raise ValueError(f"{shard_path}: skills[{index}] must be an object")
+            yield skill
 
 
 def canonical_target_for(
@@ -80,7 +91,11 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
-    report = build_report(args.registry_shards)
+    try:
+        report = build_report(args.registry_shards)
+    except (OSError, ValueError) as exc:
+        print(f"Cannot build canonical target report: {exc}", file=sys.stderr)
+        return 1
     args.output_json.parent.mkdir(parents=True, exist_ok=True)
     args.output_json.write_text(
         json.dumps(report, indent=2, ensure_ascii=False, sort_keys=True) + "\n",

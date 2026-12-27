@@ -1238,12 +1238,15 @@
    "commit": "622303566a013e35565bc3a3f100a8b11180c722"
   },
   "0jftwr9ivdmv5ays4lbusqtme5bejgka0jgtpewjewy": {
-   "status": "repo_root",
+   "status": "root_source",
+   "path": "SKILL.md",
+   "commit": "5e321f1b03a1154ea7a09576ee654ed05514bbe2",
+   "name": "cook",
    "archive_path": "context-management/cook/SKILL.md",
    "repo": "Leonxlnx/cook",
    "branch": "main",
    "digest": "sha256:110a9fe3a94c8d0b52c32ee3ed526d0ed4ea16d73ef9dd0c0d129dbbacf29585",
-   "checked_at": "2026-12-21T07:47:10+00:00"
+   "checked_at": "2026-12-27T10:27:37+00:00"
   },
   "0jzedje--y3dihmqt-16sfqlppk0y-cavzpz4zfdvk8": {
    "status": "pinned",
@@ -16642,12 +16645,15 @@
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
   "e8i6jnkuqpuxjonpm-mmndqwjz05sqcrgb5vhmjfoha": {
-   "status": "repo_root",
+   "status": "root_source",
+   "path": "SKILL.md",
+   "commit": "6c08e7ee5eb8ef8b9bf0588d400170654abc256b",
+   "name": "bro",
    "archive_path": "documents/bro-skill/SKILL.md",
    "repo": "luchasarie/bro-skill",
    "branch": "main",
    "digest": "sha256:b02ef759532a050b382c37b8f66f434c3d4d2f955852c70a694e4645558643be",
-   "checked_at": "2026-12-24T08:08:29+00:00"
+   "checked_at": "2026-12-27T10:27:37+00:00"
   },
   "e8oxlhiq8ou6xpwey0is8ldlpslk30pwfz5wuytis9c": {
    "status": "ambiguous",
@@ -34832,12 +34838,12 @@
    "commit": "a2e3284ed4488780397ee2f78217366e11470dfb"
   },
   "oku9pftnwamubd84fsscv7pirbrqlchylt1nbbc2lry": {
-   "status": "repo_root",
+   "status": "root_source_unavailable",
    "archive_path": "bash/xiaohongshu-skills-yuymf-xiaohongshu-skills/SKILL.md",
    "repo": "yuymf/xiaohongshu-skills",
    "branch": "main",
    "digest": "sha256:e01604d830c13d92c568a8a6237d7071e04bc49cfe2217a8a466203789ab6a99",
-   "checked_at": "2026-12-21T07:47:10+00:00"
+   "checked_at": "2026-12-27T10:27:37+00:00"
   },
   "okvqsumwjt0622mpxarby0ccsad3bjdntuzbbm3xyzo": {
    "status": "upstream_changed",

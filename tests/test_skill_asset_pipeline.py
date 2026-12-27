@@ -18,6 +18,7 @@ import audit_skill_assets
 import backfill_skill_assets
 import skill_asset_audit
 import sync_download_support
+import verify_upstream_assets
 
 
 class FakeCompleted:
@@ -109,12 +110,47 @@ def archive(tmp_path):
 
 class TestFetchRepoTree:
     def test_returns_blob_paths(self, monkeypatch):
+        payload = {
+            "truncated": False,
+            "tree": [
+                {"type": "tree", "path": "a"},
+                {"type": "blob", "path": "a/SKILL.md"},
+                {"type": "commit", "path": "vendor"},
+                {"type": "blob", "path": "a/run.py"},
+            ],
+        }
         monkeypatch.setattr(
             skill_asset_audit.subprocess,
             "run",
-            lambda *a, **k: FakeCompleted(stdout='["a/SKILL.md", "a/run.py"]'),
+            lambda *a, **k: FakeCompleted(stdout=json.dumps(payload)),
         )
         assert skill_asset_audit.fetch_repo_tree("acme/tools") == ["a/SKILL.md", "a/run.py"]
+
+    @pytest.mark.parametrize("flag", [{"truncated": True}, {}, {"truncated": 0}])
+    def test_incomplete_tree_never_yields_a_definitive_inventory(self, monkeypatch, flag):
+        payload = {**flag, "tree": [{"type": "blob", "path": "a/SKILL.md"}]}
+        monkeypatch.setattr(
+            skill_asset_audit.subprocess,
+            "run",
+            lambda *a, **k: FakeCompleted(stdout=json.dumps(payload)),
+        )
+        targets = [{"dir": name, "name": name} for name in ("a", "b")]
+        rows = verify_upstream_assets.verify_repo("acme/tools", targets)
+        assert [row["status"] for row in rows] == ["repo_error", "repo_error"]
+        assert all("truncated" in row["error"] for row in rows)
+
+    @pytest.mark.parametrize(
+        "entries", [None, [None], [{"path": "a", "type": "unknown"}], [{"type": "blob"}]]
+    )
+    def test_malformed_tree_cannot_count_as_an_empty_inventory(self, monkeypatch, entries):
+        payload = {"truncated": False, "tree": entries}
+        monkeypatch.setattr(
+            skill_asset_audit.subprocess,
+            "run",
+            lambda *a, **k: FakeCompleted(stdout=json.dumps(payload)),
+        )
+        with pytest.raises(RuntimeError, match="entry"):
+            skill_asset_audit.fetch_repo_tree("acme/tools")
 
     def test_raises_on_gh_failure(self, monkeypatch):
         monkeypatch.setattr(

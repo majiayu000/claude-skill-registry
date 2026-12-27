@@ -5,7 +5,8 @@ A guide is pinned only when the archived SKILL.md is byte-identical (same git
 blob) to a SKILL.md in the upstream repository at its branch head, and that
 skill directory contains no other files. A matching skill that bundles other
 files is recorded as ``bundled_files`` with the same commit, so its source
-install command can name that commit instead of a moving branch. The pin records the upstream commit,
+install command can name that commit instead of a moving branch. A unique repository-root skill
+can also receive a source-only pin (not discovery). The pin records the upstream commit,
 path and the SHA-256 of those bytes, so a well-known discovery index can point
 installers at the author's repository while guaranteeing the scanned content.
 """
@@ -16,39 +17,20 @@ import argparse
 import hashlib
 import json
 import os
-import re
 from collections import defaultdict
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-import yaml
-from utils import split_frontmatter_content
+from source_install_pins import (ROOT_PIN_STATUSES, frontmatter_identity, root_pin_checked_at,
+                                 root_source_matches, root_source_result)
 from verify_upstream_assets import GitHubApiError, GitHubClient
 
-SKILL_NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 DEFAULT_MAX_AGE_DAYS = 7
 
 
 def git_blob_sha(data: bytes) -> str:
     return hashlib.sha1(b"blob %d\0" % len(data) + data).hexdigest()
-
-
-def frontmatter_identity(data: bytes) -> tuple[str, str] | None:
-    """Return (name, description) when they satisfy the discovery index rules."""
-    try:
-        raw, _ = split_frontmatter_content(data.decode("utf-8"))
-        meta = yaml.safe_load(raw) if raw is not None else None
-    except (UnicodeDecodeError, yaml.YAMLError):
-        return None
-    if not isinstance(meta, dict):
-        return None
-    name, description = meta.get("name"), meta.get("description")
-    if not isinstance(name, str) or not SKILL_NAME_RE.fullmatch(name) or len(name) > 64:
-        return None
-    if not isinstance(description, str) or not description.strip() or len(description) > 1024:
-        return None
-    return name, description.strip()
 
 
 def load_archive_paths(docs_dir: Path) -> dict[str, str]:
@@ -64,12 +46,20 @@ def sha256_digest(data: bytes) -> str:
     return "sha256:" + hashlib.sha256(data).hexdigest()
 
 
-def current_pin(existing: dict[str, dict], record_id: str, archive_path: str, data: bytes) -> dict | None:
+def current_pin(existing: dict[str, dict], record: dict, archive_path: str, data: bytes, now: datetime) -> dict | None:
     """A previous pin, only while it still describes the archive bytes behind the guide."""
-    previous = existing.get(record_id)
-    if previous and previous.get("archive_path") == archive_path and previous.get("digest") == sha256_digest(data):
-        return previous
-    return None
+    previous = existing.get(record.get("id", ""))
+    if not previous or previous.get("archive_path") != archive_path or previous.get("digest") != sha256_digest(data):
+        return None
+    if previous.get("status") == "repo_root":
+        return None  # Legacy root pins lack selection/commit evidence; migrate on the usual budget.
+    if previous.get("status") in ROOT_PIN_STATUSES:
+        observed = root_pin_checked_at(previous)
+        if observed is None or now.utcoffset() is None or observed > now:
+            return None
+    if previous.get("status") == "root_source" and not root_source_matches(record, previous, data):
+        return None
+    return previous
 
 
 def match_upstream(entries: list[dict], blob: str) -> dict[str, Any]:
@@ -109,9 +99,9 @@ def resolve_pins(
 ) -> tuple[dict[str, dict], dict[str, int]]:
     """Return pins keyed by page record id, refreshing at most `budget` API calls."""
     pins: dict[str, dict] = {}
-    due: dict[tuple[str, str], list[tuple[str, str, bytes]]] = defaultdict(list)
+    due: dict[tuple[str, str], list[tuple[dict, str, bytes]]] = defaultdict(list)
     stats = {"api_calls": 0, "reused": 0, "deferred": 0, "unavailable": 0}
-    cutoff = (now - timedelta(days=max_age_days)).isoformat()
+    cutoff = now - timedelta(days=max_age_days)
     for record in page_records:
         record_id = record.get("id", "")
         archive_path = archive_paths.get(record_id)
@@ -120,20 +110,21 @@ def resolve_pins(
             stats["unavailable"] += 1
             continue
         data = skill_file.read_bytes()
-        previous = current_pin(existing, record_id, archive_path, data)
-        if previous and previous.get("checked_at", "") >= cutoff:
+        previous = current_pin(existing, record, archive_path, data, now)
+        if previous and (root_pin_checked_at(previous) >= cutoff if previous.get("status") in ROOT_PIN_STATUSES
+                         else previous.get("checked_at", "") >= cutoff.isoformat()):
             pins[record_id] = previous
             stats["reused"] += 1
             continue
-        due[(record["repo"], record.get("branch") or "main")].append((record_id, archive_path, data))
+        due[(record["repo"], record.get("branch") or "main")].append((record, archive_path, data))
 
     rate_limited = False
     for (repo, branch), skills in sorted(due.items()):
         if rate_limited or stats["api_calls"] + 2 > budget:
             stats["deferred"] += len(skills)
-            for record_id, archive_path, data in skills:
-                if previous := current_pin(existing, record_id, archive_path, data):
-                    pins[record_id] = previous
+            for record, archive_path, data in skills:
+                if (previous := current_pin(existing, record, archive_path, data, now)) and previous.get("status") != "root_source":
+                    pins[record.get("id", "")] = previous
             continue
         try:
             stats["api_calls"] += 1
@@ -146,21 +137,25 @@ def resolve_pins(
                 # Retry transient failures next run without refreshing cached timestamps.
                 # Only rate limits defer every later repository as well.
                 stats["deferred"] += len(skills)
-                for record_id, archive_path, data in skills:
-                    if previous := current_pin(existing, record_id, archive_path, data):
-                        pins[record_id] = previous
+                for record, archive_path, data in skills:
+                    if (previous := current_pin(existing, record, archive_path, data, now)) and previous.get("status") != "root_source":
+                        pins[record.get("id", "")] = previous
                 continue
-            for record_id, archive_path, data in skills:
-                pins[record_id] = {"status": "upstream_unavailable", "error": str(exc)[:200],
+            for record, archive_path, data in skills:
+                pins[record.get("id", "")] = {"status": "upstream_unavailable", "error": str(exc)[:200],
                                    "archive_path": archive_path,
                                       "digest": sha256_digest(data),
                                       "checked_at": now.isoformat()}
             continue
         entries = tree.get("tree") if tree.get("truncated") is False else None
-        for record_id, archive_path, data in skills:
+        if not isinstance(entries, list) or not all(isinstance(entry, dict) for entry in entries):
+            entries = None
+        for record, archive_path, data in skills:
             digest = sha256_digest(data)
             result = match_upstream(entries, git_blob_sha(data)) if entries is not None else {"status": "tree_truncated"}
             identity = frontmatter_identity(data)
+            if result["status"] == "repo_root":
+                result = root_source_result(entries, record, commit, data)
             if result["status"] == "pinned" and identity is None:
                 result = {"status": "invalid_frontmatter"}
             pin = {**result, "archive_path": archive_path, "repo": repo, "branch": branch,
@@ -169,7 +164,7 @@ def resolve_pins(
                 pin.update({"commit": commit, "name": identity[0], "description": identity[1]})
             elif result["status"] == "bundled_files":
                 pin["commit"] = commit
-            pins[record_id] = pin
+            pins[record.get("id", "")] = pin
     return pins, stats
 
 

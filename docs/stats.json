@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:56:11.762182Z",
+  "updated_at": "2026-12-27T06:38:53.299220Z",
   "archive_skill_md_count_raw": 114551,
   "archive_metadata_count_raw": 441269,
   "indexed_skill_count_scan_shape": 397823,
@@ -278,7 +278,7 @@
   "lite_index_count": 397823,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4288703,
-  "lite_index_gzip_size_bytes": 819915,
+  "lite_index_gzip_size_bytes": 819917,
   "quality_index_size_bytes": 364,
   "quality_index_gzip_size_bytes": 238,
   "quality_shard_count": 14,

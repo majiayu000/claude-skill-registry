@@ -25,7 +25,7 @@ const lite = {
     skills: [{ n: 'Sample', i: 'acme/sample', c: 'oth', r: 1, g: [] }]
 };
 
-async function check({ url, earlyDetail = '', delayedFeed = '', lateView = '', failFeed = false, categoryIndex = ok({ categories: [] }), unavailable = false,
+async function check({ url, earlyDetail = '', openBeforeFeatured = false, delayedFeed = '', lateView = '', failFeed = false, categoryIndex = ok({ categories: [] }), unavailable = false,
     categoryCount = 0, delayCategory = false, viewBeforeCategory = '', tab = '', navigateAfter = '', edits = [], restored = '', enter = false, ime, slow = false, expected, expand = false }) {
     const nodes = new Map(), requests = [], queries = [];
     const hidden = new Set();
@@ -91,9 +91,15 @@ async function check({ url, earlyDetail = '', delayedFeed = '', lateView = '', f
         target: { closest: () => ({ dataset: { view } }) }
     });
     if (earlyDetail) {
-        // Featured has arrived. The highlighted index is still held by finish().
+        // Test both arrival orders while the highlighted index is held.
+        if (openBeforeFeatured) {
+            open(earlyDetail);
+            const pending = earlyDetail === 'featured'
+                ? node('featured-list').innerHTML : node('leaderboard-status').textContent;
+            assert.match(pending, /Loading featured|Waiting for the featured/);
+        }
         await new Promise(setImmediate);
-        open(earlyDetail);
+        if (!openBeforeFeatured) open(earlyDetail);
         const list = node(earlyDetail + '-list').innerHTML;
         const card = list.match(/data-install="([^"]+)" data-branch="([^"]+)" onclick="showSkillDetail\(this\)"/);
         assert(card, 'the tab already offers a detail action');
@@ -261,7 +267,9 @@ async function check({ url, earlyDetail = '', delayedFeed = '', lateView = '', f
 (async () => {
     const url = '?q=stale';
     for (const earlyDetail of ['featured', 'leaderboard']) {
-        await check({ url: '', earlyDetail, expected: '' });
+        for (const openBeforeFeatured of [false, true]) {
+            await check({ url: '', earlyDetail, openBeforeFeatured, expected: '' });
+        }
     }
     await check({ url: '', tab: 'leaderboard', expected: '' });
     await check({ url, tab: 'leaderboard', expected: '' });

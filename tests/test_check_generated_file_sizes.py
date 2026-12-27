@@ -153,3 +153,26 @@ def test_main_scans_checkout_beneath_ignored_ancestor(tmp_path, monkeypatch, cap
     assert "registry.json" in output
     assert str(Path("docs/search-index.json")) in output
     assert "ignored.pyc" not in output
+
+
+def test_main_counts_each_path_once_across_overlapping_includes(tmp_path, monkeypatch, capsys):
+    write_bytes(tmp_path / "docs" / "categories" / "large.json", 200)
+    write_bytes(tmp_path / "docs" / "warning.json", 120)
+    write_bytes(tmp_path / "other" / "warning.json", 120)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "check_generated_file_sizes.py", "--root", str(tmp_path),
+            "--include", "docs", "--include", "docs/categories",
+            "--include", "docs/categories/large.json", "--include", "docs",
+            "--include", "other", "--warn-mib", "0.0001", "--fail-mib", "0.00015",
+        ],
+    )
+
+    assert check_generated_file_sizes.main() == 1
+    output = capsys.readouterr().out
+    assert "Failures: 1 file(s)" in output
+    assert "Warnings: 2 file(s)" in output
+    for path in ["docs/categories/large.json", "docs/warning.json", "other/warning.json"]:
+        assert output.count(str(Path(path))) == 1

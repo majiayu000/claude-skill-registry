@@ -148,6 +148,25 @@ def build_report(main_dir: Path, *, category: str = "other") -> dict[str, Any]:
             }
         )
 
+    # A passed run describes only the core and data it checked. Older status
+    # files may omit these identifiers, so report explicit conflicts only.
+    conflicts = []
+    for field in ("core_repo", "core_sha", "data_repo", "data_sha"):
+        merged, checked = provenance.get(field), publish_status.get(field)
+        if not isinstance(merged, str) or not merged or not isinstance(checked, str) or not checked:
+            continue
+        if merged.lower() != checked.lower():
+            conflicts.append(f"{field}: merge source {merged!r}, publish status {checked!r}")
+    if conflicts:
+        issues.append(
+            {
+                "severity": "error",
+                "code": "publish-provenance-mismatch",
+                "path": "provenance/publish-status.json",
+                "message": "Publish status describes a different source: " + "; ".join(conflicts),
+            }
+        )
+
     publish_summary = (
         summarize_publish_status(publish_status)
         if isinstance(publish_status, Mapping)

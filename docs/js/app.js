@@ -421,11 +421,12 @@ async function loadFeaturedCatalog() {
     const data = await fetchJson(CONFIG.FEATURED_URL).catch(() => null);
     setFeaturedSkills(data);
     state.featuredPending = false;
-    if (!state.index) return; // init() will render the selected view.
-    if (state.currentView === 'featured') showFeatured();
-    else if (state.currentView === 'leaderboard' && !elements.leaderboardCategory.value) {
+    if (state.currentView === 'featured') {
+        // Keep the initial shell until startup, but refresh an explicitly opened tab.
+        if (state.index || state.startupInput === 'navigated') showFeatured();
+    } else if (state.currentView === 'leaderboard' && !elements.leaderboardCategory.value) {
         void showLeaderboard();
-    } else if (state.currentView === 'favorites' && state.favorites.length) {
+    } else if (state.index && state.currentView === 'favorites' && state.favorites.length) {
         refreshPendingFavorites(state.featured.map(normalizeSkillRecord));
     }
 }

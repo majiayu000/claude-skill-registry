@@ -91,9 +91,13 @@ def scan_generated_files(
 
     root = root.resolve()
     records: list[FileSizeRecord] = []
+    seen: set[Path] = set()
     for include in includes:
         include_path = (root / include).resolve()
         for file_path in iter_files(include_path, root):
+            if file_path in seen:
+                continue
+            seen.add(file_path)
             size_bytes = file_path.stat().st_size
             records.append(
                 FileSizeRecord(

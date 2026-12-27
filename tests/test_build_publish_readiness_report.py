@@ -199,3 +199,48 @@ def test_cli_checks_deduplicated_registry_totals_independently_of_category_total
             assert report["issues"] == []
         assert report["registry_skill_count_dedup"] == stats_total
         assert report["registry_manifest"]["record_count"] == manifest_total
+
+
+def test_cli_checks_that_publish_status_describes_the_reported_sources(tmp_path):
+    reporter = _load_module()
+    merged = {
+        "core_repo": "example/core",
+        "core_sha": "a" * 40,
+        "data_repo": "example/data",
+        "data_sha": "b" * 40,
+    }
+    _write_json(tmp_path / "provenance/merge-source.json", merged)
+    _write_json(tmp_path / "docs/stats.json", {"category_counts": {"other": 2}})
+    _write_json(tmp_path / "docs/categories/other/manifest.json", {"count": 2})
+    _write_json(tmp_path / "registry-manifest.json", {"total_count": 2})
+    status = tmp_path / "provenance/publish-status.json"
+    output = tmp_path / "report.json"
+    mismatches = {
+        "core_repo": "example/other-core",
+        "core_sha": "c" * 40,
+        "data_repo": "example/other-data",
+        "data_sha": "d" * 40,
+    }
+
+    for changes in [{key: value} for key, value in mismatches.items()] + [mismatches]:
+        _write_json(status, {"status": "passed", **merged, **changes})
+        report = reporter.build_report(tmp_path)
+        assert report["readiness"] == "not_ready"
+        assert report["publish_status"]["status"] == "passed"
+        (issue,) = report["issues"]
+        assert issue["code"] == "publish-provenance-mismatch"
+        assert issue["path"] == "provenance/publish-status.json"
+        for field, different in changes.items():
+            assert f"{field}: merge source {merged[field]!r}, publish status {different!r}" in issue["message"]
+
+    # The CLI still writes its diagnosis and exits successfully: it is not a publish gate.
+    assert "Readiness: not_ready" in _run_cli(tmp_path, output)
+    assert json.loads(output.read_text(encoding="utf-8"))["issues"] == report["issues"]
+
+    # Matching, case-only and older partial status files do not contradict the source.
+    uppercase = {key: value.upper() for key, value in merged.items()}
+    for checked in (merged, uppercase, {"core_sha": merged["core_sha"]}, {}):
+        _write_json(status, {"status": "passed", **checked})
+        report = reporter.build_report(tmp_path)
+        assert report["readiness"] == "ready"
+        assert report["issues"] == []

@@ -810,7 +810,7 @@ def test_sitemap_lastmod_tracks_content_changes_not_repeat_checks(tmp_path):
     sitemap = ElementTree.parse(tmp_path / "sitemap.xml")
     by_loc = {node.findtext("{*}loc"): node.findtext("{*}lastmod") for node in sitemap.getroot()}
     assert by_loc[f"{PUBLIC_SITE}skills/{skill_page_slug(record)}/"] == "2026-11-02"
-    assert by_loc[f"{PUBLIC_SITE}skills/category/development/"] == "2026-11-02"
+    assert by_loc[f"{PUBLIC_SITE}skills/category/development/"] is None
     assert by_loc[PUBLIC_SITE] is None
 
 

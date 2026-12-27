@@ -802,13 +802,10 @@ def _write_pages(
         hub_items[hub_slug].extend(items)
         hub_labels.setdefault(hub_slug, category)
     category_root = generated_root / "category"
-    category_lastmod: dict[str, str | None] = {}
     for hub_slug, items in sorted(hub_items.items()):
         page_dir = category_root / hub_slug
         page_dir.mkdir(parents=True)
         (page_dir / "index.html").write_text(_render_category_page(hub_labels[hub_slug], hub_slug, items), encoding="utf-8")
-        dates = [day for item in items if (day := lastmods.get(skill_page_slug(item)))]
-        category_lastmod[hub_slug] = max(dates) if dates else None
     browse_structured = _json_script({"@context": "https://schema.org", "@graph": [
         {"@type": "CollectionPage", "name": "Skill guides", "url": f"{PUBLIC_SITE}skills/",
          "isPartOf": {"@type": "WebSite", "name": "Claude Skills Registry", "url": PUBLIC_SITE}},
@@ -866,7 +863,8 @@ def _write_pages(
         (PUBLIC_SITE, None),
         (f"{PUBLIC_SITE}choose-a-skill.html", None),
         (f"{PUBLIC_SITE}skills/", None),
-        *[( _category_page_url(hub_slug), category_lastmod[hub_slug]) for hub_slug in sorted(hub_items)],
+        # A guide's pin or content can change without changing its category page.
+        *[(_category_page_url(hub_slug), None) for hub_slug in sorted(hub_items)],
         *[(f"{PUBLIC_SITE}skills/{slug}/", lastmods.get(slug)) for slug in slugs],
     ]
     _write_sitemap(output_dir, sitemap_entries, stage)

@@ -2838,14 +2838,6 @@
    "name": "edr-pro",
    "description": "Deploy and operate endpoint detection and response — policy tuning, behavioral detections, threat hunting, and response actions."
   },
-  "2dr1evbbzce9dbppujxvxa5ak_4brahyotum--b0kng": {
-   "status": "upstream_changed",
-   "archive_path": "design/swiftui-expert-skill/SKILL.md",
-   "repo": "petekp/claude-code-setup",
-   "branch": "main",
-   "digest": "sha256:dc785e71742a9c215c0d70b2e7bfb1c4dd41553061663f7cf0a748018664b141",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "2e0crzp4b45cpsq_ypvzmnp3t0nlgdlmwcr43k67w5y": {
    "status": "pinned",
    "path": "skills/antigravity-awesome-skills/defuddle/SKILL.md",
@@ -2945,14 +2937,6 @@
    "digest": "sha256:c2bbedc1d615ba9969755054bae4fb9d6733df17226b8010b02e064e7838f0c1",
    "checked_at": "2026-12-24T08:08:29+00:00",
    "commit": "1af52293e16d104cf95e2f56f8b13b73a1e5d476"
-  },
-  "2gfhbxgib4pjwf3aae9ss7dt0q2e7zcuydnf4d1gc3q": {
-   "status": "ambiguous",
-   "archive_path": "development/systematic-debugging-maslennikov-ig-buhbot/SKILL.md",
-   "repo": "maslennikov-ig/BuhBot",
-   "branch": "main",
-   "digest": "sha256:3c38c2da0009ec803f64cf5596a5f78acf68eda965b4682d0807f28cd08a6cac",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "2gm19q3begqrsbxuonhs254ilbzkvckl_dnuqlprcdq": {
    "status": "tree_truncated",
@@ -3280,8 +3264,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:03a3f55658d3d6f17c051764024dfec99074ec23d9a03983ddab5c470620634e",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "crlf-injection",
    "description": "CRLF injection playbook. Use when user input reaches HTTP response headers, Location redirects, Set-Cookie values, or log files where carriage-return/line-feed characters can split or inject content."
   },
@@ -3687,6 +3671,14 @@
    "digest": "sha256:51ddf99c12a472a78c258bddf7e66e72cf45d9e04969f3300cc8d68aaaef9b0e",
    "checked_at": "2026-12-22T09:05:23+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
+  },
+  "3dmgaxunphd6hvxwcmq7x0n9lvy1bvnft2klnml1nbe": {
+   "status": "ambiguous",
+   "archive_path": "development/git-master-haroldz32-my-power-dsh/SKILL.md",
+   "repo": "HaroldZ32/My-Power-Dsh",
+   "branch": "master",
+   "digest": "sha256:1be137cfb44c11c2df9b91795cb69174ba0f98ceb8021468b3790c65698d67df",
+   "checked_at": "2026-12-27T12:38:32+00:00"
   },
   "3f3ajkchxgyoktsogqjn3evq_06fxivfj1zm8elht8y": {
    "status": "upstream_changed",
@@ -4219,8 +4211,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:5b9911c99ff161de1b584251824b9cccc31c02f6a3e467cae5e503032f55c1a4",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf"
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d"
   },
   "44pgkmo0w_wg8fdyphegbt8ixeougrm1ajcy08bs1cu": {
    "status": "pinned",
@@ -4229,8 +4221,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:f960753f76bfcb0dc7014a0214588308d7799c1ed34d9c17f98d594a3e2447ab",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "auth-sec",
    "description": "Entry P1 category router for authentication and authorization. Use when testing login flows, sessions, object authorization, JWT, OAuth, CORS, CSRF, and enterprise SSO weaknesses before any deeper auth topic skill."
   },
@@ -6053,7 +6045,7 @@
    "repo": "KunanonJ/superstacks",
    "branch": "main",
    "digest": "sha256:3cc67527b27218066fdce7754a7c9b8e1017714408b173ce5b9a1f0f1d19644e",
-   "checked_at": "2026-12-20T11:56:54+00:00",
+   "checked_at": "2026-12-27T12:02:13+00:00",
    "commit": "d55f3debbd10a91cb6e2ba5d8a2328e2feec8293"
   },
   "69wzw4au1crj0ywvl8ryoehqx6anp3xpvrgj_ypxsfk": {
@@ -7508,6 +7500,18 @@
    "name": "lemmaly",
    "description": "Algorithm-first discipline: state Big-O, data structure, and algorithm family BEFORE writing loops, queries, or recursion. Catches O(n^2), N+1, and brute-force defaults."
   },
+  "7yr753mctitreopyzfvpk2cy3bmelrqvsmk1dafy2to": {
+   "status": "pinned",
+   "path": "skills/xml-pro/SKILL.md",
+   "archive_path": "productivity/xml-pro-cosmoxorigin-cosmox-muse-skill-va/SKILL.md",
+   "repo": "cosmoxorigin/cosmox-muse-skill-vault",
+   "branch": "main",
+   "digest": "sha256:f9d30cf842083cfe73755c8a7f70e630941b1d789a27af47e1ed1523681f50be",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "159ce388f8437a30f2caeece3719313659b2ab7f",
+   "name": "xml-pro",
+   "description": "XML processing — parsing, XPath/XSLT, schemas, and safe handling — use when integrating with XML-based systems."
+  },
   "7z4fddvuvnwg68gksq8w0u5_v0zremjrrj0z2qrwqum": {
    "status": "pinned",
    "path": "skills/offensive-toctou/SKILL.md",
@@ -7853,8 +7857,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:ff08ad872fa5d3ee6de92d53bfc5164769bbe8204aaafa3d6d9226288ef825bc",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "open-redirect",
    "description": "Open redirect playbook. Use when URL parameters, form actions, or JavaScript sinks control navigation targets and may redirect users to attacker-controlled destinations."
   },
@@ -7948,6 +7952,18 @@
    "digest": "sha256:a2edb0e8fb758efe98df7a4bc2bab1d82e46b1b40a5ad9cd45b60f44730e7c32",
    "checked_at": "2026-12-21T15:02:36+00:00",
    "commit": "a2e3284ed4488780397ee2f78217366e11470dfb"
+  },
+  "8hd9_nx27edjwus0hkyqjioeic3z-eaohmm2yvlcchy": {
+   "status": "pinned",
+   "path": "skills/zsh-pro/SKILL.md",
+   "archive_path": "other/zsh-pro-cosmoxorigin-cosmox-muse-skill-va/SKILL.md",
+   "repo": "cosmoxorigin/cosmox-muse-skill-vault",
+   "branch": "main",
+   "digest": "sha256:02a6443a0a77e3aaa42e1f36a6d22a1d5668e32aee7c74ff321d3e0ba743b9e9",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "159ce388f8437a30f2caeece3719313659b2ab7f",
+   "name": "zsh-pro",
+   "description": "Zsh guidance — interactive shell mastery, completion, prompt themes, plugins, and scripting differences from bash."
   },
   "8he5m049mbwx7c5eq0vcz_yj_agu99mjtvocyuseojw": {
    "status": "upstream_changed",
@@ -9551,14 +9567,6 @@
    "branch": "main",
    "digest": "sha256:b7efae1dd84de6f644daeac4e6f2f6a7f281b5edf68bb864fb79bb36cd3c4195",
    "checked_at": "2026-12-26T13:26:18+00:00"
-  },
-  "_bw78lgtevnzgbnacrxjwna-ddywwcfpxoelhvka9vw": {
-   "status": "tree_truncated",
-   "archive_path": "other/sxo-shivamchopra7-claude-skill-directo/SKILL.md",
-   "repo": "shivamchopra7/claude-skill-directory",
-   "branch": "main",
-   "digest": "sha256:3db59b5b0373ec6deeed471b498cd328c50eeaa90aebb4be60e24edd81e08854",
-   "checked_at": "2026-12-26T10:38:52+00:00"
   },
   "_cwc_gumpdedrxm3i4ylcvilv5zkjulhqqbtczlmhtu": {
    "status": "upstream_changed",
@@ -11633,6 +11641,18 @@
    "branch": "main",
    "digest": "sha256:50299acfaa820ba250aa5c376e80c6784541a66816351c859a4087f3f43fb213",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "awysij_hvke6unuamffvmu8_qyvke0g7jf43dj4hhbc": {
+   "status": "pinned",
+   "path": "skills/design/SKILL.md",
+   "archive_path": "design/design-ipongjkbase-agent-skill/SKILL.md",
+   "repo": "IpongJkBase/agent-skill",
+   "branch": "main",
+   "digest": "sha256:c84f3ecfd6a0fd1c46abf6805a0bbc26ea0b94a104f457e243ccf0943ece123c",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "b66d33a9dcc507c05f08e4802708734aad56bdb0",
+   "name": "design",
+   "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads."
   },
   "axfaujutqloix343fmieyaifpuvdk-caxcnht2vvmg0": {
    "status": "pinned",
@@ -16171,8 +16191,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:e8d576fea77ec24f32078e7d98d3edc0da8c55985867660bfbb67204a6655661",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "clickjacking",
    "description": "Clickjacking playbook. Use when testing whether target pages can be framed, whether X-Frame-Options or CSP frame-ancestors are properly configured, and whether UI redress attacks can trigger sensitive actions."
   },
@@ -16611,6 +16631,14 @@
    "digest": "sha256:b6013c70b2cf3fcc6f2f9df94b4e613929574182f6b3ee4596b114ba2d09b2e7",
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "cd9e8b2689b5327098bae2582b1c0282d1e521b9"
+  },
+  "e6kjes8ttcoihhp-pchpvad8mfjoqlk-k-qmsjvyybk": {
+   "status": "ambiguous",
+   "archive_path": "other/incele-emirhansimsek2-ritim-3/SKILL.md",
+   "repo": "EmirhanSimsek2/ritim",
+   "branch": "main",
+   "digest": "sha256:a4bf588cbdb62b4ee59fe65261f5f8d4e3a8e412cbf371d604332ee8bf83e540",
+   "checked_at": "2026-12-27T12:38:32+00:00"
   },
   "e6tc2dl0d03za1dn0-jgsevt7crryusca0jcnqt7q5s": {
    "status": "ambiguous",
@@ -18258,13 +18286,6 @@
    "checked_at": "2026-12-22T09:05:23+00:00",
    "commit": "625d43846ee5e1315e1177f166c9084540d075ee"
   },
-  "f6nwuuhacwv7jr0npppzbwq2zmxkoofvojfb36hn_vs": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "productivity/taasky-hitayush-artswapy/SKILL.md",
-   "digest": "sha256:03e610268dfd44801effa58fe53e18ecf93bd843c82c8b848eb1cfb701d8bacf",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "f7gqqjcomoyahiro8punst68ja2kzfx0_bpnlrvm4b0": {
    "status": "upstream_changed",
    "archive_path": "data/fastmcp/SKILL.md",
@@ -19852,6 +19873,14 @@
    "name": "cirq",
    "description": "Cirq is Google Quantum AI's open-source framework for designing, simulating, and running quantum circuits on quantum computers and simulators."
   },
+  "g0slurt3nelr-qhs_tjc1aytjtq0irynkqpub8cu64c": {
+   "status": "ambiguous",
+   "archive_path": "performance/form-cro-anubis-studios-white-label/SKILL.md",
+   "repo": "Anubis-studios/White-label",
+   "branch": "main",
+   "digest": "sha256:f656d09985779486a579db4f995a99adfe9d8f61e924bd570296eff1f226d8c1",
+   "checked_at": "2026-12-27T12:38:32+00:00"
+  },
   "g0wkycpdik4nbiemhllso2bbx95yn20plndiogmeevw": {
    "status": "pinned",
    "path": "skills/14-gcp-skills/gke-cluster-config/SKILL.md",
@@ -21079,14 +21108,6 @@
    "digest": "sha256:b941be706fcb678788b78b0155428e4e1861e512a26ea0765ee8ba6deb0ff427",
    "checked_at": "2026-12-22T09:05:23+00:00"
   },
-  "gn5rmjretki8ychgffe7_k_cfwnyddn3lepvxynf_04": {
-   "status": "upstream_changed",
-   "archive_path": "design/tailwind-patterns-jezweb-claude-skills/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:7dfcf7d1e711cb1a5b647109df971183589e2aec136c1d52704ce09726fbb249",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "gnffl0bx7xg6ltdopyl5if4wysgikql_dmndtokt3eg": {
    "status": "pinned",
    "path": "skills/hf-mcp/SKILL.md",
@@ -21108,14 +21129,6 @@
    "digest": "sha256:50b8a36e5081cc69eab6f413e08cc1bf65aefdcec35a354c0cd72afab67d55d0",
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "4c699a67b804da8208fee5c75a6c52aff122c01a"
-  },
-  "gni7etii71xwazyegpthnoapq9y1e98rs6cfhip6_9w": {
-   "status": "upstream_changed",
-   "archive_path": "integration/sveltia-cms-jezweb-claude-skills-3/SKILL.md",
-   "repo": "jezweb/claude-skills",
-   "branch": "main",
-   "digest": "sha256:96a347bf83af81bb4ad6af416e3b5a4225852793b06cb19ebf816b353f35c13a",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "gninfiq2zjifiyigsarvaaqrc8b16ullw0hbv8gned0": {
    "status": "bundled_files",
@@ -21348,7 +21361,7 @@
    "repo": "HSigei/forgeCLI",
    "branch": "main",
    "digest": "sha256:2ebe0e8acfc301a4986ac508cc5e032727e01f0246dff1df8b2073dcae2ea86f",
-   "checked_at": "2026-12-20T11:56:54+00:00",
+   "checked_at": "2026-12-27T12:02:13+00:00",
    "commit": "7127cb7c92117f392428d4b003d01818622284c3",
    "name": "hunt-ntlm-info",
    "description": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, computer name, AD timestamp via AV_PAIRS structure. Default Windows-installer hostnames (WIN-XXXXXXXXXXX pattern) signal lazy provisioning. Use when target advertises `WWW-Authenticate: NTLM` or `Negotiate` headers anonymously."
@@ -22723,6 +22736,16 @@
    "digest": "sha256:d87943f6d751f72ae3b5b421f2c73a6034ef91497fb533caa851fc763dbeca47",
    "checked_at": "2026-12-22T09:05:23+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
+  },
+  "hnknurmlofiecchd7h9vsy96v7rhmgrp1v0ijrtznny": {
+   "status": "bundled_files",
+   "path": ".claude/skills/software-factory/SKILL.md",
+   "archive_path": "devops/software-factory/SKILL.md",
+   "repo": "lithqube/klubhub",
+   "branch": "main",
+   "digest": "sha256:567326e926d5bab0548aad11effaa6aef3d4dfa1ed385af22413628f49a48285",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "hnnzg7p6lbk-fst826-apyyjn5zkbgvqbgnz537bkmw": {
    "status": "bundled_files",
@@ -25936,14 +25959,6 @@
    "digest": "sha256:8f63ed854b9d9d5dd292a263bc4dcfece1a69d0fccfa5776f39c874b675163ef",
    "checked_at": "2026-12-24T08:08:29+00:00"
   },
-  "jegkrjryrvqfscdkbryktlfv9xgdwqpf26u283cmbmo": {
-   "status": "upstream_changed",
-   "archive_path": "design/tailwind-v4-shadcn-secondsky-claude-skills/SKILL.md",
-   "repo": "secondsky/claude-skills",
-   "branch": "main",
-   "digest": "sha256:ba664c44d4956200c92db3d115f91d5b1a2601f11dfc25a8d38c0488e9282d27",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "jej1dja12rxwkmja3krzvugowomu3okbd5af2y7-mmu": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -26735,6 +26750,16 @@
    "digest": "sha256:2a1f11ad82d5bd1be8b4c0d5fb48714a6e2c94bba10cb1ff063cb23fcab63738",
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "908229c955510a1841b216e8bf58f6b22818d4dc"
+  },
+  "jutyp5ojmlesmbgofzfubsxfdy6tg1gzpykrwk851-y": {
+   "status": "bundled_files",
+   "path": ".agents/skills/super-build/SKILL.md",
+   "archive_path": "testing/super-build-lithqube-klubhub/SKILL.md",
+   "repo": "lithqube/klubhub",
+   "branch": "main",
+   "digest": "sha256:f5cd628ceed4190dc9b2e3c102795be87cd781797679d548833209cee36cb597",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "jv_hztxk17isjzq6j8n9zzbebnjjmoovtqxqld5vfxc": {
    "status": "pinned",
@@ -31518,6 +31543,14 @@
    "digest": "sha256:53b05c4ba80c79a788c2946c6f73645a49921fdcad458400ecde41e7cf5eae55",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
+  "moxiknl6ctoobvchssyfwtbxqcyjhynzbtaq1vliu28": {
+   "status": "ambiguous",
+   "archive_path": "other/ast-grep-haroldz32-my-power-dsh/SKILL.md",
+   "repo": "HaroldZ32/My-Power-Dsh",
+   "branch": "master",
+   "digest": "sha256:c5512fb494945183219f23fe3edd05c601a09c396c5771bd750bf8a079b62d3e",
+   "checked_at": "2026-12-27T12:38:32+00:00"
+  },
   "mp1syu0qfdgyoujm9vpkqstkhm48hwula12jcbdv0r8": {
    "status": "pinned",
    "path": ".agents/skills/favicon/SKILL.md",
@@ -32408,14 +32441,6 @@
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
    "name": "caveman-manage",
    "description": "Inspect Caveman Cloud's experiment lifecycle and block unsafe execution. Use when asked to start, approve, cancel, promote or roll back a Caveman experiment."
-  },
-  "n9wjdljdxymitvpf2fcpw8micdjj0lzwqanoaifvois": {
-   "status": "ambiguous",
-   "archive_path": "other/surya-ocr/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:c8c50dc8f034206c643d15a635b491b2024c6efb69adda6a8bed4dd2e7b84725",
-   "checked_at": "2026-12-21T15:02:36+00:00"
   },
   "n_oxnh8ehtsapugq3oxq41wvaycabmsze7-wo_k-iga": {
    "status": "ambiguous",
@@ -34195,8 +34220,8 @@
    "repo": "I-Synergy/AI",
    "branch": "main",
    "digest": "sha256:5588503e6c9e4454407ccdead42060a8e99d2dc56bba0bb2287c705f02118567",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "95e459334209534487dd3de9313fe6e3efbbe02d",
    "name": "csharp-async",
    "description": "Get best practices for C# async programming Use when writing or reviewing C# async code, task-based APIs or async streams."
   },
@@ -35995,6 +36020,14 @@
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "f84649e9f152c73065b49bf0bbf23886d08a5130"
   },
+  "p9xtgsya4ojebeyoy7kc7uafjhoy9zxdimi3b-xuc4c": {
+   "status": "upstream_changed",
+   "archive_path": "marketing/ai-seo-beginwithu-agent-skills/SKILL.md",
+   "repo": "beginwithu/agent-skills",
+   "branch": "main",
+   "digest": "sha256:1eb9e2c4d35adc3b98e10703c03909a92d2e45244095287f88e023ce7c307024",
+   "checked_at": "2026-12-27T12:38:32+00:00"
+  },
   "p_qucu2gxtthhwtusz9tmrd12dc6xnjft4ocn8vqivu": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
@@ -36561,18 +36594,6 @@
    "commit": "92b2495d39f45c9ddab6b2286b9aa244b4f1ad30",
    "name": "aidlc-infrastructure-design",
    "description": "Run the AI-DLC `infrastructure-design` stage (construction phase) in isolation, without advancing the main workflow. Packages `/aidlc --stage infrastructure-design --single`: the engine emits one run-stage directive for infrastructure-design and its gate, the conductor runs it, then the single-stage run commits a synthetic-id pair and stops. The main workflow's Current Stage is never touched."
-  },
-  "plzf0ejpaptguh-rqjlabbedouicgytott3qmexc_ku": {
-   "status": "pinned",
-   "path": ".claude/skills/tailwind-design-system/SKILL.md",
-   "archive_path": "design/tailwind-design-system-pythoninthegrasses-lunchjs/SKILL.md",
-   "repo": "pythoninthegrasses/lunchjs",
-   "branch": "main",
-   "digest": "sha256:7a80cd24b9e28da83d9ccb57ac8bdfa315a9b0c8ac6562af3a32f07021b33a95",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "784520b63af301a40707663a9e2ab44c81a3271f",
-   "name": "tailwind-design-system",
-   "description": "Build scalable design systems with Tailwind CSS, design tokens, component libraries, and responsive patterns. Use when creating component libraries, implementing design systems, or standardizing UI patterns."
   },
   "pmai3_bi7aadklaxon3uhubl-ayocx3e8bzieprabzm": {
    "status": "bundled_files",
@@ -38294,16 +38315,6 @@
    "branch": "master",
    "digest": "sha256:01922b7e54ca94886ec43891e5c223a86730971ac537dfb818cad75a51b07d62",
    "checked_at": "2026-12-21T07:47:10+00:00"
-  },
-  "qn856zkhdq5gu-tworoeoevdvhyudrbgqezbe3neuxw": {
-   "status": "bundled_files",
-   "path": "skills/swift/swift-concurrency/SKILL.md",
-   "archive_path": "development/swift-concurrency-velimirmueller-ai-development-skill/SKILL.md",
-   "repo": "VelimirMueller/ai-development-skills",
-   "branch": "main",
-   "digest": "sha256:ddfc575e2a4264c460f17540c9a35eb46bc514a0afd7ab6b9556b251208989fd",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "88809da7a4a37536c79bbb8397f9f222c9967f7a"
   },
   "qncqzatet0vy4ho8opnsxp8vvwuij1kgisv_573nm_s": {
    "status": "pinned",
@@ -43015,8 +43026,8 @@
    "repo": "I-Synergy/AI",
    "branch": "main",
    "digest": "sha256:b0903c2be88d5a1f2bd70b41bd05fef2439a844de36f191aebf73a2a51ada6aa",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "95e459334209534487dd3de9313fe6e3efbbe02d",
    "name": "documentation-writer",
    "description": "Diátaxis Documentation Expert. An expert technical writer specializing in creating high-quality software documentation, guided by the principles and structure of the Diátaxis technical documentation authoring framework. Use when writing or restructuring project documentation in the Diataxis framework (tutorials, how-to guides, reference and explanation)."
   },
@@ -43260,8 +43271,8 @@
    "repo": "Aqr325/BaiZe",
    "branch": "main",
    "digest": "sha256:d3da8c0ed9b11b621cda769310d9dea451e635909fc4a8911fc298243d0a4bca",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "4a76fa920e7334344ee008894c00ef7b1c1709cf",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "api-sec",
    "description": "Entry P1 category router for API security. Use when choosing between API recon, authorization, token abuse, and hidden-parameter workflows before any deeper API topic skill."
   },
@@ -43683,14 +43694,6 @@
    "checked_at": "2026-12-27T05:47:04+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
-  "tt9afoqb5sxx6f5a_y6d1_d2pyjjkrvyxet6jmyv0m8": {
-   "status": "upstream_changed",
-   "archive_path": "development/swiftui-view-refactor-petekp-claude-code-setup/SKILL.md",
-   "repo": "petekp/claude-code-setup",
-   "branch": "main",
-   "digest": "sha256:8035a8af1df63df179d22b15fffbc84466ced8d9bd0934a1e3f822f0c7f5779c",
-   "checked_at": "2026-12-21T07:47:10+00:00"
-  },
   "ttajontal6_z41dspxhoijenzfds3xezyorgsaj6sns": {
    "status": "upstream_changed",
    "archive_path": "testing/playwright-skill-yunaamelia-vps-rdp-workstation/SKILL.md",
@@ -43824,14 +43827,6 @@
    "digest": "sha256:bc30e6ee1a4da6107c699311f4d500090394b8445ae06f07f556a9cff7dd346b",
    "checked_at": "2026-12-21T07:47:10+00:00",
    "commit": "9ea894f3f56600d39de2f00a842f1e804a081ed7"
-  },
-  "tusnuj_8brh4cxkfg0mmwymlbuci7v3qhge-n65pluk": {
-   "status": "upstream_changed",
-   "archive_path": "data/systems-thinking-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:320fd00b73fd0f0e0aa1e8139d4c8ce31b99b27ffcaf4a0c2e9d26842eafb942",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "tvcqxy1wcf4cgt2ms6uc2swn_6_2ehuo5wjsy-0pw24": {
    "status": "tree_truncated",
@@ -44637,6 +44632,18 @@
    "digest": "sha256:9030b30c5746c79522f957b2d5badfd907b2171e09420455bb8dc2f4959c90cb",
    "checked_at": "2026-12-25T07:31:26+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
+  },
+  "udabjj820vutg1l_cdpv1dhkoq3nytpdqgvwirwmcnc": {
+   "status": "pinned",
+   "path": "skills/waf-pro/SKILL.md",
+   "archive_path": "security/waf-pro-cosmoxorigin-cosmox-muse-skill-va/SKILL.md",
+   "repo": "cosmoxorigin/cosmox-muse-skill-vault",
+   "branch": "main",
+   "digest": "sha256:11b62c14a01e4238297858321e94e1513d0aca2b051506a475ecdce860ecff35",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "159ce388f8437a30f2caeece3719313659b2ab7f",
+   "name": "waf-pro",
+   "description": "Deploy and operate web application firewalls — policy tuning, bot management, and virtual patching done right."
   },
   "udc1ec188xmm6qqwikx1ejxksqbiu640zmndh0qhyta": {
    "status": "ambiguous",
@@ -45582,13 +45589,6 @@
    "commit": "940b1467995e760171c620c0e44bea478d6a0173",
    "name": "figma",
    "description": "Use the Figma MCP server to fetch design context, screenshots, variables, and assets from Figma, and to translate Figma nodes into production code. Trigger when a task involves Figma URLs, node IDs, design-to-code implementation, or Figma MCP setup and troubleshooting."
-  },
-  "utxbjycrqns0vc_ohcrd3daxu8pobkn_yfgi1tx-wee": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "other/survey-creator-jukeyman-jukeyman-skills/SKILL.md",
-   "digest": "sha256:fff75adf0c78a46b26e202beb6996750928750705efb83d3efe6d3e94c37257d",
-   "checked_at": "2026-12-21T07:47:10+00:00"
   },
   "uu4inpcitezajox_xw6zun564w-vxouogjacnpeurk0": {
    "status": "pinned",
@@ -49725,8 +49725,8 @@
    "repo": "I-Synergy/AI",
    "branch": "main",
    "digest": "sha256:1764efd82823f2dfc5ffd138fcca6ed84c1b78651d42e0f93ee82c81d0a43d55",
-   "checked_at": "2026-12-20T11:56:54+00:00",
-   "commit": "1384efbac062a4f8bafbb3b74eecaef83efd0181",
+   "checked_at": "2026-12-27T12:02:13+00:00",
+   "commit": "95e459334209534487dd3de9313fe6e3efbbe02d",
    "name": "aspnet-minimal-api-openapi",
    "description": "Create ASP.NET Minimal API endpoints with proper OpenAPI documentation Use when creating ASP.NET Minimal API endpoints that need OpenAPI documentation."
   },
@@ -51539,6 +51539,14 @@
    "digest": "sha256:89da174c156b3c64a5ed882f5b72401f56850628f98e78bedf67e28398306834",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
+  "yirvrs20rfwpcsqnfgppavhwwvoyxfqbxieob1-ldxy": {
+   "status": "ambiguous",
+   "archive_path": "other/gorev-emirhansimsek2-ritim-3/SKILL.md",
+   "repo": "EmirhanSimsek2/ritim",
+   "branch": "main",
+   "digest": "sha256:2f00048c9d862fab969b8543347049112c78ed8bfbc0be244c38de2501fb37cb",
+   "checked_at": "2026-12-27T12:38:32+00:00"
+  },
   "yivgcjpcnvzi7jrohlt2wkka117m5g-ygvddtw_ccle": {
    "status": "bundled_files",
    "path": "skills/tmux/SKILL.md",
@@ -52116,16 +52124,6 @@
    "digest": "sha256:ea1606ccc476dab4a420bc72c0ba72493154cf3ea8a35459dfb43d10246b20a7",
    "checked_at": "2026-12-21T07:47:10+00:00"
   },
-  "yt8jwg_updn1azhozrto0wmpevayesjg6xcs3v_svho": {
-   "status": "bundled_files",
-   "path": "skills/swift/swift-testing-expert/SKILL.md",
-   "archive_path": "other/swift-testing-expert-velimirmueller-ai-development-skill/SKILL.md",
-   "repo": "VelimirMueller/ai-development-skills",
-   "branch": "main",
-   "digest": "sha256:c6c92fe975bfd87d60c7afb20ebdb861acd509517a5622f89660856762b265ba",
-   "checked_at": "2026-12-21T07:47:10+00:00",
-   "commit": "88809da7a4a37536c79bbb8397f9f222c9967f7a"
-  },
   "ytjmg1x_ed-2aqybu7pdfgwal7uixqikpbex_sszdu4": {
    "status": "pinned",
    "path": ".claude/skills/trigger-cost-savings/SKILL.md",
@@ -52169,6 +52167,14 @@
    "branch": "main",
    "digest": "sha256:583ee03dce8bfd7f6f56577931d9425ff9d737688c55f053709a970bb030b911",
    "checked_at": "2026-12-22T09:05:23+00:00"
+  },
+  "yu1tiwzlmqgwffxcfbj4ooixhvqxcau5t__wpm2bmsi": {
+   "status": "upstream_changed",
+   "archive_path": "design/impeccable-rocketonthemoon-weft/SKILL.md",
+   "repo": "rocketonthemoon/weft",
+   "branch": "main",
+   "digest": "sha256:e873afc7317fa4f463fc3f0c76c48bb9e5f361b022c961af62907984fdeeb93b",
+   "checked_at": "2026-12-27T12:38:32+00:00"
   },
   "yuardydv2vjbto_3uram86ohpx6u8ekfznuqrvxree0": {
    "status": "bundled_files",
@@ -52405,6 +52411,16 @@
    "digest": "sha256:ca76457c34ec9a8468c34bcc55664273eff2b077afbebe36f1dda0c8ec8e474d",
    "checked_at": "2026-12-24T08:08:29+00:00",
    "commit": "649003c7579f2e94cc1fa44facb58a128b834f10"
+  },
+  "yxlai0-2x1ep_x9v4ui4msowiqt0gavcojp-m6ynxia": {
+   "status": "bundled_files",
+   "path": ".agents/skills/super-board/SKILL.md",
+   "archive_path": "other/super-board-lithqube-klubhub/SKILL.md",
+   "repo": "lithqube/klubhub",
+   "branch": "main",
+   "digest": "sha256:0191bd4d48e2d669095146630ac5b5fa3624b5bd9052a4769c24009586fb936f",
+   "checked_at": "2026-12-27T12:38:32+00:00",
+   "commit": "2c1cc4efb92293be3e11e44d7d73791aa53b877d"
   },
   "yxrpvqcb3mlrt5xvyq7zj_nawmeisymmzxdnaiu2mpm": {
    "status": "ambiguous",

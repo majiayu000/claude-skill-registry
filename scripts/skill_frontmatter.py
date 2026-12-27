@@ -70,7 +70,8 @@ def normalize_skill_frontmatter(
 
         frontmatter["description"] = source_description
         rendered = yaml.safe_dump(frontmatter, sort_keys=False, allow_unicode=True).strip()
-        return _strip_trailing_whitespace(f"---\n{rendered}\n---{body}")
+        # The splitter consumed the closing delimiter line, including its newline.
+        return _strip_trailing_whitespace(f"---\n{rendered}\n---\n{body}")
 
     name = normalize_name(_source_text(source, "name") or fallback_name)
     description = _canonical_description(body, source, name)

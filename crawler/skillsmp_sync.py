@@ -112,6 +112,8 @@ class SkillsMPSync:
         """Sync skills from SkillsMP"""
         logger.info("Starting SkillsMP sync...")
 
+        self.skills = []
+        seen = set()
         page = 1
         total_pages = 1
 
@@ -134,25 +136,20 @@ class SkillsMPSync:
                     continue
 
                 transformed = self._transform_skill(skill)
-                if transformed['repo']:  # Only add if we have a valid repo
-                    self.skills.append(transformed)
+                if not transformed['repo']:
+                    continue
+                # Overlapping pages must not consume slots in the unique result limit.
+                key = (transformed['repo'], transformed['path'], transformed['name'])
+                if key in seen:
+                    continue
+                seen.add(key)
+                self.skills.append(transformed)
 
                 if len(self.skills) >= max_skills:
                     break
 
             page += 1
             time.sleep(1.5)  # Be nice to their API - rate limit is strict
-
-        # Remove duplicates by name
-        seen = set()
-        unique_skills = []
-        for skill in self.skills:
-            key = f"{skill['repo']}/{skill['path']}/{skill['name']}"
-            if key not in seen:
-                seen.add(key)
-                unique_skills.append(skill)
-
-        self.skills = unique_skills
 
         # Sort by stars
         self.skills.sort(key=lambda x: x.get('stars', 0), reverse=True)

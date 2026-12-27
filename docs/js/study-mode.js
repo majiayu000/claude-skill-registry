@@ -291,8 +291,27 @@
             installFavoriteTrackingHook();
         }, { once: true });
 
-        globalScope.document.addEventListener('input', event => {
+        // The search app suspends typing during IME composition. The visible
+        // results still belong to the previous query until text is committed.
+        let searchComposition = null;
+        globalScope.document.addEventListener('compositionstart', event => {
             if (event.target.id !== 'search-input') return;
+            searchComposition = { initial: event.target.value, pending: pendingSearchTimer !== null };
+            if (searchComposition.pending) {
+                globalScope.clearTimeout(pendingSearchTimer);
+                pendingSearchTimer = null;
+            }
+        }, true);
+        globalScope.document.addEventListener('compositionend', event => {
+            if (event.target.id !== 'search-input') return;
+            const held = searchComposition;
+            searchComposition = null;
+            if (held && (held.pending || event.target.value !== held.initial)) {
+                scheduleSearchRecord(event.target.value, 'input', 350);
+            }
+        }, true);
+        globalScope.document.addEventListener('input', event => {
+            if (event.target.id !== 'search-input' || searchComposition || event.isComposing) return;
             scheduleSearchRecord(event.target.value, 'input', 350);
         }, true);
 
@@ -306,7 +325,8 @@
                 markPendingRandomDetail();
                 return;
             }
-            if (event.key !== 'Enter' || event.target.id !== 'search-input') return;
+            if (event.key !== 'Enter' || event.target.id !== 'search-input' ||
+                searchComposition || event.isComposing || event.keyCode === 229) return;
             scheduleSearchRecord(event.target.value, 'enter', 0, false);
         }, true);
 
@@ -314,6 +334,7 @@
             const target = event.target;
             const quickTag = target.closest('#quick-tags .tag');
             if (quickTag) {
+                searchComposition = null;
                 scheduleSearchRecord(quickTag.dataset.query, 'quick_tag', 0);
                 return;
             }
@@ -370,6 +391,7 @@
                 pendingSearchTimer = null;
             }
             recorder.start(cohort);
+            searchComposition = null;
             lastSkillInstall = '';
             pendingDetailSource = '';
             searchRevision += 1;

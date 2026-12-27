@@ -323,13 +323,61 @@ documentHandlers.click({ target: pluginCopyTarget });
     assert.strictEqual(event.details.result_count_bucket, count ? '101+' : '0', label);
   }
 
+  // The page leaves its previous results on screen while the OS candidate
+  // window is open. No provisional input or candidate-confirmation Enter
+  // represents a new search, even after the normal debounce has elapsed.
+  const beginComposition = () => documentHandlers.compositionstart?.({ target: searchTarget });
+  const endComposition = () => documentHandlers.compositionend?.({ target: searchTarget });
+  const eventCount = () => study.recorder.summary().events.length;
+  const beforeIme = eventCount();
+  beginComposition();
+  searchTarget.value = 'pin';
+  documentHandlers.input({ target: searchTarget, isComposing: true });
+  documentHandlers.keydown({ key: 'Enter', target: searchTarget, isComposing: true });
+  // The composition lifecycle also covers engines without per-event flags.
+  documentHandlers.input({ target: searchTarget });
+  documentHandlers.keydown({ key: 'Enter', target: searchTarget });
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(eventCount(), beforeIme, 'do not export candidates with the previous result count');
+  searchTarget.value = '拼音';
+  endComposition();
+  // Some engines send 229 after compositionend and omit the trailing input.
+  documentHandlers.keydown({ key: 'Enter', keyCode: 229, target: searchTarget });
+  searchResultCount = 8;
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(eventCount(), beforeIme + 1);
+  assert.deepStrictEqual(study.recorder.summary().events.at(-1).details, {
+    query_length_bucket: '1-3', result_count_bucket: '1-10', source: 'input'
+  });
+
+  // An interrupted typing timer resumes on cancellation; a composition
+  // canceled over an already recorded field produces no extra event.
+  searchTarget.value = 'typed before';
+  documentHandlers.input({ target: searchTarget });
+  beginComposition();
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(eventCount(), beforeIme + 1);
+  endComposition();
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(eventCount(), beforeIme + 2);
+  beginComposition();
+  endComposition();
+  flushTimers();
+  await Promise.resolve();
+  assert.strictEqual(eventCount(), beforeIme + 2);
+  const beforeInvalid = eventCount();
+
   // An incompatible/missing search script must not turn an unknown count into zero.
   const readCount = fakeWindow.getSearchResultCount;
   delete fakeWindow.getSearchResultCount;
   documentHandlers.input({ target: searchTarget });
   flushTimers();
   await Promise.resolve();
-  assert.strictEqual(study.recorder.summary().events.length, 5);
+  assert.strictEqual(study.recorder.summary().events.length, beforeInvalid);
   fakeWindow.getSearchResultCount = readCount;
 
   fakeWindow.waitForSearchCompletion = () => Promise.resolve(false);
@@ -337,7 +385,7 @@ documentHandlers.click({ target: pluginCopyTarget });
   documentHandlers.input({ target: searchTarget });
   flushTimers();
   await Promise.resolve();
-  assert.strictEqual(study.recorder.summary().events.length, 5, 'failed or abandoned loads are not successful search outcomes');
+  assert.strictEqual(study.recorder.summary().events.length, beforeInvalid, 'failed or abandoned loads are not successful search outcomes');
   // Two toggles before the next timer must keep their own outcomes and
   // remain on the correct sides of an intervening copy click.
   fakeWindow.showSkillDetail({ dataset: { install: 'owner/normal' } });

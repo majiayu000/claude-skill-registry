@@ -506,8 +506,6 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
     cta_attr = ' class="cta"' if verified else ""
     repo = esc(record.get("repo") or "")
     tags = "".join(f'<span class="tag">{esc(tag)}</span>' for tag in record.get("tags", []))
-    copies = record.get("copies", [record])
-    copy_links = "".join(f'<li><a href="{esc(_source_url(copy))}">{esc(copy.get("install") or copy.get("repo"))}</a> ({esc(copy.get("branch") or "main")})</li>' for copy in copies)
     similar = "".join(f'<a class="related" href="../{skill_page_slug(item)}/"><strong>{esc(item["name"])}</strong><span>{esc(str(item.get("description") or "")[:160])}</span></a>' for item in related)
     license_name = record.get("license") or "Not declared in registry metadata"
     if license_name == "NOASSERTION":
@@ -525,6 +523,17 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
         source_commit = pin["commit"]
         source_record = {**pin, "branch": source_commit}
     source_url = _source_url(source_record)
+    # Resolve only the catalog source represented by this guide. Other copies
+    # (including the same path on a different branch) keep their own links.
+    catalog_url = _source_url(record)
+    copy_links = []
+    for copy in record.get("copies", [record]):
+        url = _source_url(copy)
+        if url == catalog_url:
+            url = source_url
+        label = esc(copy.get("install") or copy.get("repo"))
+        branch = esc(copy.get("branch") or "main")
+        copy_links.append(f'<li><a href="{esc(url)}">{label}</a> ({branch})</li>')
     structured = _json_script(_guide_structured_data(record, slug, canonical, category_name, category_url, source_url))
     install_source = _install_source(source_record)
     source = shlex.quote(install_source)
@@ -601,7 +610,7 @@ def _render_detail_page(record: dict[str, Any], slug: str, related: list[dict[st
       <section><h2>For the skill author</h2><p>Add this badge to your README to link readers to the registry home:</p>
       <p><img src="{BADGE_URL}" alt="Listed on Claude Skills Registry" width="140" height="20"></p>
       <pre><code>{esc(badge_markdown)}</code></pre></section>
-      <section><h2>Copies with matching content</h2><p>Exact Markdown body copies across {repository_count} {repository_word}. This count does not identify the original author.</p><ul class="copies">{copy_links}</ul></section>
+      <section><h2>Copies with matching content</h2><p>Exact Markdown body copies across {repository_count} {repository_word}. This count does not identify the original author.</p><ul class="copies">{"".join(copy_links)}</ul></section>
       <section><h2>More in <a href="../category/{category_slug}/">{esc(category_name)}</a></h2><div class="related-grid">{similar}</div></section>
     </article>
     <aside>

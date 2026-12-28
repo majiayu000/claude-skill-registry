@@ -950,3 +950,23 @@ def test_meta_description_respects_unspaced_sentence_end(end):
     first = "校对标题" + end
     description = first + "请再检查正文" * 40
     assert _meta_description(skill("demo", description=description)) == first + " Install demo for Claude Code."
+
+
+def test_matching_copy_link_follows_only_the_representative_source():
+    from build_static_skill_pages import _render_detail_page
+
+    record = skill("demo", path="old/demo", install="acme/skills/old/demo")
+    record["copies"] = [
+        dict(record),
+        {**record, "branch": "release/v2"},
+        {**record, "repo": "mirror/skills", "install": "mirror/skills/old/demo"},
+    ]
+    pin = {"status": "bundled_files", "repo": "acme/skills", "commit": "c" * 40,
+           "path": "new/demo tools/SKILL.md"}
+    detail = _render_detail_page(record, skill_page_slug(record), [], pin)
+    section = re.search(r'<ul class="copies">(.*?)</ul>', detail).group(1)
+    assert re.findall(r'<a href="([^"]+)"', section) == [
+        f'https://github.com/acme/skills/blob/{pin["commit"]}/new/demo%20tools/SKILL.md',
+        'https://github.com/acme/skills/blob/release%2Fv2/old/demo/SKILL.md',
+        'https://github.com/mirror/skills/blob/main/old/demo/SKILL.md',
+    ]

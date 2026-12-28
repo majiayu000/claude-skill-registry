@@ -734,13 +734,15 @@ class ArtifactValidator:
             )
             lite_total = self.require_count(lite, "total_count", "search-index-lite.json")
             included = self.require_count(lite, "included_count", "search-index-lite.json")
-            self.require_count(lite, "limit", "search-index-lite.json")
+            limit = self.require_count(lite, "limit", "search-index-lite.json")
             self.require_count(lite, "raw_count", "search-index-lite.json")
             skills = lite.get("skills")
             if not isinstance(skills, list) or included is None or len(skills) != included:
                 self.error("lite_payload_count_mismatch", "search-index-lite.json", "skills length differs from included_count")
             if lite_total is not None and included is not None and included > lite_total:
                 self.error("lite_count_mismatch", "search-index-lite.json", "included_count exceeds total_count")
+            if limit is not None and included is not None and included > limit:
+                self.error("lite_count_mismatch", "search-index-lite.json", "included_count exceeds limit")
         if stats_loaded:
             _, stats = stats_loaded
             self.require_schema(stats, "stats.json")

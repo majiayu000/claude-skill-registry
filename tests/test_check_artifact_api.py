@@ -274,6 +274,11 @@ def test_production_writers_keep_raw_duplicate_count_out_of_same_set_totals(tmp_
             "sha256_mismatch",
         ),
         (
+            "docs/search-index-lite.json",
+            lambda value: value.__setitem__("limit", 1),
+            "lite_count_mismatch",
+        ),
+        (
             "docs/stats.json",
             lambda value: value.__setitem__("registry_skill_count_dedup", 3),
             "group_total_mismatch",
@@ -305,6 +310,7 @@ def test_production_writers_keep_raw_duplicate_count_out_of_same_set_totals(tmp_
         "bytes",
         "gzip-bytes",
         "hash",
+        "lite-included-exceeds-limit",
         "registry-cross-total",
         "stable-cross-total",
     ],

@@ -1,6 +1,8 @@
 import json
 import subprocess
 import sys
+
+import pytest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -94,3 +96,25 @@ def test_cli_accepts_zero_count(tmp_path):
     summary = json.loads((tmp_path / "registry_summary.json").read_text(encoding="utf-8"))
     assert type(summary["total_count"]) is int
     assert summary["total_count"] == 0
+
+
+def test_cli_rejects_unnamed_plugins_without_replacing_summary(tmp_path):
+    registry = tmp_path / "registry.json"
+    plugins = tmp_path / "plugins.json"
+    output = tmp_path / "registry_summary.json"
+    registry.write_text('{"total_count": 2}', encoding="utf-8")
+    previous = '{"plugin_count": 1}\n'
+    output.write_text(previous, encoding="utf-8")
+
+    for bad_plugin in (None, [], {}, {"name": 1}, {"name": "   "}):
+        plugins.write_text(json.dumps({"plugins": [{"name": "valid"}, bad_plugin]}), encoding="utf-8")
+        with pytest.raises(ValueError, match="plugin at index 1 is missing a valid name"):
+            build_registry_summary.load_plugin_count(plugins)
+        result = subprocess.run(
+            [sys.executable, str(SCRIPTS_DIR / "build_registry_summary.py"), "--registry",
+             str(registry), "--plugins", str(plugins), "--output", str(output)],
+            capture_output=True, text=True,
+        )
+        assert result.returncode != 0, f"counted invalid plugin: {bad_plugin!r}"
+        assert "plugin at index 1 is missing a valid name" in result.stderr
+        assert output.read_text(encoding="utf-8") == previous

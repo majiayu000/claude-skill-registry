@@ -367,3 +367,27 @@ def test_load_toml_object_and_git_toml_fail_closed(monkeypatch, tmp_path):
     )
     with pytest.raises(ratchet.CoverageRatchetError):
         ratchet.load_git_toml("a" * 40, Path("pyproject.toml"))
+
+
+@pytest.mark.parametrize("literal", ["NaN", "1e400", "-1e400", "101", "-1", "1" + "0" * 400])
+@pytest.mark.parametrize(
+    ("document", "path"),
+    [
+        ("baseline", ("global_line_percent",)),
+        ("baseline", ("module_line_minimums", MODULES[0])),
+        ("coverage", ("totals", "percent_statements_covered")),
+        ("coverage", ("files", MODULES[0], "summary", "percent_statements_covered")),
+        ("coverage", ("files", MODULES[0], "functions", CRITICAL[MODULES[0]][0],
+                      "summary", "percent_statements_covered")),
+        ("coverage", ("files", MODULES[0], "functions", CRITICAL[MODULES[0]][0],
+                      "summary", "percent_branches_covered")),
+    ],
+)
+def test_out_of_range_percentages_are_invalid_evidence(document, path, literal):
+    coverage, baseline = _coverage(), _baseline()
+    field = baseline if document == "baseline" else coverage
+    for key in path[:-1]:
+        field = field[key]
+    field[path[-1]] = json.loads(literal)
+    with pytest.raises(ratchet.CoverageRatchetError, match="percentage"):
+        ratchet.validate_coverage(coverage, baseline)

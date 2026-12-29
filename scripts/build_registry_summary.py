@@ -32,6 +32,10 @@ def load_plugin_count(plugins_path: Path) -> int:
     plugins = payload.get("plugins")
     if not isinstance(plugins, list):
         raise ValueError(f"plugins list is missing or invalid: {plugins_path}")
+    for index, plugin in enumerate(plugins):
+        name = plugin.get("name") if isinstance(plugin, dict) else None
+        if not isinstance(name, str) or not name.strip():
+            raise ValueError(f"plugin at index {index} is missing a valid name: {plugins_path}")
     return len(plugins)
 
 

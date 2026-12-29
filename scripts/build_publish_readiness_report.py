@@ -109,6 +109,16 @@ def build_report(main_dir: Path, *, category: str = "other") -> dict[str, Any]:
         label="publish status",
     )
 
+    if "category" in category_manifest and category_manifest["category"] != category:
+        issues.append(
+            {
+                "severity": "error",
+                "code": "category-identity-mismatch",
+                "path": f"docs/categories/{category}/manifest.json",
+                "message": f"Expected category {category!r}, manifest declares {category_manifest['category']!r}",
+            }
+        )
+
     stats_category_count = category_count(stats, category) if isinstance(stats, Mapping) else None
     manifest_category_count = (
         manifest_record_count(category_manifest)

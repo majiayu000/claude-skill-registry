@@ -1,4 +1,4 @@
-"""The listed dialog resolves full metadata without lengthening search previews."""
+"""The listed dialog resolves full metadata while keeping search previews bounded."""
 import json
 import subprocess
 import sys
@@ -41,7 +41,8 @@ def test_listed_detail_uses_selected_winning_description(tmp_path):
         "category": read("categories/development/part-000.json")["skills"],
     }
     assert stats["indexed_skill_count_scan_shape"] == 3
-    assert target(views["mini"])["d"] == full[:77] + "..."
+    # Highlighted records retain their lite search description in Search all.
+    assert target(views["mini"])["d"] == full[:177] + "..."
     assert target(views["lite"])["description"] == full[:177] + "..."
     assert target(views["featured"])["description"] == target(views["category"])["description"] == full[:497] + "..."
     assert all("listed_description" not in r and "_listed_description" not in r

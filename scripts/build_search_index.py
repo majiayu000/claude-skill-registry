@@ -508,6 +508,10 @@ def build_search_index(
     # Copies remain addressable in full/detail artifacts, but must not consume
     # the bounded startup slots that help users discover independent skills.
     lite_skills = [skill for skill in all_lite_skills if skill["is_canonical"]][:LITE_INDEX_LIMIT]
+    # Search all must retain the description used to match each highlighted source.
+    for skill in lite_skills:
+        key = f"{skill['install']}|{skill['branch']}"
+        records_by_key[key]["mini"]["d"] = skill["description"]
     ranking_records = sorted(
         ranking_records_by_id.values(),
         key=lambda x: (

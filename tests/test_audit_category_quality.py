@@ -231,3 +231,43 @@ def test_stratified_sample_fails_when_population_is_below_quota(
     assert report["status"] == "failed"
     assert report["strata"][0]["population_count"] == 1
     assert "below quota" in report["errors"][0]
+
+
+def test_cli_refuses_invalid_scan_roots_without_replacing_report(tmp_path, capsys):
+    audit = _load_module()
+    output = tmp_path / "audit.json"
+    file_root = tmp_path / "plain-file"
+    file_root.touch()
+    for root in (tmp_path / "missing", file_root):
+        for mode in ([], ["--stratified-sample"]):
+            output.write_bytes(b"earlier audit\n")
+            args = ["--skills-dir", str(root), "--output", str(output), *mode]
+            assert audit.main(args) == 1
+            captured = capsys.readouterr()
+            assert str(root) in captured.err
+            assert not captured.out
+            assert output.read_bytes() == b"earlier audit\n"
+
+
+def test_cli_refuses_partial_scan_and_accepts_an_empty_directory(tmp_path, monkeypatch, capsys):
+    audit = _load_module()
+    root = tmp_path / "archive"
+    root.mkdir()
+    args = ["--skills-dir", str(root)]
+    assert audit.main(args) == 0
+    assert json.loads(capsys.readouterr().out)["total_skills"] == 0
+
+    blocked = root / "unreadable"
+    blocked.mkdir()
+    real_scandir = audit.os.scandir
+
+    def scandir(path):
+        if Path(path) == blocked:
+            raise PermissionError(f"cannot scan {blocked}")
+        return real_scandir(path)
+
+    monkeypatch.setattr(audit.os, "scandir", scandir)
+    assert audit.main(args) == 1
+    captured = capsys.readouterr()
+    assert str(blocked) in captured.err
+    assert not captured.out

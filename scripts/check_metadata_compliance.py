@@ -117,6 +117,9 @@ def validate_single_metadata(
     except Exception as exc:  # pragma: no cover - defensive
         return [f"Cannot read metadata: {exc}"], [], {}
 
+    if not isinstance(raw, dict):
+        return ["Schema validation failed at <root>: metadata must be a JSON object"], [], {}
+
     try:
         jsonschema.validate(instance=raw, schema=schema)
     except jsonschema.ValidationError as exc:

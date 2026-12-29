@@ -78,7 +78,7 @@ def _validate_security_report(
     if not isinstance(skills, list):
         return ["security report is missing per-skill evidence: skills"]
 
-    report_paths: list[str] = []
+    report_paths: set[str] = set()
     counted_passed = 0
     counted_failed = 0
     for index, skill_result in enumerate(skills):
@@ -90,7 +90,7 @@ def _validate_security_report(
         path = path.strip()
         if path in report_paths:
             return [f"security report contains duplicate skill path: {path}"]
-        report_paths.append(path)
+        report_paths.add(path)
         decision = skill_result.get("security_decision")
         if not isinstance(decision, dict):
             return [f"security report missing security_decision for {path}"]
@@ -157,10 +157,9 @@ def _validate_security_report(
                     f"missing={sorted(expected_paths - current_paths)}, "
                     f"unexpected={sorted(current_paths - expected_paths)}"
                 ]
-        report_path_set = set(report_paths)
-        if report_path_set != expected_paths:
-            missing_paths = sorted(expected_paths - report_path_set)
-            unexpected_paths = sorted(report_path_set - expected_paths)
+        if report_paths != expected_paths:
+            missing_paths = sorted(expected_paths - report_paths)
+            unexpected_paths = sorted(report_paths - expected_paths)
             return [
                 "security report path coverage mismatch: "
                 f"missing={missing_paths}, unexpected={unexpected_paths}"

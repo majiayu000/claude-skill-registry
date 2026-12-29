@@ -902,8 +902,8 @@ async function loadCommunityData(install) {
     if (!window.SkillsDB) return;
     const view = communityView;
 
-    try {
-        // Load stats
+    let openingRows;
+    async function loadStats() {
         const stats = await readDetailStats(install);
         if (view !== communityView) return;
         const likeBtn = document.getElementById('like-btn');
@@ -917,16 +917,26 @@ async function loadCommunityData(install) {
                 likeBtn.classList.add('liked');
             }
         }
-        // A successful post owns both the count and the comment list from now on.
         if (view.commentsUpdated) return;
-        updateCommentCount(view, stats?.comments_count);
+        updateCommentCount(view, stats?.comments_count, openingRows);
+        // An empty page is not proof that the skill has no comments.
+        if (openingRows?.length === 0) renderComments(openingRows);
+    }
 
-        // Load comments
-        const comments = await readDetailComments(install);
+    async function loadRows() {
+        const rows = await readDetailComments(install);
         if (view !== communityView || view.commentsUpdated) return;
-        updateCommentCount(view, view.commentCount, comments);
-        renderComments(comments);
+        openingRows = rows;
+        if (view.commentCount !== undefined) {
+            updateCommentCount(view, view.commentCount, rows);
+        } else if (rows?.length === 0) {
+            return; // Wait for the total before claiming this is the first comment.
+        }
+        renderComments(rows);
+    }
 
+    try {
+        await Promise.all([loadStats(), loadRows()]);
     } catch (error) {
         console.error('Error loading community data:', error);
     }

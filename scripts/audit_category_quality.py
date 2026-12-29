@@ -7,6 +7,7 @@ import argparse
 import hashlib
 import json
 import os
+import sys
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -24,7 +25,10 @@ from utils import extract_frontmatter, load_metadata, skill_semantic_fields
 
 
 def iter_skill_dirs(skills_dir: Path):
-    for dirpath, dirnames, filenames in os.walk(skills_dir):
+    def raise_scan_error(error: OSError) -> None:
+        raise error
+
+    for dirpath, dirnames, filenames in os.walk(skills_dir, onerror=raise_scan_error):
         dirnames[:] = sorted(name for name in dirnames if not name.startswith("."))
         if "SKILL.md" not in filenames:
             continue
@@ -417,6 +421,14 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
+    try:
+        return run_audit(args)
+    except OSError as error:
+        print(f"Category audit failed: {error}", file=sys.stderr)
+        return 1
+
+
+def run_audit(args: argparse.Namespace) -> int:
     if args.stratified_sample:
         report = build_stratified_sample(
             args.skills_dir,

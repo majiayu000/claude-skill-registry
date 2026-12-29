@@ -2,6 +2,7 @@
 function sourceKey(key) {
   if(typeof key!=='string'||!key.includes('|')) throw Error('Invalid source key');
   const separator=key.indexOf('|');
+  if (!key.slice(separator + 1).trim()) throw Error('Missing source branch');
   const [owner,name,...rest]=key.slice(0,separator).split('/');
   if(!owner||!name) throw Error('Invalid repository and path');
   return [owner.toLowerCase(),name.toLowerCase(),...rest].join('/')+key.slice(separator);

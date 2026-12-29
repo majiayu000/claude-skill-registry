@@ -215,6 +215,8 @@ def _number(payload: dict[str, Any], key: str, context: str) -> float:
     value = payload.get(key)
     if isinstance(value, bool) or not isinstance(value, (int, float)):
         raise CoverageRatchetError(f"{context}.{key} must be numeric")
+    if not 0 <= value <= 100:
+        raise CoverageRatchetError(f"{context}.{key} must be a percentage from 0 to 100")
     return float(value)
 
 
@@ -240,7 +242,7 @@ def validate_baseline(baseline: dict[str, Any]) -> None:
             minimum, (int, float)
         ):
             raise CoverageRatchetError("invalid module coverage minimum")
-        if float(minimum) < 80.0:
+        if _number(module_minimums, path, "baseline.module_line_minimums") < 80.0:
             raise CoverageRatchetError(f"module minimum cannot be below 80: {path}")
     for path, functions in critical_functions.items():
         if not isinstance(path, str) or not isinstance(functions, list) or not functions:

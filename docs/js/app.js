@@ -300,14 +300,14 @@ async function loadPluginCatalog() {
 function updateHeroStats() {
     updatePluginCounts();
     const values = {
-        'hero-stat-skills': getDisplaySkillCount(),
-        'hero-stat-repos': readNumericStat('unique_repo_count', 0),
-        'hero-stat-categories': state.categories.length || readNumericStat('categories', 0)
+        'hero-stat-skills': readNumericStat('independent_skill_count', null),
+        'hero-stat-repos': readNumericStat('unique_repo_count', null),
+        'hero-stat-categories': state.categories.length || readNumericStat('categories', state.categoryIndexAvailable ? 0 : null)
     };
     Object.entries(values).forEach(([id, value]) => {
         const node = document.getElementById(id);
         if (!node) return;
-        node.textContent = Number.isFinite(value) && value > 0 ? value.toLocaleString() : '—';
+        node.textContent = value === null ? '—' : value.toLocaleString();
     });
 }
 

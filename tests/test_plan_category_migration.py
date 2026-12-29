@@ -242,3 +242,19 @@ def test_plan_does_not_use_body_description_when_content_chars_zero(tmp_path):
     ]
     assert change["action"] == "heuristic_reclassify"
     assert change["proposed_category"] == "devops"
+
+
+def test_plan_does_not_migrate_declared_bundled_skill_as_its_own_entry(tmp_path):
+    planner = _load_module()
+    skills = tmp_path / "skills"
+    _write_skill(skills, "docs", "guide", {"bundled_files": ["examples/SKILL.md"]})
+    _write_skill(skills, "docs", "standalone", {})
+    nested = skills / "docs" / "guide" / "examples" / "SKILL.md"
+    nested.parent.mkdir()
+    nested.write_text("Example for the guide.", encoding="utf-8")
+
+    plan = planner.build_plan(skills)
+    assert plan["summary"]["total_skills"] == 2
+    assert {change["path"] for change in plan["changes"]} == {
+        "docs/guide/SKILL.md", "docs/standalone/SKILL.md",
+    }

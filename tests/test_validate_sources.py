@@ -158,8 +158,9 @@ def test_top_level_must_be_object(vs, sources, capsys):
     assert "E_TOPLEVEL" in out
 
 
-def test_skills_must_be_array(vs, sources, capsys):
-    _write(sources / "community.json", {"name": "x", "description": "y", "skills": "not-array"})
+@pytest.mark.parametrize("skills", ["not-array", None])
+def test_skills_must_be_array(vs, sources, capsys, skills):
+    _write(sources / "community.json", {"name": "x", "description": "y", "skills": skills})
     rc = vs.main(["--sources-dir", str(sources)])
     out = capsys.readouterr().out
     assert rc == 1

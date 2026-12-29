@@ -244,3 +244,32 @@ def test_cli_checks_that_publish_status_describes_the_reported_sources(tmp_path)
         report = reporter.build_report(tmp_path)
         assert report["readiness"] == "ready"
         assert report["issues"] == []
+
+
+def test_report_checks_declared_category_even_when_counts_match(tmp_path):
+    reporter = _load_module()
+    target = "development"
+    relative = f"docs/categories/{target}/manifest.json"
+    _write_json(tmp_path / "docs/stats.json", {"category_counts": {target: 2, "other": 2}})
+    _write_json(tmp_path / "registry-manifest.json", {"total_count": 2})
+    _write_json(tmp_path / "provenance/merge-source.json", {})
+    _write_json(tmp_path / "provenance/publish-status.json", {"status": "passed"})
+
+    for declaration, expected in (
+        ({"category": target}, "ready"),
+        ({}, "ready"),
+        ({"category": "other"}, "not_ready"),
+        ({"category": None}, "not_ready"),
+    ):
+        _write_json(tmp_path / relative, {"count": 2, **declaration})
+        report = reporter.build_report(tmp_path, category=target)
+        assert report["category_count"] == report["stats_category_count"] == 2
+        assert report["readiness"] == expected
+        if expected == "not_ready":
+            assert report["error_count"] == 1
+            (issue,) = report["issues"]
+            assert (issue["severity"], issue["code"], issue["path"]) == (
+                "error", "category-identity-mismatch", relative,
+            )
+        else:
+            assert report["issues"] == []

@@ -60,6 +60,11 @@ assert.equal(miss.full.recallAt10,0);
 const both = scoreCase([item,{id:'b',original:lower}],[],[upper,lower],[],[lower,upper]);
 assert.deepEqual(both.requirements.map(row=>row.fullRank),[2,1]);
 const mirror = {id:'c',original:'source/demo/path|main',verifiedEquivalent:['Demo/Repo|Dev']};
+// A malformed fixture must not silently reduce recall or be hidden by an original hit.
+for (const bad of ['Demo/Repo|', 'Demo/Repo/path|   ']) {
+  assert.throws(()=>scoreCase([item,{id:'bad',original:bad}],[upper],[upper],[upper],[upper]),/Missing source branch/);
+  assert.throws(()=>scoreCase([{...item,verifiedEquivalent:[bad]}],[upper],[upper],[upper],[upper]),/Missing source branch/);
+}
 const key = 'demo/repo|Dev';
 assert.equal(scoreCase([mirror],[],[key],[],[key]).requirements[0].verifiedCopyInFull,true);
 assert.throws(()=>scoreCase([item,{id:'d',original:upper}],[],[],[],[]),/multiple requirements/);

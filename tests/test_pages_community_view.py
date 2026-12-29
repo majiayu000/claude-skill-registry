@@ -112,6 +112,21 @@ function post(text) {
 
     const {getSkillStats, getComments, addComment} = db;
 
+    // Public comments do not need the authentication-backed stats RPC to settle.
+    const slowCounts = deferred();
+    db.getSkillStats = () => slowCounts.promise;
+    db.getComments = async () => [{ content: 'available now', nickname: 'Test', created_at: '2026-12-01' }];
+    await open('a');
+    await turn();
+    assert.match(node('comments-list').innerHTML, /available now/);
+    assert.equal(node('like-count').textContent, '—');
+    slowCounts.resolve({ likes_count: 4, comments_count: 0 });
+    await turn();
+    assert.equal(node('like-count').textContent, 4);
+    assert.equal(node('comment-count-display').textContent, '1 comment shown');
+    assert.match(node('comments-list').innerHTML, /available now/);
+    Object.assign(db, { getSkillStats, getComments });
+
     // Preserve steps and indentation on refresh without interpreting user markup.
     const steps = 'First & second\n\n  check <file>';
     const rows = [];

@@ -43,7 +43,7 @@ def _sample_rows(sample: dict[str, Any]) -> list[dict[str, Any]]:
     )
     if sample["schema_version"] != 1 or sample["status"] != "complete":
         raise ReviewEvidenceError("sample is not complete schema v1")
-    if sample["errors"] or not isinstance(sample["strata"], list):
+    if sample["errors"] != [] or not isinstance(sample["strata"], list):
         raise ReviewEvidenceError("sample contains errors or invalid strata")
     _exact_fields(
         sample["policy"],

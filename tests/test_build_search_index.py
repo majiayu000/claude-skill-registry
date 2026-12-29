@@ -1308,3 +1308,21 @@ def test_scan_preserves_declared_repository_root_instead_of_archive_folder(tmp_p
     assert records[0]["install"] == "acme/root"
     registry_records = scan_registry_skills(archive)
     assert registry_records[0]["path"] == ""
+
+
+def test_search_all_preserves_highlight_description_without_expanding_other_rows(tmp_path, monkeypatch):
+    monkeypatch.setattr("build_search_index.LITE_INDEX_LIMIT", 1)
+    description = "x" * 100 + " quartzneedle " + "y" * 100
+    skills = [_skill(repo=f"acme/{name}", name=name, description=description, stars=stars)
+              for name, stars in (("highlight", 20), ("other", 0))]
+    build_search_index(skills, tmp_path)
+
+    lite = json.loads((tmp_path / "search-index-lite.json").read_text(encoding="utf-8"))["skills"]
+    manifest = json.loads((tmp_path / "search-index-manifest.json").read_text(encoding="utf-8"))
+    by_source = {(row["i"], row["b"]): row for shard in manifest["shards"]
+                 for row in json.loads((tmp_path / shard["path"]).read_text(encoding="utf-8"))["s"]}
+    assert len(lite) == 1 and lite[0]["install"] == "acme/highlight"
+    highlight = lite[0]
+    assert "quartzneedle" in highlight["description"]
+    assert by_source[(highlight["install"], highlight["branch"])]["d"] == highlight["description"]
+    assert len(by_source[("acme/other", "main")]["d"]) == 80

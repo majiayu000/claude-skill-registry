@@ -353,8 +353,8 @@ def validate_file(path: Path, report: Report) -> None:
         )
         return
 
-    skills = data.get("skills")
-    if skills is not None:
+    if "skills" in data:
+        skills = data["skills"]
         if not isinstance(skills, list):
             report.add(Issue(file_label, "error", "E_SKILLS_TYPE", "skills must be an array"))
             return

@@ -13,7 +13,13 @@ from typing import Any
 
 from audit_category_quality import best_suggestion, read_text_prefix
 from category_taxonomy import get_taxonomy
-from utils import extract_frontmatter, load_metadata, normalize_name, skill_semantic_fields
+from utils import (
+    extract_frontmatter,
+    is_declared_bundled_skill_file,
+    load_metadata,
+    normalize_name,
+    skill_semantic_fields,
+)
 
 CONFIDENCE_ORDER = {"high": 0, "medium": 1, "low": 2}
 
@@ -26,6 +32,8 @@ def iter_skill_dirs(skills_dir: Path):
         skill_file = Path(dirpath) / "SKILL.md"
         rel = skill_file.relative_to(skills_dir)
         if any(part.startswith(".") for part in rel.parts):
+            continue
+        if is_declared_bundled_skill_file(skill_file, skills_dir):
             continue
         yield skill_file.parent, rel
 

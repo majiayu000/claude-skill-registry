@@ -279,3 +279,17 @@ def test_validate_pipeline_health_rejects_symlink_in_full_archive(tmp_path):
     assert len(errors) == 1
     assert "cannot inspect full security archive: security scope contains a symlink:" in errors[0]
     assert "development/linked/SKILL.md" in errors[0]
+
+
+def test_validate_pipeline_health_identifies_first_repeated_path(tmp_path):
+    report = _security_report(total=4, passed=4)
+    paths = ["a/SKILL.md", "b/SKILL.md", "a/SKILL.md", "b/SKILL.md"]
+    report["skills"] = [dict(report["skills"][0], path=path) for path in paths]
+    report_path = tmp_path / "security-report.json"
+    report_path.write_text(json.dumps(report), encoding="utf-8")
+
+    errors = validate_pipeline_health(
+        PipelineHealthInput("success", "success", "success", report_path, True)
+    )
+
+    assert errors == ["security report contains duplicate skill path: a/SKILL.md"]

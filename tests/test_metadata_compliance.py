@@ -16,6 +16,36 @@ if str(SCRIPTS_DIR) not in sys.path:
 import check_metadata_compliance  # noqa: E402
 
 
+@pytest.mark.parametrize(("mode", "status"), [("--report-only", 0), ("--strict", 1)])
+def test_non_object_metadata_does_not_abort_batch(tmp_path, monkeypatch, mode, status):
+    skills = tmp_path / "skills"
+    good = {
+        "name": "example", "repo": "demo/example", "category": "design",
+        "dir_name": "example", "author": "Example", "license": "MIT",
+        "copyright": "Copyright Example", "distribution": "compatible",
+        "source_url": "https://github.com/demo/example",
+        "permission_note": "Preserve the copyright notice.",
+    }
+    for name, value in (("a-null", None), ("b-array", []), ("c-valid", good)):
+        directory = skills / name
+        directory.mkdir(parents=True)
+        (directory / "metadata.json").write_text(json.dumps(value), encoding="utf-8")
+
+    report = tmp_path / "report.json"
+    monkeypatch.setattr(sys, "argv", [
+        "check_metadata_compliance", "--skills-dir", str(skills),
+        "--metadata-schema", str(ROOT / "schema" / "metadata.schema.json"),
+        "--output-json", str(report), mode,
+    ])
+    assert check_metadata_compliance.main() == status
+    result = json.loads(report.read_text(encoding="utf-8"))
+    assert (result["scanned"], result["errors"]) == (3, 2)
+    first, second, third = result["results"]
+    for item in (first, second):
+        assert "<root>" in item["errors"][0]
+    assert third["errors"] == []
+
+
 def test_validate_metadata_preserves_copyright_for_notices(tmp_path):
     schema = json.loads((ROOT / "schema" / "metadata.schema.json").read_text(encoding="utf-8"))
     metadata_path = tmp_path / "metadata.json"

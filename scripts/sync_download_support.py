@@ -9,6 +9,7 @@ from typing import Any
 from urllib.parse import quote
 
 from security_blocklist import blocked_metadata_source
+from source_attribution import correct_source_attribution
 from sync_pipeline_support import (
     GITHUB_API_BASE,
     MAX_BUNDLED_FILES_PER_SKILL,
@@ -743,6 +744,9 @@ def build_archived_skill_metadata(
         copyright_text=skill.get("copyright", ""),
         permission_note=skill.get("permission_note", ""),
         distribution=skill.get("distribution", ""),
+    )
+    legal_meta = correct_source_attribution(
+        legal_meta, repo=repo, path=resolved_path, branch=branch
     )
     return {
         "name": name,

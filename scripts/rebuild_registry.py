@@ -18,6 +18,7 @@ from check_artifact_api import registry_shard_timestamp_ok
 from listed_skills import load_listed_skills, merge_listed_skills
 from plugin_index import load_plugins_from_source
 from search_sources import metadata_source_path, verified_asset_fields
+from source_attribution import correct_source_attribution
 from utils import (
     extract_description,
     is_declared_bundled_skill_file,
@@ -363,6 +364,9 @@ def scan_skills(skills_dir: Path) -> list:
         repo = metadata.get("repo", "")
         github_path = metadata_source_path(metadata, "/".join(rel_parts))
         github_branch = metadata.get("github_branch") or metadata.get("branch") or "main"
+        metadata = correct_source_attribution(
+            metadata, repo=repo, path=github_path, branch=github_branch
+        )
 
         skill_entry = {
             "name": name,

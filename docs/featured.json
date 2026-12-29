@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T23:47:37.523732Z",
+  "updated_at": "2026-12-29T10:56:21.500312Z",
   "count": 100,
   "skills": [
     {
@@ -2082,7 +2082,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "484erhznudvufrqwhskhgj7q8yjise4vkjwmubgltlq",
-      "copies": 6,
+      "copies": 7,
       "is_canonical": true,
       "u": "skills/mcp-builder-b8bb47777eee/"
     },
@@ -2113,7 +2113,7 @@
         "Claude Code"
       ],
       "canonical_id": "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g",
-      "copies": 125,
+      "copies": 126,
       "is_canonical": true,
       "u": "skills/pdf-46fd5befeeda/"
     },

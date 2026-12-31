@@ -263,6 +263,9 @@ def build_apply_plan(
         if source_skill_rel is None or source_skill_rel.name != "SKILL.md":
             reject_reasons["source path is not standard <category>/<skill>/SKILL.md"] += 1
             continue
+        if from_categories and source_skill_rel.parts[0] not in from_categories:
+            reject_reasons["source path category excluded by filter"] += 1
+            continue
         source_dir_rel = source_skill_rel.parent
         source_dir_state_rel = Path(*source_dir_rel.parts)
         source_dir = path_within_skills_dir(skills_dir, source_dir_rel)

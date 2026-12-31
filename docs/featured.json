@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T21:35:46.241205Z",
+  "updated_at": "2026-12-31T08:38:41.214991Z",
   "count": 100,
   "skills": [
     {
@@ -2176,7 +2176,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 127,
+      "copies": 128,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },

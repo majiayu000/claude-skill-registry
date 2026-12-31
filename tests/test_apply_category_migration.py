@@ -491,3 +491,34 @@ def test_filters_exclude_low_confidence_review_targets_and_other_targets(tmp_pat
         "confidence below threshold": 1,
         "target category status 'legacy' excluded by filter": 1,
     }
+
+
+def test_apply_from_category_checks_directory_before_counting_limit(tmp_path):
+    migrator = _load_module()
+    skills = tmp_path / "skills"
+    rows = []
+    for category, name in [("development", "keep"), ("other", "move")]:
+        _write_skill(skills, category, name)
+        rows.append({
+            "path": f"{category}/{name}/SKILL.md",
+            "name": name,
+            "current_category": "other",
+            "llm_category": "testing",
+            "confidence": 0.95,
+            "status": "ok",
+        })
+    classification = tmp_path / "rows.jsonl"
+    _write_classification(classification, rows)
+    report = tmp_path / "plan.json"
+
+    assert migrator.main([
+        "--skills-dir", str(skills), "--classification-jsonl", str(classification),
+        "--from-category", "other", "--limit", "1", "--apply", "--output", str(report),
+    ]) == 0
+
+    plan = json.loads(report.read_text(encoding="utf-8"))
+    assert [move["source_path"] for move in plan["moves"]] == ["other/move"]
+    assert plan["summary"]["reject_reasons"] == {"source path category excluded by filter": 1}
+    assert (skills / "development/keep/SKILL.md").is_file()
+    assert (skills / "testing/move/SKILL.md").is_file()
+    assert not (skills / "testing/keep").exists()

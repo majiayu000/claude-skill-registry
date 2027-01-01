@@ -144,7 +144,19 @@ def build_rows(form: dict[str, str]) -> tuple[list[dict], list[str]]:
         raise SystemExit(f"{repo} is private or archived")
     repo = meta["full_name"]
     sha = api(f"/repos/{repo}/commits/{meta['default_branch']}")["sha"]
-    tree = [e["path"] for e in api(f"/repos/{repo}/git/trees/{sha}?recursive=1")["tree"] if e["type"] == "blob"]
+    tree_response = api(f"/repos/{repo}/git/trees/{sha}?recursive=1")
+    if not isinstance(tree_response, dict) or tree_response.get("truncated") is not False:
+        raise SystemExit(f"Cannot establish complete Git tree for {repo} at {sha}; refusing partial intake")
+    entries = tree_response.get("tree")
+    if not isinstance(entries, list) or any(
+        not isinstance(entry, dict)
+        or entry.get("type") not in ("blob", "tree", "commit")
+        or not isinstance(entry.get("path"), str)
+        or not entry["path"]
+        for entry in entries
+    ):
+        raise SystemExit(f"Malformed Git tree for {repo} at {sha}; refusing intake")
+    tree = [entry["path"] for entry in entries if entry["type"] == "blob"]
     paths = skill_paths(tree, form.get("skill path", ""))
     if not paths:
         raise SystemExit(f"No SKILL.md matches {form.get('skill path') or 'the repository root'} at {sha}")

@@ -265,3 +265,33 @@ def test_script_entry_point_runs(tmp_path):
         capture_output=True, text=True, check=True,
     ).stdout
     assert json.loads(output)["action"] == "none"
+
+
+@pytest.mark.parametrize("event,skip,sync,action", [
+    ("schedule", "false", "failure", "report"),
+    ("workflow_dispatch", "false", "failure", "none"),
+    ("workflow_dispatch", "true", "success", "none"),
+])
+def test_cli_handles_decisive_outcome_with_unreadable_progress(tmp_path, capsys, event, skip, sync, action):
+    path = tmp_path / "progress.json"
+    path.write_text("{", encoding="utf-8")
+    decision = run_cli(
+        capsys, "--event-name", event, "--is-full", "true", "--skip-discovery", skip,
+        "--preflight-result", "success", "--sync-result", sync,
+        "--publish-result", "skipped" if sync == "failure" else "success",
+        "--progress", str(path), "--published-progress", str(path),
+    )
+    assert decision["action"] == action
+    if action == "report":
+        assert decision["title"] == alert.WEEKLY_TITLE
+
+
+def test_cli_still_rejects_corrupt_progress_when_judging_cycle(tmp_path, capsys):
+    path = tmp_path / "progress.json"
+    path.write_text("{", encoding="utf-8")
+    with pytest.raises(json.JSONDecodeError):
+        run_cli(
+            capsys, "--event-name", "schedule", "--is-full", "true",
+            "--preflight-result", "success", "--sync-result", "success",
+            "--publish-result", "success", "--progress", str(path),
+        )

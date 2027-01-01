@@ -1271,6 +1271,49 @@ def stage_alert_workspace(tmp_path: Path, progress: str, published_progress: str
         target.write_text(json.dumps(state), encoding="utf-8")
 
 
+ALERT_ISSUE_PAGE = r'''#!/bin/bash
+if [ "$2" = "repos/$GH_REPO/issues?state=open&per_page=100" ]; then
+  if [ "${ISSUE_EXISTS:-true}" = "true" ]; then
+    echo '[{"number":323,"title":"[sync-data] Weekly full sync failed"},{"number":323,"title":"[sync-data] Daily sync failed"}]'
+  else
+    echo '[]'
+  fi
+  exit 0
+fi
+'''
+
+
+@pytest.mark.parametrize("mode,code,number", [
+    ("later", 0, "323"), ("absent", 0, ""), ("page-error", 23, ""),
+])
+def test_alert_lookup_drains_pages_and_ignores_pull_requests(mode, code, number):
+    title = "[sync-data] Weekly full sync failed"
+    first = [{"number": i + 1000, "title": "Other issue"} for i in range(100)]
+    first[0].update(title=title, pull_request={})
+    second = [{"number": 99, "title": title + " again"}]
+    if mode != "absent":
+        second += [{"number": 323, "title": title}, {"number": 322, "title": title}]
+    step = workflow_step("alert", "Open, update or close the sync alert issue")
+    lookup = step["run"].split("# The newest bot-written alert", 1)[0]
+    # Emulate the old limited list and a multipage REST response. No live gh calls.
+    shim = '''gh() {
+      if [ "$1 $2" = "issue list" ]; then return 0; fi
+      [ "$1" = api ] && [ "$2" = "repos/Owner/Core/issues?state=open&per_page=100" ] || return 49
+      printf '%s\\n' "$FIRST"
+      [ "$3" = --paginate ] || return 0
+      [ "$MODE" != page-error ] || return 23
+      printf '%s\\n' "$SECOND"
+    }'''
+    result = subprocess.run(
+        ["bash", "-c", shim + "\n" + lookup + '\nfind_issue "$TITLE"'],
+        capture_output=True, text=True,
+        env=dict(os.environ, GH_REPO="Owner/Core", FIRST=json.dumps(first),
+                 SECOND=json.dumps(second), TITLE=title, MODE=mode),
+    )
+    assert result.returncode == code, result.stderr
+    assert result.stdout.strip() == number
+
+
 @pytest.mark.parametrize("skip_discovery,progress,attempt,origin,action", [
     pytest.param("false", "done-old", "2", "body", "close", id="originating-failure-recovery"),
     pytest.param("false", "done-old", "2", "comment", "close", id="latest-bot-failure-recovery"),
@@ -1288,10 +1331,7 @@ def test_sync_alert_closure_correlates_failure_and_discovery_profile(
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$2" = "list" ]; then
-  echo 323
-elif [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in
     *created_at*)
       if [ "$2" = "repos/Owner/Core/issues/323" ]; then
@@ -1375,8 +1415,7 @@ def test_sync_alert_closes_only_after_complete_success(
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in
     *created_at*)
       case "$2" in
@@ -1396,8 +1435,6 @@ if [ "$1" = "api" ]; then
       if [ "$FAILED_RUN_NUMBER" -gt "$RUN_NUMBER" ]; then echo true; else echo false; fi ;;
     *) exit 23 ;;
   esac
-elif [ "$2" = "list" ]; then
-  echo 323
 else
   echo "$2" >> "$ALERT_ACTIONS"
 fi
@@ -1427,13 +1464,9 @@ def test_sync_alert_flags_overdue_cycle_once(tmp_path, issue_exists, action):
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in *created_at*) echo '["2026-09-01T00:00:00Z", ""]'; exit 0 ;; esac
   exit 23
-elif [ "$2" = "list" ]; then
-  [ "$ISSUE_EXISTS" = "true" ] && echo 323
-  exit 0
 else
   echo "$2" >> "$ALERT_ACTIONS"
 fi
@@ -1465,10 +1498,7 @@ def test_sync_alert_replay_lookup_failure_does_not_close(tmp_path, lookup_failur
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$2" = "list" ]; then
-  echo 323
-elif [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in
     *created_at*)
       if [ "$LOOKUP_FAILURE" = "created" ] && [ "$2" = "repos/Owner/Core/issues/323" ]; then
@@ -1514,8 +1544,7 @@ def test_sync_alert_old_replay_preserves_newer_unfinished_cycle(tmp_path, attemp
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in *created_at*) echo '["2026-10-04T00:00:00Z", ""]'; exit 0 ;; esac
   case "$2" in
     */issues/323) echo "Failed run: https://github.com/Owner/Core/actions/runs/1234" ;;
@@ -1523,8 +1552,6 @@ if [ "$1" = "api" ]; then
     */actions/runs/5678) echo true ;;
     *) exit 24 ;;
   esac
-elif [ "$2" = "list" ]; then
-  echo 323
 else
   echo "$2" >> "$ALERT_ACTIONS"
 fi
@@ -1558,10 +1585,7 @@ def test_sync_alert_old_incomplete_handoff_does_not_close_new_main_completion(tm
     bin_dir.mkdir()
     fake_gh = bin_dir / "gh"
     fake_gh.write_text(
-        """#!/bin/bash
-if [ "$2" = "list" ]; then
-  echo 323
-elif [ "$1" = "api" ]; then
+        ALERT_ISSUE_PAGE + """if [ "$1" = "api" ]; then
   case "$*" in *created_at*) echo '["2026-10-04T00:00:00Z", ""]'; exit 0 ;; esac
   exit 24
 else

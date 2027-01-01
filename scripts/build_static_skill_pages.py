@@ -653,8 +653,8 @@ def _update_homepage(output_dir: Path, records: list[dict[str, Any]], stage: Cal
         return
     homepage = homepage_path.read_text(encoding="utf-8")
     start, end = homepage.find(FEATURED_START), homepage.find(FEATURED_END)
-    if start < 0 or end < 0 or end < start:
-        raise ValueError("docs/index.html is missing a valid static featured block")
+    if homepage.count(FEATURED_START) != 1 or homepage.count(FEATURED_END) != 1 or end < start:
+        raise ValueError("docs/index.html must contain exactly one ordered static featured block")
     stage(homepage_path).write_text(homepage[:start] + _render_homepage_links(records) + homepage[end + len(FEATURED_END):], encoding="utf-8")
 
 

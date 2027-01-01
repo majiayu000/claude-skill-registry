@@ -325,3 +325,25 @@ def test_docs_gate_rejects_valid_code_belonging_to_another_category(tmp_path):
         ("category-code-mismatch", "categories/documents/part-000.json"),
         ("category-code-mismatch", "stats.json category_counts[0]"),
     }
+
+
+def test_category_part_members_must_match_their_group(tmp_path):
+    gate = _load_module()
+    docs = tmp_path / "docs"
+    part = docs / "categories" / "documents" / "part-000.json"
+    rows = [{"category": "documents"}, {"category": "development"}]
+    _write_json(part, {"category": "documents", "code": "doc", "count": 2, "skills": rows})
+    report = tmp_path / "report.json"
+
+    assert gate.main(["--docs-dir", str(docs), "--output-json", str(report)]) == 1
+    errors = json.loads(report.read_text(encoding="utf-8"))["errors"]
+    assert [(item["code"], item["path"]) for item in errors] == [
+        ("category-record-mismatch", "categories/documents/part-000.json skills[1]")
+    ]
+
+    # Registry shards group by install key; mixed canonical categories are valid there.
+    shards = tmp_path / "registry-shards"
+    _write_json(shards / "00.json", {"skills": rows})
+    rows[1]["category"] = "documents"
+    _write_json(part, {"category": "documents", "code": "doc", "count": 2, "skills": rows})
+    assert gate.main(["--docs-dir", str(docs), "--registry-shards", str(shards)]) == 0

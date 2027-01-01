@@ -343,3 +343,58 @@ def test_main_apply_writes_missing_legal_fields(tmp_path, monkeypatch):
     current = json.loads(metadata_path.read_text(encoding="utf-8"))
     assert current["license"] == "MIT"
     assert current["copyright"] == "Copyright (c) 2026 Owner"
+
+
+@pytest.mark.parametrize("placeholder", ["unknown", "N/A", " none ", "tbd", "null", "na"])
+@pytest.mark.parametrize(
+    ("stored_license", "repo_license", "expected_license", "distribution"),
+    [
+        ("MIT", "MIT", "MIT", "compatible"),
+        ("Proprietary", "MIT", "Proprietary", "restricted"),
+        ("unknown", "MIT", "MIT", "compatible"),
+    ],
+)
+def test_backfill_replaces_legal_placeholders(
+    placeholder, stored_license, repo_license, expected_license, distribution,
+):
+    module = load_module()
+    original = {
+        "name": "demo",
+        "repo": "owner/repo",
+        "github_path": "skills/demo",
+        "github_branch": "stable",
+        "license": stored_license,
+        "author": placeholder,
+        "copyright": placeholder,
+        "source_url": placeholder,
+        "permission_note": placeholder,
+        "distribution": placeholder,
+    }
+    evidence = {"license": repo_license, "copyright": placeholder}
+    expected_url = "https://github.com/owner/repo/blob/stable/skills/demo/SKILL.md"
+    assert module.needs_backfill(original)
+
+    updated = module.backfill_metadata(original, evidence)
+    assert updated["source_url"] == expected_url
+    assert updated["author"] == "owner"
+    assert updated["copyright"] == f"Copyright belongs to upstream author(s); see {expected_url}"
+    assert updated["distribution"] == distribution
+    assert updated["license"] == expected_license
+    assert not module.needs_backfill(updated)
+    assert not module.is_missing(updated["permission_note"])
+    assert module.backfill_metadata(updated, evidence) == updated
+
+
+def test_backfill_preserves_existing_valid_legal_text():
+    module = load_module()
+    original = {
+        "repo": "owner/repo",
+        "license": "MIT",
+        "source_url": "https://github.com/owner/repo/blob/stable/SKILL.md",
+        "author": "Existing Author",
+        "copyright": "Copyright 2026 Existing Author",
+        "permission_note": "Existing reviewed note",
+        "distribution": "restricted",
+        "license_class": "compatible",
+    }
+    assert module.backfill_metadata(original, {"license": "MIT"}) == original

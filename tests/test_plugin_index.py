@@ -203,3 +203,24 @@ def test_build_plugins_index_temp_creation_failure_is_typed(monkeypatch, tmp_pat
         plugin_index.build_plugins_index([_plugin()], tmp_path)
     assert caught.value.kind == "write_error"
     assert output.read_bytes() == b"trusted\n"
+
+
+@pytest.mark.parametrize("token", ["1e400", "-1e400", "NaN"])
+def test_build_plugins_index_rejects_nonfinite_values_without_replacing_catalog(tmp_path, token):
+    source = tmp_path / "sources"
+    source.mkdir()
+    (source / "plugins.json").write_text(
+        '{"plugins":[{"name":"demo","repo":"owner/demo","metrics":{"score":' + token + '}}]}',
+        encoding="utf-8",
+    )
+    plugins = plugin_index.load_plugins_from_source(source).plugins
+    output = tmp_path / "plugins.json"
+    previous = b'{"count":0,"plugins":[]}\n'
+    output.write_bytes(previous)
+
+    with pytest.raises(plugin_index.PluginIndexError) as caught:
+        plugin_index.build_plugins_index(plugins, tmp_path)
+
+    assert caught.value.kind == "write_error"
+    assert output.read_bytes() == previous
+    assert list(tmp_path.glob(".plugins.json.*.tmp")) == []

@@ -99,9 +99,22 @@
             return `study-${now()}-${Math.random().toString(16).slice(2)}`;
         });
         let session = parseStoredSession(storage);
+        let memoryOnly = !options.storage;
+
+        function discardStoredSession() {
+            try { storage.removeItem(STORAGE_KEY); } catch { /* Storage may be disabled. */ }
+        }
 
         function persist() {
-            storage.setItem(STORAGE_KEY, JSON.stringify(session));
+            if (memoryOnly) return;
+            try {
+                storage.setItem(STORAGE_KEY, JSON.stringify(session));
+            } catch {
+                // Keep the complete recording available to Finish and Download.
+                memoryOnly = true;
+                discardStoredSession();
+                options.onStorageUnavailable?.();
+            }
         }
 
         function start(cohort = '') {
@@ -150,7 +163,7 @@
 
         function clear() {
             session = null;
-            storage.removeItem(STORAGE_KEY);
+            discardStoredSession();
         }
 
         return {
@@ -159,6 +172,7 @@
             finish,
             summary,
             clear,
+            isMemoryOnly: () => memoryOnly,
             isActive: () => Boolean(session?.active)
         };
     }
@@ -177,7 +191,9 @@
             throw new Error('Study mode controls are missing from the page');
         }
 
-        const recorder = createRecorder({ storage: globalScope.sessionStorage });
+        let storage;
+        try { storage = globalScope.sessionStorage; } catch { /* Storage access may be denied. */ }
+        const recorder = createRecorder({ storage, onStorageUnavailable: () => refreshControls() });
         const cohort = params.get('cohort') || '';
         let lastSkillInstall = '';
         let pendingDetailSource = '';
@@ -377,6 +393,9 @@
             status.textContent = message || (active
                 ? 'Recording coarse interactions in this tab.'
                 : 'Not recording. Start only after the participant agrees.');
+            if (recorder.isMemoryOnly()) {
+                status.textContent += ' Tab storage unavailable. Export before leaving this page.';
+            }
         }
 
         function serializeSummary() {

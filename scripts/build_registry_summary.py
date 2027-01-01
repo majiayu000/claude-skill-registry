@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from artifact_api_records import is_int
 
@@ -53,12 +54,13 @@ def build_registry_summary(registry_path: Path, plugins_path: Path) -> dict:
 
 def write_summary(output_path: Path, summary: dict) -> None:
     """Write summary atomically."""
-    temp_path = output_path.with_suffix(".json.tmp")
-    temp_path.write_text(
-        json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
-    temp_path.replace(output_path)
+    with TemporaryDirectory(dir=output_path.parent) as staging:
+        temp_path = Path(staging) / output_path.name
+        temp_path.write_text(
+            json.dumps(summary, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+        )
+        temp_path.replace(output_path)
 
 
 def main() -> int:

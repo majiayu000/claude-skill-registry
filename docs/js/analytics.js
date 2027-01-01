@@ -15,7 +15,8 @@
     const SCRIPT_SRC = 'https://cloud.umami.is/script.js';
     const PUBLIC_HOST = 'majiayu000.github.io';
 
-    if (!UMAMI_WEBSITE_ID || !globalScope.document) return;
+    if (!UMAMI_WEBSITE_ID || !globalScope.document ||
+        globalScope.location?.hostname !== PUBLIC_HOST) return;
 
     const doc = globalScope.document;
     const script = doc.createElement('script');

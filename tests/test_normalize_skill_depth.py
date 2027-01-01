@@ -315,3 +315,56 @@ def test_apply_depth_plan_moves_child_before_parent(tmp_path):
     assert (skills_dir / "other" / "parent" / "SKILL.md").exists()
     assert (skills_dir / "other" / "child" / "SKILL.md").exists()
     assert not (skills_dir / "other" / "other" / "parent").exists()
+
+
+def _duplicate_pair(root):
+    metadata = {"name": "demo", "repo": "fixture/demo", "category": "other"}
+    return (
+        _write_skill(root, "other/demo", metadata),
+        _write_skill(root, "other/nested/demo", metadata),
+    )
+
+
+def test_depth_preserves_missing_license_and_changed_nested_asset(tmp_path):
+    module = _load_module()
+    for case in ("missing-license", "different-bytes", "target-has-trailing-byte"):
+        root = tmp_path / case
+        target, source = _duplicate_pair(root)
+        rel = Path("LICENSE") if case == "missing-license" else Path("assets/metadata.json")
+        (source / rel).parent.mkdir(exist_ok=True)
+        (source / rel).write_bytes(b"source")
+        if case != "missing-license":
+            (target / rel).parent.mkdir(exist_ok=True)
+            (target / rel).write_bytes(b"target" if case == "different-bytes" else b"source!")
+        plan = module.build_depth_plan(root)
+        module.apply_depth_plan(root, plan)
+        assert plan["duplicate_count"] == 0
+        assert (root / plan["moves"][0]["target_path"] / rel).read_bytes() == b"source"
+
+
+def test_depth_removes_duplicate_with_matching_companions(tmp_path):
+    module = _load_module()
+    target, source = _duplicate_pair(tmp_path)
+    for tree in (target, source):
+        (tree / "LICENSE").write_bytes(b"same notice")
+    plan = module.build_depth_plan(tmp_path)
+    module.apply_depth_plan(tmp_path, plan)
+    assert plan["duplicate_count"] == 1
+    assert not source.exists()
+    assert (target / "LICENSE").read_bytes() == b"same notice"
+
+
+def test_depth_rechecks_companions_before_recursive_removal(tmp_path):
+    module = _load_module()
+    target, source = _duplicate_pair(tmp_path)
+    plan = module.build_depth_plan(tmp_path)
+    assert plan["duplicate_count"] == 1
+    (source / "NOTICE").write_bytes(b"added after planning")
+    try:
+        module.apply_depth_plan(tmp_path, plan)
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("stale duplicate plan removed a new notice")
+    assert (source / "NOTICE").read_bytes() == b"added after planning"
+    assert (target / "SKILL.md").is_file()

@@ -343,7 +343,10 @@ def get_install_command(repo: str, branch: str) -> str:
             message="empty package.json content response",
         )
     try:
-        decoded = base64.b64decode(content_raw, validate=True).decode("utf-8")
+        # The Contents API wraps base64 across lines. Keep strict alphabet
+        # and padding checks after removing only the documented line breaks.
+        encoded = content_raw.replace("\r", "").replace("\n", "")
+        decoded = base64.b64decode(encoded, validate=True).decode("utf-8")
     except (ValueError, UnicodeDecodeError) as exc:
         raise DiscoveryError(
             source="github",

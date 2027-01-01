@@ -79,3 +79,29 @@ def test_other_residual_report_marks_structure_without_security_report(tmp_path)
     assert report["total"] == 1
     assert report["bucket_counts"] == {"structure_review": 1}
     assert report["frontmatter_status_counts"] == {"no_frontmatter": 1}
+
+
+def test_report_uses_delimiter_lines_for_structure_review(tmp_path):
+    reporter = _load_module()
+    cases = {
+        "quoted": ('---\nname: quoted\ndescription: "one---two"\n---\n', "ok"),
+        "bad-yaml": ("---\nname: bad\n# inline --- here\ntags: [\n---\n", "invalid_frontmatter"),
+        "four-dashes": ("---\nname: unfinished\n----\n", "invalid_frontmatter"),
+        "not-a-header": ("----\nname: plain\n---\n", "no_frontmatter"),
+        "crlf": ("--- \r\nname: crlf\r\n---\t\r\n", "ok"),
+    }
+    for name, (body, _) in cases.items():
+        _write_skill(tmp_path, name, body)
+    output = tmp_path / "report.json"
+    args = ["--skills-dir", str(tmp_path / "skills"), "--output-json", str(output)]
+    assert reporter.main(args) == 0
+    report = json.loads(output.read_text(encoding="utf-8"))
+    states = {
+        row["path"]: (row["frontmatter_status"], bucket == "structure_review")
+        for bucket, rows in report["examples"].items()
+        for row in rows
+    }
+    assert states == {
+        f"other/{name}/SKILL.md": (expected, expected != "ok")
+        for name, (_, expected) in cases.items()
+    }

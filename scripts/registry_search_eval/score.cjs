@@ -10,6 +10,10 @@ function sourceKey(key) {
 function scoreCase(requirements, lite, full, topLite, topFull) {
   const fullKeys = new Set(full);
   const liteKeys = new Set(lite);
+  for (const key of liteKeys) {
+    // An empty key means no usable source identity, not an identifiable source.
+    if (key && !fullKeys.has(key)) throw Error('Highlighted source missing from full snapshot: ' + key);
+  }
   const ranks = ranked => {
     const firstRanks = new Map();
     for (const [index, key] of ranked.slice(0, 10).entries()) {

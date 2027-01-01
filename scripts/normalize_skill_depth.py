@@ -13,6 +13,7 @@ import argparse
 import hashlib
 import json
 import shutil
+import stat
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
@@ -139,6 +140,35 @@ def metadata_identity(metadata: dict[str, Any]) -> dict[str, Any]:
     return canonical_metadata_identity(metadata, METADATA_IDENTITY_FIELDS)
 
 
+def companion_files_preserved(source: Path, target: Path, *, root: bool = True) -> bool:
+    """Only discard a directory if its additional contents survive in the target."""
+    for entry in source.iterdir():
+        if root and entry.name in {"SKILL.md", "metadata.json"}:
+            continue
+        peer = target / entry.name
+        mode = entry.lstat().st_mode
+        try:
+            peer_mode = peer.lstat().st_mode
+        except FileNotFoundError:
+            return False
+        if mode != peer_mode:
+            return False
+        if stat.S_ISDIR(mode):
+            if not companion_files_preserved(entry, peer, root=False):
+                return False
+        elif stat.S_ISREG(mode):
+            with entry.open("rb") as left, peer.open("rb") as right:
+                while chunk := left.read(64 * 1024):
+                    if right.read(len(chunk)) != chunk:
+                        return False
+                if right.read(1):
+                    return False
+        else:
+            # Never follow links or open a device to establish equivalence.
+            return False
+    return True
+
+
 def duplicate_safety(skills_dir: Path, source_dir: Path, target_rel: Path) -> dict[str, Any]:
     target_dir = skills_dir / target_rel
     source_metadata = load_metadata(source_dir)
@@ -152,6 +182,12 @@ def duplicate_safety(skills_dir: Path, source_dir: Path, target_rel: Path) -> di
         "same_key_target_exists": target_dir.exists(),
         "skill_content_equal": bool(source_skill_hash and source_skill_hash == target_skill_hash),
         "metadata_identity_equal": source_identity == target_identity,
+        "companion_files_preserved": (
+            target_dir.is_dir()
+            and not target_dir.is_symlink()
+            and not source_dir.is_symlink()
+            and companion_files_preserved(source_dir, target_dir)
+        ),
         "source_skill_sha256": source_skill_hash,
         "target_skill_sha256": target_skill_hash,
     }
@@ -180,6 +216,7 @@ def build_depth_plan(skills_dir: Path) -> dict[str, Any]:
                 duplicate_info["same_key_target_exists"]
                 and duplicate_info["skill_content_equal"]
                 and duplicate_info["metadata_identity_equal"]
+                and duplicate_info["companion_files_preserved"]
             ):
                 target_name = category_state["key_to_name"][key]
                 operation = "remove_duplicate"
@@ -259,8 +296,12 @@ def apply_depth_plan(skills_dir: Path, plan: dict[str, Any]) -> None:
             if skill_key_for_dir(target, str(move["category"])) != move.get("key"):
                 raise ValueError(f"Duplicate target key mismatch: {target}")
             safety = duplicate_safety(skills_dir, source, Path(move["target_path"]))
-            if not safety["skill_content_equal"] or not safety["metadata_identity_equal"]:
-                raise ValueError(f"Duplicate target is not content/metadata identical: {target}")
+            if not (
+                safety["skill_content_equal"]
+                and safety["metadata_identity_equal"]
+                and safety["companion_files_preserved"]
+            ):
+                raise ValueError(f"Duplicate target does not preserve source contents: {target}")
             shutil.rmtree(source)
             continue
         if target.exists():

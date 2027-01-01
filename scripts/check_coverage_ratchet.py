@@ -341,7 +341,17 @@ def load_previous_baseline(compare_ref: str, baseline_path: Path) -> dict[str, A
         check=False,
     )
     if result.returncode != 0:
-        return None
+        # Bootstrap only when the comparison tree actually lacks this file.
+        # A missing blob in a partial checkout is not a missing baseline.
+        listing = subprocess.run(
+            ["git", "ls-tree", "--full-tree", "-z", compare_ref, "--", f":(literal){baseline_path.as_posix()}"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if listing.returncode == 0 and not listing.stdout:
+            return None
+        raise CoverageRatchetError(f"unable to read previous baseline {baseline_path} at {compare_ref}")
     try:
         payload = json.loads(result.stdout)
     except json.JSONDecodeError as exc:

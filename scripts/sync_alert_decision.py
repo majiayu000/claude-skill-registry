@@ -176,19 +176,22 @@ def main(argv: Optional[list] = None) -> int:
     max_cycle_days = int(args.max_cycle_days) if args.max_cycle_days else DEFAULT_MAX_CYCLE_DAYS
     if max_cycle_days < 1:
         parser.error("--max-cycle-days must be at least 1")
+    results = {
+        "preflight": args.preflight_result,
+        "sync": args.sync_result,
+        "publish": args.publish_result,
+    }
+    # Failure and skipped-discovery actions do not depend on either cursor.
+    need_progress = "failure" not in results.values() and args.skip_discovery != "true"
     decision = decide(
         event_name=args.event_name,
         is_full=args.is_full == "true",
-        results={
-            "preflight": args.preflight_result,
-            "sync": args.sync_result,
-            "publish": args.publish_result,
-        },
+        results=results,
         run_attempt=args.run_attempt,
         skip_discovery=args.skip_discovery == "true",
         run_url=args.run_url,
-        progress=load_progress(args.progress),
-        published_progress=load_progress(args.published_progress),
+        progress=load_progress(args.progress) if need_progress else None,
+        published_progress=load_progress(args.published_progress) if need_progress else None,
         weekly_issue_last_alert_at=parse_time(args.weekly_issue_last_alert_at),
         weekly_issue_last_alert_run_url=args.weekly_issue_last_alert_run_url,
         now=parse_time(args.now) or datetime.now(timezone.utc),

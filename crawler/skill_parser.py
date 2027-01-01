@@ -118,13 +118,17 @@ class SkillParser:
         """Parse SKILL.md and return skill metadata"""
         frontmatter = self.parse_frontmatter(content)
 
+        # Strip only the terminal skill filename; interior components are
+        # repository identity, even when their names contain "SKILL.md".
+        parts = path.strip('/').split('/') if path.strip('/') else []
+        if parts and parts[-1].lower() == 'skill.md':
+            parts.pop()
+        skill_path = '/'.join(parts)
+
         # Extract skill name from path or frontmatter
         name = frontmatter.get('name') or frontmatter.get('title')
         if not name:
             # Get from path: skills/my-skill/SKILL.md -> my-skill
-            parts = path.rstrip('/').split('/')
-            if 'SKILL.md' in parts:
-                parts.remove('SKILL.md')
             name = parts[-1] if parts else 'unknown'
 
         # Clean name
@@ -143,9 +147,6 @@ class SkillParser:
 
         # Detect category
         category = frontmatter.get('category') or self.detect_category(name, description, tags)
-
-        # Build skill path (remove SKILL.md from path)
-        skill_path = path.replace('/SKILL.md', '').replace('SKILL.md', '').strip('/')
 
         return {
             'name': name,

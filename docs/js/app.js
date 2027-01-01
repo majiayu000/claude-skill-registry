@@ -616,15 +616,19 @@ async function activateFullSearch() {
     elements.searchScope.textContent = 'Loading the complete offline search index…';
     state.fullSearchPromise = (async () => {
         try {
-            state.index = await loadFullSearchIndex();
-            // Each Fuse instance owns a disjoint slice. Yield between slices so
-            // typing, clearing the field and switching tabs can interrupt a scan.
+            const index = await loadFullSearchIndex();
+            // Each Fuse instance owns a disjoint slice. Build the entire set
+            // before installing the full index, so a failed batch leaves
+            // highlighted search usable and consistent.
             const batchSize = 512;
-            state.fuse = new Fuse(state.index.s.slice(0, batchSize), CONFIG.FUSE_OPTIONS);
-            state.searchBatches = [];
-            for (let i = batchSize; i < state.index.s.length; i += batchSize) {
-                state.searchBatches.push(new Fuse(state.index.s.slice(i, i + batchSize), CONFIG.FUSE_OPTIONS));
+            const fuse = new Fuse(index.s.slice(0, batchSize), CONFIG.FUSE_OPTIONS);
+            const searchBatches = [];
+            for (let i = batchSize; i < index.s.length; i += batchSize) {
+                searchBatches.push(new Fuse(index.s.slice(i, i + batchSize), CONFIG.FUSE_OPTIONS));
             }
+            state.index = index;
+            state.fuse = fuse;
+            state.searchBatches = searchBatches;
             updateSearchScopeDisplay();
             // Refresh index-derived repository counts and labels if Stats is still open.
             if (state.currentView === 'stats') showStats();
@@ -637,6 +641,9 @@ async function activateFullSearch() {
             }
             return true;
         } catch (error) {
+            // If activation never replaced the highlighted index, do not
+            // cache the failed full candidate. Retry must reread its shards.
+            if (state.index?.isLite) state.fullIndex = null;
             state.fullSearchError = error;
             elements.searchScope.textContent = `Full search failed: ${error.message}`;
             elements.searchAllBtn.textContent = 'Retry Search all';

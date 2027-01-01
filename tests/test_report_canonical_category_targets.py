@@ -132,3 +132,47 @@ def test_cli_accepts_explicitly_empty_skills(tmp_path):
 
     assert result.returncode == 0, result.stderr
     assert json.loads(output.read_text(encoding="utf-8"))["total_skills"] == 0
+
+
+def test_cli_projects_declared_nonactive_categories(tmp_path, monkeypatch):
+    reporter = _load_module()
+    from category_taxonomy import load_taxonomy
+
+    config = tmp_path / "taxonomy.yaml"
+    config.write_text(json.dumps({
+        "schema_version": 2,
+        "default_category": "work",
+        "categories": [
+            {"slug": "work"},
+            {"slug": "retired", "status": "deprecated", "migrate_to": "work"},
+            {"slug": "pending", "status": "review"},
+            {"slug": "moving", "status": "review", "migrate_to": "work"},
+        ],
+        "legacy_migrations": [
+            {"slug": "older", "target": "work"},
+            {"slug": "undecided", "review_required": True},
+        ],
+        "audit_sampling": {
+            "schema_version": 1, "seed": "s", "per_category": 1, "categories": ["work"],
+        },
+    }), encoding="utf-8")
+    monkeypatch.setattr(reporter, "get_taxonomy", lambda: load_taxonomy(config))
+    shards = tmp_path / "shards"
+    shards.mkdir()
+    categories = ["work", "retired", "pending", "moving", "older", "undecided", "unrecognized"]
+    (shards / "00.json").write_text(json.dumps({
+        "skills": [{"category": name, "name": name} for name in categories],
+    }), encoding="utf-8")
+    output = tmp_path / "out.json"
+
+    assert reporter.main(_report_args(shards, output)) == 0
+    report = json.loads(output.read_text(encoding="utf-8"))
+    assert report["total_skills"] == 7
+    assert report["target_category_counts"] == {"work": 4, "review-required": 2, "unknown": 1}
+    assert report["reason_counts"] == {
+        "canonical": 1, "declared_migration": 2, "declared_review": 1,
+        "legacy_migration": 1, "legacy_review": 1, "unknown": 1,
+    }
+    assert report["review_examples"] == {
+        "review-required": ["pending", "undecided"], "unknown": ["unrecognized"],
+    }

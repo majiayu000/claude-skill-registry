@@ -13,7 +13,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
-from catalog_retirement import LEDGER_PATH, load_ledger, validate_retirement
+from catalog_retirement import LEDGER_PATH, exact_json_identity, load_ledger, validate_retirement
 from category_taxonomy import category_slug, get_taxonomy
 from sync_download_support import reviewed_commit_pin
 from utils import build_source_url, classify_license
@@ -341,17 +341,19 @@ def validate_community_intake_diff(config: CommunityIntakeInput) -> list[str]:
         prior = ledger_at(merge_base)
         proposed = ledger_at(config.head_ref)
         authorized = ledger_at(config.base_ref)
-        if proposed[: len(prior)] != prior:
+        if exact_json_identity(proposed[: len(prior)]) != exact_json_identity(prior):
             return ["retirement ledger is append-only; existing decisions must be retained"]
         base_payload, base_errors = _load_payload("base", base_text)
         head_payload, head_errors = _load_payload("head", head_text)
         if base_errors or head_errors:
             return [*base_errors, *head_errors]
-        if proposed != prior and base_text != head_text:
+        if exact_json_identity(proposed) != exact_json_identity(prior) and base_text != head_text:
             return ["retirement authorization and catalog changes require separate PRs"]
-        for record in proposed[len(prior) :]:
-            if base_payload["skills"].count(record["entry"]) != 1:
-                return ["new retirement decisions must preserve one exact existing catalog row"]
+        if len(proposed) > len(prior):
+            base_row_ids = [exact_json_identity(row) for row in base_payload["skills"]]
+            for record in proposed[len(prior) :]:
+                if base_row_ids.count(exact_json_identity(record["entry"])) != 1:
+                    return ["new retirement decisions must preserve one exact existing catalog row"]
         if len(head_payload["skills"]) < len(base_payload["skills"]):
             changed = subprocess.run(
                 ["git", "diff", "--name-only", merge_base, config.head_ref],

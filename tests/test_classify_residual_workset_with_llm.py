@@ -5,6 +5,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 
 def _load_module():
     scripts_dir = Path(__file__).resolve().parents[1] / "scripts"
@@ -434,3 +436,65 @@ def test_api_errors_are_retried_before_fail_closed(tmp_path):
     assert len(client.messages) == 2
     assert report["summary"]["status_counts"] == {"ok": 1}
     assert report["rows"][0]["llm_category"] == "development"
+
+
+def _classification_payload(category, **identity):
+    return {**identity, "category": category, "confidence": 0.9, "reason": "fixture", "evidence": []}
+
+
+@pytest.mark.parametrize(
+    "identities",
+    [
+        [{"id": "0"}, {"id": "0"}],
+        [{"id": "unknown"}, {"id": "1"}],
+        [{"id": "0", "path": "other/second"}, {"id": "1"}],
+        [{"path": "other/first"}, {"path": "other/first"}],
+        [{"id": "1"}, {}],
+        [{"path": "unknown"}, {"id": "1"}],
+    ],
+)
+def test_batch_rejects_missing_conflicting_or_duplicate_explicit_identities(identities):
+    classifier = _load_module()
+    items = [_work_item("other/first"), _work_item("other/second")]
+    response = [
+        _classification_payload("development", **identities[0]),
+        _classification_payload("documents", **identities[1]),
+    ]
+    rows = classifier.classify_batch(items, client=FakeClient([json.dumps(response)]))
+    assert [row["status"] for row in rows] == ["invalid_result_identity"] * 2
+    assert all(not row["llm_category"] and row["reason"] for row in rows)
+
+
+def test_batch_does_not_drop_non_object_rows_before_positional_matching():
+    classifier = _load_module()
+    items = [_work_item("other/first"), _work_item("other/second")]
+    response = [
+        None,
+        _classification_payload("development"),
+        _classification_payload("documents"),
+    ]
+    rows = classifier.classify_batch(items, client=FakeClient([json.dumps(response)]))
+    assert [row["status"] for row in rows] == ["invalid_json"] * 2
+    assert all(not row["llm_category"] for row in rows)
+
+
+def test_batch_rejects_path_that_matches_multiple_input_items():
+    classifier = _load_module()
+    items = [_work_item("other/same"), _work_item("other/same", workset="residual")]
+    response = [_classification_payload("development", path="other/same")]
+    rows = classifier.classify_batch(items, client=FakeClient([json.dumps(response)]))
+    assert [row["status"] for row in rows] == ["invalid_result_identity"] * 2
+
+
+def test_batch_keeps_reordered_ids_and_unambiguous_partial_results():
+    classifier = _load_module()
+    items = [_work_item("other/first"), _work_item("other/second")]
+    second = _classification_payload("documents", id="1")
+    first = _classification_payload("development", id="0")
+    rows = classifier.classify_batch(items, client=FakeClient([json.dumps([second, first])]))
+    assert [row["llm_category"] for row in rows] == ["development", "documents"]
+    assert [row["status"] for row in rows] == ["ok", "ok"]
+
+    partial = classifier.classify_batch(items, client=FakeClient([json.dumps([second])]))
+    assert [row["status"] for row in partial] == ["missing_result", "ok"]
+    assert [row["llm_category"] for row in partial] == ["", "documents"]

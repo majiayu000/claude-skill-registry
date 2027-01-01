@@ -73,6 +73,8 @@ def asset_redistribution_approved(skill: dict) -> bool:
 def select_bundled_file_entries(candidates: list[dict]) -> tuple[list[dict], bool]:
     """Apply bundle limits and report whether eligible files were omitted."""
     relative_paths = [entry["relative_path"] for entry in candidates]
+    if len(relative_paths) != len(set(relative_paths)):
+        raise BundledListingError(".", "duplicate bundled paths")
     if has_case_conflicting_paths(relative_paths):
         raise BundledListingError(".", "case-conflicting bundled paths")
     selected = []
@@ -375,9 +377,17 @@ async def collect_pinned_tree_entries(
         if not isinstance(payload, dict) or payload.get("truncated") is not False:
             raise BundledListingError(".", "truncated or malformed Git tree")
         entries = payload.get("tree")
-        if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
-            raise BundledListingError(".", "malformed Git tree entries")
-        tree_cache[cache_key] = entries
+    if not isinstance(entries, list) or any(not isinstance(entry, dict) for entry in entries):
+        raise BundledListingError(".", "malformed Git tree entries")
+    entry_paths = set()
+    for entry in entries:
+        entry_path = entry.get("path")
+        if not isinstance(entry_path, str) or not entry_path:
+            raise BundledListingError(".", "Git tree has a missing or invalid path")
+        if entry_path in entry_paths:
+            raise BundledListingError(entry_path, "duplicate Git tree path")
+        entry_paths.add(entry_path)
+    tree_cache[cache_key] = entries
 
     source_entry = next(
         (entry for entry in entries if entry.get("path") == resolved_skill_path),
@@ -411,7 +421,6 @@ async def collect_pinned_tree_entries(
         f"{source_dir}/{name}" if source_dir else name for name in LICENSE_FILENAMES
     }
     has_local_license = any(entry.get("path") in local_license_paths for entry in entries)
-    entry_paths = {entry.get("path") for entry in entries}
     candidates = []
     omitted_eligible_file = False
     for entry in entries:

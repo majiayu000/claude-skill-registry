@@ -19,6 +19,11 @@ def _unique_object(pairs):
     return result
 
 
+def exact_json_identity(value: Any) -> str:
+    """Canonical identity that does not conflate JSON booleans and numbers."""
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), allow_nan=False)
+
+
 def load_ledger(text: str) -> list[dict[str, Any]]:
     records = json.loads(text, object_pairs_hook=_unique_object)
     if not isinstance(records, list):
@@ -44,7 +49,7 @@ def load_ledger(text: str) -> list[dict[str, Any]]:
         ):
             raise ValueError("retirement entry requires name, repo and path")
         # Preserve separate decisions for successive versions of the same row.
-        identity = json.dumps(entry, sort_keys=True, separators=(",", ":"))
+        identity = exact_json_identity(entry)
         if identity in identities:
             raise ValueError("duplicate exact retirement row")
         identities.add(identity)
@@ -74,20 +79,24 @@ def validate_retirement(base_text: str, head_text: str, records: list[dict[str, 
     """Permit only exact, line-preserving removal of pre-authorized rows."""
     base = json.loads(base_text)
     head = json.loads(head_text)
-    base_rows, head_rows = base["skills"], head["skills"]
-    removed = [row for row in base_rows if row not in head_rows]
+    base_rows = [exact_json_identity(row) for row in base["skills"]]
+    head_rows = [exact_json_identity(row) for row in head["skills"]]
+    base_ids, head_ids = set(base_rows), set(head_rows)
+    removed = [row for row in base_rows if row not in head_ids]
+    removed_ids = set(removed)
     if not removed or len(base_rows) - len(head_rows) != len(removed):
         return ["retirement must only remove distinct existing catalog rows"]
     if any(base_rows.count(row) != 1 for row in removed):
         return ["retirement cannot remove ambiguous duplicate rows"]
-    if any(not any(record["entry"] == row for record in records) for row in removed):
+    authorized = {exact_json_identity(record["entry"]) for record in records}
+    if not removed_ids <= authorized:
         return [
             "catalog removal requires exact-row retirement authorization already on the base branch"
         ]
-    expected_rows = [row for row in base_rows if row not in removed]
-    if head_rows != expected_rows or {k: v for k, v in base.items() if k != "skills"} != {
-        k: v for k, v in head.items() if k != "skills"
-    }:
+    expected_rows = [row for row in base_rows if row not in removed_ids]
+    base_metadata = exact_json_identity({k: v for k, v in base.items() if k != "skills"})
+    head_metadata = exact_json_identity({k: v for k, v in head.items() if k != "skills"})
+    if head_rows != expected_rows or base_metadata != head_metadata:
         return ["retirement must preserve all remaining rows, their order and catalog metadata"]
     lines = base_text.splitlines(keepends=True)
     kept = []
@@ -98,8 +107,9 @@ def validate_retirement(base_text: str, head_text: str, records: list[dict[str, 
             row = json.loads(line.strip().removesuffix(","))
         except json.JSONDecodeError:
             row = None
-        if isinstance(row, dict) and row in base_rows:
-            if row in removed:
+        row_id = exact_json_identity(row) if isinstance(row, dict) else None
+        if row_id in base_ids:
+            if row_id in removed_ids:
                 removed_count += 1
                 continue
             last_row_index = len(kept)

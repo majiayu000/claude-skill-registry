@@ -19,21 +19,9 @@ async function evaluate(repo, snapshot, {query,requirements,snapshot: provenance
   const installed=fs.readFileSync(path.join(repo,'docs/index.html'),'utf8');
   if (!installed.includes('fuse.js@7.0.0/dist/fuse.min.js')) throw Error('Site Fuse version changed');
   if (expected.fuse!=='e3621b53cb77b4ec306dec41ed95511e6dd80d17fae5a04f3e346d214b9f8f92') throw Error('Unexpected Fuse dependency digest');
-  const fuseFile='fuse.min.js';checked(fuseFile,expected.fuse);
   if(manifest.v!==rawLite.version||manifest.total_count!==rawLite.total_count) throw Error('Scope snapshots disagree');
   if(manifest.shards.length!==manifest.shard_count) throw Error('Shard counts disagree');
   const rawFull=[], paths=new Set();
-  for (const item of manifest.shards) {
-    const file=item.path;
-    if (paths.has(file)||!/^search-shards\/part-\d+\.json$/.test(file)) throw Error('Invalid shard path');
-    paths.add(file);
-    const bytes=checked(file,item.sha256);
-    if(bytes.length!==item.bytes) throw Error('Shard bytes differ');
-    const rows=JSON.parse(bytes).s;
-    if(rows.length!==item.count) throw Error('Shard rows differ');
-    for (const row of rows) rawFull.push(row);
-  }
-  if (rawFull.length!==manifest.total_count) throw Error('Full snapshot row count mismatch');
   const key=r=>{
     const [owner,name,...folder]=r.i.split('/');
     if(!owner||!name||!r.b||r.missingInstall) return '';
@@ -48,10 +36,23 @@ async function evaluate(repo, snapshot, {query,requirements,snapshot: provenance
   const nodes=new Map();
   function dom(){return {textContent:'',innerHTML:'',value:'',dataset:{},classList:{add(){},remove(){},contains(){return false;},toggle(){}},addEventListener(){},setAttribute(){},removeAttribute(){},appendChild(){},querySelector:dom,insertAdjacentHTML(){}};}
   const node=id=>nodes.get(id)||nodes.set(id,dom()).get(id);
-  const ctx=vm.createContext({rawFull,rawLite, taxonomy, version:manifest.v,total:manifest.total_count,query,Fuse:require(path.join(snapshot,fuseFile)),
+  const ctx=vm.createContext({rawFull,rawLite, taxonomy, version:manifest.v,total:manifest.total_count,query,
     document:{getElementById:node,querySelector:dom,querySelectorAll:()=>[],addEventListener(){},createElement:dom,documentElement:dom()},window:{},
     localStorage:{getItem:()=>null},performance:{now:()=>0},setTimeout,clearTimeout,fetch:()=>{throw Error('Offline evaluation must not fetch');}});
   for (const n of ['skill-source.js','app-render.js','artifact-api.js','search-results.js']) vm.runInContext(script(n),ctx);
+  for (const [index,item] of manifest.shards.entries()) {
+    const file=item.path;
+    if (paths.has(file)||!/^search-shards\/part-\d+\.json$/.test(file)) throw Error('Invalid shard path');
+    paths.add(file);
+    const bytes=checked(file,item.sha256);
+    if(bytes.length!==item.bytes) throw Error('Shard bytes differ');
+    const payload=JSON.parse(bytes);
+    ctx.validateSearchShardPayload(payload,item,index,manifest);
+    for (const row of payload.s) rawFull.push(row);
+  }
+  if (rawFull.length!==manifest.total_count) throw Error('Full snapshot row count mismatch');
+  const fuseFile='fuse.min.js';checked(fuseFile,expected.fuse);
+  ctx.Fuse=require(path.join(snapshot,fuseFile));
   const app=script('app.js');
   const init=/\ninit\(\);\s*$/;
   if(!init.test(app)) throw Error('Unexpected Registry bootstrap');

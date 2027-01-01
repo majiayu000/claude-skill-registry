@@ -50,6 +50,16 @@ class DirectoryCaseConflictTests(unittest.TestCase):
         self.add_dirs("docs/tool", "docs/Tool")
         self.assertEqual(find_case_conflicts(self.root), {"docs/tool": ["docs/Tool", "docs/tool"]})
 
+    def test_unicode_category_collision_matches_strict_archive_preflight(self):
+        self.require_case_sensitive_tree()
+        self.add_dirs("Straße/one", "STRASSE/two")
+        self.assertEqual(find_case_conflicts(self.root), {"strasse": ["STRASSE", "Straße"]})
+
+    def test_unicode_skill_collision_preserves_paths_and_category_scope(self):
+        self.require_case_sensitive_tree()
+        self.add_dirs("data/ος", "data/οσ", "docs/ος")
+        self.assertEqual(find_case_conflicts(self.root), {"data/οσ": ["data/ος", "data/οσ"]})
+
     def test_distinct_categories_with_shared_child_names_stay_clean(self):
         self.add_dirs("docs/tool", "data/tool", ".hidden/Tool", ".hidden/tool")
         self.assertEqual(find_case_conflicts(self.root), {})

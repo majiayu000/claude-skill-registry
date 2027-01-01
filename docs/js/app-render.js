@@ -1087,7 +1087,7 @@ function renderComments(comments, posted = false) {
         return;
     }
 
-    if (comments.length === 0 && communityView.commentCount > 0) {
+    if (comments.length === 0 && communityView.commentCount !== 0) {
         commentsList.innerHTML = '<div class="no-comments" role="status">No comments returned. Reopen this skill to refresh.</div>';
         return;
     }

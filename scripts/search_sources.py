@@ -421,28 +421,52 @@ def resolve_registry_artifact(base_dir: Path, artifact_ref: str) -> Path:
     return (base_dir / artifact_path).resolve()
 
 
+def _require_matching_count(payload: dict, field: str, observed: int, source: Path) -> None:
+    # Older registry manifests may omit some counts. Any declared count, however,
+    # must match the rows actually available to the fallback reader.
+    if field in payload:
+        count = payload[field]
+        if type(count) is not int or count != observed:
+            raise ValueError(f"Registry {field} count mismatch in {source}: {count!r} != {observed}")
+
+
 def load_registry_manifest_shards(registry_path: Path, registry: Dict) -> List[Dict]:
     """Load full registry skills from a compatibility registry manifest pointer."""
     manifest_ref = registry.get("manifest")
     if not isinstance(manifest_ref, str) or not manifest_ref.strip():
+        if registry.get("deprecated_full_payload") is True:
+            raise ValueError(f"Registry compatibility pointer is missing a manifest: {registry_path}")
         return []
 
     manifest_path = resolve_registry_artifact(registry_path.parent, manifest_ref)
     with open(manifest_path, "r", encoding="utf-8") as f:
         manifest = json.load(f)
+    if not isinstance(manifest, dict) or not isinstance(manifest.get("shards"), list):
+        raise ValueError(f"Registry manifest is missing a shards array: {manifest_path}")
 
+    shards = manifest["shards"]
+    _require_matching_count(manifest, "shard_count", len(shards), manifest_path)
+    seen_paths = set()
     skills: List[Dict] = []
-    for shard in manifest.get("shards", []):
+    for shard in shards:
         shard_ref = shard.get("path") if isinstance(shard, dict) else None
         if not isinstance(shard_ref, str) or not shard_ref.strip():
             raise ValueError(f"Invalid registry shard reference in {manifest_path}: {shard!r}")
-        shard_path = resolve_registry_artifact(manifest_path.parent, shard_ref)
+        shard_path = resolve_registry_artifact(manifest_path.parent, shard_ref).resolve()
+        if shard_path in seen_paths:
+            raise ValueError(f"Duplicate registry shard path in {manifest_path}: {shard_ref}")
+        seen_paths.add(shard_path)
         with open(shard_path, "r", encoding="utf-8") as f:
             shard_payload = json.load(f)
-        shard_skills = shard_payload.get("skills")
-        if not isinstance(shard_skills, list):
-            raise ValueError(f"Registry shard is missing skills array: {shard_path}")
+        shard_skills = shard_payload.get("skills") if isinstance(shard_payload, dict) else None
+        if not isinstance(shard_skills, list) or any(not isinstance(row, dict) for row in shard_skills):
+            raise ValueError(f"Registry shard is missing skills array of objects: {shard_path}")
+        _require_matching_count(shard, "count", len(shard_skills), shard_path)
+        _require_matching_count(shard_payload, "count", len(shard_skills), shard_path)
         skills.extend(shard_skills)
+    _require_matching_count(manifest, "total_count", len(skills), manifest_path)
+    _require_matching_count(registry, "total_count", len(skills), registry_path)
+    _require_matching_count(registry, "registry_skill_count_dedup", len(skills), registry_path)
     return skills
 
 

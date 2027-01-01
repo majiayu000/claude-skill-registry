@@ -15,7 +15,8 @@ PATH_RE = re.compile(r"skills/[^/]+/(?:[^/]+/)*SKILL\.md")
 def load_paths(paths_file: Path, output_root: Path) -> list[str]:
     """Validate the complete input before creating any files."""
     paths = paths_file.read_text(encoding="utf-8").splitlines()
-    seen: set[str] = set()
+    # The generator always writes the README, even though it is not in the manifest.
+    seen: set[str] = {"skills/readme.md"}
     directory_spellings: dict[str, str] = {}
     skills_root = output_root.resolve() / "skills"
     for number, path in enumerate(paths, 1):
@@ -40,6 +41,9 @@ def load_paths(paths_file: Path, output_root: Path) -> list[str]:
                 )
         if not (output_root / path).resolve().is_relative_to(skills_root):
             raise ValueError(f"Legacy target escapes output skills directory: {path!r}")
+    for key, prefix in directory_spellings.items():
+        if key in seen:
+            raise ValueError(f"Legacy output file is also required as a directory: {prefix!r}")
     if not (skills_root / "README.md").resolve().is_relative_to(skills_root):
         raise ValueError("README target escapes output skills directory")
     return paths

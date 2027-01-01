@@ -131,24 +131,38 @@ def code_blocks(text: str) -> dict[str, str]:
 
 
 def permission_tokens(meta: Any, prefix: str = "") -> set[str]:
-    def flatten(value: Any, path: str) -> set[str]:
-        if value is None or value is False:
+    def flatten(value: Any, path: str, ancestors: set[int]) -> set[str]:
+        if value is None or value is False or id(value) in ancestors:
             return set()
         if isinstance(value, dict):
-            return set().union(*(flatten(item, f"{path}/{key}") for key, item in value.items()))
+            active = ancestors | {id(value)}
+            return set().union(*(flatten(item, f"{path}/{key}", active) for key, item in value.items()))
         if isinstance(value, list):
-            return set().union(*(flatten(item, path) for item in value))
+            active = ancestors | {id(value)}
+            return set().union(*(flatten(item, path, active) for item in value))
         return {path + ":" + token for token in re.findall(r"[^\s,]+", str(value))}
 
-    tokens = set()
-    if isinstance(meta, dict):
-        for key, value in meta.items():
-            path = f"{prefix}/{key}"
-            if str(key).lower().replace("_", "-") in PERMISSION_KEYS:
-                tokens |= flatten(value, path)
-            elif isinstance(value, dict):
-                tokens |= permission_tokens(value, path)
-    return tokens
+    def walk(value: Any, path: str, ancestors: set[int]) -> set[str]:
+        # YAML aliases may be recursive. Stop only at ancestor references:
+        # aliases reused under different mapping paths remain distinct.
+        if not isinstance(value, (dict, list)) or id(value) in ancestors:
+            return set()
+        active = ancestors | {id(value)}
+        tokens = set()
+        if isinstance(value, dict):
+            for key, item in value.items():
+                item_path = f"{path}/{key}"
+                if str(key).lower().replace("_", "-") in PERMISSION_KEYS:
+                    tokens |= flatten(item, item_path, active)
+                else:
+                    tokens |= walk(item, item_path, active)
+        elif isinstance(value, list):
+            # As in flatten(), list order is not a mapping-path component.
+            for item in value:
+                tokens |= walk(item, path, active)
+        return tokens
+
+    return walk(meta, prefix, set())
 
 
 def classify(old: bytes, new: bytes) -> dict[str, Any]:

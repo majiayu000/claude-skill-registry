@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import importlib
 import json
+import shlex
 import sys
+from collections import Counter
 from pathlib import Path
 
 
@@ -110,3 +112,37 @@ def test_excludes_previous_input_paths_before_offset(tmp_path):
     assert manifest["summary"]["excluded_live_match_count"] == 1
     assert manifest["summary"]["eligible_matching_category_skill_count"] == 2
     assert manifest["summary"]["selected_input_count"] == 1
+
+
+def test_manifest_commands_preserve_each_path_argument(tmp_path):
+    builder = _load_module()
+    skills = tmp_path / "skill archive"
+    output = tmp_path / "reviewer's batch"
+    manifest = builder.build_manifest(
+        batch_id="review", skills_dir=skills, output_dir=output,
+        input_jsonl=output / "input.jsonl", from_categories={"data", "other"},
+        limit=None, offset=0, content_chars=120, exclude_input_jsonl=[],
+        excluded_input_path_count=0, excluded_live_match_count=0, eligible_matching_count=0,
+        selected=[], matching_total_count=0, archive_counts=Counter(),
+    )
+    artifacts = manifest["artifacts"]
+    expected = [
+        {"--workset-jsonl": artifacts["input_jsonl"],
+         "--classification-output": artifacts["classification_jsonl"],
+         "--output": artifacts["classification_report"], "--checkpoint-jsonl": artifacts["checkpoint_jsonl"]},
+        {"--workset-jsonl": artifacts["input_jsonl"], "--classification-jsonl": artifacts["classification_jsonl"],
+         "--output": artifacts["sample_audit"]},
+        {"--skills-dir": str(skills), "--classification-jsonl": artifacts["classification_jsonl"],
+         "--output": artifacts["apply_plan"]},
+        {"--skills-dir": str(skills), "--classification-jsonl": artifacts["classification_jsonl"],
+         "--output": artifacts["residual_report"]},
+        {"--skills-dir": str(skills), "--classification-jsonl": artifacts["classification_jsonl"],
+         "--output": artifacts["residual_worksets_report"], "--workset-output-dir": artifacts["residual_worksets_dir"]},
+    ]
+    assert len(manifest["commands"]) == len(expected)
+    for command, paths in zip(manifest["commands"], expected, strict=True):
+        argv = shlex.split(command)
+        for flag, value in paths.items():
+            assert argv[argv.index(flag) + 1] == value
+        if "--skills-dir" in paths:
+            assert [argv[i + 1] for i, arg in enumerate(argv) if arg == "--from-category"] == ["data", "other"]

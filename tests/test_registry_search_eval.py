@@ -82,3 +82,46 @@ assert.rejects(evaluate(process.cwd(),dir,{query:'demo',requirements:[]},{full:'
   .finally(()=>fs.rmSync(dir,{recursive:true,force:true}))
   .catch(error=>{console.error(error);process.exitCode=1;});
 """)
+
+
+def test_probe_checks_shard_identity_even_when_hashes_match():
+    run_node("""
+const assert = require('node:assert/strict');
+const fs = require('node:fs'), path = require('node:path');
+const {evaluate, hash} = require('./scripts/registry_search_eval/evaluate.cjs');
+const snapshot = path.resolve('synthetic-probe-snapshot');
+const versions = {core:'1'.repeat(40), data:'2'.repeat(40), mirror:'3'.repeat(40)};
+const shard = 'search-shards/part-000.json';
+const valid = {schema_version:1,v:'v1',part:0,part_count:1,count:1,s:[{i:'demo/demo',b:'main'}]};
+const read = fs.readFileSync;
+async function probe(changes) {
+  const bytes = payload => Buffer.from(JSON.stringify(payload));
+  const part = bytes({...valid,...changes});
+  const item = {path:shard,count:1,bytes:part.length,sha256:hash(part)};
+  const files = new Map([
+    [shard,part],
+    ['search-index-manifest.json',bytes({v:'v1',total_count:1,shard_count:1,shards:[item]})],
+    ['search-index-lite.json',bytes({version:'v1',total_count:1})],
+    ['category-taxonomy.json',bytes({})],
+    ['merge-source.json',bytes({core_sha:versions.core,data_sha:versions.data})]
+  ]);
+  const expected = {full:hash(files.get('search-index-manifest.json')),
+    lite:hash(files.get('search-index-lite.json')),taxonomy:hash(files.get('category-taxonomy.json')),
+    provenance:hash(files.get('merge-source.json')),
+    fuse:'e3621b53cb77b4ec306dec41ed95511e6dd80d17fae5a04f3e346d214b9f8f92'};
+  fs.readFileSync = function(file,...rest) {
+    const relative = path.relative(snapshot,file).split(path.sep).join('/');
+    if (files.has(relative)) return files.get(relative);
+    if (relative === 'fuse.min.js') throw Error('Reached ranking dependency');
+    return read.call(this,file,...rest);
+  };
+  try { await evaluate(process.cwd(),snapshot,{query:'demo',requirements:[],snapshot:versions},expected); }
+  finally { fs.readFileSync = read; }
+}
+(async()=>{
+  for (const changes of [{v:'stale'},{part:1},{part_count:2},{count:2},{schema_version:2}]) {
+    await assert.rejects(probe(changes),/Search shard (identity.*count mismatch|schema_version must be 1)/);
+  }
+  await assert.rejects(probe({}),/Reached ranking dependency/);
+})().catch(e=>{console.error(e);process.exitCode=1;});
+""")

@@ -590,3 +590,20 @@ def test_no_files_in_sources_dir_is_warning(vs, sources, capsys):
     err = capsys.readouterr().err
     assert rc == 0
     assert "no source files matched" in err
+
+
+def test_regular_file_cannot_stand_in_for_sources_dir(vs, capsys):
+    rc = vs.main(["--sources-dir", sys.executable])
+    assert rc == 2
+    assert "not a sources directory" in capsys.readouterr().err
+
+
+def test_unreadable_inventory_is_not_an_empty_source_directory(vs, sources, capsys):
+    from unittest.mock import patch
+
+    # pathlib uses listdir or scandir depending on the Python version.
+    denied = PermissionError("source listing denied")
+    with patch("os.scandir", side_effect=denied), patch("os.listdir", side_effect=denied):
+        rc = vs.main(["--sources-dir", str(sources), "--strict"])
+    assert rc == 2
+    assert "cannot enumerate sources directory" in capsys.readouterr().err

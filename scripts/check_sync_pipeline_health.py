@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 
 from security_scope import SecurityScopeError, discover_scan_targets
@@ -42,6 +44,25 @@ def _validate_step(step_name: str, outcome: str) -> list[str]:
     if normalized not in ALLOWED_OUTCOMES:
         return [f"{step_name} step returned unknown outcome={normalized or '<empty>'}"]
     return []
+
+
+def _nonempty_text(value: object) -> bool:
+    return isinstance(value, str) and bool(value.strip())
+
+
+def _sha256(value: object) -> bool:
+    return isinstance(value, str) and re.fullmatch(r"[0-9a-f]{64}", value) is not None
+
+
+def _scan_timestamp(value: object) -> bool:
+    if not isinstance(value, str) or not value:
+        return False
+    try:
+        normalized = value[:-1] + "+00:00" if value.endswith("Z") else value
+        parsed = datetime.fromisoformat(normalized)
+        return parsed.utcoffset() is not None
+    except (ValueError, OverflowError):
+        return False
 
 
 def _validate_security_report(
@@ -99,8 +120,10 @@ def _validate_security_report(
             return [
                 "security decision is missing keys for " f"{path}: {', '.join(missing_decision)}"
             ]
+        if not _sha256(decision["id"]) or not _nonempty_text(decision["reason"]):
+            return [f"security decision has invalid id or reason for {path}"]
         status = decision.get("status")
-        if status not in {"passed", "failed"}:
+        if not isinstance(status, str) or status not in {"passed", "failed"}:
             return [f"security decision has invalid status for {path}: {status!r}"]
         safe = skill_result.get("safe")
         if not isinstance(safe, bool):
@@ -118,6 +141,12 @@ def _validate_security_report(
                 "security decision scanner evidence is missing keys for "
                 f"{path}: {', '.join(missing_scanner)}"
             ]
+        if not (
+            _nonempty_text(scanner["name"])
+            and _nonempty_text(scanner["version"])
+            and _sha256(scanner["ruleset_sha256"])
+        ):
+            return [f"security decision scanner evidence has invalid values for {path}"]
         provenance = decision.get("provenance")
         if not isinstance(provenance, dict):
             return [f"security decision provenance is invalid for {path}"]
@@ -127,6 +156,11 @@ def _validate_security_report(
                 "security decision provenance is missing keys for "
                 f"{path}: {', '.join(missing_provenance)}"
             ]
+        if not (
+            _sha256(provenance["content_sha256"])
+            and _scan_timestamp(provenance["scanned_at"])
+        ):
+            return [f"security decision provenance has invalid values for {path}"]
 
     if (total, passed, failed) != (len(skills), counted_passed, counted_failed):
         return ["security report aggregate counts do not match skill decisions"]

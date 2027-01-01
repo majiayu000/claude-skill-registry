@@ -9,7 +9,7 @@ import logging
 import re
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlparse
+from urllib.parse import quote, urlparse
 
 import yaml
 from category_taxonomy import category_keywords, resolve_category
@@ -227,7 +227,8 @@ def build_source_url(repo: str = "", path: str = "", branch: str = "main") -> st
     # path may be a folder or a direct markdown file path
     if not path.lower().endswith(".md"):
         path = f"{path}/SKILL.md"
-    return f"https://github.com/{repo}/blob/{branch}/{path}"
+    # A Git path/ref is not a URL path: literal "#" and "%" must survive decoding.
+    return f"https://github.com/{repo}/blob/{quote(branch, safe='')}/{quote(path, safe='/')}"
 
 
 def infer_author(repo: str = "", fallback: str = "") -> str:

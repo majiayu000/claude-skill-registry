@@ -57,7 +57,9 @@ def iter_canonical_archive_paths(root: str | Path, *, strict_registry: bool = Fa
                     f"{previous_path}, {relative_path}"
                 )
             seen_skill_paths[path_key] = relative_path
-        skill_variants = [name for name in filenames if name.casefold() == "skill.md"]
+        skill_variants = [
+            name for name in [*filenames, *dirnames] if name.casefold() == "skill.md"
+        ]
         if len(skill_variants) > 1:
             rendered = ", ".join(sorted(skill_variants))
             raise ValueError(
@@ -68,7 +70,7 @@ def iter_canonical_archive_paths(root: str | Path, *, strict_registry: bool = Fa
             raise ValueError(
                 f"canonical SKILL.md has invalid casing: {relative / skill_variants[0]}"
             )
-        if "SKILL.md" not in filenames:
+        if not skill_variants:
             continue
         skill_path = Path(dirpath, "SKILL.md")
         if skill_path.is_symlink() or not skill_path.is_file():

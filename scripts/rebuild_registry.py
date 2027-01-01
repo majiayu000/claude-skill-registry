@@ -103,6 +103,18 @@ def skill_install_key(skill: dict) -> str:
     return f"local/{category}/{name}"
 
 
+def deduplicate_registry_skills(skills: list[dict]) -> list[dict]:
+    """Keep the first record for each published install and branch identity."""
+    seen = set()
+    unique = []
+    for skill in skills:
+        key = (skill_install_key(skill), skill.get("branch") or "main")
+        if key not in seen:
+            seen.add(key)
+            unique.append(skill)
+    return unique
+
+
 def registry_shard_id(skill: dict) -> str:
     """Return the two-character shard id for a skill."""
     branch = skill.get("branch", "main") or "main"
@@ -511,30 +523,8 @@ if __name__ == "__main__":
         print(f"Found {len(skills)} skills")
         print()
 
-        # Remove duplicates by repo:path (more accurate than name-only)
-        # This prevents losing skills with same name but different sources
-        seen = set()
-        unique_skills = []
-        duplicates_removed = 0
-
-        for s in skills:
-            # Use repo:path as unique key (most accurate)
-            repo = s.get("repo", "")
-            path = s.get("path", "")
-
-            if repo and path:
-                key = f"{repo}:{path}"
-            elif repo:
-                key = repo
-            else:
-                # Fallback to category:name for local skills without repo
-                key = f"{s.get('category', 'other')}:{s['name']}"
-
-            if key not in seen:
-                seen.add(key)
-                unique_skills.append(s)
-            else:
-                duplicates_removed += 1
+        unique_skills = deduplicate_registry_skills(skills)
+        duplicates_removed = len(skills) - len(unique_skills)
 
         print(f"Duplicates removed: {duplicates_removed}")
         print(f"Unique skills: {len(unique_skills)}")

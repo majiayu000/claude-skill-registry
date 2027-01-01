@@ -352,6 +352,25 @@ def test_failed_rebuild_preserves_guides_navigation_and_archive(tmp_path, monkey
     assert _snapshot(tmp_path) == before
 
 
+@pytest.mark.parametrize("layout", ["two-starts", "two-ends", "two-blocks"])
+def test_ambiguous_featured_markers_preserve_published_outputs(tmp_path, layout):
+    docs, archive = _published_site(tmp_path)
+    homepage = docs / "index.html"
+    start = "<!-- static-featured:start -->"
+    end = "<!-- static-featured:end -->"
+    manual = "<section>Maintainer notes</section>"
+    blocks = {
+        "two-starts": f"{start}{manual}{start}old guides{end}",
+        "two-ends": f"{start}old guides{end}{manual}{end}",
+        "two-blocks": f"{start}old guides{end}{manual}{start}other guides{end}",
+    }
+    homepage.write_text(blocks[layout], encoding="utf-8")
+    before = _snapshot(tmp_path)
+    with pytest.raises(ValueError, match="static featured block"):
+        build_static_skill_pages([skill("new")], docs, archive)
+    assert _snapshot(tmp_path) == before
+
+
 def test_failed_restore_preserves_and_identifies_the_previous_guides(tmp_path, monkeypatch):
     docs, archive = _published_site(tmp_path)
     before = _snapshot(docs / "skills")

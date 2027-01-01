@@ -22,10 +22,13 @@ def _skill_install_key(skill: dict) -> str:
     return f"local/{category}/{name}"
 
 
-def _record_shard_id(skill: dict) -> str:
+def _record_key(skill: dict) -> str:
     branch = skill.get("branch", "main") or "main"
-    key = f"{_skill_install_key(skill)}|{branch}".encode()
-    return hashlib.sha256(key).hexdigest()[:2]
+    return f"{_skill_install_key(skill)}|{branch}"
+
+
+def _record_shard_id(skill: dict) -> str:
+    return hashlib.sha256(_record_key(skill).encode()).hexdigest()[:2]
 
 
 def registry_entry_errors(entry: dict, seen_ids: set[str]) -> tuple[str, ...]:
@@ -50,8 +53,18 @@ def registry_payload_errors(entry: dict, payload: dict) -> tuple[str, ...]:
         errors.add("registry_shard_identity_mismatch")
     skills = payload.get("skills")
     if isinstance(skills, list):
+        # Identical stable keys necessarily hash to the same shard; the
+        # record count must not be inflated by repeated install/branch rows.
+        seen_keys: set[str] = set()
         for skill in skills:
-            if not isinstance(skill, dict) or _record_shard_id(skill) != shard_id:
+            if not isinstance(skill, dict):
+                errors.add("registry_record_placement_mismatch")
+                continue
+            key = _record_key(skill)
+            if key in seen_keys:
+                errors.add("duplicate_registry_record_key")
+            seen_keys.add(key)
+            if _record_shard_id(skill) != shard_id:
                 errors.add("registry_record_placement_mismatch")
     return tuple(sorted(errors))
 

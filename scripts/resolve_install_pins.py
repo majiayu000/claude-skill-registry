@@ -180,9 +180,15 @@ def main() -> int:
     records = json.loads(args.catalog.read_text(encoding="utf-8")).get("skills")
     if not isinstance(records, list):
         raise ValueError(f"Catalog artifact has no valid skills list: {args.catalog}")
+    archive_paths = load_archive_paths(args.docs_dir)
+    for record in records:
+        # The page generator emits the same archive path in both artifacts.
+        # An older catalog without this field can still use the detail shard.
+        if "archive_path" in record and (record["archive_path"] or "") != archive_paths.get(record.get("id"), ""):
+            raise ValueError(f"Catalog/detail archive path mismatch for guide {record.get('id')!r}")
     existing = json.loads(args.pins.read_text(encoding="utf-8")).get("pins", {}) if args.pins.exists() else {}
     pins, stats = resolve_pins(
-        records, load_archive_paths(args.docs_dir), args.archive, existing,
+        records, archive_paths, args.archive, existing,
         GitHubClient(os.environ.get("GITHUB_TOKEN", "")),
         budget=args.budget, now=datetime.now(timezone.utc).replace(microsecond=0),
     )

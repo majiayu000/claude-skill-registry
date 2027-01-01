@@ -182,7 +182,7 @@ def _looks_like_target(metadata: object, skill_dir: Path) -> bool:
                 or metadata.get("bundled_files") or "bundled_file_blobs" in metadata):
             return True
     return any(
-        path.is_file() and path.name not in {"SKILL.md", "metadata.json"}
+        path.is_file() and path.relative_to(skill_dir).as_posix() not in {"SKILL.md", "metadata.json"}
         for path in skill_dir.rglob("*")
     )
 

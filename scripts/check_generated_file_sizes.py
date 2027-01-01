@@ -9,6 +9,8 @@ pipeline stops with a clear diagnosis instead of failing during git push.
 from __future__ import annotations
 
 import argparse
+import os
+import stat
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -58,17 +60,30 @@ def is_ignored(path: Path) -> bool:
 
 
 def iter_files(path: Path, root: Path) -> list[Path]:
-    if not path.exists():
+    try:
+        mode = path.stat().st_mode
+    except FileNotFoundError:
+        return []  # A future shard directory need not exist yet.
+    if is_ignored(path.relative_to(root)):
         return []
-    if path.is_file():
-        return [] if is_ignored(path.relative_to(root)) else [path]
+    if stat.S_ISREG(mode):
+        return [path]
+    if not stat.S_ISDIR(mode):
+        return []
 
     files: list[Path] = []
-    for child in path.rglob("*"):
-        if is_ignored(child.relative_to(root)):
-            continue
-        if child.is_file():
-            files.append(child)
+    pending = [path]
+    while pending:
+        directory = pending.pop()
+        with os.scandir(directory) as entries:
+            for entry in entries:
+                if entry.name in IGNORED_DIR_NAMES:
+                    continue
+                child = directory / entry.name
+                if entry.is_dir(follow_symlinks=False):
+                    pending.append(child)
+                elif entry.is_file():
+                    files.append(child)
     return files
 
 
@@ -161,12 +176,16 @@ def main() -> int:
         print(f"Generated artifact root is not a directory: {root}", file=sys.stderr)
         return 2
     includes = args.include if args.include is not None else list(DEFAULT_INCLUDES)
-    result = scan_generated_files(
-        root=root,
-        includes=includes,
-        warn_bytes=mib_to_bytes(args.warn_mib),
-        fail_bytes=mib_to_bytes(args.fail_mib),
-    )
+    try:
+        result = scan_generated_files(
+            root=root,
+            includes=includes,
+            warn_bytes=mib_to_bytes(args.warn_mib),
+            fail_bytes=mib_to_bytes(args.fail_mib),
+        )
+    except OSError as exc:
+        print(f"Cannot complete generated artifact size check: {exc}", file=sys.stderr)
+        return 2
     print_report(result, args.limit)
     return 1 if result.failures else 0
 

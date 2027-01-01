@@ -24,14 +24,14 @@ def find_case_conflicts(skills_dir: Path) -> dict:
         if not category_dir.is_dir() or category_dir.name.startswith('.'):
             continue
 
-        category_key = category_dir.name.lower()
+        category_key = category_dir.name.casefold()
         conflicts[category_key].append(category_dir.name)
         for skill_dir in category_dir.iterdir():
             if not skill_dir.is_dir():
                 continue
 
-            # Group by lowercase name
-            key = f"{category_key}/{skill_dir.name.lower()}"
+            # Match the case folding used by strict archive preflight.
+            key = f"{category_key}/{skill_dir.name.casefold()}"
             conflicts[key].append(skill_dir.relative_to(skills_dir).as_posix())
 
     # Filter to only actual conflicts (more than one with same lowercase name)

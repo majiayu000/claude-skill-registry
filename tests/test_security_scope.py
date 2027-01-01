@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -16,6 +17,7 @@ from resolve_security_scope import _git_paths  # noqa: E402
 from resolve_security_scope import main as resolve_scope_main  # noqa: E402
 from security_scope import (  # noqa: E402
     SecurityScopeError,
+    discover_scan_targets,
     resolve_scan_file_list,
     resolve_scan_paths,
 )
@@ -233,3 +235,78 @@ def test_incremental_scope_after_license_withholding(monkeypatch, tmp_path, caps
     assert output.read_bytes() == b""
     assert capsys.readouterr().out == "0\n"
     assert sorted(p.name for p in archive.iterdir()) == ["metadata.json"]
+
+
+@pytest.mark.parametrize("blocked_at", ["root", "before", "after"])
+def test_full_scope_never_silently_skips_unreadable_directories(tmp_path, monkeypatch, blocked_at):
+    skills = _skill_tree(tmp_path)
+    blocked = skills if blocked_at == "root" else skills / (
+        "a-blocked" if blocked_at == "before" else "z-blocked"
+    )
+    if blocked != skills:
+        (blocked / "hidden").mkdir(parents=True)
+        (blocked / "hidden/SKILL.md").write_text("Fixture", encoding="utf-8")
+    original_scandir = os.scandir
+
+    def scandir(path):
+        if Path(path) == blocked:
+            raise PermissionError(13, "fixture unreadable directory", str(blocked))
+        return original_scandir(path)
+
+    monkeypatch.setattr(os, "scandir", scandir)
+    with pytest.raises(SecurityScopeError, match="cannot enumerate security scope"):
+        discover_scan_targets(skills)
+
+
+def test_full_scope_distinguishes_missing_root_from_empty_root(tmp_path):
+    missing = tmp_path / "missing"
+    empty = tmp_path / "empty"
+    empty.mkdir()
+    with pytest.raises(SecurityScopeError, match="cannot enumerate security scope"):
+        discover_scan_targets(missing)
+    assert discover_scan_targets(empty) == []
+
+
+def test_full_scope_keeps_only_owning_skill_for_declared_nested_guide(tmp_path):
+    skills = _skill_tree(tmp_path)
+    skill = skills / "development/demo"
+    (skill / "references/SKILL.md").write_text("Fixture", encoding="utf-8")
+    (skill / "metadata.json").write_text(
+        json.dumps({"bundled_files": ["references/SKILL.md"]}), encoding="utf-8"
+    )
+    assert discover_scan_targets(skills) == [skill / "SKILL.md"]
+
+
+def test_full_scope_cli_preserves_prior_targets_when_walk_fails(tmp_path, monkeypatch):
+    skills = _skill_tree(tmp_path)
+    blocked = skills / "z-blocked"
+    blocked.mkdir()
+    output = tmp_path / "targets.bin"
+    output.write_bytes(b"prior/SKILL.md\0")
+    original_scandir = os.scandir
+
+    def scandir(path):
+        if Path(path) == blocked:
+            raise PermissionError(13, "fixture unreadable directory", str(blocked))
+        return original_scandir(path)
+
+    monkeypatch.setattr(os, "scandir", scandir)
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "resolve_security_scope.py", "--skills-dir", str(skills),
+            "--mode", "full", "--output", str(output),
+        ],
+    )
+    with pytest.raises(SecurityScopeError, match="cannot enumerate security scope"):
+        resolve_scope_main()
+    assert output.read_bytes() == b"prior/SKILL.md\0"
+
+
+def test_full_scope_rejects_symlink_root(tmp_path):
+    skills = _skill_tree(tmp_path)
+    link = tmp_path / "linked"
+    link.symlink_to(skills, target_is_directory=True)
+    with pytest.raises(SecurityScopeError, match="symlink"):
+        discover_scan_targets(link)

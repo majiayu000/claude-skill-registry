@@ -155,6 +155,18 @@ def build_report(
                     )
                 )
 
+        for manifest_path in sorted(categories_dir.glob("*/manifest.json")):
+            pointer_path = categories_dir / f"{manifest_path.parent.name}.json"
+            if manifest_path.is_file() and not pointer_path.is_file():
+                issues.append(
+                    ArtifactIssue(
+                        severity="error",
+                        code="category-pointer-missing",
+                        path=_relative(pointer_path, categories_dir.parent),
+                        message="category manifest has no compatibility pointer",
+                    )
+                )
+
         for part_path in sorted(categories_dir.glob("*/part-*.json")):
             part_count += 1
             part_size = part_path.stat().st_size

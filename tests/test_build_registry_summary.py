@@ -118,3 +118,25 @@ def test_cli_rejects_unnamed_plugins_without_replacing_summary(tmp_path):
         assert result.returncode != 0, f"counted invalid plugin: {bad_plugin!r}"
         assert "plugin at index 1 is missing a valid name" in result.stderr
         assert output.read_text(encoding="utf-8") == previous
+
+
+def test_concurrent_summary_writers_publish_their_own_data(tmp_path, monkeypatch):
+    output = tmp_path / "registry_summary.json"
+    first, second = {"total_count": 11}, {"total_count": 22}
+    original_replace = Path.replace
+    observed = []
+
+    def interleave(staged, target):
+        # Finish a second build after the first has staged, before it publishes.
+        if not observed:
+            observed.append("first staged")
+            build_registry_summary.write_summary(output, second)
+            observed.append(json.loads(output.read_text(encoding="utf-8")))
+        return original_replace(staged, target)
+
+    monkeypatch.setattr(Path, "replace", interleave)
+    build_registry_summary.write_summary(output, first)
+
+    assert observed == ["first staged", second]
+    assert json.loads(output.read_text(encoding="utf-8")) == first
+    assert list(tmp_path.iterdir()) == [output]

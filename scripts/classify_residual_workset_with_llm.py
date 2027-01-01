@@ -283,15 +283,20 @@ def build_messages(items: list[dict[str, Any]]) -> list[dict[str, str]]:
 
 
 def parse_batch_content(content: str) -> tuple[list[dict[str, Any]] | None, str]:
+    def object_rows(value: list[Any]) -> tuple[list[dict[str, Any]] | None, str]:
+        if any(not isinstance(item, dict) for item in value):
+            return None, "invalid_json"
+        return value, "ok"
+
     parsed, status = parse_json_content(content)
     if status == "ok" and isinstance(parsed, dict):
         for key in ("classifications", "items", "results"):
             value = parsed.get(key)
             if isinstance(value, list):
-                return [item for item in value if isinstance(item, dict)], "ok"
+                return object_rows(value)
         return None, "invalid_json"
     if status == "ok" and isinstance(parsed, list):
-        return [item for item in parsed if isinstance(item, dict)], "ok"
+        return object_rows(parsed)
     stripped = strip_json_fence(content)
     if stripped.startswith("["):
         try:
@@ -299,7 +304,7 @@ def parse_batch_content(content: str) -> tuple[list[dict[str, Any]] | None, str]
         except json.JSONDecodeError:
             return None, "invalid_json"
         if isinstance(value, list):
-            return [item for item in value if isinstance(item, dict)], "ok"
+            return object_rows(value)
     return None, status
 
 
@@ -403,25 +408,54 @@ def classify_batch(
             if retry_sleep_seconds > 0:
                 time.sleep(retry_sleep_seconds * (attempt + 1))
     parsed_items = parsed or []
-    payload_by_id = {str(payload.get("id")): payload for payload in parsed_items if "id" in payload}
-    payload_by_path = {
-        str(payload.get("path")): payload
-        for payload in parsed_items
-        if isinstance(payload.get("path"), str)
-    }
-    payload_by_position = (
-        {str(index): payload for index, payload in enumerate(parsed_items)}
-        if parse_status == "ok" and len(parsed_items) == len(batch)
-        else {}
-    )
+    targets = {str(item["_batch_id"]): item for item in batch}
+    payload_by_id: dict[str, dict[str, Any]] = {}
+    identity_error = ""
+    for position, payload in enumerate(parsed_items):
+        if "id" in payload:
+            target_id = str(payload["id"])
+            target = targets.get(target_id)
+            if target is None or ("path" in payload and payload["path"] != target.get("path")):
+                identity_error = "unknown or contradictory result identity"
+                break
+        elif "path" in payload:
+            matching_ids = [
+                target_id for target_id, item in targets.items()
+                if isinstance(payload["path"], str) and payload["path"]
+                and payload["path"] == item.get("path")
+            ]
+            if len(matching_ids) != 1:
+                identity_error = "result path does not identify exactly one candidate"
+                break
+            target_id = matching_ids[0]
+        elif parse_status == "ok" and len(parsed_items) == len(batch):
+            target_id = str(position)
+        else:
+            continue
+
+        # Never reuse a response or silently pick the last of duplicate
+        # explicit IDs/paths. Positional fallback must not collide either.
+        if target_id in payload_by_id:
+            identity_error = "multiple results identify the same candidate"
+            break
+        payload_by_id[target_id] = payload
+
+    if identity_error:
+        return [
+            build_result_entry(
+                item,
+                review_key=key,
+                model_payload=None,
+                parse_status="invalid_result_identity",
+                raw_error=identity_error,
+            )
+            for item, key in zip(batch, keys, strict=True)
+        ]
+
     entries: list[dict[str, Any]] = []
     for item, key in zip(batch, keys, strict=True):
-        payload = (
-            payload_by_id.get(str(item["_batch_id"]))
-            or payload_by_path.get(str(item.get("path", "")))
-            or payload_by_position.get(str(item["_batch_id"]))
-        )
-        status = parse_status if payload is not None else "missing_result"
+        payload = payload_by_id.get(str(item["_batch_id"]))
+        status = parse_status if payload is not None or parse_status != "ok" else "missing_result"
         entries.append(
             build_result_entry(
                 item,

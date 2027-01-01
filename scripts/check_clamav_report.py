@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fail a ClamAV report only on findings that are not reviewed exceptions."""
+"""Reject incomplete ClamAV reports or findings that are not reviewed exceptions."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ from pathlib import Path
 
 DEFAULT_EXCEPTIONS = "security/clamav-exceptions.json"
 FINDING_PATTERN = re.compile(r"^(?P<path>.+): (?P<signature>\S+) FOUND$")
+INFECTED_COUNT_PATTERN = re.compile(r"^Infected files:\s*([0-9]+)$")
 
 
 @dataclass(frozen=True)
@@ -27,6 +28,27 @@ def parse_findings(report_text: str) -> list[Finding]:
         if match:
             findings.append(Finding(match.group("path"), match.group("signature")))
     return findings
+
+
+def validate_finding_count(report_text: str, findings: list[Finding]) -> None:
+    summary_lines = [
+        line.strip() for line in report_text.splitlines()
+        if line.strip().startswith("Infected files:")
+    ]
+    if len(summary_lines) != 1:
+        raise ValueError("expected exactly one Infected files count in the scan summary")
+    match = INFECTED_COUNT_PATTERN.fullmatch(summary_lines[0])
+    if match is None:
+        raise ValueError("invalid Infected files count in the scan summary")
+
+    infected = int(match.group(1))
+    # Several signatures can identify the same file; the summary counts files.
+    found_paths = len({finding.path for finding in findings})
+    if infected != found_paths:
+        raise ValueError(
+            f"scan summary reports {infected} infected file(s), "
+            f"but parsed findings cover {found_paths}"
+        )
 
 
 def load_exceptions(path: Path) -> list[dict]:
@@ -94,7 +116,13 @@ def main() -> int:
         print(f"Unusable ClamAV exception list: {error}")
         return 1
 
-    findings = parse_findings(report_path.read_text(encoding="utf-8", errors="replace"))
+    report_text = report_path.read_text(encoding="utf-8", errors="replace")
+    findings = parse_findings(report_text)
+    try:
+        validate_finding_count(report_text, findings)
+    except ValueError as error:
+        print(f"Unusable ClamAV report: {error}")
+        return 1
     reviewed: list[tuple[Finding, dict]] = []
     unreviewed: list[Finding] = []
     for finding in findings:

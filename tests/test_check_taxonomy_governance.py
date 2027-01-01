@@ -154,3 +154,25 @@ categories:
     codes = {error["code"] for error in report["errors"]}
     assert "noncanonical-taxonomy-category" in codes
     assert "canonical-category-aliases" in codes
+
+
+def test_cli_requires_exact_publish_slugs():
+    governance = _load_module()
+    for target in ("", "---", "开发", "Development", "ai ml", " other "):
+        assert governance.main([f"--publish-category={target}"]) == 1, repr(target)
+    for target in ("other", "development", "ai-ml"):
+        assert governance.main([f"--publish-category={target}"]) == 0
+
+
+def test_publish_target_counts_describe_the_values_checked():
+    governance = _load_module()
+    taxonomy = _taxonomy_module().load_taxonomy()
+    targets = iter(["development", "", "---", "development"])
+    report = governance.build_report(taxonomy, publish_categories=targets)
+    assert report["publish_category_count"] == 3
+    assert [(e["category"], e["code"]) for e in report["errors"]] == [
+        ("", "unknown-publish-category"),
+        ("---", "unknown-publish-category"),
+    ]
+    assert governance.build_report(taxonomy, publish_categories=[])["publish_category_count"] == 0
+    assert governance.build_report(taxonomy)["publish_category_count"] is None

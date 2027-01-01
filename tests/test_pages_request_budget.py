@@ -414,6 +414,72 @@ responses.set('search-index-lite.json', {
   assert.strictEqual(fuseSize, 4);
   assert.strictEqual(rerunQuery, 'needle');
 
+  // Construct the first full-search batch, then fail the second. The
+  // already usable highlighted search must survive as one consistent state.
+  const lite = state.index;
+  const liteFuse = { name: 'highlighted index' };
+  const liteBatches = [];
+  state.fuse = liteFuse;
+  state.searchBatches = liteBatches;
+  state.fullIndex = null;
+  state.results = [{ item: lite.s[0] }];
+  state.currentQuery = 'needle';
+  state.currentView = 'search';
+  state.fullSearchPromise = null;
+  const pointer = responses.get('search-index.json');
+  pointer.total_count = pointer.t = 513;
+  searchManifest.total_count = 513;
+  searchManifest.shards[0].count = 512;
+  searchManifest.shards[1].count = 1;
+  firstPayload.count = 512;
+  firstPayload.s = Array.from({ length: 512 }, (_, i) => ({
+    n: 'Skill ' + i, i: 'fixture/skill-' + i, b: 'main'
+  }));
+  const lastPayload = responses.get('search-shards/part-001.json');
+  lastPayload.count = 1;
+  lastPayload.s = [{ n: 'Original tail', i: 'fixture/tail', b: 'main' }];
+  let failBatch = true;
+  let completedBatches = 0;
+  const retryRunner = new Function(
+    'state', 'elements', 'loadFullSearchIndex', 'Fuse', 'CONFIG',
+    'updateSearchScopeDisplay', 'search', 'hasActiveFilters', 'searchWithFiltersOnly', 'document',
+    `${extract(app, 'setEmptySearchMessage')}; ${extract(app, 'activateFullSearch')}; return activateFullSearch;`
+  )(
+    state, actionElements, loadFullSearchIndex,
+    class {
+      constructor(skills) {
+        if (failBatch && skills.length === 1) throw Error('simulated second batch failure');
+        this.skills = skills;
+        completedBatches++;
+      }
+    }, CONFIG,
+    () => {}, () => {}, () => false, async () => {},
+    { getElementById: () => null }
+  );
+  assert.strictEqual(await retryRunner(), false);
+  assert.strictEqual(completedBatches, 1, 'first full batch was built before failure');
+  assert(state.index === lite, 'failure must keep highlighted index metadata');
+  assert.strictEqual(state.fuse, liteFuse, 'failure must keep highlighted search engine');
+  assert.strictEqual(state.searchBatches, liteBatches);
+  assert.strictEqual(state.fullIndex, null);
+  assert.strictEqual(actionElements.searchAllBtn.disabled, false);
+  assert.match(actionElements.searchScope.textContent, /second batch failure/);
+
+  // A later retry must rebuild from a newly read complete catalog, not
+  // reuse the failed candidate.
+  failBatch = false;
+  lastPayload.s = [{ n: 'Corrected tail', i: 'fixture/tail', b: 'main' }];
+  const retryStart = requests.length;
+  assert.strictEqual(await retryRunner(), true);
+  assert.deepStrictEqual(requests.slice(retryStart), [
+    'search-index.json', 'search-index-manifest.json',
+    'search-shards/part-000.json', 'search-shards/part-001.json'
+  ]);
+  assert.strictEqual(state.index.s.at(-1).n, 'Corrected tail');
+  assert.strictEqual(state.fuse.skills.length, 512);
+  assert.strictEqual(state.searchBatches.length, 1);
+  assert.strictEqual(state.searchBatches[0].skills[0].n, 'Corrected tail');
+
   process.stdout.write(JSON.stringify({ requests, fullCount: full.s.length, fuseSize, rerunQuery }));
 })().catch(error => { console.error(error); process.exit(1); });
 """

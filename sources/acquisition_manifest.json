@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T12:07:44.630249Z",
-  "total_count": 1883,
+  "updated_at": "2027-01-01T07:26:02.913671Z",
+  "total_count": 1884,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11287,22 +11287,26 @@
       "repo": "whereisdw/claude-code-breaking-changes",
       "branch": "main",
       "relative_path": "skills/breaking-changes-check/SKILL.md",
-      "commit_sha": "0863b00d644efd34434a4f7bab8f9d0c5991a994",
       "updated_at": "2026-12-27T12:07:34.696892Z"
     },
     "shifteddevlabs/overdrive-lab-agents:skills/claude-code/overdrive-lab": {
       "repo": "shifteddevlabs/overdrive-lab-agents",
       "branch": "main",
       "relative_path": "skills/claude-code/overdrive-lab/SKILL.md",
-      "commit_sha": "88256b38f32d8054df507dbe0c9ea7e508958e6e",
       "updated_at": "2026-12-27T12:07:36.544497Z"
     },
     "ace-ai-org/drapub-skills:skills/drapub": {
       "repo": "ace-ai-org/drapub-skills",
       "branch": "main",
       "relative_path": "skills/drapub/SKILL.md",
-      "commit_sha": "8b947a555a6100d605b83e117ea8554e3f3c923a",
       "updated_at": "2026-12-27T12:07:36.809326Z"
+    },
+    "LocIn-AI/locin-cli:skills/locin-clipping": {
+      "repo": "LocIn-AI/locin-cli",
+      "branch": "main",
+      "relative_path": "skills/locin-clipping/SKILL.md",
+      "commit_sha": "c80a00e266914e531590a808eeeb373239117b32",
+      "updated_at": "2027-01-01T07:25:53.679205Z"
     }
   }
 }

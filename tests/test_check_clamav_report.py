@@ -213,3 +213,48 @@ def test_repository_exception_list_is_usable(tmp_path, monkeypatch):
     assert entries
     finding = module.Finding("skills/devops/web-xss-stored/SKILL.md", SIGNATURE)
     assert module.matching_exception(finding, entries) is not None
+
+
+@pytest.mark.parametrize(
+    "report_text",
+    [
+        "----------- SCAN SUMMARY -----------\nInfected files: 1\n",
+        "----------- SCAN SUMMARY -----------\n",
+        "----------- SCAN SUMMARY -----------\nInfected files: unknown\n",
+        "Infected files: 0\nInfected files: 0\n",
+        "skills/dev/demo/SKILL.md: Fixture.One FOUND\nInfected files: 0\n",
+        "skills/dev/demo/SKILL.md: Fixture.One FOUND\n"
+        "skills/dev/second/SKILL.md: Fixture.One FOUND\nInfected files: 1\n",
+    ],
+)
+def test_incomplete_report_never_passes_review(tmp_path, monkeypatch, capsys, report_text):
+    module = _load_module()
+    report = tmp_path / "clamav-report.txt"
+    report.write_text(report_text, encoding="utf-8")
+    exceptions = tmp_path / "clamav-exceptions.json"
+    _write_exceptions(
+        exceptions,
+        {"path": "skills/dev/*/SKILL.md", "signature": "Fixture.One", "reason": "fixture"},
+    )
+
+    assert _run(module, tmp_path, monkeypatch, report, exceptions) == 1
+    assert "Unusable ClamAV report" in capsys.readouterr().out
+
+
+def test_summary_counts_files_not_signatures(tmp_path, monkeypatch, capsys):
+    module = _load_module()
+    report = tmp_path / "clamav-report.txt"
+    report.write_text(
+        "skills/dev/demo/SKILL.md: Fixture.One FOUND\n"
+        "skills/dev/demo/SKILL.md: Fixture.Two FOUND\n"
+        "----------- SCAN SUMMARY -----------\nInfected files: 1\n",
+        encoding="utf-8",
+    )
+    exceptions = tmp_path / "clamav-exceptions.json"
+    _write_exceptions(
+        exceptions,
+        {"path": "skills/dev/demo/SKILL.md", "signature": "Fixture.One", "reason": "fixture"},
+        {"path": "skills/dev/demo/SKILL.md", "signature": "Fixture.Two", "reason": "fixture"},
+    )
+    assert _run(module, tmp_path, monkeypatch, report, exceptions) == 0
+    assert "2 total, 2 reviewed, 0 unreviewed" in capsys.readouterr().out

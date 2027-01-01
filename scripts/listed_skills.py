@@ -10,6 +10,7 @@ from urllib.parse import quote
 from portable_paths import is_safe_portable_relative_path
 from security_blocklist import blocked_metadata_source, load_security_blocklist
 from security_rules import INJECTION_PATTERNS
+from sync_pipeline_support import is_valid_git_source_ref
 from utils import is_registry_repo
 
 logger = logging.getLogger(__name__)
@@ -48,8 +49,12 @@ def load_listed_skills(sources_dir: Path) -> list[dict]:
         if report.issues:
             raise ValueError("; ".join(issue.format_line() for issue in report.issues))
         branch = entry.get("branch", "main")
-        if not isinstance(branch, str) or not branch.strip() or branch != branch.strip():
-            raise ValueError(f"{path}: skills[{index}].branch must be a nonempty string")
+        if (
+            not isinstance(branch, str)
+            or branch != branch.strip()
+            or not is_valid_git_source_ref(branch)
+        ):
+            raise ValueError(f"{path}: skills[{index}].branch must be a valid Git source ref")
         raw_path = entry.get("path", "")
         if raw_path not in {"", "."} and not is_safe_portable_relative_path(raw_path):
             raise ValueError(f"{path}: skills[{index}].path must be a portable relative path")

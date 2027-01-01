@@ -15,6 +15,12 @@ def _strip_trailing_whitespace(content: str) -> str:
     return TRAILING_HORIZONTAL_WHITESPACE_RE.sub("", content)
 
 
+def _join_header_body(header: str, body: str, *, preserve_body_trailing_whitespace: bool) -> str:
+    if preserve_body_trailing_whitespace:
+        return _strip_trailing_whitespace(header) + body
+    return _strip_trailing_whitespace(header + body)
+
+
 def _source_text(source: dict[str, Any], key: str) -> str:
     value = source.get(key)
     return value.strip() if isinstance(value, str) else ""
@@ -51,6 +57,7 @@ def normalize_skill_frontmatter(
     source: dict[str, Any],
     *,
     fallback_name: str = "",
+    preserve_body_trailing_whitespace: bool = False,
 ) -> str:
     """Repair absent/invalid frontmatter and bound an overlong description.
 
@@ -71,7 +78,10 @@ def normalize_skill_frontmatter(
         frontmatter["description"] = source_description
         rendered = yaml.safe_dump(frontmatter, sort_keys=False, allow_unicode=True).strip()
         # The splitter consumed the closing delimiter line, including its newline.
-        return _strip_trailing_whitespace(f"---\n{rendered}\n---\n{body}")
+        return _join_header_body(
+            f"---\n{rendered}\n---\n", body,
+            preserve_body_trailing_whitespace=preserve_body_trailing_whitespace,
+        )
 
     name = normalize_name(_source_text(source, "name") or fallback_name)
     description = _canonical_description(body, source, name)
@@ -82,6 +92,7 @@ def normalize_skill_frontmatter(
     ).strip()
     normalized_body = body.lstrip("\r\n")
     separator = "\n\n" if normalized_body else "\n"
-    return _strip_trailing_whitespace(
-        f"---\n{rendered}\n---{separator}{normalized_body}"
+    return _join_header_body(
+        f"---\n{rendered}\n---{separator}", normalized_body,
+        preserve_body_trailing_whitespace=preserve_body_trailing_whitespace,
     )

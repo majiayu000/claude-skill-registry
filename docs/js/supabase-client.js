@@ -13,6 +13,7 @@ const supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 // 用户状态
 let currentUser = null;
 let isInitialized = false;
+let authInitialization = null;
 
 // 获取当前用户ID（兼容匿名和登录用户）
 function getUserId() {
@@ -22,7 +23,16 @@ function getUserId() {
 // 初始化匿名认证
 async function initAuth() {
     if (isInitialized) return currentUser;
+    if (!authInitialization) {
+        // Startup and detail/RPC actions must share one authentication attempt.
+        authInitialization = initializeAuthOnce().finally(() => {
+            authInitialization = null;
+        });
+    }
+    return authInitialization;
+}
 
+async function initializeAuthOnce() {
     try {
         // 检查是否已有会话
         const { data: { session } } = await supabaseClient.auth.getSession();

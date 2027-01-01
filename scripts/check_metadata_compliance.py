@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import sys
 from collections import Counter
 from datetime import datetime
 from pathlib import Path
@@ -54,13 +55,10 @@ def parse_file_list(
       - metadata_paths: metadata files to validate
       - missing_metadata: changed skill files that do not have metadata.json
     """
-    if not file_list.exists():
-        return [], []
-
     targets = set()
     missing_metadata = []
 
-    for raw_line in file_list.read_text(encoding="utf-8", errors="ignore").splitlines():
+    for raw_line in file_list.read_text(encoding="utf-8").splitlines():
         line = raw_line.strip()
         if not line:
             continue
@@ -334,7 +332,11 @@ def main() -> int:
     missing_metadata: List[str] = []
     if args.file_list:
         file_list_path = (repo_root / args.file_list).resolve()
-        targets, missing_metadata = parse_file_list(repo_root, skills_dir, file_list_path)
+        try:
+            targets, missing_metadata = parse_file_list(repo_root, skills_dir, file_list_path)
+        except (OSError, UnicodeDecodeError) as exc:
+            print(f"ERROR: cannot read changed files from {file_list_path}: {exc}", file=sys.stderr)
+            return 1
     else:
         targets = iter_all_metadata(skills_dir)
 

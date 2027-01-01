@@ -42,3 +42,15 @@ class DescriptionRepairTests(unittest.TestCase):
             normalize_skill_frontmatter_description(content, {"description": "Short description."}),
             content,
         )
+
+    def test_acquisition_repair_preserves_markdown_breaks_and_literal_tabs(self):
+        metadata = {"name": "example", "description": "Short catalog description."}
+        for newline in ("\n", "\r\n"):
+            body = newline.join(["First line.  ", "Second line.", "```text", "row\t", "```", ""])
+            header = newline.join(["---", "name: example", "description: " + "x" * 501, "---", ""])
+            for source, expected_body in [(header + body, body), (body, "\n" + body)]:
+                with self.subTest(newline=newline, has_header=source.startswith("---")):
+                    repaired = normalize_skill_frontmatter_description(source, metadata)
+                    self.assertEqual(split_frontmatter_content(repaired)[1], expected_body)
+                    self.assertEqual(extract_frontmatter(repaired), metadata)
+                    self.assertEqual(normalize_skill_frontmatter_description(repaired, metadata), repaired)

@@ -52,10 +52,8 @@ def publish_category_issues(
     categories: Iterable[str],
 ) -> list[GovernanceIssue]:
     issues: list[GovernanceIssue] = []
-    for raw_category in sorted(
-        {str(category) for category in categories if str(category)}
-    ):
-        slug = taxonomy.resolve(raw_category, allow_unknown=True)
+    # This is a publication gate: intake normalization can turn invalid input into "other".
+    for slug in sorted(set(categories)):
         definition = taxonomy.categories.get(slug)
         if definition is None:
             issues.append(
@@ -211,8 +209,9 @@ def build_report(
                 )
             )
 
-    if publish_categories is not None:
-        issues.extend(publish_category_issues(taxonomy, publish_categories))
+    publish_targets = None if publish_categories is None else set(publish_categories)
+    if publish_targets is not None:
+        issues.extend(publish_category_issues(taxonomy, publish_targets))
 
     errors = [issue.as_dict() for issue in issues if issue.severity == "error"]
     warnings = [issue.as_dict() for issue in issues if issue.severity == "warning"]
@@ -227,11 +226,7 @@ def build_report(
         "canonical_category_count": len(canonical_categories),
         "noncanonical_category_count": len(taxonomy.categories) - len(canonical_categories),
         "legacy_migration_count": len(taxonomy.legacy_migrations),
-        "publish_category_count": (
-            len({str(category) for category in publish_categories if str(category)})
-            if publish_categories is not None
-            else None
-        ),
+        "publish_category_count": None if publish_targets is None else len(publish_targets),
         "status_counts": dict(sorted(status_counts.items())),
         "error_count": len(errors),
         "warning_count": len(warnings),

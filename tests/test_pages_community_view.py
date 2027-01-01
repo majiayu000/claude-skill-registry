@@ -112,6 +112,33 @@ function post(text) {
 
     const {getSkillStats, getComments, addComment} = db;
 
+    // An empty page says nothing about whether this is the first comment
+    // unless the independent stats request also confirms an exact zero.
+    const emptyMismatches = [];
+    for (const [label, stats, expectFirst] of [
+        ['failed', null, false], ['missing', {}, false],
+        ['malformed', { comments_count: '0' }, false],
+        ['positive', { comments_count: 2 }, false], ['zero', { comments_count: 0 }, true]
+    ]) {
+        for (const statsFirst of [true, false]) {
+            const counts = deferred(), rows = deferred();
+            db.getSkillStats = () => counts.promise;
+            db.getComments = () => rows.promise;
+            await open('a');
+            const finishCounts = () => label === 'failed' ? counts.reject(Error('offline')) : counts.resolve(stats);
+            if (statsFirst) { finishCounts(); await turn(); rows.resolve([]); }
+            else { rows.resolve([]); await turn(); finishCounts(); }
+            await turn();
+            const html = node('comments-list').innerHTML;
+            if (!html.includes(expectFirst ? 'No comments yet' : 'No comments returned')) {
+                emptyMismatches.push(label + (statsFirst ? ':counts-first' : ':rows-first'));
+            }
+        }
+    }
+    assert.deepEqual(emptyMismatches, []);
+    db.getSkillStats = getSkillStats;
+    db.getComments = getComments;
+
     // Public comments do not need the authentication-backed stats RPC to settle.
     const slowCounts = deferred();
     db.getSkillStats = () => slowCounts.promise;

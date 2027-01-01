@@ -45,8 +45,8 @@ def normalize_repo_id(repo: str) -> str:
                 repo = repo[len(prefix):]
                 break
     repo = repo.split("?", 1)[0].split("#", 1)[0]
-    repo = repo.split("/tree/")[0]
-    repo = repo.split("/blob/")[0]
+    # Identify the repository before interpreting any path suffix. An owner
+    # or repository can itself be named "tree" or "blob".
     repo = repo.strip("/")
     parts = [part for part in repo.split("/") if part]
     if len(parts) >= 2:

@@ -123,7 +123,11 @@ def current_install_pin(record, pin, archive_source):
     and ``root_source`` pins only fix the source install command to the commit whose SKILL.md matched.
     """
     archive_path = record.get("archive_path")
-    if (not pin or pin.get("status") not in ("pinned", "bundled_files", "root_source") or not pin.get("commit")
+    if not isinstance(pin, dict):
+        return None
+    commit = pin.get("commit")
+    if (pin.get("status") not in ("pinned", "bundled_files", "root_source")
+            or not isinstance(commit, str) or not COMMIT_RE.fullmatch(commit)
             or archive_source is None or not archive_path):
         return None
     if pin.get("archive_path") != archive_path or pin.get("repo") != record.get("repo"):

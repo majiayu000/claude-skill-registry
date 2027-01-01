@@ -21,7 +21,7 @@ def _is_windows_portable_component(component: str) -> bool:
         return False
     if any(character in _WINDOWS_INVALID_CHARACTERS for character in component):
         return False
-    stem = component.split(".", 1)[0].upper()
+    stem = component.split(".", 1)[0].rstrip(" ").upper()
     return stem not in _WINDOWS_RESERVED_NAMES
 
 

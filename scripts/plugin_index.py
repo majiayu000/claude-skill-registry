@@ -148,7 +148,7 @@ def build_plugins_index(
         "plugins": validated,
     }
     try:
-        serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+        serialized = json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
     except (TypeError, ValueError) as exc:
         raise PluginIndexError(
             "generated_plugin_index",

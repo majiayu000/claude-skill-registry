@@ -1,3 +1,5 @@
+import errno
+import os
 import sys
 from pathlib import Path
 
@@ -176,3 +178,37 @@ def test_main_counts_each_path_once_across_overlapping_includes(tmp_path, monkey
     assert "Warnings: 2 file(s)" in output
     for path in ["docs/categories/large.json", "docs/warning.json", "other/warning.json"]:
         assert output.count(str(Path(path))) == 1
+
+
+@pytest.mark.parametrize(("entry", "error"), [
+    ("docs", errno.EACCES), ("docs/parts", errno.EACCES),
+    ("docs/parts", errno.EIO), ("docs/__pycache__", errno.EACCES),
+])
+def test_main_requires_complete_traversal(tmp_path, monkeypatch, capsys, entry, error):
+    write_bytes(tmp_path / "docs" / "parts" / "oversize.json", 200)
+    write_bytes(tmp_path / "docs" / "__pycache__" / "ignored.bin", 200)
+    blocked = tmp_path / entry
+    scandir = os.scandir
+
+    def checked_scandir(path):
+        if Path(path) == blocked:
+            raise OSError(error, os.strerror(error), str(blocked))
+        return scandir(path)
+
+    monkeypatch.setattr(os, "scandir", checked_scandir)
+    monkeypatch.setattr(sys, "argv", [
+        "check_generated_file_sizes.py", "--root", str(tmp_path), "--include", "docs",
+        "--warn-mib", "0.0001", "--fail-mib", "0.00015",
+    ])
+
+    status = check_generated_file_sizes.main()
+    captured = capsys.readouterr()
+    if entry.endswith("__pycache__"):
+        assert status == 1
+        assert "Failures: 1 file(s)" in captured.out
+        assert captured.err == ""
+    else:
+        assert status == 2
+        assert str(blocked) in captured.err
+        assert "Largest generated files" not in captured.out
+        assert "No generated files" not in captured.out

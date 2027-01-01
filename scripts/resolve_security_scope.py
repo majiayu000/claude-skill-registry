@@ -13,6 +13,7 @@ from security_scope import discover_scan_targets, resolve_scan_paths
 def _git_paths(skills_dir: Path) -> list[str]:
     commands = (
         ["git", "-C", str(skills_dir), "diff", "--name-only", "-z", "--diff-filter=ACMRTUXB"],
+        ["git", "-C", str(skills_dir), "diff", "--cached", "--name-only", "-z", "--diff-filter=ACMRTUXB"],
         ["git", "-C", str(skills_dir), "ls-files", "--others", "--exclude-standard", "-z"],
     )
     raw_paths: list[bytes] = []
@@ -20,7 +21,8 @@ def _git_paths(skills_dir: Path) -> list[str]:
         completed = subprocess.run(command, check=True, capture_output=True)
         raw_paths.extend(part for part in completed.stdout.split(b"\0") if part)
     try:
-        return [path.decode("utf-8") for path in raw_paths]
+        # A path can occur in both the index and the working-tree diff.
+        return [path.decode("utf-8") for path in dict.fromkeys(raw_paths)]
     except UnicodeDecodeError as exc:
         raise RuntimeError("Git returned a non-UTF-8 archive path") from exc
 

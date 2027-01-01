@@ -265,6 +265,12 @@ def load_taxonomy(path: Path = DEFAULT_TAXONOMY_PATH) -> CategoryTaxonomy:
                 raise ValueError(f"taxonomy alias {alias!r} maps to both {existing!r} and {slug!r}")
             aliases[alias] = slug
 
+    # Both slugs and codes are accepted as identifiers by the website and
+    # reporting consumers. A code may equal its own slug, but not another's.
+    for code, slug in codes.items():
+        if code in categories and code != slug:
+            raise ValueError(f"taxonomy code {code!r} for {slug!r} conflicts with another category slug")
+
     if default_category not in categories:
         raise ValueError(f"default category {default_category!r} is not declared")
     if categories[default_category].status != "active":

@@ -382,6 +382,7 @@ def normalize_skill_frontmatter_description(content: str, skill: dict) -> str:
         content,
         skill,
         fallback_name=str(skill.get("dir_name") or ""),
+        preserve_body_trailing_whitespace=True,
     )
 
 

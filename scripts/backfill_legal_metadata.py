@@ -59,6 +59,10 @@ def is_missing(value: Any) -> bool:
     return str(value or "").strip().lower() in PLACEHOLDER_VALUES
 
 
+def non_placeholder_text(value: Any) -> str:
+    return "" if is_missing(value) else str(value)
+
+
 def needs_backfill(metadata: dict[str, Any]) -> bool:
     return is_unresolved_license(metadata.get("license")) or any(
         is_missing(metadata.get(field)) for field in LEGAL_FIELDS
@@ -200,22 +204,22 @@ def backfill_metadata(
     copyright_text = (
         current_copyright
         if not is_missing(current_copyright)
-        else repo_license.get("copyright") or ""
+        else non_placeholder_text(repo_license.get("copyright"))
     )
 
     source = {
         "repo": repo,
         "path": skill_source_path(metadata),
         "branch": skill_branch(metadata),
-        "source_url": str(metadata.get("source_url") or ""),
+        "source_url": non_placeholder_text(metadata.get("source_url")),
         "author": str(metadata.get("author") or ""),
     }
     legal = build_legal_metadata(
         **source,
         license_name=license_name,
         copyright_text=str(copyright_text),
-        permission_note=str(metadata.get("permission_note") or ""),
-        distribution=str(metadata.get("distribution") or ""),
+        permission_note=non_placeholder_text(metadata.get("permission_note")),
+        distribution=non_placeholder_text(metadata.get("distribution")),
     )
 
     updated = dict(metadata)
@@ -230,7 +234,7 @@ def backfill_metadata(
         fresh = build_legal_metadata(
             **source,
             license_name=license_name,
-            copyright_text=repo_license.get("copyright") or "",
+            copyright_text=non_placeholder_text(repo_license.get("copyright")),
         )
         for key in ("license", "license_class", "distribution"):
             updated[key] = fresh[key]

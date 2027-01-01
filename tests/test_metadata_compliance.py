@@ -240,3 +240,44 @@ def test_actual_publish_sync_removes_transient_parts_and_publishes_complete_noti
     assert "Copyright 2026 Owner" in (main / "THIRD_PARTY_NOTICES.d/part-00001.md").read_text()
     assert "Check published notice sizes status=0" in result.stdout
     assert "Errors: 0" not in result.stdout
+
+
+@pytest.mark.parametrize("mode", ["--report-only", "--strict"])
+@pytest.mark.parametrize("kind", ["missing", "directory", "invalid-utf8", "empty"])
+def test_changed_file_list_must_be_readable_before_replacing_outputs(tmp_path, monkeypatch, capsys, mode, kind):
+    skills = tmp_path / "skills"
+    skills.mkdir()
+    schema = tmp_path / "schema.json"
+    schema.write_text("{}", encoding="utf-8")
+    changed = tmp_path / "changed.txt"
+    if kind == "directory":
+        changed.mkdir()
+    elif kind == "invalid-utf8":
+        changed.write_bytes(b"skills/design/\xff/notes.md\n")
+    elif kind == "empty":
+        changed.write_bytes(b"")
+
+    report = tmp_path / "report.json"
+    notices = tmp_path / "notices.md"
+    parts = notices.with_suffix(".d")
+    parts.mkdir()
+    part = parts / "part-00001.md"
+    previous = {report: b"previous report", notices: b"previous index", part: b"previous attribution"}
+    for path, content in previous.items():
+        path.write_bytes(content)
+    monkeypatch.setattr(sys, "argv", [
+        "check_metadata_compliance", mode, "--skills-dir", str(skills),
+        "--metadata-schema", str(schema), "--file-list", str(changed),
+        "--output-json", str(report), "--notices", str(notices),
+    ])
+
+    status = check_metadata_compliance.main()
+    if kind == "empty":
+        assert status == 0
+        assert json.loads(report.read_text(encoding="utf-8"))["scanned"] == 0
+        assert "No metadata entries were selected" in notices.read_text(encoding="utf-8")
+        assert not part.exists()
+    else:
+        assert status == 1
+        assert str(changed) in capsys.readouterr().err
+        assert {path: path.read_bytes() for path in previous} == previous

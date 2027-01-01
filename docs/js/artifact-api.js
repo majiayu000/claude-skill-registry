@@ -90,8 +90,9 @@ function validateCategoryTaxonomy(payload) {
 }
 
 function isSafeArtifactPath(path, prefix) {
+    // Published manifest paths are literal generated names, not URL syntax.
     return typeof path === 'string' && path.startsWith(prefix) &&
-        !path.startsWith('/') && !path.includes('\\') && !path.includes('://') &&
+        !path.startsWith('/') && !/[^A-Za-z0-9._/-]/.test(path) &&
         path.split('/').every(part => part && part !== '.' && part !== '..');
 }
 

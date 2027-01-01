@@ -206,6 +206,26 @@ def test_trust_score_only_rewards_passed_security():
     assert unknown == failed
 
 
+def test_lite_and_full_indexes_share_version_across_utc_midnight(tmp_path, monkeypatch):
+    from datetime import datetime, timezone
+
+    import build_search_index as builder
+
+    start = datetime(2025, 12, 31, 23, 59, 59, tzinfo=timezone.utc)
+    later = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    clock = iter([start])
+    monkeypatch.setattr(builder, "datetime", type("Clock", (), {
+        "now": staticmethod(lambda tz: next(clock, later).astimezone(tz)),
+    }))
+
+    builder.build_search_index([], tmp_path)
+
+    full = json.loads((tmp_path / "search-index-manifest.json").read_text(encoding="utf-8"))
+    lite = json.loads((tmp_path / "search-index-lite.json").read_text(encoding="utf-8"))
+    assert full["v"] == lite["version"] == "2025-12-31"
+    assert lite["updated_at"].startswith("2026-01-01")
+
+
 def test_build_search_index_consumes_security_decision_evidence(tmp_path):
     output_dir = tmp_path / "docs"
     output_dir.mkdir()

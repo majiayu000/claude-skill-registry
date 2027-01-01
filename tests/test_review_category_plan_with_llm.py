@@ -643,3 +643,96 @@ def test_main_writes_json_report(monkeypatch, tmp_path, capsys):
     assert output["policy"]["thinking"] == "default"
     assert output["reviews"][0]["decision"] == "agree"
     assert checkpoint_path.exists()
+
+
+@pytest.mark.parametrize(
+    ("first_threshold", "next_threshold", "first_decision", "next_decision"),
+    [
+        (0.8, 0.95, "override", "uncertain"),
+        (0.95, 0.8, "uncertain", "override"),
+    ],
+)
+def test_resume_recomputes_decision_using_current_override_threshold(
+    tmp_path, first_threshold, next_threshold, first_decision, next_decision,
+):
+    reviewer = _load_module()
+    plan = {"changes": [_change("other/a/SKILL.md", confidence="low", proposed_category="data")]}
+    checkpoint = tmp_path / "checkpoint.jsonl"
+    options = {
+        "model": "fixture-model", "base_url": "https://example.invalid",
+        "api_key_env": "FIXTURE_KEY", "checkpoint_path": checkpoint,
+    }
+    original = reviewer.build_review_report(
+        plan,
+        client=FakeClient(['{"category":"documents","confidence":0.9,"reason":"fixture","evidence":[]}']),
+        override_confidence=first_threshold,
+        **options,
+    )
+    assert original["reviews"][0]["decision"] == first_decision
+    previous = checkpoint.read_text(encoding="utf-8")
+    resume_client = FakeClient([])
+    resumed = reviewer.build_review_report(
+        plan, client=resume_client, override_confidence=next_threshold, resume=True, **options
+    )
+    assert not resume_client.messages
+    assert resumed["summary"]["skipped_checkpoint_count"] == 1
+    assert resumed["summary"]["decision_counts"] == {next_decision: 1}
+    assert resumed["reviews"][0]["decision"] == next_decision
+    assert checkpoint.read_text(encoding="utf-8") == previous
+
+
+def test_resume_revalidates_category_that_became_inactive(tmp_path, monkeypatch):
+    reviewer = _load_module()
+    from dataclasses import replace
+
+    plan = {"changes": [_change("other/a/SKILL.md", confidence="low", proposed_category="data")]}
+    checkpoint = tmp_path / "checkpoint.jsonl"
+    options = {
+        "model": "fixture-model", "base_url": "https://example.invalid",
+        "api_key_env": "FIXTURE_KEY", "checkpoint_path": checkpoint,
+    }
+    reviewer.build_review_report(
+        plan,
+        client=FakeClient(['{"category":"documents","confidence":0.9,"reason":"fixture","evidence":[]}']),
+        **options,
+    )
+    current = reviewer.get_taxonomy()
+    categories = dict(current.categories)
+    categories["documents"] = replace(categories["documents"], status="review")
+    monkeypatch.setattr(reviewer, "get_taxonomy", lambda: replace(current, categories=categories))
+    resume_client = FakeClient([])
+    resumed = reviewer.build_review_report(plan, client=resume_client, resume=True, **options)
+    assert not resume_client.messages
+    assert resumed["summary"]["decision_counts"] == {"uncertain": 1}
+    assert resumed["reviews"][0]["parse_status"] == "unknown_category"
+
+
+@pytest.mark.parametrize("confidence", [float("nan"), float("inf"), float("-inf"), -0.01, 1.01, 10**400])
+def test_resume_retries_impossible_confidence_values(tmp_path, confidence):
+    reviewer = _load_module()
+    change = _change("other/a/SKILL.md", confidence="low", proposed_category="data")
+    checkpoint = tmp_path / "checkpoint.jsonl"
+    row = reviewer.build_review_entry(
+        change,
+        content='{"category":"documents","confidence":0.9,"reason":"old","evidence":[]}',
+        taxonomy=reviewer.get_taxonomy(),
+        override_confidence=0.8,
+        include_raw=False,
+        review_key=reviewer.candidate_review_key(change),
+    )
+    row["llm_confidence"] = confidence
+    checkpoint.write_text(json.dumps(row) + "\n", encoding="utf-8")
+    client = FakeClient(['{"category":"data","confidence":0.9,"reason":"fresh","evidence":[]}'])
+    resumed = reviewer.build_review_report(
+        {"changes": [change]}, client=client, model="fixture-model",
+        base_url="https://example.invalid", api_key_env="FIXTURE_KEY",
+        resume=True, checkpoint_path=checkpoint,
+    )
+    assert len(client.messages) == 1
+    assert resumed["summary"]["malformed_checkpoint_row_count"] == 1
+    assert resumed["reviews"][0]["reason"] == "fresh"
+
+
+def test_normalized_confidence_handles_integer_float_overflow():
+    reviewer = _load_module()
+    assert reviewer.normalized_confidence(10**400) is None

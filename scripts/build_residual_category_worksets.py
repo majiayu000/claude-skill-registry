@@ -117,15 +117,22 @@ def load_conflict_details(path: Path | None) -> list[dict[str, Any]]:
     if path is None:
         return []
     payload = json.loads(path.read_text(encoding="utf-8"))
-    details = payload.get("details", {}).get("stable_key_conflicts", [])
+    envelope = payload.get("details") if isinstance(payload, dict) else None
+    details = envelope.get("stable_key_conflicts") if isinstance(envelope, dict) else None
     if not isinstance(details, list):
         raise ValueError("conflict detail report has invalid details.stable_key_conflicts")
-    return [detail for detail in details if isinstance(detail, dict)]
+    for index, detail in enumerate(details):
+        if not isinstance(detail, dict):
+            raise ValueError(f"conflict detail [{index}] must be an object")
+        for field in ("skill_content_equal", "metadata_identity_equal"):
+            if not isinstance(detail.get(field), bool):
+                raise ValueError(f"conflict detail [{index}].{field} must be a boolean")
+    return details
 
 
 def conflict_cluster(detail: dict[str, Any]) -> str:
-    content_equal = bool(detail.get("skill_content_equal"))
-    metadata_equal = bool(detail.get("metadata_identity_equal"))
+    content_equal = detail["skill_content_equal"]
+    metadata_equal = detail["metadata_identity_equal"]
     if content_equal and metadata_equal:
         return "exact_duplicate"
     if content_equal:

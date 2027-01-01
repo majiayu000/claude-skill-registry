@@ -14,7 +14,12 @@ from typing import Any
 import yaml
 from audit_category_quality import best_suggestion, read_text_prefix
 from category_taxonomy import category_keywords
-from utils import extract_frontmatter, load_metadata, skill_semantic_fields
+from utils import (
+    extract_frontmatter,
+    load_metadata,
+    skill_semantic_fields,
+    split_frontmatter_content,
+)
 
 SCHEMA_VERSION = 1
 
@@ -36,13 +41,13 @@ def iter_category_skill_dirs(skills_dir: Path, category: str):
 
 
 def frontmatter_status(content: str) -> tuple[str, str]:
-    if not content.startswith("---"):
+    if content.partition("\n")[0].rstrip(" \t\r") != "---":
         return "no_frontmatter", "SKILL.md does not begin with YAML frontmatter"
-    end_index = content.find("---", 3)
-    if end_index == -1:
+    frontmatter, _ = split_frontmatter_content(content)
+    if frontmatter is None:
         return "invalid_frontmatter", "frontmatter is not terminated"
     try:
-        payload = yaml.safe_load(content[3:end_index].strip())
+        payload = yaml.safe_load(frontmatter)
     except yaml.YAMLError as exc:
         return "invalid_frontmatter", f"frontmatter YAML parse error: {exc}"
     if not isinstance(payload, dict):

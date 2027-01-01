@@ -69,11 +69,22 @@ def _validate_sha(value: object, *, field: str) -> str:
     return value
 
 
+def _unique_provenance_members(pairs: list[tuple[str, object]]) -> dict[str, object]:
+    result: dict[str, object] = {}
+    for key, value in pairs:
+        if key in result:
+            raise AttributionError(f"previous provenance contains duplicate member: {key!r}")
+        result[key] = value
+    return result
+
+
 def load_previous_provenance(path: Path) -> dict[str, str]:
     if not path.is_file():
         raise AttributionError(f"previous provenance is missing: {path}")
     try:
-        payload = json.loads(path.read_text(encoding="utf-8"))
+        payload = json.loads(
+            path.read_text(encoding="utf-8"), object_pairs_hook=_unique_provenance_members
+        )
     except json.JSONDecodeError as exc:
         raise AttributionError(f"previous provenance is not valid JSON: {exc}") from exc
     if not isinstance(payload, dict):

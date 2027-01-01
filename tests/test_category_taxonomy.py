@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import importlib
+import json
 import sys
 from pathlib import Path
 
@@ -233,3 +234,48 @@ audit_sampling:
     )
     with pytest.raises(ValueError, match="positive integer"):
         taxonomy.load_taxonomy(taxonomy_file)
+
+
+@pytest.mark.parametrize("reverse", [False, True])
+def test_taxonomy_rejects_codes_that_name_another_category(tmp_path, reverse):
+    taxonomy = _load_module()
+    categories = [
+        {"slug": "work", "code": "wrk"},
+        {"slug": "operations", "code": "work"},
+    ]
+    if reverse:
+        categories.reverse()
+    config = {
+        "schema_version": 2,
+        "default_category": "work",
+        "categories": categories,
+        "audit_sampling": {
+            "schema_version": 1, "seed": "s", "per_category": 1, "categories": ["work"],
+        },
+    }
+    taxonomy_file = tmp_path / "taxonomy.yaml"
+    taxonomy_file.write_text(json.dumps(config), encoding="utf-8")
+
+    with pytest.raises(ValueError, match="conflicts with another category slug"):
+        taxonomy.load_taxonomy(taxonomy_file)
+
+
+def test_taxonomy_allows_identical_code_and_own_slug(tmp_path):
+    taxonomy = _load_module()
+    config = {
+        "schema_version": 2,
+        "default_category": "work",
+        "categories": [
+            {"slug": "work", "code": "wrk"},
+            {"slug": "operations", "code": "operations"},
+        ],
+        "audit_sampling": {
+            "schema_version": 1, "seed": "s", "per_category": 1, "categories": ["work"],
+        },
+    }
+    taxonomy_file = tmp_path / "taxonomy.yaml"
+    taxonomy_file.write_text(json.dumps(config), encoding="utf-8")
+    loaded = taxonomy.load_taxonomy(taxonomy_file)
+    assert loaded.slug_for_code(loaded.code_for("work")) == "work"
+    assert loaded.slug_for_code(loaded.code_for("operations")) == "operations"
+    assert loaded.public_contract(updated_at="fixture")["default_code"] == "wrk"

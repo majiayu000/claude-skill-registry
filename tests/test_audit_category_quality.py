@@ -271,3 +271,56 @@ def test_cli_refuses_partial_scan_and_accepts_an_empty_directory(tmp_path, monke
     captured = capsys.readouterr()
     assert str(blocked) in captured.err
     assert not captured.out
+
+
+def _write_bundle(root: Path) -> Path:
+    _write_skill(
+        root,
+        "integration",
+        "adapter",
+        {"name": "adapter", "category": "integration", "bundled_files": ["examples/demo/SKILL.md"]},
+        "# Adapter\n",
+    )
+    parent = root / "integration" / "adapter"
+    nested = parent / "examples" / "demo"
+    nested.mkdir(parents=True)
+    (nested / "SKILL.md").write_text("# Bundled guide\n", encoding="utf-8")
+    return parent
+
+
+def test_audit_excludes_only_declared_nested_guides(tmp_path, capsys):
+    root = tmp_path / "skills"
+    parent = _write_bundle(root)
+    stray = parent / "unlisted"
+    stray.mkdir()
+    (stray / "SKILL.md").write_text("# Unlisted guide\n", encoding="utf-8")
+
+    assert _load_module().main(["--skills-dir", str(root)]) == 0
+    report = json.loads(capsys.readouterr().out)
+    assert report["total_skills"] == 2
+    assert report["standard_layout_skill_count"] == 1
+    assert [item["path"] for item in report["layout_issues"]] == [
+        str((stray / "SKILL.md").relative_to(root))
+    ]
+
+
+def test_stratified_cli_does_not_sample_declared_nested_guides(tmp_path, monkeypatch, capsys):
+    audit = _load_module()
+    root = tmp_path / "skills"
+    _write_bundle(root)
+    policy = SimpleNamespace(
+        schema_version=1, seed="review", per_category=1, categories=("integration",)
+    )
+    monkeypatch.setattr(
+        audit,
+        "get_taxonomy",
+        lambda: SimpleNamespace(audit_sampling=policy, default_category="other"),
+    )
+
+    assert audit.main(["--skills-dir", str(root), "--stratified-sample"]) == 0
+    report = json.loads(capsys.readouterr().out)
+    assert report["status"] == "complete"
+    assert report["errors"] == []
+    (stratum,) = report["strata"]
+    assert stratum["population_count"] == stratum["sample_count"] == 1
+    assert [sample["path"] for sample in stratum["samples"]] == ["integration/adapter/SKILL.md"]

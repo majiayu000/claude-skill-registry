@@ -82,9 +82,16 @@ def metadata_key(skill_dir: Path, *, category: str, name: str) -> str:
 
 
 def parse_confidence(value: object) -> float | None:
-    if isinstance(value, bool) or not isinstance(value, int | float):
+    if isinstance(value, bool) or not isinstance(value, int | float) or not 0 <= value <= 1:
         return None
     return float(value)
+
+
+def require_min_confidence(value: object) -> float:
+    confidence = parse_confidence(value)
+    if confidence is None:
+        raise ValueError("min_confidence must be a finite number between 0 and 1")
+    return confidence
 
 
 def parse_standard_relative_path(value: object, *, parts: int) -> PurePosixPath | None:
@@ -201,7 +208,9 @@ def row_is_eligible(
         return False, "classification status is not ok"
     if not row.path or not row.path.endswith("/SKILL.md"):
         return False, "classification path is not a SKILL.md path"
-    if row.confidence is None or row.confidence < min_confidence:
+    min_confidence = require_min_confidence(min_confidence)
+    confidence = parse_confidence(row.confidence)
+    if confidence is None or confidence < min_confidence:
         return False, "confidence below threshold"
     if from_categories and row.current_category not in from_categories:
         return False, "current category excluded by filter"
@@ -230,6 +239,7 @@ def build_apply_plan(
     movable_only: bool = False,
     limit: int | None = None,
 ) -> dict[str, Any]:
+    min_confidence = require_min_confidence(min_confidence)
     taxonomy = get_taxonomy()
     rows = load_classification_rows(classification_jsonl)
     from_categories = from_categories or set()
@@ -432,7 +442,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--json", action="store_true")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--preview-limit", type=int, default=20)
-    return parser.parse_args(argv)
+    args = parser.parse_args(argv)
+    try:
+        require_min_confidence(args.min_confidence)
+    except ValueError as exc:
+        parser.error(str(exc))
+    return args
 
 
 def main(argv: list[str] | None = None) -> int:

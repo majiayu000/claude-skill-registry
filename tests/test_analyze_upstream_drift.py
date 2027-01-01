@@ -626,3 +626,44 @@ def test_persistent_raw_truncation_is_not_cached(tmp_path, monkeypatch):
     response.read.return_value = b"recovered"
     assert fetcher.raw("acme/skills", COMMIT, "example/SKILL.md") == b"recovered"
     assert urlopen.call_count == 4
+
+
+@pytest.mark.parametrize(
+    "frontmatter",
+    [
+        "profiles:\n  - config:\n      permissions: [Read]\n",
+        "profiles:\n  - - allowed-tools: [Read]\n",
+        "profiles:\n  - nested:\n      - policy:\n          tools: [Read]\n",
+        "profiles: &profiles\n  - *profiles\n  - permissions: [Read]\n",
+    ],
+)
+def test_permissions_inside_frontmatter_sequences_are_compared(frontmatter):
+    old = f"---\n{frontmatter}---\nGuide\n".encode()
+    new = old.replace(b"[Read]", b"[Read, Inspect]")
+
+    result = classify(old, new)
+    assert result["class"] == "widens_permissions"
+    assert "permission_added_or_widened" in result["flags"]
+    narrowed = classify(new, old)
+    assert narrowed["class"] == "cosmetic"
+    assert "permission_added_or_widened" not in narrowed["flags"]
+
+
+def test_permission_sequence_order_and_non_grants_do_not_widen():
+    old = b"---\nprofiles:\n  - permissions: [Read, Inspect]\n  - tool: View\n---\nGuide\n"
+    new = b"---\nprofiles:\n  - tool: View\n  - permissions: [Inspect, Read]\n  - permissions: null\n  - tool: false\n---\nGuide\n"
+    result = classify(old, new)
+    assert result["class"] == "cosmetic"
+    assert "permission_added_or_widened" not in result["flags"]
+
+
+def test_permission_aliases_are_compared_without_recursive_expansion():
+    old = b"---\npermissions: &grants [Read, *grants]\n---\nGuide\n"
+    new = old.replace(b"Read,", b"Read, Inspect,")
+    assert classify(old, new)["class"] == "widens_permissions"
+
+
+def test_permission_aliases_keep_distinct_mapping_paths():
+    old = b"---\npreset: &policy {permissions: [Read]}\nprofiles: [{first: *policy}]\n---\n"
+    new = old.replace(b"{first: *policy}", b"{first: *policy}, {second: *policy}")
+    assert classify(old, new)["class"] == "widens_permissions"

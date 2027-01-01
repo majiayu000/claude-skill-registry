@@ -177,3 +177,31 @@ def test_rate_limit_defers_remaining_repositories_instead_of_marking_them_unavai
 
     assert pins == {} and stats["deferred"] == 2
     assert ("branch", "zzz/repo") not in client.calls
+
+
+@pytest.mark.parametrize("detail_path", [None, "other/guide/SKILL.md", "data/guide/SKILL.md"])
+def test_pin_cli_preserves_cache_on_catalog_detail_disagreement(tmp_path, monkeypatch, detail_path):
+    from resolve_install_pins import main
+
+    path = "data/guide/SKILL.md"
+    catalog, pins = tmp_path / "page-catalog.json", tmp_path / "install-pins.json"
+    records = [{"id": "a1", "repo": "example/guide", "archive_path": path}]
+    catalog.write_text(json.dumps({"skills": records}), encoding="utf-8")
+    shards = tmp_path / "skill-detail-shards"
+    shards.mkdir()
+    if detail_path is not None:
+        (shards / "a.json").write_text(json.dumps({"skills": [{"id": "a1", "archive_path": detail_path}]}))
+    archive_dir, _ = archive(tmp_path, rel=path)
+    cached = {"status": "pinned", "archive_path": path, "digest": "sha256:" + hashlib.sha256(SKILL).hexdigest(),
+              "checked_at": "2020-01-01T00:00:00+00:00", "repo": "example/guide", "commit": COMMIT}
+    old_bytes = json.dumps({"schema_version": 1, "pins": {"a1": cached}}).encode()
+    pins.write_bytes(old_bytes)
+    monkeypatch.setattr(sys, "argv", ["resolve_install_pins.py", "--catalog", str(catalog), "--docs-dir", str(tmp_path),
+                                      "--archive", str(archive_dir), "--pins", str(pins), "--budget", "0"])
+
+    if detail_path == path:
+        assert main() == 0 and json.loads(pins.read_text())["pins"] == {"a1": cached}
+    else:
+        with pytest.raises(ValueError, match="archive path mismatch for guide 'a1'"):
+            main()
+        assert pins.read_bytes() == old_bytes

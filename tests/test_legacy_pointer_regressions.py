@@ -8,16 +8,35 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import Mock
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
-from write_legacy_skill_pointers import write_pointers  # noqa: E402
+from write_legacy_skill_pointers import load_paths, write_pointers  # noqa: E402
 
 SHA = "a21980a5b576646393ed574f158d7dd92fae4c3f"
 
 
 class LegacyPointerPrefixTests(unittest.TestCase):
+    def test_files_cannot_be_directory_prefixes_in_either_order(self):
+        pointer = "skills/design/example/SKILL.md"
+        valid = "skills/design/unrelated/SKILL.md"
+        for spelling in ("SKILL.md", "skill.MD"):
+            nested = f"skills/design/example/{spelling}/nested/SKILL.md"
+            for entries in ([pointer, nested], [nested, pointer]):
+                manifest = Mock(spec=Path)
+                manifest.read_text.return_value = "\n".join([valid, *entries])
+                with self.subTest(entries=entries), self.assertRaisesRegex(ValueError, "file.*directory"):
+                    load_paths(manifest, Path.cwd())
+
+    def test_generated_readme_cannot_be_a_directory(self):
+        for spelling in ("README.md", "readme.MD"):
+            manifest = Mock(spec=Path)
+            manifest.read_text.return_value = f"skills/{spelling}/example/SKILL.md"
+            with self.subTest(spelling=spelling), self.assertRaisesRegex(ValueError, "file.*directory"):
+                load_paths(manifest, Path.cwd())
+
     def test_exact_and_full_path_case_duplicates_still_fail(self):
         for duplicate in ("skills/design/example/SKILL.md", "skills/DESIGN/EXAMPLE/SKILL.md"):
             with self.subTest(duplicate=duplicate), tempfile.TemporaryDirectory() as temporary:

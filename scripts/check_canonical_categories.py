@@ -138,11 +138,23 @@ def _check_skill_record(
     path: str,
     gate: CategoryGate,
     issues: list[CategoryIssue],
+    expected_category: str | None = None,
 ) -> None:
     if not isinstance(record, dict):
         issues.append(CategoryIssue("skill-record-shape", path, "skill record must be an object"))
         return
-    gate.check_category(record.get("category"), path=path, field="skill.category", issues=issues)
+    category = gate.check_category(
+        record.get("category"), path=path, field="skill.category", issues=issues
+    )
+    if category is not None and expected_category is not None and category != expected_category:
+        issues.append(
+            CategoryIssue(
+                "category-record-mismatch",
+                path,
+                f"skill.category {category!r} does not match enclosing category "
+                f"{expected_category!r}",
+            )
+        )
 
 
 def _count_value(
@@ -376,6 +388,7 @@ def _check_category_payload(
             path=f"{path} skills[{index}]",
             gate=gate,
             issues=issues,
+            expected_category=slug,
         )
     return slug
 

@@ -228,7 +228,10 @@ def normalized_confidence(value: Any) -> float | None:
     if isinstance(value, bool):
         return None
     if isinstance(value, int | float):
-        confidence = float(value)
+        try:
+            confidence = float(value)
+        except OverflowError:
+            return None
         if 0.0 <= confidence <= 1.0:
             return confidence
     return None
@@ -345,9 +348,7 @@ def is_valid_checkpoint_review(payload: dict[str, Any]) -> bool:
     if not isinstance(payload.get("evidence"), list):
         return False
     confidence = payload.get("llm_confidence")
-    return confidence is None or (
-        not isinstance(confidence, bool) and isinstance(confidence, (int, float))
-    )
+    return confidence is None or normalized_confidence(confidence) is not None
 
 
 def load_checkpoint_reviews(checkpoint_path: Path | None) -> tuple[dict[str, dict[str, Any]], int]:
@@ -421,7 +422,24 @@ def build_review_report(
         review_key = candidate_review_key(change)
         checkpoint_review = checkpoint_reviews.get(review_key)
         if checkpoint_review:
-            reviews.append(checkpoint_review)
+            # A checkpoint stores the model evidence, but the current report
+            # must apply the current taxonomy and override threshold to it.
+            review = dict(checkpoint_review)
+            confidence = normalized_confidence(review["llm_confidence"])
+            if review["parse_status"] == "ok":
+                category = taxonomy.categories.get(review["llm_proposed_category"])
+                if not category or category.status != "active":
+                    review["parse_status"] = "unknown_category"
+                elif confidence is None:
+                    review["parse_status"] = "invalid_confidence"
+            review["decision"] = decide_review(
+                current_proposed=str(change.get("proposed_category", "")),
+                llm_category=review["llm_proposed_category"],
+                llm_confidence=confidence,
+                parse_status=review["parse_status"],
+                override_confidence=override_confidence,
+            )
+            reviews.append(review)
             skipped_checkpoint_count += 1
             continue
 

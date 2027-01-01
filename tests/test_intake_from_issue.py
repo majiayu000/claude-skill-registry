@@ -61,7 +61,7 @@ def fake_api(paths, detected="Apache-2.0"):
                               "stargazers_count": 3, "owner": {"login": "owner"}, "homepage": "https://example.com",
                               "license": {"spdx_id": detected}},
         "/repos/owner/repo/commits/main": {"sha": SHA},
-        f"/repos/owner/repo/git/trees/{SHA}?recursive=1": {"tree": [{"path": p, "type": "blob"} for p in paths]},
+        f"/repos/owner/repo/git/trees/{SHA}?recursive=1": {"truncated": False, "tree": [{"path": p, "type": "blob"} for p in paths]},
         f"/repos/owner/repo/contents/LICENSE?ref={SHA}": _b64("MIT License\n\nCopyright (c) 2026 Owner\n"),
         f"/repos/owner/repo/contents/skills/a/SKILL.md?ref={SHA}": _b64("---\nname: alpha\ndescription: Does A. More.\n---\n"),
         f"/repos/owner/repo/contents/skills/b/SKILL.md?ref={SHA}": _b64("---\ndescription: Does B.\n---\n"),

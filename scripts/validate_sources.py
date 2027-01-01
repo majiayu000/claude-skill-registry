@@ -460,7 +460,8 @@ def discover_targets(sources_dir: Path, names: Iterable[str]) -> list[Path]:
     requested = list(names)
     if requested:
         return [sources_dir / n if not Path(n).is_absolute() else Path(n) for n in requested]
-    return sorted(sources_dir.glob("*.json"))
+    # glob() suppresses directory read errors, making a failed scan look empty.
+    return sorted(path for path in sources_dir.iterdir() if path.match("*.json"))
 
 
 def render_text(report: Report, *, strict: bool) -> int:
@@ -524,7 +525,14 @@ def main(argv: list[str] | None = None) -> int:
         print(f"ERROR: sources directory not found: {sources_dir}", file=sys.stderr)
         return 2
 
-    targets = discover_targets(sources_dir, args.files)
+    if not sources_dir.is_dir():
+        print(f"ERROR: not a sources directory: {sources_dir}", file=sys.stderr)
+        return 2
+    try:
+        targets = discover_targets(sources_dir, args.files)
+    except OSError as exc:
+        print(f"ERROR: cannot enumerate sources directory {sources_dir}: {exc}", file=sys.stderr)
+        return 2
     if not targets:
         print(f"WARNING: no source files matched in {sources_dir}", file=sys.stderr)
         return 0

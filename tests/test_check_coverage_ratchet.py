@@ -179,7 +179,7 @@ def test_load_previous_baseline_missing_and_valid(monkeypatch):
     monkeypatch.setattr(
         ratchet.subprocess,
         "run",
-        lambda *args, **kwargs: subprocess.CompletedProcess(args[0], 1, "", "missing"),
+        lambda cmd, **kwargs: subprocess.CompletedProcess(cmd, 0 if cmd[1] == "ls-tree" else 128, "", ""),
     )
     assert ratchet.load_previous_baseline("origin/main", Path("coverage-baseline.json")) is None
 
@@ -190,6 +190,23 @@ def test_load_previous_baseline_missing_and_valid(monkeypatch):
         lambda *args, **kwargs: subprocess.CompletedProcess(args[0], 0, json.dumps(payload), ""),
     )
     assert ratchet.load_previous_baseline("origin/main", Path("coverage-baseline.json")) == payload
+
+
+@pytest.mark.parametrize(("code", "listing"), [(0, "100644 blob abc\tcoverage-baseline.json\0"), (128, "")])
+def test_previous_baseline_read_error_must_not_disable_ratchet(monkeypatch, code, listing):
+    calls = []
+
+    def run(cmd, **kwargs):
+        calls.append(cmd)
+        if cmd[1] == "show":
+            return subprocess.CompletedProcess(cmd, 128, "", "unable to read object")
+        assert cmd == ["git", "ls-tree", "--full-tree", "-z", "origin/main", "--", ":(literal)coverage-baseline.json"]
+        return subprocess.CompletedProcess(cmd, code, listing, "")
+
+    monkeypatch.setattr(ratchet.subprocess, "run", run)
+    with pytest.raises(ratchet.CoverageRatchetError, match="unable to read previous baseline"):
+        ratchet.load_previous_baseline("origin/main", Path("coverage-baseline.json"))
+    assert len(calls) == 2
 
 
 def test_validate_recorded_commit_pass_and_fail(monkeypatch):

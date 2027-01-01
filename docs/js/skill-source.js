@@ -7,16 +7,17 @@ function parseSkillSource(install, branch = 'main') {
     if (parts.length < 2) return null;
 
     let path = parts.slice(2).join('/').replace(/\/+$/, '');
-    if (/\/SKILL\.md$/i.test(path)) {
-        path = path.replace(/\/SKILL\.md$/i, '');
-    } else if (/^SKILL\.md$/i.test(path)) {
-        path = '';
-    }
+    // Directory aliases imply SKILL.md, but explicit upstream filenames are
+    // case-sensitive on GitHub and must retain their supplied spelling.
+    const fileMatch = /(?:^|\/)(SKILL\.md)$/i.exec(path);
+    const filename = fileMatch ? fileMatch[1] : 'SKILL.md';
+    if (fileMatch) path = path.slice(0, fileMatch.index);
     return {
         base: `https://github.com/${encodeURIComponent(parts[0])}/${encodeURIComponent(parts[1])}`,
         repo: parts.slice(0, 2).join('/'),
         branch,
-        path
+        path,
+        filename
     };
 }
 
@@ -38,7 +39,7 @@ function getGitHubUrl(install, branch = 'main') {
     const source = parseSkillSource(install, branch);
     if (!source) return '#';
     const path = source.path.split('/').map(encodeURIComponent).join('/');
-    return `${source.base}/blob/${encodeURIComponent(source.branch)}/${path ? path + '/' : ''}SKILL.md`;
+    return `${source.base}/blob/${encodeURIComponent(source.branch)}/${path ? path + '/' : ''}${encodeURIComponent(source.filename)}`;
 }
 
 function shellQuote(value) {

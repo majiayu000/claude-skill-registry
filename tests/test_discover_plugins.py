@@ -797,3 +797,30 @@ def test_main_output_write_failure_becomes_failed_and_preserves_output(
     assert output.read_bytes() == b"trusted\n"
     assert "output:write:write_error" in caplog.text
     assert "status=failed" in caplog.text
+
+
+@pytest.mark.parametrize("line_break", ["\n", "\r\n"])
+def test_get_install_command_accepts_wrapped_contents_api_base64(monkeypatch, line_break):
+    package = {
+        "name": "demo-cli",
+        "description": "Synthetic package for wrapped base64 regression testing",
+        "bin": {"demo": "cli.js"},
+    }
+    encoded = base64.b64encode(json.dumps(package).encode()).decode("ascii")
+    wrapped = line_break.join(encoded[i:i + 60] for i in range(0, len(encoded), 60))
+    assert line_break in wrapped
+    monkeypatch.setattr(
+        discovery, "_run_command", lambda *args, **kwargs: wrapped + line_break
+    )
+    assert discovery.get_install_command("owner/repo", "main") == "npx demo-cli@latest"
+
+
+@pytest.mark.parametrize("invalid", ["!", " ", "\t", "\u00a0"])
+def test_get_install_command_keeps_strict_base64_validation(monkeypatch, invalid):
+    encoded = base64.b64encode(b'{"name":"demo-cli","bin":{"demo":"cli.js"}}').decode()
+    malformed = encoded[:12] + invalid + encoded[12:]
+    monkeypatch.setattr(discovery, "_run_command", lambda *args, **kwargs: malformed)
+    with pytest.raises(discovery.DiscoveryError) as caught:
+        discovery.get_install_command("owner/repo", "main")
+    assert caught.value.operation == "package_content"
+    assert caught.value.kind == "malformed_json"

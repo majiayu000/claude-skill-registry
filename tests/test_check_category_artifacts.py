@@ -132,3 +132,28 @@ def test_cli_rejects_cross_wired_and_non_file_manifests(tmp_path):
         ("category-pointer-manifest-mismatch", "categories/a.json"),
         ("category-manifest-missing", "categories/c/manifest.json"),
     ]
+
+
+def test_cli_rejects_manifest_without_its_compatibility_pointer(tmp_path):
+    guard = _load_module()
+    categories = tmp_path / "docs" / "categories"
+    for slug in ("development", "testing"):
+        _write_json(
+            categories / slug / "manifest.json",
+            {"parts": [{"path": f"categories/{slug}/part-000.json"}]},
+        )
+        _write_json(categories / slug / "part-000.json", {"skills": []})
+    _write_json(
+        categories / "testing.json",
+        {"deprecated_full_payload": True, "manifest": "categories/testing/manifest.json"},
+    )
+    report_path = tmp_path / "report.json"
+
+    assert guard.main(["--categories-dir", str(categories), "--output-json", str(report_path)]) == 1
+
+    report = json.loads(report_path.read_text(encoding="utf-8"))
+    assert report["pointer_count"] == 1
+    assert report["part_count"] == 2
+    assert [(e["code"], Path(e["path"]).as_posix()) for e in report["errors"]] == [
+        ("category-pointer-missing", "categories/development.json"),
+    ]

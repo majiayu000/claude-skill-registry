@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shlex
 from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
@@ -46,9 +47,11 @@ def build_manifest(
     residual_report = output_dir / "residual-report.json"
     residual_worksets_report = output_dir / "residual-worksets.json"
     residual_worksets_dir = output_dir / "residual-worksets"
-    from_category_flags = " ".join(
-        f"--from-category {category}" for category in sorted(from_categories)
-    )
+    category_args = [arg for category in sorted(from_categories) for arg in ("--from-category", category)]
+
+    def command(script: str, *args: str | Path) -> str:
+        return shlex.join(["python", f"scripts/{script}.py", *map(str, args)])
+
     return {
         "schema_version": SCHEMA_VERSION,
         "batch_id": batch_id,
@@ -86,43 +89,33 @@ def build_manifest(
             "residual_worksets_dir": str(residual_worksets_dir),
         },
         "commands": [
-            (
-                "python scripts/classify_residual_workset_with_llm.py "
-                f"--workset-jsonl {input_jsonl} "
-                f"--classification-output {classify_output} "
-                f"--output {classify_report} "
-                f"--checkpoint-jsonl {checkpoint} "
-                "--api-key-env MIMO_API_KEY "
-                "--base-url https://token-plan-sgp.xiaomimimo.com/v1 "
-                f"--model {DEFAULT_MODEL} --temperature 0"
+            command(
+                "classify_residual_workset_with_llm",
+                "--workset-jsonl", input_jsonl, "--classification-output", classify_output,
+                "--output", classify_report, "--checkpoint-jsonl", checkpoint,
+                "--api-key-env", "MIMO_API_KEY", "--base-url", "https://token-plan-sgp.xiaomimimo.com/v1",
+                "--model", DEFAULT_MODEL, "--temperature", "0",
             ),
-            (
-                "python scripts/sample_category_classification_audit.py "
-                f"--workset-jsonl {input_jsonl} "
-                f"--classification-jsonl {classify_output} "
-                f"--output {sample_audit}"
+            command(
+                "sample_category_classification_audit",
+                "--workset-jsonl", input_jsonl, "--classification-jsonl", classify_output,
+                "--output", sample_audit,
             ),
-            (
-                "python scripts/apply_category_migration.py "
-                f"--skills-dir {skills_dir} "
-                f"--classification-jsonl {classify_output} "
-                f"{from_category_flags} --min-confidence 0.9 --movable-only "
-                f"--output {apply_plan}"
+            command(
+                "apply_category_migration",
+                "--skills-dir", skills_dir, "--classification-jsonl", classify_output,
+                *category_args, "--min-confidence", "0.9", "--movable-only", "--output", apply_plan,
             ),
-            (
-                "python scripts/audit_category_residuals.py "
-                f"--skills-dir {skills_dir} "
-                f"--classification-jsonl {classify_output} "
-                f"{from_category_flags} --min-confidence 0.9 "
-                f"--output {residual_report}"
+            command(
+                "audit_category_residuals",
+                "--skills-dir", skills_dir, "--classification-jsonl", classify_output,
+                *category_args, "--min-confidence", "0.9", "--output", residual_report,
             ),
-            (
-                "python scripts/build_residual_category_worksets.py "
-                f"--skills-dir {skills_dir} "
-                f"--classification-jsonl {classify_output} "
-                f"{from_category_flags} --min-confidence 0.9 "
-                f"--output {residual_worksets_report} "
-                f"--workset-output-dir {residual_worksets_dir}"
+            command(
+                "build_residual_category_worksets",
+                "--skills-dir", skills_dir, "--classification-jsonl", classify_output,
+                *category_args, "--min-confidence", "0.9", "--output", residual_worksets_report,
+                "--workset-output-dir", residual_worksets_dir,
             ),
         ],
         "notes": [

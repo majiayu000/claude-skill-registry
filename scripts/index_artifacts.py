@@ -135,7 +135,12 @@ def load_previous_category_parts(categories_dir: Path) -> dict[str, tuple[str, s
         if not isinstance(payload, dict) or not isinstance(payload.get("updated_at"), str):
             continue
         key = part_path.relative_to(categories_dir).as_posix()
-        previous[key] = (payload["updated_at"], category_part_digest(payload))
+        try:
+            digest = category_part_digest(payload)
+        except UnicodeEncodeError:
+            # JSON escapes can decode to lone surrogates that cannot form a UTF-8 part.
+            continue
+        previous[key] = (payload["updated_at"], digest)
     return previous
 
 

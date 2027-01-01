@@ -125,8 +125,19 @@ def resolve_scan_file_list(
 def discover_scan_targets(skills_dir: Path) -> list[Path]:
     """Return every top-level archived skill target, rejecting symlinked targets."""
     root = _lexical_absolute(skills_dir)
+    if root.is_symlink():
+        raise SecurityScopeError(f"security scope contains a symlink: {root}")
+
+    def fail_walk(error: OSError) -> None:
+        raise SecurityScopeError(f"cannot enumerate security scope {root}: {error}") from error
+
     targets: list[Path] = []
-    for skill_file in root.rglob("SKILL.md"):
+    # pathlib.rglob may suppress directory enumeration errors. A partial
+    # target set must never be mistaken for a complete full scan.
+    for dirpath, dirnames, filenames in os.walk(root, onerror=fail_walk):
+        if "SKILL.md" not in filenames and "SKILL.md" not in dirnames:
+            continue
+        skill_file = Path(dirpath) / "SKILL.md"
         _reject_symlink_components(skill_file, root)
         if not is_declared_bundled_skill_file(skill_file.resolve(), root.resolve()):
             targets.append(skill_file)

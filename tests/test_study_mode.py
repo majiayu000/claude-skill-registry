@@ -459,6 +459,25 @@ documentHandlers.click({ target: pluginCopyTarget });
   assert.strictEqual(JSON.parse(copies[0].text).events.length > 0, true);
   assert.strictEqual(JSON.parse(copies[2].text).events.length, 0);
 
+  // A full sessionStorage must not strand the current recording behind disabled export controls.
+  controls['study-start'].listeners.click();
+  let attemptedWrites = 0;
+  fakeWindow.sessionStorage.setItem = () => { attemptedWrites++; throw Error('quota exceeded'); };
+  study.track('full_search_requested');
+  assert.match(status.textContent, /export before leaving/i);
+  assert.strictEqual(stored.size, 0, 'discard the now-stale active snapshot');
+  study.track('install_copy_clicked', { skill_install: 'owner/example' });
+  const quotaFinish = controls['study-finish'].listeners.click();
+  assert.strictEqual(controls['study-download'].disabled, false);
+  assert.deepStrictEqual(JSON.parse(copies.at(-1).text).events.map(e => e.name),
+    ['full_search_requested', 'install_copy_clicked']);
+  assert.strictEqual(JSON.parse(copies.at(-1).text).active, false);
+  copies.at(-1).resolve();
+  await quotaFinish;
+  assert.match(status.textContent, /copied to the clipboard/i);
+  assert.match(status.textContent, /export before leaving/i);
+  assert.strictEqual(attemptedWrites, 1);
+
   console.log(JSON.stringify(summary));
 })().catch(error => {
   console.error(error);

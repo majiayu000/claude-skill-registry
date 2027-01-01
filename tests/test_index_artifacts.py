@@ -119,6 +119,21 @@ def test_unreadable_previous_part_is_ignored(tmp_path, previous):
     assert json.loads(part_path.read_text("utf-8"))["updated_at"] == SECOND_PUBLISH
 
 
+@pytest.mark.parametrize("surrogate", ["\ud800", "\udfff"])
+def test_invalid_unicode_history_does_not_block_other_parts(tmp_path, surrogate):
+    categories_dir = tmp_path / "categories"
+    good = {"updated_at": FIRST_PUBLISH, "skills": [{"name": "🧪"}]}
+    bad = {"updated_at": FIRST_PUBLISH, "skills": [{"name": surrogate}]}
+    for slug, payload in [("alpha", bad), ("beta", good)]:
+        path = categories_dir / slug / "part-000.json"
+        path.parent.mkdir(parents=True)
+        path.write_text(json.dumps(payload, ensure_ascii=True), encoding="utf-8")
+
+    assert index_artifacts.load_previous_category_parts(categories_dir) == {
+        "beta/part-000.json": (FIRST_PUBLISH, index_artifacts.category_part_digest(good))
+    }
+
+
 def test_readme_search_shard_example_matches_generated_fields(tmp_path):
     row = {"n": "alpha", "d": "", "c": "dev", "g": [], "r": 0, "i": "acme/demo"}
     index_artifacts.write_search_artifacts(

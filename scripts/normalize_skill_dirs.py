@@ -84,53 +84,27 @@ def plan_normalization(skills_dir: Path) -> Dict[str, List[dict]]:
                 "meta": meta,
             })
 
-        # Resolve conflicts per base name
-        used_lower: set[str] = set()
-        for base_name, entries in groups.items():
-            if len(entries) == 1:
-                winner = entries[0]
-                desired = base_name
-                planned[category].append({**winner, "desired_name": desired})
-                used_lower.add(desired.lower())
-                continue
-
-            def sort_key(e: dict):
-                return (
-                    is_official_repo(e["repo"]),
-                    e["stars"],
-                    e["repo"],
-                    e["dir_name"],
+        # Reserve every group's canonical name before allocating disambiguators.
+        # A suffix for one group can itself be another skill's canonical name.
+        used_lower = {name.lower() for name in groups}
+        for base_name in sorted(groups):
+            entries = groups[base_name]
+            if len(entries) > 1:
+                entries = sorted(
+                    entries,
+                    key=lambda e: (is_official_repo(e["repo"]), e["stars"], e["repo"], e["dir_name"]),
+                    reverse=True,
                 )
+            planned[category].append({**entries[0], "desired_name": base_name})
 
-            sorted_entries = sorted(entries, key=sort_key, reverse=True)
-            winner = sorted_entries[0]
-
-            # Winner keeps base name if available
-            desired_winner = base_name
-            if desired_winner.lower() in used_lower:
-                suffix = get_repo_suffix(winner["repo"]) or short_hash(winner["key"] or base_name)
-                desired_winner = f"{base_name}-{suffix}"
-                counter = 2
-                while desired_winner.lower() in used_lower:
-                    desired_winner = f"{base_name}-{suffix}-{counter}"
-                    counter += 1
-
-            planned[category].append({**winner, "desired_name": desired_winner})
-            used_lower.add(desired_winner.lower())
-
-            for entry in sorted_entries[1:]:
+            for entry in entries[1:]:
                 suffix = get_repo_suffix(entry["repo"]) or short_hash(entry["key"] or base_name)
                 desired = f"{base_name}-{suffix}"
-
-                # Ensure unique within category
                 candidate = desired
-                if candidate.lower() in used_lower:
-                    extra = short_hash(entry["key"] or candidate)
-                    candidate = f"{desired}-{extra}"
-                    counter = 2
-                    while candidate.lower() in used_lower:
-                        candidate = f"{desired}-{extra}-{counter}"
-                        counter += 1
+                counter = 2
+                while candidate.lower() in used_lower:
+                    candidate = f"{desired}-{counter}"
+                    counter += 1
 
                 planned[category].append({**entry, "desired_name": candidate})
                 used_lower.add(candidate.lower())

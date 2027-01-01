@@ -41,7 +41,11 @@ def _sample_rows(sample: dict[str, Any]) -> list[dict[str, Any]]:
         },
         "sample",
     )
-    if sample["schema_version"] != 1 or sample["status"] != "complete":
+    if (
+        type(sample["schema_version"]) is not int
+        or sample["schema_version"] != 1
+        or sample["status"] != "complete"
+    ):
         raise ReviewEvidenceError("sample is not complete schema v1")
     if sample["errors"] != [] or not isinstance(sample["strata"], list):
         raise ReviewEvidenceError("sample contains errors or invalid strata")
@@ -54,12 +58,15 @@ def _sample_rows(sample: dict[str, Any]) -> list[dict[str, Any]]:
     if (
         not isinstance(policy["seed"], str)
         or not policy["seed"]
-        or not isinstance(policy["per_category"], int)
+        or type(policy["per_category"]) is not int
         or policy["per_category"] <= 0
         or not isinstance(policy["categories"], list)
         or not policy["categories"]
+        or not all(
+            isinstance(category, str) and category for category in policy["categories"]
+        )
         or len(set(policy["categories"])) != len(policy["categories"])
-        or not isinstance(policy["content_chars"], int)
+        or type(policy["content_chars"]) is not int
         or policy["content_chars"] <= 0
     ):
         raise ReviewEvidenceError("sample policy identity mismatch")
@@ -94,7 +101,11 @@ def _sample_rows(sample: dict[str, Any]) -> list[dict[str, Any]]:
         if not isinstance(stratum["samples"], list):
             raise ReviewEvidenceError("sample stratum samples must be a list")
         if (
-            stratum["sample_count"] != len(stratum["samples"])
+            any(
+                type(stratum[field]) is not int
+                for field in ("sample_count", "quota", "population_count")
+            )
+            or stratum["sample_count"] != len(stratum["samples"])
             or stratum["quota"] != policy["per_category"]
             or stratum["sample_count"] != stratum["quota"]
             or stratum["population_count"] < stratum["quota"]
@@ -121,7 +132,7 @@ def _sample_rows(sample: dict[str, Any]) -> list[dict[str, Any]]:
         rows.extend(stratum["samples"])
     if stratum_categories != policy["categories"]:
         raise ReviewEvidenceError("sample strata do not match policy categories")
-    if sample["sample_count"] != len(rows):
+    if type(sample["sample_count"]) is not int or sample["sample_count"] != len(rows):
         raise ReviewEvidenceError("sample total count mismatch")
     if sample["digest"] != canonical_digest(digest_inputs):
         raise ReviewEvidenceError("sample overall digest mismatch")
@@ -146,6 +157,8 @@ def check_review(
     ):
         raise ReviewEvidenceError("sample policy does not match canonical taxonomy")
 
+    if not isinstance(sample["skills_dir"], str) or not sample["skills_dir"]:
+        raise ReviewEvidenceError("sample skills_dir must be a nonempty string")
     skills_dir = Path(sample["skills_dir"]).resolve()
     fresh_sample = build_stratified_sample(
         skills_dir,
@@ -179,7 +192,11 @@ def check_review(
             raise ReviewEvidenceError(f"sample source changed: {row['path']}")
 
     _exact_fields(review, {"schema_version", "sample_digest", "reviews"}, "review")
-    if review["schema_version"] != 1 or review["sample_digest"] != sample["digest"]:
+    if (
+        type(review["schema_version"]) is not int
+        or review["schema_version"] != 1
+        or review["sample_digest"] != sample["digest"]
+    ):
         raise ReviewEvidenceError("review digest does not match sample")
     if not isinstance(review["reviews"], list):
         raise ReviewEvidenceError("reviews must be a list")
@@ -197,6 +214,8 @@ def check_review(
             f"review entry {index}",
         )
         path = item["path"]
+        if not isinstance(path, str) or not path:
+            raise ReviewEvidenceError(f"invalid review path at entry {index}")
         if path in reviewed:
             raise ReviewEvidenceError(f"duplicate review path: {path}")
         sample_row = sample_by_path.get(path)
@@ -207,7 +226,10 @@ def check_review(
             or item["metadata_sha256"] != sample_row.get("metadata_sha256")
         ):
             raise ReviewEvidenceError(f"stale source hashes for: {path}")
-        if item["expected_category"] not in active:
+        if (
+            not isinstance(item["expected_category"], str)
+            or item["expected_category"] not in active
+        ):
             raise ReviewEvidenceError(
                 f"non-canonical expected category for: {path}"
             )

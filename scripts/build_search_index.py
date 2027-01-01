@@ -547,7 +547,7 @@ def build_search_index(
     # Write SkillHub Plus lite and scoring indexes.
     lite_index = {
         "schema_version": 1,
-        "version": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+        "version": search_index["v"],
         "updated_at": utc_now_isoformat(),
         "total_count": len(all_lite_skills),
         "included_count": len(lite_skills),

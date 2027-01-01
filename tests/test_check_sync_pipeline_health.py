@@ -2,6 +2,8 @@ import json
 import sys
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS_DIR = ROOT / "scripts"
 if str(SCRIPTS_DIR) not in sys.path:
@@ -15,7 +17,7 @@ def _security_report(total=1, passed=1, failed=0):
         "scanner": {
             "name": "claude-skill-registry-security-scanner",
             "version": "1.1.0",
-            "ruleset_sha256": "abc123",
+            "ruleset_sha256": "a" * 64,
         },
         "generated_at": "2026-05-24T00:00:00Z",
         "total": total,
@@ -26,16 +28,16 @@ def _security_report(total=1, passed=1, failed=0):
                 "path": "development/demo/SKILL.md",
                 "safe": failed == 0,
                 "security_decision": {
-                    "id": "decision123",
+                    "id": "b" * 64,
                     "status": "failed" if failed else "passed",
                     "reason": "errors_found" if failed else "no_errors",
                     "scanner": {
                         "name": "claude-skill-registry-security-scanner",
                         "version": "1.1.0",
-                        "ruleset_sha256": "abc123",
+                        "ruleset_sha256": "a" * 64,
                     },
                     "provenance": {
-                        "content_sha256": "def456",
+                        "content_sha256": "c" * 64,
                         "scanned_at": "2026-05-24T00:00:00Z",
                     },
                 },
@@ -293,3 +295,51 @@ def test_validate_pipeline_health_identifies_first_repeated_path(tmp_path):
     )
 
     assert errors == ["security report contains duplicate skill path: a/SKILL.md"]
+
+
+@pytest.mark.parametrize(
+    ("section", "field", "value", "diagnostic"),
+    [
+        ("decision", "id", "", "invalid id or reason"),
+        ("decision", "id", "not-a-digest", "invalid id or reason"),
+        ("decision", "reason", None, "invalid id or reason"),
+        ("decision", "status", [], "invalid status"),
+        ("scanner", "name", "", "scanner evidence has invalid values"),
+        ("scanner", "version", True, "scanner evidence has invalid values"),
+        ("scanner", "ruleset_sha256", "short", "scanner evidence has invalid values"),
+        ("provenance", "content_sha256", None, "provenance has invalid values"),
+        ("provenance", "content_sha256", "g" * 64, "provenance has invalid values"),
+        ("provenance", "scanned_at", "unknown", "provenance has invalid values"),
+        ("provenance", "scanned_at", "2026-05-24T00:00:00", "provenance has invalid values"),
+        ("provenance", "scanned_at", "2026-02-30T00:00:00Z", "provenance has invalid values"),
+    ],
+)
+def test_validate_pipeline_health_rejects_malformed_evidence_values(
+    tmp_path, section, field, value, diagnostic,
+):
+    report = _security_report()
+    decision = report["skills"][0]["security_decision"]
+    target = decision if section == "decision" else decision[section]
+    target[field] = value
+    report_path = tmp_path / "security-report.json"
+    report_path.write_text(json.dumps(report), encoding="utf-8")
+
+    errors = validate_pipeline_health(
+        PipelineHealthInput("success", "success", "success", report_path, True)
+    )
+
+    assert len(errors) == 1
+    assert diagnostic in errors[0]
+    assert "development/demo/SKILL.md" in errors[0]
+
+
+def test_validate_pipeline_health_accepts_timezone_offset_evidence(tmp_path):
+    report = _security_report()
+    report["skills"][0]["security_decision"]["provenance"]["scanned_at"] = (
+        "2026-05-24T08:00:00+08:00"
+    )
+    report_path = tmp_path / "security-report.json"
+    report_path.write_text(json.dumps(report), encoding="utf-8")
+    assert validate_pipeline_health(
+        PipelineHealthInput("success", "success", "success", report_path, True)
+    ) == []

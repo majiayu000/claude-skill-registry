@@ -42,6 +42,13 @@ def canonical_target_for(
     if taxonomy.is_publishable(slug):
         return slug, "canonical"
 
+    # Declared non-active categories and legacy-only rows are disjoint in the taxonomy.
+    if taxonomy.is_known(slug):
+        target = taxonomy.migration_target(slug)
+        if target:
+            return target, "declared_migration"
+        return "review-required", "declared_review"
+
     migration = taxonomy.legacy_migration(slug)
     if migration and migration.target:
         return migration.target, "legacy_migration"

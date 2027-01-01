@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "status": "passed",
-  "generated_at": "2027-01-01T09:45:22Z",
+  "generated_at": "2027-01-01T16:31:48Z",
   "core_repo": "majiayu000/claude-skill-registry-core",
-  "core_sha": "1724bdd04c6e1f540a4fedd7e9f8c15042742b3f",
+  "core_sha": "38539815a6d618e34be831ae6a5207984f8ffb8e",
   "data_repo": "majiayu000/claude-skill-registry-data",
-  "data_sha": "19176a5f0a66c81cc30f64b7306853edcc4d57c2",
-  "github_run_id": "53116040248",
+  "data_sha": "87fb3613759a3e8b3b956967a9f18781380f8bac",
+  "github_run_id": "53161674770",
   "github_run_attempt": "1",
-  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/53116040248",
+  "github_run_url": "https://github.com/majiayu000/claude-skill-registry/actions/runs/53161674770",
   "promotion_gate": {
     "mode": "pre-commit canary validation",
     "result": "allowed"
@@ -30,32 +30,32 @@
     {
       "name": "registry pointer and manifest",
       "status": "passed",
-      "detail": "registry-manifest.json: 256 shards, 403300 records"
+      "detail": "registry-manifest.json: 256 shards, 403316 records"
     },
     {
       "name": "search pointer and manifest",
       "status": "passed",
-      "detail": "docs/search-index.json -> search-index-manifest.json; docs/search-index-manifest.json: 17 shards, 403300 records"
+      "detail": "docs/search-index.json -> search-index-manifest.json; docs/search-index-manifest.json: 17 shards, 403316 records"
     },
     {
       "name": "quality signal pointer and manifest",
       "status": "passed",
-      "detail": "docs/quality-index.json -> quality-index-manifest.json; docs/quality-index-manifest.json: 15 shards, 403300 records"
+      "detail": "docs/quality-index.json -> quality-index-manifest.json; docs/quality-index-manifest.json: 15 shards, 403316 records"
     },
     {
       "name": "security signal pointer and manifest",
       "status": "passed",
-      "detail": "docs/security-index.json -> security-index-manifest.json; docs/security-index-manifest.json: 23 shards, 403300 records"
+      "detail": "docs/security-index.json -> security-index-manifest.json; docs/security-index-manifest.json: 23 shards, 403316 records"
     },
     {
       "name": "ranking signal pointer and manifest",
       "status": "passed",
-      "detail": "docs/ranking-index.json -> ranking-index-manifest.json; docs/ranking-index-manifest.json: 12 shards, 403300 records"
+      "detail": "docs/ranking-index.json -> ranking-index-manifest.json; docs/ranking-index-manifest.json: 12 shards, 403316 records"
     },
     {
       "name": "category index and dynamic manifest",
       "status": "passed",
-      "detail": "40 categories indexed; docs/categories/agent/manifest.json: 1 shards, 1679 records; docs/categories/ai-llm/manifest.json: 1 shards, 3774 records; docs/categories/ai-ml/manifest.json: 1 shards, 4255 records; docs/categories/analysis/manifest.json: 1 shards, 3946 records; docs/categories/api/manifest.json: 1 shards, 2959 records; docs/categories/bash/manifest.json: 2 shards, 13051 records; docs/categories/business/manifest.json: 1 shards, 1309 records; docs/categories/c-level/manifest.json: 1 shards, 44 records; docs/categories/communication/manifest.json: 1 shards, 1004 records; docs/categories/context-management/manifest.json: 1 shards, 2347 records; docs/categories/creative/manifest.json: 1 shards, 905 records; docs/categories/data/manifest.json: 5 shards, 37440 records; docs/categories/design/manifest.json: 3 shards, 24713 records; docs/categories/development/manifest.json: 7 shards, 58956 records; docs/categories/devops/manifest.json: 2 shards, 13028 records; docs/categories/documents/manifest.json: 2 shards, 15201 records; docs/categories/domains/manifest.json: 1 shards, 2974 records; docs/categories/examples/manifest.json: 1 shards, 161 records; docs/categories/forensics/manifest.json: 1 shards, 947 records; docs/categories/gaming/manifest.json: 1 shards, 1360 records; docs/categories/generation/manifest.json: 1 shards, 1571 records; docs/categories/integration/manifest.json: 1 shards, 6775 records; docs/categories/language/manifest.json: 1 shards, 262 records; docs/categories/local-ai-infrastructure/manifest.json: 1 shards, 152 records; docs/categories/marketing/manifest.json: 2 shards, 9196 records; docs/categories/orchestration/manifest.json: 1 shards, 2748 records; docs/categories/other/manifest.json: 16 shards, 122615 records; docs/categories/performance/manifest.json: 1 shards, 2435 records; docs/categories/personal-development/manifest.json: 1 shards, 677 records; docs/categories/planning/manifest.json: 1 shards, 2445 records; docs/categories/platform/manifest.json: 1 shards, 2006 records; docs/categories/product/manifest.json: 1 shards, 5689 records; docs/categories/productivity/manifest.json: 2 shards, 9365 records; docs/categories/quality/manifest.json: 1 shards, 7494 records; docs/categories/security/manifest.json: 2 shards, 15879 records; docs/categories/skills/manifest.json: 1 shards, 2468 records; docs/categories/system/manifest.json: 1 shards, 335 records; docs/categories/testing/manifest.json: 2 shards, 12681 records; docs/categories/workflow/manifest.json: 1 shards, 5752 records; docs/categories/writing/manifest.json: 1 shards, 2702 records"
+      "detail": "40 categories indexed; docs/categories/agent/manifest.json: 1 shards, 1679 records; docs/categories/ai-llm/manifest.json: 1 shards, 3774 records; docs/categories/ai-ml/manifest.json: 1 shards, 4255 records; docs/categories/analysis/manifest.json: 1 shards, 3947 records; docs/categories/api/manifest.json: 1 shards, 2961 records; docs/categories/bash/manifest.json: 2 shards, 13051 records; docs/categories/business/manifest.json: 1 shards, 1311 records; docs/categories/c-level/manifest.json: 1 shards, 44 records; docs/categories/communication/manifest.json: 1 shards, 1004 records; docs/categories/context-management/manifest.json: 1 shards, 2347 records; docs/categories/creative/manifest.json: 1 shards, 905 records; docs/categories/data/manifest.json: 5 shards, 37443 records; docs/categories/design/manifest.json: 3 shards, 24713 records; docs/categories/development/manifest.json: 7 shards, 58956 records; docs/categories/devops/manifest.json: 2 shards, 13028 records; docs/categories/documents/manifest.json: 2 shards, 15201 records; docs/categories/domains/manifest.json: 1 shards, 2974 records; docs/categories/examples/manifest.json: 1 shards, 161 records; docs/categories/forensics/manifest.json: 1 shards, 947 records; docs/categories/gaming/manifest.json: 1 shards, 1360 records; docs/categories/generation/manifest.json: 1 shards, 1571 records; docs/categories/integration/manifest.json: 1 shards, 6775 records; docs/categories/language/manifest.json: 1 shards, 262 records; docs/categories/local-ai-infrastructure/manifest.json: 1 shards, 152 records; docs/categories/marketing/manifest.json: 2 shards, 9196 records; docs/categories/orchestration/manifest.json: 1 shards, 2748 records; docs/categories/other/manifest.json: 16 shards, 122615 records; docs/categories/performance/manifest.json: 1 shards, 2435 records; docs/categories/personal-development/manifest.json: 1 shards, 679 records; docs/categories/planning/manifest.json: 1 shards, 2445 records; docs/categories/platform/manifest.json: 1 shards, 2006 records; docs/categories/product/manifest.json: 1 shards, 5689 records; docs/categories/productivity/manifest.json: 2 shards, 9371 records; docs/categories/quality/manifest.json: 1 shards, 7494 records; docs/categories/security/manifest.json: 2 shards, 15879 records; docs/categories/skills/manifest.json: 1 shards, 2468 records; docs/categories/system/manifest.json: 1 shards, 335 records; docs/categories/testing/manifest.json: 2 shards, 12681 records; docs/categories/workflow/manifest.json: 1 shards, 5752 records; docs/categories/writing/manifest.json: 1 shards, 2702 records"
     },
     {
       "name": "stats shard summary",
@@ -65,7 +65,7 @@
     {
       "name": "archive source counts",
       "status": "passed",
-      "detail": "118366 SKILL.md and 446746 metadata files in the data archive match stats"
+      "detail": "118382 SKILL.md and 446762 metadata files in the data archive match stats"
     }
   ]
 }

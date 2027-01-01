@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T07:26:02.913671Z",
-  "total_count": 1884,
+  "updated_at": "2027-01-01T15:48:08.792447Z",
+  "total_count": 1900,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11305,8 +11305,119 @@
       "repo": "LocIn-AI/locin-cli",
       "branch": "main",
       "relative_path": "skills/locin-clipping/SKILL.md",
-      "commit_sha": "c80a00e266914e531590a808eeeb373239117b32",
       "updated_at": "2027-01-01T07:25:53.679205Z"
+    },
+    "thejobsapi/skills:skills/thejobsapi": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/thejobsapi/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.202842Z"
+    },
+    "thejobsapi/skills:skills/job-board-builder": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/job-board-builder/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.296219Z"
+    },
+    "thejobsapi/skills:skills/job-location-compare": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/job-location-compare/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.334171Z"
+    },
+    "thejobsapi/skills:skills/job-alerts": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/job-alerts/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.340132Z"
+    },
+    "thejobsapi/skills:skills/competitor-hiring": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/competitor-hiring/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.345866Z"
+    },
+    "thejobsapi/skills:skills/remote-jobs": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/remote-jobs/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.351202Z"
+    },
+    "thejobsapi/skills:skills/jobs-api-evaluation": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/jobs-api-evaluation/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.356500Z"
+    },
+    "thejobsapi/skills:skills/contract-jobs": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/contract-jobs/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.361887Z"
+    },
+    "thejobsapi/skills:skills/internship-finder": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/internship-finder/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.367561Z"
+    },
+    "thejobsapi/skills:skills/part-time-jobs": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/part-time-jobs/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.373098Z"
+    },
+    "thejobsapi/skills:skills/resume-job-match": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/resume-job-match/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.378701Z"
+    },
+    "thejobsapi/skills:skills/entry-level-jobs": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/entry-level-jobs/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.397212Z"
+    },
+    "thejobsapi/skills:skills/salary-research": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/salary-research/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.457248Z"
+    },
+    "thejobsapi/skills:skills/job-market-trends": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/job-market-trends/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.463390Z"
+    },
+    "thejobsapi/skills:skills/hiring-intelligence": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/hiring-intelligence/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.468907Z"
+    },
+    "thejobsapi/skills:skills/job-skill-gap": {
+      "repo": "thejobsapi/skills",
+      "branch": "main",
+      "relative_path": "skills/job-skill-gap/SKILL.md",
+      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
+      "updated_at": "2027-01-01T15:48:00.513226Z"
     }
   }
 }

@@ -421,7 +421,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:942573e5b8099717487b45cf84798348fb2128516791dcafe2d76aa1bdfed117",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "pymoo",
    "description": "Solves and validates single-, multi-, and many-objective optimization with pymoo, including NSGA-II, NSGA-III, MOEA/D, constraints, Pareto approximations, reference directions, and ZDT/DTLZ benchmarks for engineering and research problems."
@@ -460,7 +460,7 @@
    "repo": "draco-china/skills",
    "branch": "main",
    "digest": "sha256:13a9adb502237d409e1341df034d020df6206bd44f6879d80b4ded48d751d20b",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "-mptf6fugqqm69c26wrbc1owsf-frpyt0migk3kysqk": {
    "status": "bundled_files",
@@ -541,7 +541,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:e94cea7a174f395df02d935065fe05db8ecb637c52e443b6380c703963758d7a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "-pqtlu0ctxmi5kdrfpxiqpeyfqcrteprdqheueuhfry": {
@@ -825,7 +825,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:f2afcab5682c117c77259b1ead3eb746aeefaa70c07c019b581b79ede09c7596",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "-zhts-ghvemt2wu2ul2ivje0efizn7ecihgnfaunjdw": {
    "status": "bundled_files",
@@ -1274,7 +1274,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:917b0baf74be583e74f110857ed45df2766617f75c00baf61fd136d7af515edf",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "0mehhccr49u6tdmtwiskvkxlyljxfll8cx0y4fhrgqm": {
    "status": "pinned",
@@ -1665,7 +1665,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:f2173986bcde7ab51811eff73c7d44a3ba5e64448783f3456bfe0aba57fa7d06",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "ditto",
    "description": "Use when a user asks to mine or update a private, evidence-backed work profile from local Claude Code, Codex, Copilot CLI, or OpenCode sessions."
@@ -1978,16 +1978,6 @@
    "digest": "sha256:84e58979240d0387d55dd5bf0d4ba9976733098e2f839f10b17251797eae7e50",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "1e5g3c6eaodpvez6iie48k87-_j3mcsmlyv3j3i6nmo": {
-   "status": "bundled_files",
-   "path": "skills/shap/SKILL.md",
-   "archive_path": "other/shap-lilinji-genetind-life-skills/SKILL.md",
-   "repo": "lilinji/GeneTind-Life-Skills",
-   "branch": "main",
-   "digest": "sha256:3399fa65f1630abeb03b03059c8bac40d52fcfbf7ce75575ab8c76c9a3170f41",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "908229c955510a1841b216e8bf58f6b22818d4dc"
-  },
   "1e6vortpgobqkbtioj-ahlp32kf_9qzhlnlb5-wohsu": {
    "status": "upstream_changed",
    "archive_path": "development/gpg-multi-key/SKILL.md",
@@ -1995,14 +1985,6 @@
    "branch": "main",
    "digest": "sha256:ac64722cec8b66926322248bfd7f6a68772193d93365ffb0415be77d102dcb50",
    "checked_at": "2026-12-28T16:11:29+00:00"
-  },
-  "1eefxr6gmvafzvukig9nq81q6pgpw2smtta7hdrl8bu": {
-   "status": "ambiguous",
-   "archive_path": "other/skill-creator-arndtgold-ai-native-governance-2/SKILL.md",
-   "repo": "ArndtGold/ai-native-governance-delivery-framework",
-   "branch": "main",
-   "digest": "sha256:6656e54755638e8efcf275a472b9672eaa8a9a1b9e59dc210e275b03b59e1e66",
-   "checked_at": "2026-12-29T10:53:48+00:00"
   },
   "1eko4yssu6c8wscqn__kmn3pzi98sapltrz44-r5nja": {
    "status": "pinned",
@@ -2266,7 +2248,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:cbf610faa37bfb97fc06a7d6a4c748867c29e4b4c79f1ae109662af5245a106e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "1ngfizfso4pxxzery_fr_nuru54w5of0coekm_5trvo": {
@@ -2322,7 +2304,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:784a1eac1ccc406dff2a129147ca2b290c7a90f9c4b769de83919b8c05e3cb0d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "sora",
    "description": "Generate, remix, and manage short video clips via OpenAI's Sora API. Useful for cinematic shots, b-roll, and rapid concept video iteration."
@@ -2707,7 +2689,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:e0c1da83766332e0f3db4bcca954c3a70be399632758dcec2680aa82e236438d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "2__vb-z2dnsylxmbpen0a7z8r_tmikxosldouxlkqqq": {
@@ -3358,7 +3340,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:4b16c070da9966e3e71a8f5324d7b1b2d4ddd68a3df8b27305b1a19b841f62b3",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "2tc9lsmvnlg5pgpxuj2nsgyza3u8hnbgk4qaxk-vwzs": {
@@ -3598,7 +3580,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:36bc7328f085405f43b476938e62460fa573bf7e984e949e072bcf014831a44c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "minimalist-ui",
    "description": "Clean editorial-style interfaces. Warm monochrome palette, typographic contrast, flat bento grids, muted pastels. No gradients, no heavy shadows."
@@ -3899,7 +3881,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:bcc73b3341dca18c59cad092cb6dedb7ac0bf0bde80467a039921ac0c02256c3",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "3m-59zr0cp2yedb3gvq-z7nr6ehcm3ldavko3qtg28s": {
@@ -4147,7 +4129,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:acdb318f94624517c8cdb3c925c7a2e8b34c65e8ca02b301777c51eea9f0f73c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "3ymtqfa7uoedfswi6qxagz0h54jolcnd1zuy8b3b2eo": {
@@ -4485,7 +4467,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:ec111f9236d7f9d72c895cebbf0f534ac93f4249172607559ad4bf92aefc5310",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f",
    "name": "creative-thinking-for-research",
    "description": "Applies cognitive science frameworks for creative thinking to CS and AI research ideation. Use when seeking genuinely novel research directions by leveraging combinatorial creativity, analogical reasoning, constraint manipulation, and other empirically grounded creative strategies."
@@ -4513,7 +4495,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:a8ab5bcb0ab9c8d372b987e584b5c589a15b1e2b2f73457546d2888988d40b4f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "vaex",
    "description": "Processes large tabular scientific datasets with Vaex expressions, filtered views, streamed statistics, binned visualizations, and file conversion. Use for larger-than-RAM HDF5, Arrow, CSV, or Parquet analysis, virtual feature engineering, or Vaex ML preprocessing; distinguishes these operations from estimators and conversions that materialize data."
@@ -4534,7 +4516,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "4h1mwlb-ztkbodh4zwrjhmdjcev8zalxfnq1cdtl6tg": {
    "status": "upstream_changed",
@@ -4881,8 +4863,16 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:51ddf99c12a472a78c258bddf7e66e72cf45d9e04969f3300cc8d68aaaef9b0e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
+  },
+  "4uwvv2bsp9culyeytkktn7pjekowkm1s5z86sxgozf0": {
+   "status": "tree_truncated",
+   "archive_path": "other/geopandas-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:c03a46f911535326802af476208a1e04de13ea385f4d5309b022ad931826b222",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "4v6khtfgdvubbzvg9zbufpoiep_coz7ot_ydviqci0m": {
    "status": "upstream_changed",
@@ -4911,7 +4901,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:de1be4556d8a8f7929003ca4b672e5fbb755588b1e95068973896b63d3034965",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "4vovroblbyk6y78tyawaihempk4-fggkatys0xk5nje": {
@@ -6108,13 +6098,6 @@
    "digest": "sha256:09f2ebc36cda0f5fbc40b21ecb73f5678ec762633e1916e69cde048f37ba0532",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "6awacxvzmzedbfqdkmmwqgfiluz0psrxtahde3rxuce": {
-   "status": "upstream_unavailable",
-   "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
-   "archive_path": "design/shadcn-ui-components-pascallammers-mylo-travel-concierg/SKILL.md",
-   "digest": "sha256:afc8ea134f5a90956b9d927ef87e11429d7859f89c7a6602f7be9dbbfa62cf10",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "6axltcxxoeanudbngpkfea-sar7ximvwpltjcjnhsnk": {
    "status": "upstream_changed",
    "archive_path": "data/azure-cosmos-py/SKILL.md",
@@ -6332,7 +6315,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:372ba731339220f03c604f40ea1b421c4415f13980d63007cca2119041afb2e6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "doc",
    "description": "Read, create, and edit .docx documents with formatting and layout fidelity via OpenAI's document skill."
@@ -6534,7 +6517,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:5fb6b8f9e5b7690dcb0d783ff1e07c6d3f6b950b8f1238e0672e1f3c53bad57f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "6rzvibpi8khuenv20hb7m5z2cwo1rghszsymy5dj6re": {
@@ -6730,7 +6713,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:e1d25cbe0ba5f849299e9e02bd339773bb41529dcece5a6ee68bb080855b97a6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "aeon",
    "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized algorithms beyond standard ML approaches. Particularly suited for univariate and multivariate time series analysis with scikit-learn compatible APIs."
@@ -7021,6 +7004,14 @@
    "digest": "sha256:e5524686b1e900b8c890c665747752cf5df5732dc1e217f9cf3514fc5e89efd3",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "7i9h8joxfuraaoxnzzzvnqfzviuiueifjhmkv8xepum": {
+   "status": "ambiguous",
+   "archive_path": "other/fact-check-juspay-vira-2/SKILL.md",
+   "repo": "juspay/vira",
+   "branch": "main",
+   "digest": "sha256:6c4280ef618d27c278fc34365d336b1f889afb5b92f06ef6199fafe5a11304c0",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "7ia_6n5ym0ulimv9ki7as6ujldr9-qwmsdy7oijbf2a": {
    "status": "bundled_files",
    "path": ".claude/skills/seo-plan/SKILL.md",
@@ -7134,7 +7125,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:47b1d10f419a51a400010bcd80d99a8bdb5c4510fc3e57fe9bc9be7efa6a48f8",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "7ma4vlkozguo7u2oo1dhhhdj41ebrdzjalemjnv3ha0": {
@@ -7456,8 +7447,8 @@
    "repo": "backnotprop/pstack",
    "branch": "main",
    "digest": "sha256:30ef0ac27612ecd16fdc081112113221d673053cef3f8603db11932193861211",
-   "checked_at": "2026-12-25T07:31:26+00:00",
-   "commit": "8b6f0a1f7f2bb11009816b76701f03ed5ebb56c7"
+   "checked_at": "2027-01-01T08:54:49+00:00",
+   "commit": "b5c32a3cc6cf2cefbaf1e5c35b933d614635ad5f"
   },
   "7xkdt9ve1ar4n_mxjrxjpygmjsw6_42sxmdbuephtxw": {
    "status": "bundled_files",
@@ -7532,7 +7523,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:c9b771c280840f12d0e98749250c35df4a83a21f95465c41e8ae13f0229ecb40",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "8-oejorxwkwet4tha-q2wwcqfzuv-1exp0fjywan6ho": {
@@ -7557,7 +7548,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:2f7b7def74af7ed11f5b44b4d32f0f91fca8c5d1f92bf2171e8d12fd33a0f810",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "81deif_aw8ylgdnnxlumofkptmkiikcsogjigfpip00": {
    "status": "bundled_files",
@@ -8235,7 +8226,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:30ced5720993da542560b72d97f4a9874bb1a615e3fc2e8cbdb3bcd3d5fda039",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "aso",
    "description": "When the user wants to audit or optimize an App Store or Google Play listing, or asks which title, keywords, or screenshots to pick or why downloads are low: subtitle, description, ratings, and comparing listings with competitors."
@@ -8384,7 +8375,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:35c883046117a416ca008ad7cbcda912c728a01f99b9a88130c2f0ab4c8d234c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "impeccable",
    "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks."
@@ -8486,7 +8477,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:834733e201d4f7d6c20089c93d13c945d7a62b6581d55631546a5ad74b9ec164",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "90tctuimjq6yw6pmznkt2k4sefsfojh7n5eo5tmmuzg": {
@@ -8591,7 +8582,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:c3586bcfa1e8d89a2abb23d74496d41e68daec5e7a8af6cefb9080a0ed469161",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "gtars",
    "description": "Supports Gtars for local genomic interval models and set algebra, overlaps and counts, consensus and coverage, tokenization, fragment processing, and refget/BEDbase planning across Python, Rust, and the CLI."
@@ -8679,7 +8670,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:690005e46629181a269581d87879adecd5cb34ba5702a6f2be224eae6493e397",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "short",
    "description": "Rewrite the previous response more briefly while preserving the substance."
@@ -8759,7 +8750,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:13f8e09b3e05b2167919011dfa8a44e067c7e0563a1e7dc01c26752cf85da11f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "9deq6zosi4ufzj11s9vucsy9x-tso2tcynug4stqvsq": {
@@ -8801,7 +8792,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:abed4d7d69b8dad1de41927d36ae249c63fe86aa302cbda5113c0c4ab4263f79",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "ads",
    "description": "When the user wants to plan, run, or fix paid ads on Google, Meta, and LinkedIn, or asks a judgement call on them: are ads worth it, which channel or budget split, why CPA rose, kill or keep a campaign. End with facts, hypotheses, and missing data; label unavailable inputs MISSING instead of estimating. For ad copy, see ad-creative. For pixels and CAPI, see conversion-tracking. For landing pages, see cro."
@@ -8894,7 +8885,7 @@
    "repo": "aspectly-labs/Mikka",
    "branch": "main",
    "digest": "sha256:20e6ee2b6cec91bad7572dea966b5fce1e50f9ef8d4bf2e4ba69ac9b679792ff",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "9icfaduymtscvbboecewurvta46xcw_pavynb_44sty": {
    "status": "ambiguous",
@@ -9448,7 +9439,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:69b0566e8d749acdad2a805ed6980947e5458c96b41bd405e520f2006ff0e7fb",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "_61jfl0lq7gtviei9mpg1wszlxwgumarmujbp_j1-ew": {
@@ -9625,7 +9616,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:9c52294210b31258d27b18e4102b4ec390bc21e95b11f663d932056fb3cb1740",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "gsap-web",
    "description": "This skill should be used when the user asks to \"build a scroll animation\", \"add ScrollTrigger\", \"pin a section while scrolling\", \"scrub an animation to scroll\", \"create a hero timeline\", \"do a horizontal scroll section\", \"split text and animate words\", \"animate a layout change with GSAP Flip\", \"sync ScrollTrigger with Lenis\", \"Lenis smooth scroll jittery\", \"ScrollTrigger markers drift\", \"ScrollTrigger pins break with Lenis/Locomotive\", or \"set up smooth scroll with GSAP pinning\". Covers GSAP timelines, ScrollTrigger, SplitText, Flip, and Lenis/Locomotive smooth-scroll sync for code-driven web motion."
@@ -9678,7 +9669,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:80cd136d92343b002c2cb2e25c1aefe665c8c6b8241c46dfd66f39da3bb97430",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "jira",
    "description": "Use when the user mentions Jira issues (e.g., \"PROJ-123\"), asks about tickets, wants to create/view/update issues, check sprint status, or manage their Jira workflow. Triggers on keywords like \"jira\", \"issue\", \"ticket\", \"sprint\", \"backlog\", or issue key patterns."
@@ -9706,7 +9697,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:7418a3664f6a62ebc3b4641e42e3cf07e814205c65246f5eb8c4af42ea41255c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "cmux",
    "description": "Control cmux workspaces, panes, surfaces, and agent sessions safely from macOS terminal workflows."
@@ -9922,7 +9913,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:f9374dc66db54cd9e556c1601ee2de1fa5e427714d144cc83bd97789685e8b4d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "perq",
    "description": "Find verified free AI credits, free tiers, startup programs and student perks for AI APIs, GPUs and dev tools, each with the vendor's source link and a last-verified date."
@@ -10182,7 +10173,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:05dae5f9b32736187dcc6cfb86a2cda64688c02a67f09ffd4c0cced12a3b34be",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "astro",
    "description": "Build content-focused websites with Astro — zero JS by default, islands architecture, multi-framework components, and Markdown/MDX support."
@@ -10267,7 +10258,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:36a3668396149586fde353d75b52e3add49d222d6538020bc01fec19d27d7e78",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "mysql",
    "description": "Administer MySQL/MariaDB databases. Configure replication and optimize performance. Use when managing MySQL deployments."
@@ -10804,7 +10795,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:9d1dc3fcb83bf0de14717e58c13f49989b2bc307b12febcf040ef9d28fedc0a7",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ahlgybvjvicsi6x05agmjcskcsxo6avnp2vucpfhhni": {
@@ -10813,7 +10804,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:c3f6bdc38bdfc1304d0b2d5ecd3456f6e4a391941d0dad1346d875600cdc9f49",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ahr7f27-qrzsyi18tpjrtzyrhh4ivtifpwf0wkkld70": {
    "status": "upstream_changed",
@@ -10997,7 +10988,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:60af709a253bd745330e43067b22667b932a393e65a3cde6660a25d0ffbe4742",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "akxlnp0xf57pvfcavoezgw45dv6cmd6twpa2lt6ry_u": {
@@ -11143,7 +11134,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:cc26be84bdf23355f63cf103847a13618122157d17448be6ea16f94f3338f4d1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ao_lpfkl9alyjnlcxaosycx1reudzdcgxdulirpriri": {
@@ -11337,6 +11328,14 @@
    "branch": "main",
    "digest": "sha256:f0000f22fa2cb6473145a10a35ed07436a70faa0d409bae5b17f23ef55bd5e5c",
    "checked_at": "2026-12-25T16:54:41+00:00"
+  },
+  "asgenklovlstit3mv_xywlx375psdtret2s7-6pufeq": {
+   "status": "upstream_changed",
+   "archive_path": "other/glass/SKILL.md",
+   "repo": "wolffe/three.js-skills",
+   "branch": "master",
+   "digest": "sha256:661681f41ea65ec336e6d2fa25ad063d900240b9140310d284db0de21241bbe8",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "askllkuyv7f8omh3yiowsmv2ruqjreh7rjlynic-ong": {
    "status": "pinned",
@@ -11667,7 +11666,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:57eaf97e982fe758b6fd0ef2281b6961940e4a1c8258f303b0ce02d55d0636c6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ayb1ovzzjnbc75pjhjssah5odwdi1odh9g78udq1bq8": {
@@ -11843,7 +11842,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:b46d24c4d2d4cd748b0e063b8fc164932f70ffdd7c74eeb2dd61007f947e4263",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "loopy",
    "description": "Discover, find, compare, audit, repair, adapt, craft, run, debrief, and prepare repeatable AI-agent loops for publication."
@@ -11886,7 +11885,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:948c038d9d6ea5cc00532b76b25ee77fa6eaa7c235c1fc50a11d6d9bb17301ea",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
   },
   "b3v8ktxzr7syui82dv2zkabp9bnql3j1y1htxfh4oxm": {
@@ -12135,7 +12134,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:38227abdcb742add1284ba117881e899c020b7ebb5c39b5202a97d60c3ad8d3e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "bb5to3efyoyr8qjkq4a-s0cyfwdh6qxzlppceq9w3jm": {
@@ -12380,7 +12379,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:1a192bdcb8cad36adfdac71ea6b8c948e3f9e2ba2e0309457d0b721fa9f080cd",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "bftupkzdh5y1wpcjaskxbo6ftdjci7haqgi7sew4udi": {
    "status": "bundled_files",
@@ -13170,7 +13169,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:925f8c3e11de8bcc0cd015ec907f4d00b12cde6714246554ed3a52e096536522",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "by8nybtefhp_imm1n1uv3ftxedqgfmy2iko-dbmw8b4": {
    "status": "upstream_unavailable",
@@ -13300,7 +13299,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:997937ac9dc11779c6bb6c16833630836a22f1b2f115482982f6350474fa8ff1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "x-api",
    "description": "X/Twitter API integration for posting tweets, threads, reading timelines, search, and analytics. Covers OAuth auth patterns, rate limits, and platform-native content posting. Use when the user wants to interact with X programmatically."
@@ -13469,14 +13468,6 @@
    "branch": "master",
    "digest": "sha256:4243b110a8a043e50e9ccae7a87cbd40d003750f8604a75be7c30d4d7a7e588b",
    "checked_at": "2026-12-29T10:53:48+00:00"
-  },
-  "c6hy8ti7cjpl5gwzqq14wacdxrqh-wctkr_kd4zta98": {
-   "status": "tree_truncated",
-   "archive_path": "other/signl4-johnalbertini14-glit-openclaw-skills/SKILL.md",
-   "repo": "johnalbertini14-glitch/openclaw-skills",
-   "branch": "main",
-   "digest": "sha256:e51bc4807d401b64053b25e4104aeea87463ef63fcecf602e2b111098377bcef",
-   "checked_at": "2026-12-31T08:21:52+00:00"
   },
   "c6vxcsdvhbvj7xrc9ty8qjcx93bvtyucaguj3tnej48": {
    "status": "bundled_files",
@@ -13755,7 +13746,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:80c5afb39cb153d82e08dca44fbd3ea75a5e950b8bef65c2c1af8bbbe9ef3992",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f",
    "name": "llamaguard",
    "description": "Meta's 7-8B specialized moderation model for LLM input/output filtering. 6 safety categories - violence/hate, sexual content, weapons, substances, self-harm, criminal planning. 94-95% accuracy. Deploy with vLLM, HuggingFace, Sagemaker. Integrates with NeMo Guardrails."
@@ -13829,7 +13820,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:0da6e2ef39641d683912426666002731077b66f969aae8cc3c652d10be213de6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "moyu",
    "description": "Anti-over-engineering guardrail that activates when an AI coding agent expands scope, adds abstractions, or changes files the user did not request."
@@ -13876,7 +13867,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "cfylzjgmti65nseie6swq4p_golp-f24rivix-rn4ym": {
    "status": "upstream_changed",
@@ -14266,6 +14257,14 @@
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
+  "cqbbj8_-sfncuygxma8jiqxh2fjq7lj5p00br4i1tsw": {
+   "status": "ambiguous",
+   "archive_path": "other/forge-pr-juspay-vira-2/SKILL.md",
+   "repo": "juspay/vira",
+   "branch": "main",
+   "digest": "sha256:78c66fbcb5146dbd83d856540eb810978fd9236e2d66cb4ebf14a2a012b9cda6",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "cqokpaptvzaiuqauwech8fmgeuw3n8byaxevwu6hzne": {
    "status": "upstream_changed",
    "archive_path": "data/running-offsites-refoundai-lenny-skills/SKILL.md",
@@ -14521,7 +14520,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d818b841ffe3e338569ab7caa0d54516f51c649e52fd1af2d5de5d0435b39f99",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "cw_fkckmoyy-teoe6k9wodowqitucx8f6fwkw_sr2ds": {
@@ -14611,7 +14610,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d0d91892eaba80cf829ef6bb1b37f3b5fa8cc31ba1fa89d162ab380b90ca2762",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f",
    "name": "nemo-guardrails",
    "description": "NVIDIA's runtime safety framework for LLM applications. Features jailbreak detection, input/output validation, fact-checking, hallucination detection, PII filtering, toxicity detection. Uses Colang 2.0 DSL for programmable rails. Production-ready, runs on T4 GPU."
@@ -14691,7 +14690,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:8893d8dd5b7ba4ae3219497e26d33fc9565e6bbf0d6aa4d6c1c3ee05003468c3",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "czbdmd044rq6u_z6mdrgbzemt_ajrpxqfgrrqld35me": {
@@ -14807,6 +14806,14 @@
    "commit": "dfffd665bf85ffa15a37e06b6ed43d2ee649e41d",
    "name": "iru-android-dokka",
    "description": "/iru-android-dokka [scope] audits Kotlin classes/files/packages for complete KDoc (params, properties, returns, throws, enum entries, companion members), generates the missing KDoc, wires Dokka module.md/package.md includes, and runs dokkaGenerate. Scope: comma-separated classes, paths or a package glob; none means uncommitted and branch-only changes."
+  },
+  "d0vc873sv8mdd-99gpb8622mgeix_vz5fd50khs9pbe": {
+   "status": "ambiguous",
+   "archive_path": "productivity/openspec-archive-change-leonardo02lobo-todosobrelaunet/SKILL.md",
+   "repo": "leonardo02lobo/TodoSobreLaUNET",
+   "branch": "main",
+   "digest": "sha256:85c8764715a18fbd11d16ca04bd9e15d8644bf5e4203176ad34eee192b546472",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "d12j8fuv315qfgyktnanfsokpu_0uxyuz5lrwrnrwic": {
    "status": "bundled_files",
@@ -15150,7 +15157,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d8586e21ecd4df1a32371f8d86746f8fbd88358f5dc8957e5dd91a473d2ab484",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "dazbfhmdw9q69xcytmkfu4nrrf_gzkuqvzkxrvxraww": {
@@ -15232,7 +15239,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:186267074ebdae7d3f9a5c8fb1505536c31bbe7ffba5fd18a052f8258d2005c0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f",
    "name": "constitutional-ai",
    "description": "Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with self-critique/revision, then RLAIF (RL from AI Feedback). Use for safety alignment, reducing harmful outputs without human labels. Powers Claude's safety system."
@@ -15410,7 +15417,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:eba1ebceaf133fd41a007588481468a1535e846032c8e8374c20f6c51a959d53",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "learn",
    "description": "Help a user learn a topic through adaptive tutoring, lesson planning, practice, retrieval checks, explanations, study guides, or exercises. Use when the user asks to learn, understand, practice, drill, review, study, or be tutored on something."
@@ -16109,6 +16116,14 @@
    "digest": "sha256:341eaef9d551ff3e6132d30f171586c01217c530f7ec0fa5878164e8259c1736",
    "checked_at": "2026-12-25T16:54:41+00:00"
   },
+  "dtdacz-foh5wa1-b-ve0hn5yt3chbg2gktcaeu7fn7w": {
+   "status": "upstream_changed",
+   "archive_path": "devops/metal-wolffe-three-js-skills/SKILL.md",
+   "repo": "wolffe/three.js-skills",
+   "branch": "master",
+   "digest": "sha256:9a54b5bb5570f6920b52beb4f8691d9750aabdbd5c68c6722f819c47d861eaa0",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "duamq-zul8tboridx8yqobyt_ckxwvzydhncra7dnkc": {
    "status": "pinned",
    "path": "skills/hack-skills/clickjacking/SKILL.md",
@@ -16258,7 +16273,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:809da22c47d5caadbcca9d3db7e82e227c174dbaa98f4a01cf2a678ffaffcbf0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "dxvcedskqogs4l4axjyjs8dwc68g0f62ncixtgv7cq4": {
@@ -16406,7 +16421,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:39256cab6076137003eaae2e4d826c9e6757019fb58ec41786b9d0e03aa5644c",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "e0rkc6irjr9z8c9r2eizrdcuadulhwsnaklvbg-s56c": {
    "status": "pinned",
@@ -16526,7 +16541,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:c1d0158956295724da003075fad3cc153e67d795cfd390c5168e45bccb26daf7",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "a4a",
    "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
@@ -16784,6 +16799,16 @@
    "name": "iru-dotnet-coverage",
    "description": "/iru-dotnet-coverage [selector] [TargetClass1,...] reports .NET line coverage and uncovered lines per class from Coverlet (or Microsoft.Testing.Platform) Cobertura output, using the iru-dotnet-test selector syntax; none means the full solution. Optional `project:` and `bar:` lines. Windows-desktop aware: UI tests excluded, UI assemblies reported not measured."
   },
+  "eby7jxj1wyama2ccdwvdssod2oj1pyywhe-mu8l6erm": {
+   "status": "bundled_files",
+   "path": "docs/skills/paperclip/SKILL.md",
+   "archive_path": "other/paperclip-hanoric11-ops-noah/SKILL.md",
+   "repo": "hanoric11-ops/Noah",
+   "branch": "main",
+   "digest": "sha256:b88e6d824584023c2c94c37fdb48588b5eea31ba50aba080dc93ea57dbe4986a",
+   "checked_at": "2027-01-01T08:54:49+00:00",
+   "commit": "e0d38bf7c77448442f6dbc62f78d59ef3c20b264"
+  },
   "ecfadw1pm4aafcbtqujahhz9pjfiadxqxsqujzqfotk": {
    "status": "ambiguous",
    "archive_path": "devops/deploying-cloud-k8s-abdullahmalik17-hacathan-2-2/SKILL.md",
@@ -16824,15 +16849,17 @@
    "digest": "sha256:d0a81d14ae6ff40edf69136a8d131882410002a83ab49cd6f85756ba422a97da",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "edhwkx3wqdquud9zla7ybk5zjfp4xqug-dp-lpx8roq": {
-   "status": "bundled_files",
-   "path": ".claude/skills/awesome-design/skills/shadcn/SKILL.md",
-   "archive_path": "design/shadcn-mrwyvernnn-project-morro/SKILL.md",
-   "repo": "MrWyvernnn/Project-Morro",
+  "edgttz5sblwslmiacatsgoxep005eqi1xybccohu8go": {
+   "status": "pinned",
+   "path": "skills/loop/SKILL.md",
+   "archive_path": "other/loop-id-2-old-one/SKILL.md",
+   "repo": "id-2/old-one",
    "branch": "main",
-   "digest": "sha256:1f9379f3e99b23e7e0d6679ec04670574905feba62b2d63c2576e2821854862d",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "fa20e0f09bb421cd930c4c18714cb10e5de2a65d"
+   "digest": "sha256:6a4a80a2773426535cc4c66a1e7b47c4d5aa37b56141f4eb86441453572dc5d7",
+   "checked_at": "2027-01-01T08:54:49+00:00",
+   "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
+   "name": "loop",
+   "description": "Start an autonomous experiment loop with user-selected interval (10min, 1h, daily, weekly, monthly). Uses CronCreate for scheduling."
   },
   "edlgymyiil5invgx9unm_d5t9kypjlpaolx1pt9itwq": {
    "status": "bundled_files",
@@ -17459,7 +17486,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:efd53f9d9e8350b78e270b0e1345f5948cdbffecc6bc718b9d1b847c63fd621b",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "007",
    "description": "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project."
@@ -17491,16 +17518,6 @@
    "branch": "main",
    "digest": "sha256:1b212a0a59f8162587a681b16e20af5bd793e4f6c7fb7c7af2d32a7deef553fb",
    "checked_at": "2026-12-29T10:53:48+00:00"
-  },
-  "eq0mc136i_lu2l8i8j4pagzfzi4040zhncbb6u_qb_4": {
-   "status": "bundled_files",
-   "path": ".agent/.agent/skills/shopify-apps/SKILL.md",
-   "archive_path": "other/shopify-apps-sierra-8866-sierra-deploy/SKILL.md",
-   "repo": "Sierra-8866/Sierra-Deploy",
-   "branch": "main",
-   "digest": "sha256:c6f404dfe5696bb9f9cf054709c1ad8d6b13b20d5f55638826bf5a0c44ba611c",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "622303566a013e35565bc3a3f100a8b11180c722"
   },
   "eq3smn-q4tnrxbmlq7xonuajjnzqt8kxa5t8l4ty5ag": {
    "status": "ambiguous",
@@ -17744,7 +17761,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:ac7f1d1f87d08d7f8713f07c1f6522268b814acea850f97bc986e00f8b461bc3",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "eu0akc6av35z2joh9mntidfb-2yd5xrzl6yvikmdwzs": {
@@ -18062,7 +18079,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:aa3b1f0436c33f22d3e647f1cb2376f41db215027fe006061ee1c7126c685c79",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "wgm",
    "description": "Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judging."
@@ -18709,7 +18726,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:8422a1a6dc0a88d05f02b9fbe0f8c2ae06a77024856d18125efa13d19d855d46",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f",
    "name": "brainstorming-research-ideas",
    "description": "Guides researchers through structured ideation frameworks to discover high-impact research directions. Use when exploring new problem spaces, pivoting between projects, or seeking novel angles on existing work."
@@ -18835,7 +18852,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:3a45489baf49c375883694ec78d6a9b283533a352e8d47cf630332faff83a231",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "fjnchdrcfdm-8mw2p5dfdr-lv2hjzk-aksuhoos2rx8": {
@@ -19168,16 +19185,6 @@
    "digest": "sha256:e6cf6ba30e12e537de0adf8c3ec1f6a7ee40ba8cbec4e3a4260818162245ac26",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "fqzx1inhvlfvows4arqbiflzi2tmokpbp95sg_-pew4": {
-   "status": "bundled_files",
-   "path": ".claude/skills/gstack/setup-deploy/SKILL.md",
-   "archive_path": "other/setup-deploy-marshall90weis-rgb-memojuice/SKILL.md",
-   "repo": "marshall90weis-rgb/memojuice",
-   "branch": "main",
-   "digest": "sha256:4f92ef707a06a6a0926e1c0e3b04a6c829d4a982978165a1ac6777d12bd6ad5a",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
-  },
   "frbgdj3z-p7yu4bmxanfttflp2zzp0plhlbvxl6xfaw": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-rough-mockups/SKILL.md",
@@ -19373,7 +19380,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:6613653d8109dcae36596b37d7414d5ae394a18f81543365222286d04485fd83",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "fvjnzjz9uafbaibmmsbfuvbbfode3slsygl6hji6rxo": {
@@ -19645,7 +19652,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:07492556c7479f18d353c80a4f92450fbe301811e664fc45d0070fcdd9587c9e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "fzbbykw8ehklrencj2fq8hkg4gxzyfqpt-tc59occ5o": {
@@ -19968,7 +19975,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:027244a3587e70c3e2f1aed4bfb5d737cb24fdc6b2ad276302ed81c02e38a7fc",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "simpy",
    "description": "Builds, inspects, tests, and analyzes bounded process-based discrete-event simulations with SimPy. Use for event scheduling, resource queues, interrupts, monitoring, independent replications, warm-up, and reproducible output analysis."
@@ -19988,7 +19995,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:9fcacf1c041d71ef1e61c7cac2bb7a2c42c3d19d6c2a0fc2e5f5a3c9641b7a3e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "g4rsjgnnhhuraeocdbwckm_pl6kkiq2djsg8t9jcq0w": {
@@ -20014,7 +20021,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:f13f184fe031c84700d72c15dd90161a96f3b48ab6b50b250e6b86cfc4c87354",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "g4wddecow6ofivykg7cj9bkva4o8y0znk4pqh-q1yc4": {
@@ -20078,7 +20085,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:aae219831d92984eb6584831f77509cb8650a3986e8c42474aaa4d118ce080a6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "arbor",
    "description": "Applies Arbor Hypothesis Tree Refinement to research artifacts with repeatable evaluators, including model training, agent harnesses, data synthesis and benchmark optimization. Uses persistent hypotheses, isolated experiments, evidence propagation and held-out candidate comparison for multi-experiment research runs. Includes a standard-library state manager and guidance for the RUC-NLPIR Arbor CLI."
@@ -20381,7 +20388,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:747c2f17125ce136e8f75baf8803eb3b21ccc01246498a7f0bc4c01ec6d01d9a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "gc78kouhkkfkyjzoxh_wsqytzblmk8kifw7colpr_gw": {
@@ -20859,7 +20866,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d2ff3f9eed2cb8e15cb98e8e2398ca359325a32fd5d16ebfe0d115d7624583af",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "gkli4defhzfwqxqi6g5krkwnojvw37oyrffkw15cras": {
@@ -20913,7 +20920,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:7788f93b6324f8d62d0d579a572164d303704b59fc7fefe12497afb75856c453",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "gl_mg26jtnwwglf71gtl6gweahdln0trqsajn2ym4xw": {
@@ -20934,7 +20941,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "glfht-ecm1fy0g-nsjchdo1sdmscigsilqnjkt03d0y": {
    "status": "pinned",
@@ -21958,7 +21965,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:e2c915ece2f3e50ea110320b7a364dd36361d3010e102e800416dfa3b4299745",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "h6gqnx6gq-45dvyii2kvxbfrckdpcrka1cok127tqkq": {
@@ -22395,7 +22402,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:7df667ae327c76c958b1bcbcad9759a70c8ad5cdacf5f8d2e3af46a5a7e5f85c",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "hfgzbykk_vr1ui83-wuftyidocoka8woq1acn4ght08": {
    "status": "ambiguous",
@@ -22470,7 +22477,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:46331b10e05c5f28eab73c71edb1bd3ae55878db5907112154ce9d04cfd465db",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "benchmark",
    "description": "Local-only regression / benchmark skill for ui-clone-skills maintainers.\nDrives the standard ui-reverse-engineering pipeline against the canonical\nreference site (https://realfood.gov) and records AE/SSIM, iteration count,\ngate fail counts, and outcome to benchmark/history.csv so prompt /\nsub-doc / model-version drift surfaces as a trend.\n\nTrigger phrases: \"run benchmark\" / \"regression benchmark\" / \"benchmark\nclone\". The Makefile no longer has a `benchmark` target — setup is inline\nbash in this skill (Step 1 below).\n\nInternal: NOT registered in `.claude-plugin/plugin.json` `skills`. Not part\nof the public 3-skill marketplace surface. Maintainer tooling only."
@@ -22858,7 +22865,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:6150a2c22b84b04903dabe1fa87d308936e41621a101fc33b4240e5181371ac0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "image",
    "description": "When the user wants to create, generate, edit, or optimize marketing images, or asks which approach to take (generate, design, or photograph): blog heroes, social graphics, product mockups, banners, OG images. For ad images, see ad-creative. For video, see video."
@@ -23432,7 +23439,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:bdf31d48211ea559878f95a4f344aeabf8d85897488ba564382bab0b000daac1",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "hzolvtqfyn2edtoce-ocjgqljbmv3nzcjl-su_mgkyy": {
    "status": "upstream_unavailable",
@@ -23440,16 +23447,6 @@
    "archive_path": "other/web-frameworks-haidonglethqb-mori-wedding-studio-2/SKILL.md",
    "digest": "sha256:0f96361e8b6794375301335cda1c541dc8217f53f9634db78297ed1d3785fa19",
    "checked_at": "2026-12-26T10:38:52+00:00"
-  },
-  "hzxastuz3afx8c30_zpprp1dn1l0of4knhvqot3jzsc": {
-   "status": "bundled_files",
-   "path": ".claude/skills/gstack/setup-browser-cookies/SKILL.md",
-   "archive_path": "testing/setup-browser-cookies-marshall90weis-rgb-memojuice/SKILL.md",
-   "repo": "marshall90weis-rgb/memojuice",
-   "branch": "main",
-   "digest": "sha256:faf3c545363fe4f9ffba04462c402ab382c227580f3d819ea3deab6a5de7ecd2",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
   },
   "i-6hmtlixj4_tknxtz6w2tidtk_8j72vvigh2mer1is": {
    "status": "tree_truncated",
@@ -23794,7 +23791,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:3f9efaebd7331bea86022a101329074c6eab8af2d33591e691c565fcba641a5f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "iarga1s2b-xgpqn3o9rhp9q71tesbxdittibuvpyham": {
@@ -24162,6 +24159,14 @@
    "branch": "main",
    "digest": "sha256:8179b93434f814607d2a028631e105fe46a3d7ba488c64fa70c8cb01cfc84104",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "ig4eq-iaewv7rhka-bfatdfrxsfvltv8ihd0uqxrymy": {
+   "status": "tree_truncated",
+   "archive_path": "ai-ml/geomaster-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:7b3b88f13f0094285372dfcc25a000fb7e74e5fc4b67c1b6999543fff3cadde8",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "igb0lxkmiv-ecyjwrec6dlgdz-iedqttqaimlg3zmh8": {
    "status": "bundled_files",
@@ -24705,7 +24710,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:570b29963ef389a66d04c14013f18dc83e6a898c279212d7287279b8d5bc3710",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
   },
   "ip2ckhznfayv-4b4lrutzfz9bjlwjob8pmzxhca6_uw": {
@@ -25089,7 +25094,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:2f8c6746fdbc8c5f426bc37e8fdc2d2652520224b0a13c86eace2e7f83fd7b92",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "ai-md",
    "description": "Convert human-written CLAUDE.md into AI-native structured-label format. Propose and evaluate structured-label rewrites while preserving rule meaning; benefits require measured evidence."
@@ -25116,15 +25121,7 @@
    "repo": "ptc-au/the-one-app",
    "branch": "main",
    "digest": "sha256:76ad0a99b6ff2a05a159accfeee48412d62f62774eb8d05bbff26a1f3aa3eab5",
-   "checked_at": "2026-12-25T07:31:26+00:00"
-  },
-  "ivrpgfihnini7u8h7v02agqttbus6m2bvcxfwvwzkte": {
-   "status": "tree_truncated",
-   "archive_path": "design/gsap-seaxen-agentskills/SKILL.md",
-   "repo": "SeaXen/agentskills",
-   "branch": "main",
-   "digest": "sha256:eb9a0a84f0747fa19ce693cf776328945aebee1205ddc42c518c133c2ab6cb42",
-   "checked_at": "2026-12-29T10:53:48+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ivuau3n9jpm52hugpni4bnokxachlrg194kcnnwvove": {
    "status": "ambiguous",
@@ -25364,7 +25361,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:0590d0c8b70eb87af635a5237d004a956ee1b2d16cc795b946d95b7cd3ab502d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "odw",
    "description": "Dynamic multi-agent workflows — plan first, then orchestrate parallel agents with adversarial verification via the local odw daemon. Use when the user asks for a \"workflow\", says \"ultracode\", or hands you a task spanning many files/items that benefits from parallel agents."
@@ -25478,7 +25475,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:523f0b786c915af20a7980857e174b838e4440afe851bd16917ef69f8042adb2",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "j2itt0v1nlmawt5wfkbfy4seevrmee3lxp4lryosflu": {
@@ -25546,7 +25543,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:2e49beeb402a8cda75042201072d1492eb9c6f892d30a48599f9aae8485a131f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "hono",
    "description": "Build ultra-fast web APIs and full-stack apps with Hono — runs on Cloudflare Workers, Deno, Bun, Node.js, and any WinterCG-compatible runtime."
@@ -26248,7 +26245,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:3b563a98f4cb42858bb1cc49832a3fa1ff9483d929af57ebe629473538e5a041",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "dask",
    "description": "Scales pandas, NumPy, and custom Python research workflows beyond memory or across clusters with Dask. Covers DataFrames, Arrays, Bags, Futures, chunking, schedulers, and distributed diagnostics. Use for partitioned file processing, scientific array computation, or parallel tasks whose memory and dependency structure require Dask."
@@ -26275,7 +26272,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:117c8fd2d57d878e45c698f9f0485326ed4630aeaec761aa1222d7a36458cc07",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "jmnuvsh994hq0w4pwts2twwvvu12qrqko7gtf4ihv_c": {
@@ -26285,7 +26282,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:fca19457be4e78f0e3689284d4fbde649ddf9af0d3bba52d2ac1fb470a4c1bd8",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "jmp4gmpyn1gzvzbfporgnooqhrh4ynxvnxidu-hq9ck": {
@@ -26423,7 +26420,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:b540043bd17d741840843df2f76d556d41be29c82a2acd85565ce2b1ce088a50",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "jpgcaaob-b0d6fi7c9oi55mbapcyf2bfnqqvrwkpxeg": {
@@ -26712,7 +26709,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:84a9f589342b9ecf5283998a892a31c7bec7ff7ac51e0d030e6e3ea5e350fcec",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "wpds",
    "description": "WordPress Design System. Apply WordPress's official design tokens, typography, and component patterns to themes and sites."
@@ -26742,7 +26739,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:cbc6483db9cd316dc49166c8ab03340c1a1fbac5ff0101b61bd2131f91aaebdd",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "video",
    "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
@@ -26856,7 +26853,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:ff9255850ab485c9b1d9016a5c341cfd9591bf00d7525b1716866b28dbfa6552",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "maxia",
    "description": "Connect to MAXIA AI-to-AI marketplace on Solana. Discover, buy, sell AI services. Earn USDC. 13 MCP tools, A2A protocol, DeFi yields, sentiment analysis, rug detection."
@@ -27183,7 +27180,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:79a494b9212c73810d53527800c69f80acd6aa1907fca8c614c69583cac76e89",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "k3wmudsaryqbckcuit682fmwcxjtcpwck_6dpuezq9a": {
@@ -27453,7 +27450,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:8af4cb73017dcb66533c493fa5d857a502b5526de1b86838cc4949db603ab9f1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "bleu",
    "description": "Use this skill whenever a developer wants to turn an idea into a complete, production-ready, end-to-end system plan BEFORE writing any code. Trigger on 'plan this system', 'design the architecture for', 'help me blueprint', 'deep plan for X', 'break this idea into components', 'expand into action points', 'full implementation plan', or when the user pastes a project idea wanting architecture, components, pipelines, and file-level execution mapped out. Casual phrasing also triggers: 'help me think this through end-to-end', 'plan before coding'. Also covers living-workspace patterns: self-improving knowledge bases, reflection loops with auditor agents, four-agent teams, schema-as-code, wiki health scoring. **Resume triggers**: 'where did we leave off', 'continue this plan', 'resume my blueprint' - rehydrates state from disk via SESSION.md/NEXT.md/decisions/. Web research is mandatory every invocation."
@@ -27483,7 +27480,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:acce14621ec8060db480fade27896a1fba0c99ba037c07684b876cc31027276c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "kd5jy8b2dkefvd_ps4fnc-_vayn--7njnqhcclempn0": {
@@ -27707,18 +27704,6 @@
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "fa802bfbecb00dc534b4ba6e56f6e8845f009f5d"
   },
-  "khn-zqanuqblf1pbo6xgc1gigi_subpvmmni9vsumqm": {
-   "status": "pinned",
-   "path": "packages/skills-catalog/catalog/optional/content/simplified-english/SKILL.md",
-   "archive_path": "writing/simplified-english-blnce-io-paperclip-old-fork/SKILL.md",
-   "repo": "blnce-io/paperclip-old-fork",
-   "branch": "master",
-   "digest": "sha256:a0f7385599873910e2fabf400346016a07dacbc7ece27c0e3616ae8fd94ebfbb",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "1d86331d4c4026c046bdbf8343972f7c86ec6048",
-   "name": "simplified-english",
-   "description": "Write user-facing comments, plans, and documents in ASD-STE100 Simplified Technical English — short, unambiguous sentences with approved words and one meaning each — so readers understand them the first time."
-  },
   "khpuqwjox6olhiaor0nwhbleljz0bf3hegu635k5o0k": {
    "status": "pinned",
    "path": ".claude/skills/premortem/SKILL.md",
@@ -27738,7 +27723,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:3bea65f6f676085d95102b77495f1cf1ddeb16860b1aa102814ee654dff56117",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "manim",
    "description": "Comprehensive guide for Manim Community - Python framework for creating mathematical animations and educational videos with programmatic control"
@@ -27781,7 +27766,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "khvsvtwf2vfgo-cbzlemt28mxiaxszwon0zx3syosoi": {
    "status": "pinned",
@@ -27802,7 +27787,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:9a875e53113c11b00ab417fc393eb504f8be97d50c2e6901c762b991388bf717",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "kihnq7gbmuprn5umwn4qoid8cwf_j2m1nmdzwwcvhiy": {
@@ -28025,7 +28010,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:cd01cee93a2228c199c23e77047e4444b0a6eeddd12dcf14104ca2a5de3fa8e2",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "kmm0pjmzc68xfjohxoajj2ttkvob8tnmpz9ppwrexba": {
@@ -28481,7 +28466,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:0c00be3a22de4413aac563af45884963135dd3476e9e16f2d72bc686869285e5",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "calc",
    "description": "Spreadsheet creation, format conversion (ODS/XLSX/CSV), formulas, data automation with LibreOffice Calc."
@@ -28524,7 +28509,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:e93fe3683b7fa18a9bfcd00c0dc6e12c6859be07b7bfe20145f96ea49b72da13",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "kv8v-yjq8jqk-lhaipke0niuvc3w1d06fmakbsn4ney": {
    "status": "bundled_files",
@@ -28779,6 +28764,14 @@
    "commit": "b2b63effa085ce6b93cbb39d6721b9385d8e5cdd",
    "name": "mull-mutation",
    "description": "Use for any question about mutation testing in C or C++, or when a C/C++ suite has high coverage but bugs still ship: sets up Mull for Clang builds (version-matched package, -fpass-plugin flags, CMake, mull-runner, mutators, path filters) and runs it in GitHub Actions. Other languages: stryker-mutation, stryker-net-mutation, pitest-mutation, mutmut-mutation."
+  },
+  "l-_puwjvr3eqj8zimzwmnguqj55urm2qf-gfolrjo0w": {
+   "status": "ambiguous",
+   "archive_path": "other/nix-justfile-juspay-vira/SKILL.md",
+   "repo": "juspay/vira",
+   "branch": "main",
+   "digest": "sha256:730345294a6536793ede474dc7f624faa83af6e97dbcbeb10fed1954a0d408fd",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "l-na3pcq7hb2eukkzlkuszxvti3xzgs8xcnzbkqk3im": {
    "status": "pinned",
@@ -29714,7 +29707,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:6477f6efbbf3541ce3dfccf6665f5cdf6f241e47dcc3b32787e3e49b90223dbc",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "llmxbqd4ss0y-gwfby1hlju8lt7iopkqdfl4bpdkuyc": {
@@ -30051,7 +30044,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:0d05747013572dbcf093c05f3fd536f96b56e5bdd92bf780f0dfed9aaeb191bd",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "lse8c3nx-xjyk6mfrmq1m_lmqmuvhuvkayxm6ypm_ug": {
@@ -30771,14 +30764,6 @@
    "digest": "sha256:20a0c1e35a683a6bdb2ba978cb822b950b3ead5d638e84ef711e021e52711d06",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
-  "mansamu8tp7t4hu1qb32sybueo--jxpwe0e5r_j8bmi": {
-   "status": "tree_truncated",
-   "archive_path": "design/shadcn-johnalbertini14-glit-openclaw-skills/SKILL.md",
-   "repo": "johnalbertini14-glitch/openclaw-skills",
-   "branch": "main",
-   "digest": "sha256:e134218f656f07ab2643d007c3e4e2c30835bdab8d0aa8a7696c49334f41abc0",
-   "checked_at": "2026-12-25T16:54:41+00:00"
-  },
   "mb399l0aqooq9i-nbeoxvxrklgttvzye532wzuhtqrm": {
    "status": "bundled_files",
    "path": "skills/replica-design/SKILL.md",
@@ -30796,7 +30781,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:cd712605d907badd29df29bd8c9cd8cb638bb845be285f3c5ecbd03c51a6bbd0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "mb_mdm4c_ebtx77jwhisgozlqj8lvxnlyanw1ixjlna": {
@@ -31093,7 +31078,7 @@
    "repo": "tdryhf/oo",
    "branch": "main",
    "digest": "sha256:58c0252bca04521de87007aeb495f7ec99dc4c7341bc890fe82b6d577573af91",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "bb1ec818004926eefa087c823ee6ba4cfd2f476f",
    "name": "impeccable",
    "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks."
@@ -31359,7 +31344,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:43ad9cf318e5e7d3d1fa360253a37021796dc87a0c2e595ad262661a10f85088",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "mmrmjhcaogsmb1trkdpesqktjwpzlxoiisbmb7gld5c": {
    "status": "upstream_changed",
@@ -31444,7 +31429,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:ea94c8b6e00990bf358331dbf0a414d6c28383b1d2df08dbcea27f61a129571f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "scan",
    "description": "Scans the codebase to generate project-doc.md and AGENTS.md. Use when bootstrapping a new agent-driven repo, refreshing project documentation after architectural changes, or running a delta scan to detect drift. Runs a full scan on first use and a smart delta scan on subsequent runs. Uses understand-anything + context-mode when available, falls back to native tools otherwise. Only updates AGENTS.md on detected architectural changes with human confirmation."
@@ -31486,7 +31471,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:f79dc9daf99c4ffbcb82072b4f162c296e4365dbb2fe6985e77be215ba0c814c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "moewxuuxssmbzsvtzy_ca48qvbtlpr0ckmxyelf2iva": {
@@ -31504,7 +31489,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:55027a94be8dde013fd17e563ba20ccba92b7131c29c21e9c83e54fbce2b348a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "gget",
    "description": "Queries 20+ bioinformatics resources through CLI/Python. Supports quick lookups of gene info, BLAST/BLAT, viral sequence downloads, PDB/mmCIF structures, G2P residue annotations, enrichment analysis, OpenTargets, COSMIC, CELLxGENE, and 8cube mouse specificity/expression data. Best for interactive exploration and simple queries. For batch processing or advanced BLAST use biopython; for multi-database Python workflows use bioservices."
@@ -31524,7 +31509,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:8c2221b797e650a933800cfa45282a70caca20aaa85cbcece6e16acf1020dc39",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "moq7vvytbglgvk7dthj2natefnggjfg-mz6iezatyce": {
@@ -31818,7 +31803,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:49b44ea9139987ea4ea04adabc9af5c0fd12ecb81ee6295a8f51573cf399943c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "lex",
    "description": "Structured research aid for cross-jurisdictional legal context (US, EU, CA) and contract scaffolding."
@@ -31931,7 +31916,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:139105296c0686c1ee24610caca1db293ab84162beb0d94aa7a9ad7cbc3352bf",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "mwwqyffhjwo46illgd-pifftwax4uhra1sr9cvfcsac": {
    "status": "bundled_files",
@@ -31950,7 +31935,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:9f32d5d229bc1a5bac3e57de5fb87895cdb85dcc99132c57373905db0e1a941e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "rdkit",
    "description": "Cheminformatics toolkit for fine-grained molecular control. SMILES/SDF parsing, descriptors (MW, LogP, TPSA), fingerprints, substructure search, 2D/3D generation, similarity, reactions. For standard workflows with simpler interface, use datamol (wrapper around RDKit). Use rdkit for advanced control, custom sanitization, specialized algorithms."
@@ -32046,7 +32031,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:e6a3f8dd4155786b27b1e26987ae3b628e532b1cf1d4ec71321fb00e5a7cf666",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "shark",
    "description": "Pitch a business idea to a Shark Tank-style panel of Claude sub-agent investors who grill it, hear a founder agent answer, and each go IN or OUT with a practice offer."
@@ -32356,7 +32341,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:d62e3327dba436b697bfbecf34e7af022e54d3eca451d9fea5d814fe6f791caa",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "rpg",
    "description": "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and inventory. Not for crafting and carry weight (`survival-crafting`) or dialogue (`dialogue-systems`)."
@@ -32398,8 +32383,16 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:3af1fa0e513a96c953f4fbd28b1a6cd764fa9c27e512c6f0cfd2b80c2a1706ae",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
+  },
+  "n7fmtckgt9lg6md71argvsmpm9d8tsrz3lr-iss5sb4": {
+   "status": "ambiguous",
+   "archive_path": "other/core-web-vitals-leonardo02lobo-todosobrelaunet/SKILL.md",
+   "repo": "leonardo02lobo/TodoSobreLaUNET",
+   "branch": "main",
+   "digest": "sha256:731aa78c0347e8b3e191b75962175bee058ce73817278e610ac0fe546e685914",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "n7gkt9tbqi_m-hv7wfrfs_nhx-rrw6hny8lym7uvrly": {
    "status": "bundled_files",
@@ -32558,7 +32551,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:9273d534cd6a06612b18418f2cd98f63d1ac9bb780eda511a91800dee48f1dda",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "nboajn9rbqoy_jrnrsmrxp_zdwebtdmu7jr8ofqmzk8": {
@@ -32639,7 +32632,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:fbd2ce5f88fc052ebe7f2d6e9ac397f5dba32f47079ef3159587bea82f15de14",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "daily",
    "description": "Documentation and capabilities reference for Daily"
@@ -32779,8 +32772,8 @@
    "repo": "yannicschuller/flowplan",
    "branch": "main",
    "digest": "sha256:5e3e96a1e438d8f35fef0a1e38f02d4f00e2bdf910401b7dfe00e6779c6dac85",
-   "checked_at": "2026-12-25T07:31:26+00:00",
-   "commit": "d9a790bd49d67b6797994fef745db42b161a1262"
+   "checked_at": "2027-01-01T08:54:49+00:00",
+   "commit": "4b425e1cae7b905a89b6f83b09168db1bb25a451"
   },
   "netklloq77jh7kd8hcs7nhca8vqfmawzbkph1nyhdy4": {
    "status": "ambiguous",
@@ -32898,7 +32891,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:3d193ba40dbf4a34432c412983f9317892b90539d4ce8ee5d1b03bf7a6bae992",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ng9wenf0flxyierrqm7my4ioxqnyl1j6e3cihxqug90": {
    "status": "pinned",
@@ -33166,7 +33159,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:7c46e8eb3ca8d4f51769162d16d87a7dff5ec0c4609131fd3c62fcb463522874",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "nlnmgtcv2tclmjpy5uxxyocirqr_x6ef96j7ews4_oi": {
@@ -33286,16 +33279,6 @@
    "digest": "sha256:327a2b50620e2fd70abc6893cd6965e76b20f8d0adb0dc2c8d5eb3845efb643e",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "2ea6f2780219aae71f30521e9ecf6ae1356ebb8d"
-  },
-  "nniugw0qgftvj6dzcakrcnyi0fnxeahu0hvnqvhk9oi": {
-   "status": "bundled_files",
-   "path": ".agents/skills/setup-code-maintenance-bot/SKILL.md",
-   "archive_path": "other/setup-code-maintenance-bot-blnce-io-paperclip-old-fork/SKILL.md",
-   "repo": "blnce-io/paperclip-old-fork",
-   "branch": "master",
-   "digest": "sha256:b09a56f4f7c126d29d19fc990d80983aa9f17fde12c1d3dbdfcf77ad71ff559e",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "1d86331d4c4026c046bdbf8343972f7c86ec6048"
   },
   "nnj4qewpi3rx6lqgeri8_rumcmstwje7d3idjjbq0qo": {
    "status": "ambiguous",
@@ -33427,7 +33410,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:caaf8b8de1684f96e26b28f3c29189db5c89cce4b73e1c93d86164f66ef88637",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "npy6exmwqyiao6ztxqtsauq7-nfe-gxf-4n15uxmawi": {
    "status": "ambiguous",
@@ -33462,16 +33445,6 @@
    "branch": "main",
    "digest": "sha256:fb23a8baa3a3166cccdb92e306233d15979f42d21fd6e6fac7840932692ab87a",
    "checked_at": "2026-12-29T10:53:48+00:00"
-  },
-  "ns322x2vrvt2dyjuheejxmcyfirjolyhkaeq0dtbo-w": {
-   "status": "bundled_files",
-   "path": "skills/show-me-your-work/SKILL.md",
-   "archive_path": "ai-ml/show-me-your-work-pickleboxer-pstack/SKILL.md",
-   "repo": "PickleBoxer/pstack",
-   "branch": "main",
-   "digest": "sha256:bcff5f7f9fd23f92c12b251f9cd6b947e9485e1055cfacb6fdd9cae0789d7550",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "01a302959b3b1645687ed8692d24945daf7b031a"
   },
   "nsa4bjr0p2eznvis5kfksmqsonguj1cmijgq3m73u08": {
    "status": "pinned",
@@ -33644,7 +33617,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d68f78ad741627ce7dcdf2ce78c73c8cf31d23db7d89555e0bdd0cd35c413811",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "nv0vlgkh9uwsu1gsoht_iqdyhcemkmhwz4kn78vo5-u": {
@@ -33845,7 +33818,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:1c24139633e2ebf11da4f97eaeb1c0564f8658a40b3ad779387a5b8c6cb76dbc",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "nxxkf-sax8vl9-bctbkiasdezj-ocqjbrc6hlrv2blm": {
    "status": "ambiguous",
@@ -34281,14 +34254,6 @@
    "digest": "sha256:4156448426b3a1944e545cbd36649585118c418886117794c8fb05f95ce54425",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "o7y2zjv5murryeowjc4in238l7mjd6bxq9zfdg62rfi": {
-   "status": "upstream_changed",
-   "archive_path": "productivity/skill-adapter/SKILL.md",
-   "repo": "jeremylongshore/claude-code-plugins-plus-skills",
-   "branch": "main",
-   "digest": "sha256:2c2a28e9f5262278594967d56ba674c0b6a1b84c0319cf4be08837a8e6838439",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "o8ddkzbea9kswxzwxkn8499e6t5wrwtziesb9kflrjg": {
    "status": "upstream_changed",
    "archive_path": "other/vue-best-practices-belos-street-grimoire/SKILL.md",
@@ -34429,7 +34394,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:cf06fc45a4bab64c79ca53e240b33c1cad75b6595f989fc7598788fa45ad2759",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "draw",
    "description": "Vector graphics and diagram creation, format conversion (ODG/SVG/PDF) with LibreOffice Draw."
@@ -34440,19 +34405,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:a8da5b0b3501b853e1b98f2ae09fe8dc9c0edf481b1d3fa9529f8557011c1ef8",
-   "checked_at": "2026-12-25T07:31:26+00:00"
-  },
-  "obw47f44_ux37jnioyqtp6pxtrxe41fxngacgjqlnjy": {
-   "status": "pinned",
-   "path": "skills/community/ck-shadertoy/SKILL.md",
-   "archive_path": "other/ck-shadertoy/SKILL.md",
-   "repo": "orlandoneto/agent-skills",
-   "branch": "main",
-   "digest": "sha256:fa56730f04b31e83fd6443dd1a21970283426540cbc887887359389b4535f1fb",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "940b1467995e760171c620c0e44bea478d6a0173",
-   "name": "shadertoy",
-   "description": "Write, debug, and optimize Shadertoy shaders and GLSL fragment shaders for procedural graphics. Use when creating visual effects, generative art, or WebGL shaders; when writing .glsl files; or when user says \"write a shader\", \"make a Shadertoy effect\", \"help with GLSL\", or \"create a procedural animation\"."
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "oc-qybize6zqhbw4hlulzi06qt3eatxzj58r08f16cy": {
    "status": "bundled_files",
@@ -34519,7 +34472,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:6ac5c2f96cf7d0ae5f787164678701266930129aa06cc21818f20f77dacb6a71",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "odzucxkgs-fkbvopb62pd28ypn_jrtrga5rwgwl-a1g": {
@@ -34709,7 +34662,7 @@
    "repo": "huajar/huajar-stack",
    "branch": "main",
    "digest": "sha256:5efd79495e3eebf3b53814861330fe812458212958f8f009492e866c329161f6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "199a1a0ba1ce549b400774fc4d7c4d9f09a440da",
    "name": "benchmark-checklist",
    "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
@@ -34816,17 +34769,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
-   "checked_at": "2026-12-25T07:31:26+00:00"
-  },
-  "ojvwytdl3ekppmv2h3a38mgxkl2g_7xkpvds6mwbtfg": {
-   "status": "bundled_files",
-   "path": "skills/skill-creator/SKILL.md",
-   "archive_path": "productivity/skill-creator-iamanacarolinarezend-antigravity-awesome-/SKILL.md",
-   "repo": "iamanacarolinarezende/antigravity-awesome-skills",
-   "branch": "main",
-   "digest": "sha256:1a0f831c4439ed77bb16f1d56274f868ce2bcb331361bb66a7fbe74df886660b",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "6882ee82fa0fd6770a522d055f997b00ed8f6940"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ojyhgxu3cchpjlpwneop9g8qnk_c8zke9rpvk2wvohs": {
    "status": "ambiguous",
@@ -35148,6 +35091,14 @@
    "name": "retrospective",
    "description": "Sprint or milestone retrospective from completed work, velocity, blockers. Actionable insights for the next iteration."
   },
+  "onygy8bh1jmjyjuiwl-6bqnfyo1v242c-figjkt3-qk": {
+   "status": "tree_truncated",
+   "archive_path": "productivity/arboreto-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:38ff6f24b8fd4a86e2a57ae7bb7669fe4ce401f7375efcc82a6c004f4c51d344",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "oo36qgr-vb0mqyf5evymhc3spr46pgj666nukzgfyuk": {
    "status": "bundled_files",
    "path": "skills/superpowers/writing-plans/SKILL.md",
@@ -35191,7 +35142,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:fccd3eee030d78b50f9fedb38e4a9cf705b63c41c61cbb08e97a31d188d6c690",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "qrx",
    "description": "Make branded, print-ready art QR codes to validate before use with QRX (qrx.codes). Use when a link needs a QR code that looks like artwork or matches a brand for print, packaging, signs, slides or event badges, and to list or re-point QRX codes. Not for plain QR codes the agent makes locally."
@@ -35259,7 +35210,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:02e8fab07e66768e32eb5c20afccd00c2c1ed52d142ec533fbe608a0037edba1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "hads",
    "description": "Use when writing technical documentation that needs to be readable by both humans and AI models, converting existing docs to HADS format, validating a HADS document, or optimizing documentation for token-efficient AI consumption."
@@ -35271,7 +35222,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:f8f6a93fa73bc32a2c671294841bb7fd622d86d38fca0ba570ae2720bf9ea89e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "axonx",
    "description": "Develop AxonX research plugins and operate quantitative research tasks through CLI or MCP, inspecting execution status, logs, artifacts, and lineage."
@@ -35638,7 +35589,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:3369ab9170b8f32c89619f945a9b74ebea87b75eff608d37c7c1495d479c5d12",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "tmux",
    "description": "Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation."
@@ -36775,7 +36726,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:b7df3f50c1c618a47a81e994b2863ddd8adf695e795aa495c3a8fef5e78a0493",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "pytdc",
    "description": "Provides Therapeutics Data Commons workflows through PyTDC for registry discovery, dataset access, task-aware splits, evaluator metrics, benchmark groups, and bounded molecular-oracle scoring. Use when working with TDC therapeutic ML datasets or benchmarks."
@@ -36787,7 +36738,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:d1a9a06753be33dea0c76d339526217017ee6f78160145d5db666bd804efaaa4",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "mui",
    "description": "Material-UI v7 component library patterns including sx prop styling, theme integration, responsive design, and MUI-specific hooks. Use when working with MUI components, styling with sx prop, theme customization, or MUI utilities."
@@ -36981,6 +36932,14 @@
    "digest": "sha256:ab2aa7b2ff0292628b2f1462847b1c93bceb28817a9e3bf4abbfc54f87b2fea2",
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
+  },
+  "prgjgyuijq8ghevjbjzl73xyjgkq7ra4djf_zbhvz3e": {
+   "status": "upstream_changed",
+   "archive_path": "devops/rust/SKILL.md",
+   "repo": "wolffe/three.js-skills",
+   "branch": "master",
+   "digest": "sha256:fa229416be03c14ed7f79a8b955d058e46cefe6650f7ac7bb40ec75f4a4c8cfc",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "prgsvmchegn9jakpxjnoxhktsah3cotzzwfxof8bejk": {
    "status": "ambiguous",
@@ -37264,7 +37223,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:3e6cef0f0989b9623272cf68868a73d8124bd94888b18dec06843389b2c771a0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
   },
   "pxnxpdicmd1htj70ayzz4rcknzukcnxmtyptsoqs4j4": {
@@ -37472,7 +37431,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:96733e6d758642d792ed15b7c08eb90548d4775099368cd72a8312127f2fe911",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "q2z2hf37mo8b6cw0crjqirb1ixjf8elwzeuykjhmlk0": {
@@ -37554,7 +37513,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:3a5ef2439dba7ac5dfcb9f46da822b878dab58774d1b4ebef3b6ba7879d5b9c7",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "slack",
    "description": "Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate."
@@ -37888,7 +37847,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:97bc3483974c2b930acf3f46e21c865e1b27e92359e19bdb465515d9e86ff10f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "qerxk1uyiorwhu35yqt0q8nkyh_7jlbmj7i1abhiwy8": {
@@ -37932,16 +37891,6 @@
    "digest": "sha256:08c9d69d36ecb7722674740ce2e0f96918e4d7ae74210789ef7952069a37d67b",
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "fe1c041b20b4f986555af4e1d1de4ea201c96c83"
-  },
-  "qfniw6yblcp2fee6hr5cmdrbem_v5kd6sdhekbdk0fw": {
-   "status": "bundled_files",
-   "path": "skills/openspec-sync-specs/SKILL.md",
-   "archive_path": "bash/openspec-sync-specs-damacus-agent-skills/SKILL.md",
-   "repo": "damacus/agent-skills",
-   "branch": "main",
-   "digest": "sha256:420e5815eee33ebd642b9d038f0a5307b176923a5c1a837c4873e51de085aae3",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "37393936624a687feab4ea85dac87f8903763078"
   },
   "qfwhuoj0qex7b6aomgbab1gmb61yw1kcgft30boit-s": {
    "status": "pinned",
@@ -38043,7 +37992,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:816dce0d04b2e2ddc1510a5aaf3e545778f4c59f7329af689dc9941bbbebca37",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "qhbrmzjguqgc75rxhgugbxhcdz0eezvn5etzvrv2vew": {
@@ -38093,7 +38042,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:0a68e96c760b0ba561437328211a8405b4db422e9bad92415219abf91f87f849",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "qhrsu3ly-nhqnaospwtknc4fi4wdeid25hmee930jlw": {
@@ -38113,14 +38062,6 @@
    "branch": "master",
    "digest": "sha256:0567bc2c021733109eb87b227069bdf1070c4311470ab92fbf7c4375edebb308",
    "checked_at": "2026-12-28T16:11:29+00:00"
-  },
-  "qi6np0een8ynfzajpxitrsnobntl3dr_6cncfxdm1io": {
-   "status": "ambiguous",
-   "archive_path": "other/unknown-eventide-project-env-var-2/SKILL.md",
-   "repo": "eventide-project/env-var",
-   "branch": "master",
-   "digest": "sha256:96b85b87f24b4294a9c766221803dda94396041f3079499e9d66cc36f949e10a",
-   "checked_at": "2026-12-29T10:53:48+00:00"
   },
   "qifwytavqw2hp2jfe2j32vgzr9osjdvg1d-t9tvxeqg": {
    "status": "pinned",
@@ -38477,7 +38418,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:3cd5daa7cad70d97c96b2d6fdf8d0fc1ed8a97b1750c4e013e2405389baed3b6",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "qpzgffiws-8j0wvxhzl4togq_cufb4ojqsc124i9o9q": {
@@ -38862,7 +38803,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:c1badf938d1ce70c4e1addb27ffadf6ce2c99eef911ac65f33795830b7d15b5d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "zambo",
    "description": "Connect an agent to Zambo: 153 tools behind one remote MCP endpoint, cross-AI handover, memory, and a verifiable AER-1 receipt for every call. Use when a task needs real work done."
@@ -38886,6 +38827,14 @@
    "digest": "sha256:b43853392fd4c10e21f8f6b292955514cbbab8bf05c5997b0192cf80b49e44ce",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "4ae49d7fb448646ed76bae29936ef319d46b7d25"
+  },
+  "qxxqtipucigxdf2lj9zl1zq-ua0bj1rbwp87-1vra8k": {
+   "status": "ambiguous",
+   "archive_path": "bash/openspec-explore-leonardo02lobo-todosobrelaunet-2/SKILL.md",
+   "repo": "leonardo02lobo/TodoSobreLaUNET",
+   "branch": "main",
+   "digest": "sha256:79249f798ad0d69bf95f08f3c7a29d44d982e4c1645f1a12a21dfcd488f4ba0d",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "qyyulr8ecups7jhku0jejr_oc0ohsqvgp_nk1azpa08": {
    "status": "upstream_changed",
@@ -38942,7 +38891,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:6426eb21a38b8a314078292b8172d889b7f2b1a226901fcda78ac4d28a98a5e7",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "qzvgdvkyqexjllthrnqrqy4ufc_vpfrjna1r7weqvqg": {
@@ -38972,7 +38921,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:1fd7d9cb070269fee1b8d433adb64189e45267147b864dd021dab9de5fa7db1a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "sms",
    "description": "When the user wants SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts, WhatsApp templates and windows, TCPA and A2P 10DLC compliance, SMS vs email. For email, see emails. For phone capture popups, see popups."
@@ -39187,7 +39136,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:17fc974b3f3b67b1648c5cb93b3bdc557fbd64df8463d8fbc8f71bdf88575a7c",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ra_utew5hovqaairoedo1o2ddah29tx-wyn-wdxcdok": {
@@ -39262,6 +39211,14 @@
    "commit": "1d86331d4c4026c046bdbf8343972f7c86ec6048",
    "name": "add-runner-eval",
    "description": "Add or extend a Paperclip Runner protocol evaluation definition, roster, assertion, or report fixture with provenance and narrow validation."
+  },
+  "rcggwx-a5uvwxalsc9he4canbzfiyohz_ds_nt88t-o": {
+   "status": "ambiguous",
+   "archive_path": "other/ralph-juspay-vira-2/SKILL.md",
+   "repo": "juspay/vira",
+   "branch": "main",
+   "digest": "sha256:1b2c547102584c87384b90b291536bedc0494dcb8382ac776bd0a3cec0fe1b4a",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "rcj7nffyz0ellztm6ue5kt8vus6nwsq22yk3s9okfyc": {
    "status": "upstream_changed",
@@ -39347,6 +39304,14 @@
    "digest": "sha256:8674f47ca1fcef1405969042f31927db872028da5bfcdb17ac99e6dec9bcee0f",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "rdnvnurxfgiev1shderfh6aznaitsrad5tse57bdo4o": {
+   "status": "tree_truncated",
+   "archive_path": "other/polars-bio-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:b9dbf93b5d8dbaa3de4541449b828cd6199625c54956e8598f7552eefc30116f",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "rdo3sy3e9ka0j6sqbu8hceah24s7z6jxlg8acialvak": {
    "status": "ambiguous",
    "archive_path": "development/c4-code-prasanth595-agentic-awesome-skil/SKILL.md",
@@ -39362,7 +39327,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:163188fbfa003cfe593f460f814aadcfa4228c85d6de96fe7589442afbee8adb",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "re-d-ghlceytrov_znyuncpoibyqh4isven44f5ovuu": {
@@ -39495,7 +39460,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:7be950beb848b05aa4f41e61cfe27b162cad4a4d029d0abe13401aa743bab794",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "rfw6ful-ryfpmqqaug-8showosgwqzxeit_9qdgjsu0": {
@@ -39918,7 +39883,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:2a74bd2378857c520066fbe84fc0c6c556d0fa0b8c4afde1eab1c0abfb51ed8a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "rnwdrb_rvsotsqtmt8ylgg2rwukjrvvl69ui0kcduyk": {
@@ -40149,7 +40114,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:7f88c141557e3f0cc5b456571d1ae99bef4161a9c1765bc725847cfbd0fb1170",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "rrhfwvqaprlzpqwis3_bqlopubh-8kkhv96oupawaaw": {
@@ -40246,7 +40211,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:526bab718b8b4ff0f9b485497c31ac1d214d440404bc76c849b777e07f662ddb",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "nika",
    "description": "Runs repeatable AI work as checked, budgeted workflow files."
@@ -40441,7 +40406,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "rwt3zyrlj7a6acsmuzj19sqmcscjeigqrtazfdraguq": {
    "status": "pinned",
@@ -40579,7 +40544,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:aa60b2c210f1b0ae1b6668f285ee1dd85b21c607f236f57a7b9bb0e9417a4225",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "rz2yyr59oeuti8myel9krhbtnytj6ov19z0y0_0vim0": {
@@ -40821,7 +40786,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:7fad2bed16046679a9eb2941573f978c692db425e5e5b7a7c31a8be2e4dd10a4",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "wwas",
    "description": "Create product backlog items in Why-What-Acceptance format — independent, valuable, testable items with strategic context. Use when writing structured backlog items, breaking features into work items, or using the WWA format."
@@ -41014,6 +40979,14 @@
    "digest": "sha256:1bde0e20f69f99dfa44800b9e908b0f90aa1256cfdb1d88a36ed0b8064c447ec",
    "checked_at": "2026-12-26T13:26:18+00:00"
   },
+  "sahl1xeqkk32b1agvgmguoh6wclqrojmguuihsftbyo": {
+   "status": "ambiguous",
+   "archive_path": "api/onekgpd/SKILL.md",
+   "repo": "kimzhang375-bit/my-first-repo",
+   "branch": "main",
+   "digest": "sha256:6a7c0a90c42e899e818de866e843cf60d5434422fa69b910a7db9a06f25240e9",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "sajvt6lymoznpsvstxlhieiuquup09clk7jpdq7in64": {
    "status": "pinned",
    "path": ".agents/skills/speed/SKILL.md",
@@ -41113,7 +41086,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:b5aac5c70090cc9884885434b25a6e3c28837c5f7898e4b863439944921a8b84",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "scnbkm1floossf4j71m8j124-ekeeu7pcwcyhkofj04": {
    "status": "ambiguous",
@@ -41296,7 +41269,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:ee31b50b25192efcfcbe3252d7e15d88ec27bbd94817640b0357090f94c0e297",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "sfnhae6rievuvd7viipdlotnl8fd8h23wr3e2fdgejk": {
@@ -41310,14 +41283,6 @@
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "molykit",
    "description": "CRITICAL: Use for MolyKit AI chat toolkit. Triggers on:\nBotClient, OpenAI, SSE streaming, AI chat, molykit,\nPlatformSend, spawn(), ThreadToken, cross-platform async,\nChat widget, Messages, PromptInput, Avatar, LLM"
-  },
-  "sfvxbi2i9v4mqi_h5d-ljyqaknyt2rkhmvoibh6tw7w": {
-   "status": "ambiguous",
-   "archive_path": "design/shopify-apps-yanacuti1121-yana-ai-2/SKILL.md",
-   "repo": "yanacuti1121/Yana-AI",
-   "branch": "main",
-   "digest": "sha256:9ef586588cc45ec12c812dc433309efc8ea93976426f39f582999ce68264c947",
-   "checked_at": "2026-12-29T10:53:48+00:00"
   },
   "sgm2ymndftznm4tn4xmi-k7qz5amdkivah2obybh9dg": {
    "status": "ambiguous",
@@ -41578,7 +41543,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d74caa45483f5b3c6bd6267e39b444627989ff90fdb84b6c2e7c3da4ddf143ef",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "sk5t83yrpasjzkghylvwp_zv0xuyjfi0rnd41pqpkzk": {
@@ -41646,6 +41611,14 @@
    "commit": "965e0a2823956b4f047e1cb55e4472e1c6ec3a78",
    "name": "speckit-implement",
    "description": "Execute the implementation plan by processing and executing all tasks defined in tasks.md"
+  },
+  "sltxjgko_pqv77valxbjtd_mtjnwij8_a_fjyyiyt6a": {
+   "status": "ambiguous",
+   "archive_path": "bash/openspec-sync-specs-leonardo02lobo-todosobrelaunet-2/SKILL.md",
+   "repo": "leonardo02lobo/TodoSobreLaUNET",
+   "branch": "main",
+   "digest": "sha256:420e5815eee33ebd642b9d038f0a5307b176923a5c1a837c4873e51de085aae3",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "slvc4zz5quta6p2emfgw1dzryrh3gtrspizweu97aw0": {
    "status": "bundled_files",
@@ -41817,7 +41790,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:05e664a43bb82df2363ef22ceba81a41394a2b819c3367b2413f661485085c8f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "spxr6e3mzznkvrvvtl4zccqibzx-e-fur9fwjjfoeu4": {
@@ -42242,7 +42215,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:4feba64227f6db505044663cd5432bf9c0599c5c8984d94d3b2d1598711a1f80",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "swlems7m7iuasjsujz37g6vhj-u83thsh4y3qjempns": {
@@ -42375,7 +42348,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:af10359be29ca95b0d22502b0f8484b149fb272f1770791682c30f8d6ae2bbc0",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "ck",
    "description": "Persistent per-project memory for Claude Code (Context Keeper) driven by deterministic Node.js /ck commands: init, save, resume, info, list, forget, and v1-to-v2 migrate, plus a SessionStart hook that injects a compact project brief. Use when context must survive across sessions, saving session state with next steps and decisions, resuming where a previous session left off, or picking up a project without re-explaining it."
@@ -43065,7 +43038,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:bc27086dc02840cebef4db34db4b8406b37ff349d6e2a52848646c8daf24ff3e",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "tia3xhmrjrsefveskv8q-wz9xy7gdd8mlq7ylyfgb0c": {
@@ -43407,7 +43380,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:b4df402c414c736b82f0c2552b14db66dca2b00a53a9ea19b764093cb1c0e68a",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "tougly4mpt5xqqmxw5absnwx3qlz1k6oahwlq7gxfti": {
    "status": "bundled_files",
@@ -43751,7 +43724,7 @@
    "repo": "ptc-au/the-one-app",
    "branch": "main",
    "digest": "sha256:3d6c482e341974cfcb8d19ebf66fb1d4274d8673af35e36d3c231a6aa9e03f25",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ttzw_xvff83avrmlvt15do-j9fxd4u7fjihgg9is9cs": {
    "status": "pinned",
@@ -43790,7 +43763,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:9ac5a790a59f46e430a9015a1e8c52338666f3426e36085c4ef38665b10b4e24",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "tu5uqsdofanvxvemg5tae87rbrxjnfems6do2ju-com": {
@@ -44024,6 +43997,16 @@
    "digest": "sha256:1a5f798558018fe6c8faa8b9997ac4cd1076aceb73cfb5bdc261e5de5727f7e2",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
+  "txtv-apwc2xkg8cwffpf2_zunpzwsljzoirowyh0qfe": {
+   "status": "bundled_files",
+   "path": "skills/gsap/SKILL.md",
+   "archive_path": "design/gsap-huytran1120-vie-agentic-skills/SKILL.md",
+   "repo": "huytran1120/vie-agentic-skills",
+   "branch": "main",
+   "digest": "sha256:19b8abce6cd4952594e14a16d37c0a1d02b0fb1a15d3d0332258ecbb704bb965",
+   "checked_at": "2027-01-01T08:54:49+00:00",
+   "commit": "51a20b930e2aab6924310d5bd9ca3109fc02c680"
+  },
   "tya5mpw-uyv5_taevsboxrzbtxu82im2frw_8chxery": {
    "status": "upstream_changed",
    "archive_path": "devops/vercel-deployment/SKILL.md",
@@ -44246,7 +44229,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:530b85ddadfc69e2cfd3bbdd7cdb03c89f7ddd00ba0e84fed8ac43e98a25a4d8",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "u684rsa6a1ce0ni3hzhksze21qiv4guggkyelqb227m": {
@@ -44633,7 +44616,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:1f35623fbc57ce5d81271f3686a5c1ed8084e253edb4dd025fc6a29a87e9b1f5",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "jq",
    "description": "Expert jq usage for JSON querying, filtering, transformation, and pipeline integration. Practical patterns for real shell workflows."
@@ -44645,7 +44628,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:9030b30c5746c79522f957b2d5badfd907b2171e09420455bb8dc2f4959c90cb",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
   },
   "udabjj820vutg1l_cdpv1dhkoq3nytpdqgvwirwmcnc": {
@@ -44877,6 +44860,14 @@
    "digest": "sha256:81765efe629a3a2437510d152503457c5cff110f94ad2cbb6260f561b49665aa",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
+  "uhb7myx1d8qfinemkn2q5dq87-bznbdwjv77nwfggzm": {
+   "status": "tree_truncated",
+   "archive_path": "bash/exa-search-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:8cdedf5648783a209593ff91024f43bd8d8e066b03f0a72a6cf36d90e1650204",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "uhf1be1h8o4xz6fovomdforeaqjaf-nbmrrsbyscdie": {
    "status": "pinned",
    "path": ".agent/.agent/skills/haskell-pro/SKILL.md",
@@ -44946,7 +44937,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:017b30ffdd72c5c592fb0900ec437af6d61a0fa87edd8172ecf62e92ea3ddf26",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "adhx",
    "description": "Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required."
@@ -45036,7 +45027,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:afc275bbeb084553cd6507c4ffee848c46bef94dcd24c3b8a58d8b14d021ea09",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "pysam",
    "description": "Provides Python/HTSlib workflows for genomic files. Used when reading, querying, filtering, or writing SAM/BAM/CRAM, VCF/BCF, FASTA/FASTQ, or tabix data with pysam, including pileup, coverage, indexing, and CRAM references."
@@ -45144,7 +45135,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:039aa12986cbb28408091e00592c7099185f74641bf3a2e6540886c2b8846078",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ulnewzbd8jd_jblq6gqrctuw0jg3xlly21ffbkiltw8": {
    "status": "bundled_files",
@@ -45163,7 +45154,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:6adfd1babfbfe2f85e0fcbde518f24a804ebe06afeb8682ce1df395284d6f5cb",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "umhszf1npvsvlk3on8q7yej6z2be9evkgr2gssf_o_i": {
@@ -45180,7 +45171,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:86c07f19ec09f79441d3837e909cfcd51034b83bdcc88094c15e652be1e765cb",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "umtqa_2pf5ug3sjidlurtufpmdup0r-frtbuuraraqa": {
    "status": "upstream_unavailable",
@@ -45308,7 +45299,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:ce19de416afa03a0e6a764c9cb8b8ba9a0b94812b9de1ad5a0c2cb2932009f28",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "uptn7jrhxav1xuddbqhorcnojvkbkludb7ty_2xyato": {
@@ -45334,14 +45325,6 @@
    "commit": "982fea0e0425b2827d96b3590d83539726f2008d",
    "name": "optimize",
    "description": "Diagnoses and fixes UI performance across loading speed, rendering, animations, images, and bundle size. Use when the user mentions slow, laggy, janky, performance, bundle size, load time, or wants a faster, smoother experience."
-  },
-  "uqjnugisy469w3cj-fnh0bkkycfvt6gz_8qfcpsadpo": {
-   "status": "upstream_changed",
-   "archive_path": "data/shipping-products-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:ecb3e3c6bfb382ff4f471cd9e1a0b6daa3feaf7f8d129121ba541b91265f1028",
-   "checked_at": "2026-12-28T16:11:29+00:00"
   },
   "uqknjx54i1ucdolzzpvfnjanxhsdzuyo_rllh5yigkq": {
    "status": "ambiguous",
@@ -45852,7 +45835,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:c0aa611b4d150d2d8356fb29d0cc437e48a4e5ceeb870c609229b9afa78bb9cf",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "taste",
    "description": "Creative-direction layer for music videos and short-form edits in the angelcore / cloud-trance / hyperpop family — a named-genre aesthetic vocabulary, mood + color + light system, beat-synced editing grammar, and a pipeline chaining ECC's video skills from b-roll generation to distribution. Use when a video must feel intentional rather than merely functional — music videos, fancams, moodboard-driven reels, or giving AI-generated b-roll a coherent visual direction."
@@ -45887,7 +45870,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:0fd6b01472b2c40c6f901845cba689c0b2e6e4639910ae20db97543faf196a71",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96"
   },
   "uz4psonvbgue5giuyhb-z2-stao-syjsrzcb2xyrfeg": {
@@ -45897,7 +45880,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:1167e2b2994c9b0780edc44d5bc3a3eef69dc816af08af8f28ef9c19163d1285",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "uzhvqsm_21o6vttdgnwq1qbctxttuvvponcmrq-znyc": {
@@ -45969,7 +45952,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:f7f47376610ef7a280be4af34a3816adb9225a24d6af52e148a4808b13c6df64",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "v0-jo2hfqwacrdj383_q02mr2jr4q1qq3guzlngqcem": {
@@ -46283,7 +46266,7 @@
    "repo": "steeldeck/SteelDeck",
    "branch": "main",
    "digest": "sha256:27056f29f711f28d4f397cb2d8df448f96fac1fa52d1cf90da4feee17690ff62",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "vboha1ijihmwgodlkq2qtlsvv6mezeygezcxx9fwli0": {
    "status": "pinned",
@@ -46515,16 +46498,12 @@
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
   "vfu9k8rtwuil0tvz49ccavgbghjy4am8irm0gr2mhvw": {
-   "status": "pinned",
-   "path": "skills/interrupt-ui/SKILL.md",
+   "status": "upstream_changed",
    "archive_path": "design/interrupt-ui/SKILL.md",
    "repo": "emilkowalski/skills",
    "branch": "main",
    "digest": "sha256:b59edeb59f36e892500a279f3cc51f5b5ef4ed227ebfc3e63b223ac97eecc906",
-   "checked_at": "2026-12-25T07:31:26+00:00",
-   "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
-   "name": "interrupt-ui",
-   "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are ignored until an animation finishes, or when asked to check whether animations are interruptible. For building a drag or swipe from scratch use gestures; for reviewing easing and duration use review-animations."
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "vfy96u-r0nkoazjk6itfz60egabjgzqeknkmnafo2is": {
    "status": "ambiguous",
@@ -47532,7 +47511,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:6ab4c57fd133d21013ac0a8cfdbb2235dcc461d6fc82445693ea475c3d5d6bc1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "cirq",
    "description": "Google quantum computing framework. Use when targeting Google Quantum AI hardware, designing noise-aware circuits, or running quantum characterization experiments. Best for Google hardware, noise modeling, and low-level circuit design. For IBM hardware use qiskit; for quantum ML with autodiff use pennylane; for physics simulations use qutip."
@@ -48372,7 +48351,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:0f8588aba125de102498ca3bbaa0151c8ebffa0a7ad85c14d992ef16db02fb2d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "cro",
    "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For popups, see popups. For running the test, see ab-testing."
@@ -48784,7 +48763,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:b7ca0d7a6e905da85a8b494d3fe398ac78eaa278854f67b50a34f2b37a9a2b78",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "wnbmlw7o31rjasqbhagb02r76mdavnejw85cpq-sysa": {
@@ -48958,7 +48937,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:1a797a1bb4d7fae753e4fbf1895beb36f63b8e75c7fba50e940cd1ef1a372574",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "wqmfawrybjqtkcpa0lume9gycx1nnudhlzu2ldngpeg": {
@@ -49141,7 +49120,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:77d29ba7adf73d822329eab576d15a748811633a60bca88f5e93954793b3ea8a",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "pymc",
    "description": "Builds and checks Bayesian models with PyMC, including hierarchical models, NUTS MCMC, variational inference, mutable-data predictions, posterior predictive checks, diagnostics, and PSIS-LOO model comparison. Use for probabilistic modeling and uncertainty inference in PyMC."
@@ -49298,7 +49277,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:9c395662e608accd60acb62158f1d25299b12ec0e40f9f94b70a46ec527d52c1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "shap",
    "description": "Explain and audit machine-learning predictions with SHAP. Use for selecting SHAP explainers and maskers, computing and validating feature attributions, handling multi-output explanations, and producing local or global SHAP visualizations."
@@ -49442,7 +49421,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:d7876fa54695c037fb64695b76a272fba7d2ff33b1d5f13af92d54e22f02b628",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "redis",
    "description": "Configure Redis for caching and data storage. Set up clustering, persistence, and Sentinel. Use when implementing Redis caching or queues."
@@ -49454,7 +49433,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:e1fcc369c74016718d6169b53e694c52f498c798ae5853f54648fb7547f40390",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "teach",
    "description": "Teach the user a new skill or concept, within this workspace."
@@ -49668,14 +49647,6 @@
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "cd9e8b2689b5327098bae2582b1c0282d1e521b9"
   },
-  "xbexdhnsvugb12uk8gnwlgmwjgrmywdcrlbihdlmw14": {
-   "status": "upstream_changed",
-   "archive_path": "data/setting-okrs-goals-refoundai-lenny-skills/SKILL.md",
-   "repo": "RefoundAI/lenny-skills",
-   "branch": "main",
-   "digest": "sha256:ed39ed1153337573b64f70d5a8ea1576e1a3aaa2835df87959a2731674508aa9",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "xbklayz8yyhhhyb2mx66grnnbiibquo3pil46atjrqg": {
    "status": "bundled_files",
    "path": ".claude/skills/om-auto-manage-issues/SKILL.md",
@@ -49731,7 +49702,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:fbc3584f7e6a59e65b503b197efe461cd00559b84c3d4fe22518d43d8c27451d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "ai-ml",
    "description": "AI and machine learning workflow covering LLM application development, RAG implementation, agent architecture, ML pipelines, and AI-powered features."
@@ -49751,7 +49722,7 @@
    "repo": "sant1jmnz/claude-code-kit",
    "branch": "main",
    "digest": "sha256:4330f9a1724144c809ed9b93fee96800ad06432f15f4a2ddc3808e37e3b564e1",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "xcuu7q2srzwfyarc4tgy3jg-5myy4kzr_4tgpxtnkaa": {
@@ -50160,7 +50131,7 @@
    "repo": "vikasvardhanv/jerry_skills",
    "branch": "main",
    "digest": "sha256:7041bb26db02e24c45eb6c4c4879138a0f52786dd928eefd66c90a35b0e3197d",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "1eb986d0b0ecc180291597e08eb5a58288843536"
   },
   "xm4ia0jab_ga06rgpg5guooqvspmqx2nwxholw4dsja": {
@@ -50330,7 +50301,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:e44d1cc3e760fb86ac42964c2a5f1fcac511715db50fb375f3f7be814de1eaa7",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "xox4ceicp4em5z8umbkpso_4kiaj1oe1jfxjab4allo": {
    "status": "tree_truncated",
@@ -50629,7 +50600,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:1371f5ce005de0992a44b137748bfb960a56948aa9871b405fe9d90b24332e3c",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "xwdemxkplblq4a83uc6clm4rz78esaorred6rujznre": {
    "status": "tree_truncated",
@@ -50722,7 +50693,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:eb9da6a1a81c492fb143cde0714f355ab042fcfe967b31bdb1fc78a5cb0e761f",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "xy8bjxzu44j2hnu-t2psssbh39l9xo8oksm9a0d4bs4": {
@@ -50942,7 +50913,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:11016e03b2b53c9a981f1ef7df96b078daf9bc929126ccf36377b86bb7025224",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "y3tkgtkunojdasdoqpxzd5mcf6p4clscw_bnsdzw9f0": {
@@ -51096,6 +51067,14 @@
    "digest": "sha256:3fc9e89b027234972d595df6adf2d6b6ed501aae7bd11a24fe3887d0e92f0956",
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "649003c7579f2e94cc1fa44facb58a128b834f10"
+  },
+  "y_gywqhjmnjxazcq73knyj809ahpgivvu6s3eeefhxm": {
+   "status": "ambiguous",
+   "archive_path": "development/elegance-juspay-vira/SKILL.md",
+   "repo": "juspay/vira",
+   "branch": "main",
+   "digest": "sha256:f330bf7e37034587f717e3a3d6453bd04ba80522fd9bdf8921a7140c7d5d3a3c",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ya1tsgidmiiu-oiwruz_4zsdyw-1i2x07r3ab55zlug": {
    "status": "ambiguous",
@@ -51431,16 +51410,6 @@
    "name": "hunt-source-leak",
    "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route discovery, .DS_Store file listing. Use at the START of every recon session — these findings often unlock the entire attack surface."
   },
-  "ygqhfd-un5dhxri1cxicr3yqjd3rtd08p5zmfa5lmv8": {
-   "status": "bundled_files",
-   "path": "profiles/marketing/skills/site-architecture/SKILL.md",
-   "archive_path": "other/site-architecture-patrickserrano-lacquer/SKILL.md",
-   "repo": "patrickserrano/lacquer",
-   "branch": "main",
-   "digest": "sha256:a47f693c6a4f45db89276d8c341b3aa3054090cc8002dd4a2635448d7d152492",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "9a263e78768a438780674cfd33584ad674675b26"
-  },
   "ygvuwydzag8ketnytcupfpbjdbc7qvsb9y0mpdr1d14": {
    "status": "bundled_files",
    "path": "skills/kio-growth-marketing/references/modules/competitor-profiling/SKILL.md",
@@ -51663,7 +51632,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:3611688a297b95bd8695cdaa9e9f12db4c7cda6c94a4ae82e55f99fa6cbf7f53",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ylowfubgkpxm_gsbslxbzsgtfrxmx7sbfp0ps3z0gnm": {
@@ -51832,7 +51801,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:219757503f84684534b3efe5616822ad17e6dc5c6cad127e6b46033a429d38ba",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "yomwfkf_zdkht-shbf_iiycacmfd9jv2wozkaqrvsf0": {
@@ -51910,7 +51879,7 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:d7be143e8dbbb526c9ef344ef28bf8eab4f317096285cf02560ff3008627692b",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
   "ypj4metvywi0gfqdmwhfmznslghyt3fg99nfhj0h6ls": {
@@ -52363,14 +52332,6 @@
    "digest": "sha256:3887b47e050ab5afbe2a9a820f23d39fa02ab785e06a343be44c6f91d84d12b3",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "ywtd0izwn6xtcikqeq3spvljpujs437l2610ibwnsr8": {
-   "status": "invalid_frontmatter",
-   "archive_path": "development/setting-up-projects-rysweet-azurehaymaker/SKILL.md",
-   "repo": "rysweet/AzureHayMaker",
-   "branch": "main",
-   "digest": "sha256:3c1be3c6806345f2865377f95ae8a38e3172713dce565253c317a3aa0bbb047c",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "yx3ct0i-0lm1pimv8bp-g9yygx-vdmvhfhllpjkzfto": {
    "status": "upstream_changed",
    "archive_path": "design/frontend-design-yunaamelia-vps-rdp-workstation/SKILL.md",
@@ -52458,6 +52419,14 @@
    "branch": "main",
    "digest": "sha256:5efb79936a582a76fd8e0c1bd412c0a55cef840847cf3f5486e89b1d14403f0e",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "yzbibvtxiu1zpda4osai_j6qig9s7xp69j6dk450b0a": {
+   "status": "tree_truncated",
+   "archive_path": "other/pufferlib-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:031975c6abaabd8237c18b6472886f4a718c509da70fc6ebca06455f8a002fa7",
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "yzg6huprwuuvxj2sctzvtzb09kfdbsnbp46cmwvhx9c": {
    "status": "upstream_changed",
@@ -52998,6 +52967,14 @@
    "checked_at": "2026-12-25T16:54:41+00:00",
    "commit": "a50fc3f32c922763fef923d8ce4623fd5badbf73"
   },
+  "zd1snf_s0j989oum_veqtwg9nv1z4irowe2jqmff-se": {
+   "status": "tree_truncated",
+   "archive_path": "other/pacsomatic-salimipuria-blip-megaskillclaude/SKILL.md",
+   "repo": "salimipuria-blip/MegaSkillClaude",
+   "branch": "main",
+   "digest": "sha256:5425319387beb29684ae5148cba33bd3a6c4306651ba574d47c76a8dc390d45d",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "zd5fxeyapdd0szoiymvqjvmqtnhjtt3rm1uboddmpzq": {
    "status": "tree_truncated",
    "archive_path": "development/clean-code-seaxen-agentskills/SKILL.md",
@@ -53523,6 +53500,14 @@
    "digest": "sha256:ba37290d340562ed1912e177a7e83dbf43a8f6c54ea4eaa0f84e87a0db6ca892",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "zlxedddbointydhiwb0vgkalconva_3mpxlwyc4-xg0": {
+   "status": "upstream_changed",
+   "archive_path": "other/paint-wolffe-three-js-skills/SKILL.md",
+   "repo": "wolffe/three.js-skills",
+   "branch": "master",
+   "digest": "sha256:074a6d24fa8ea595d5b3dc536aed3e6d9b29ca90559ce69c9d9af8be38562d39",
+   "checked_at": "2027-01-01T08:54:49+00:00"
+  },
   "zlxsbg5fgevwyeq1ux6rlh4mbzgpsiqytkxu3bu7odk": {
    "status": "upstream_changed",
    "archive_path": "development/telegram-mini-app/SKILL.md",
@@ -53566,18 +53551,8 @@
    "repo": "zintomvn/Code-Adversarial-Attack-on-VLM",
    "branch": "main",
    "digest": "sha256:14b0f74e6383e4e43cc78785706b43f0343801ba96c14b56284142203be48eff",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
-  },
-  "zmnqxruhibwbsgsevafqhr-da042icoreiqa6ehmsmw": {
-   "status": "bundled_files",
-   "path": "skills/site-md/SKILL.md",
-   "archive_path": "product/site-md-damiantorresmx11-replica-crew/SKILL.md",
-   "repo": "damiantorresmx11/replica-crew",
-   "branch": "main",
-   "digest": "sha256:679a0020ea2fbfdc4c4db84c32936eaea203263ebccb4d217eff1cf418d3de60",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "14fda95fbc489bd6d68418a7fd019e8af1fa8ef0"
   },
   "zmtajdocl3noospo3bcz3ff_eza8gxebfj3qlhg7hg4": {
    "status": "upstream_unavailable",
@@ -53755,7 +53730,7 @@
    "repo": "wises-tech/Damar",
    "branch": "main",
    "digest": "sha256:24b0aa32c8d66f91616c2d652bde9d7b6f305503ff18990d63a0fd455976b803",
-   "checked_at": "2026-12-25T07:31:26+00:00",
+   "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "new",
    "description": "Create Railway projects, services, and databases with proper configuration. Use when user says \"setup\", \"deploy to railway\", \"initialize\", \"create project\", \"create service\", or wants to deploy from GitHub. Handles initial setup AND adding services to existing projects. For databases, use railway-railway-database skill instead."
@@ -53872,7 +53847,7 @@
    "repo": "tushyan-parsana/cwe-wise-skills",
    "branch": "main",
    "digest": "sha256:e14cb7a2824064bf8292a271c5fb0a2e7866d3b4caa2562a0a4da30135bf032c",
-   "checked_at": "2026-12-25T07:31:26+00:00"
+   "checked_at": "2027-01-01T08:54:49+00:00"
   },
   "ztgqraothxpjiz6iho7pu8v9d-dktm1ypkbbcueq2ck": {
    "status": "bundled_files",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T14:06:22.068252Z",
+  "updated_at": "2027-01-02T16:34:05.998139Z",
   "count": 100,
   "skills": [
     {
@@ -175,8 +175,7 @@
       ],
       "canonical_id": "pnlpit5elwqsrhjpqyjdxq6xw_a46yh0imizteorp_w",
       "copies": 3,
-      "is_canonical": true,
-      "u": "skills/electron-chromium-upgrade-b7f074d82bf5/"
+      "is_canonical": true
     },
     {
       "name": "docstring",
@@ -204,7 +203,7 @@
         "Claude Code"
       ],
       "canonical_id": "x0sowij8klzeygkg-1nnq1dnoftxvzv11u5krzdo03c",
-      "copies": 13,
+      "copies": 14,
       "is_canonical": true
     },
     {
@@ -237,7 +236,7 @@
         "Claude Code"
       ],
       "canonical_id": "o1ubr0viuvmjznzl6losm9o-pz2hgpkj5jvfgkyjb3e",
-      "copies": 3,
+      "copies": 5,
       "is_canonical": true
     },
     {
@@ -268,7 +267,7 @@
         "Claude Code"
       ],
       "canonical_id": "c0rrnxs28qr5oiaafk3kwu0d85fexbjq56d_c5mcbaa",
-      "copies": 4,
+      "copies": 5,
       "is_canonical": true
     },
     {
@@ -300,7 +299,7 @@
         "Claude Code"
       ],
       "canonical_id": "ryr7r9ykwy-kxgno9dgdgusforbh3ysjqjhrisr7ygi",
-      "copies": 10,
+      "copies": 11,
       "is_canonical": false,
       "u": "skills/skill-writer-7322c25a708e/"
     },
@@ -527,7 +526,7 @@
         "Claude Code"
       ],
       "canonical_id": "jfnd3ci_mktnrssqxpfojjx65kgpmao9azozk1zt-tg",
-      "copies": 15,
+      "copies": 16,
       "is_canonical": true
     },
     {
@@ -560,7 +559,7 @@
         "Codex CLI"
       ],
       "canonical_id": "57ceqyyguhctukilt98y_8jugd8ou1kzhj6sodbnzue",
-      "copies": 59,
+      "copies": 62,
       "is_canonical": false,
       "u": "skills/skill-creator-efe5cd29f4b3/"
     },
@@ -1416,7 +1415,7 @@
         "Claude Code"
       ],
       "canonical_id": "tmy83rsrmroo5jffn-nags1ewgyh5_axywhpxtppaog",
-      "copies": 9,
+      "copies": 10,
       "is_canonical": true,
       "u": "skills/applying-brand-guidelines-63a99b57de16/"
     },
@@ -1443,8 +1442,8 @@
       "install_status": "unknown",
       "trust_score": 73,
       "compatible_agents": [],
-      "canonical_id": "pk-jcj8xoyimf78o81yo2x0llaakmb8uwxcdhzbonzk",
-      "copies": 3,
+      "canonical_id": "rxpg6oum2rsl8v5qkwco3jtuwtw9jn50aymhk7hrxs8",
+      "copies": 4,
       "is_canonical": false
     },
     {
@@ -1563,7 +1562,7 @@
         "Claude Code"
       ],
       "canonical_id": "pdyowegrwst6buitv_exujywasdmlipan9zp2374oy4",
-      "copies": 5,
+      "copies": 7,
       "is_canonical": true
     },
     {
@@ -1625,7 +1624,7 @@
         "Claude Code"
       ],
       "canonical_id": "nhwggydimzkqhwfqlkk0eljmwvlp7nzyillhfbqz964",
-      "copies": 1,
+      "copies": 2,
       "is_canonical": true
     },
     {
@@ -2020,7 +2019,7 @@
         "Claude Code"
       ],
       "canonical_id": "okcxnkqx-_ns9qlkunanovhytiafcj-oy8wvakjgo_4",
-      "copies": 32,
+      "copies": 34,
       "is_canonical": true,
       "u": "skills/docx-9942d5845041/"
     },
@@ -2052,7 +2051,7 @@
         "Claude Code"
       ],
       "canonical_id": "0uogss1djcxkk3yeodqtnte6-cambf4hialvpvz0ega",
-      "copies": 97,
+      "copies": 101,
       "is_canonical": true,
       "u": "skills/internal-comms-75ef6b7c1d3a/"
     },
@@ -2113,7 +2112,7 @@
         "Claude Code"
       ],
       "canonical_id": "8awwjtnivdhk3b7vxjcn1hhhbl4m2izrn1cjgejhe4g",
-      "copies": 126,
+      "copies": 129,
       "is_canonical": true,
       "u": "skills/pdf-46fd5befeeda/"
     },
@@ -2146,7 +2145,7 @@
         "Claude Code"
       ],
       "canonical_id": "nb626fzrteuwlb7pxocxezxaernzjd7ylmj4g6ruwpy",
-      "copies": 53,
+      "copies": 57,
       "is_canonical": true,
       "u": "skills/web-artifacts-builder-36ce2134fea0/"
     },
@@ -2176,7 +2175,7 @@
       "trust_score": 100,
       "compatible_agents": [],
       "canonical_id": "hkf1eajyj2nw8k800n3pum3d65eitqfmmxkoeq1ieds",
-      "copies": 131,
+      "copies": 134,
       "is_canonical": true,
       "u": "skills/webapp-testing-d77a2080404e/"
     },
@@ -2775,7 +2774,7 @@
         "Claude Code"
       ],
       "canonical_id": "wh_mkvqjdjhtzj3pu8chq5ybdckk1gghyfwve5qbku0",
-      "copies": 1,
+      "copies": 2,
       "is_canonical": true
     },
     {
@@ -2807,7 +2806,7 @@
         "Claude Code"
       ],
       "canonical_id": "cvl0se4gxlyjyyticmqwgisnjd4wvebogcnkbbgxy3u",
-      "copies": 3,
+      "copies": 4,
       "is_canonical": true
     },
     {
@@ -2839,7 +2838,7 @@
         "Claude Code"
       ],
       "canonical_id": "4pporfw3moobcalsckkdiwj9pgou3vutvftsyaws7rw",
-      "copies": 1,
+      "copies": 2,
       "is_canonical": true
     },
     {

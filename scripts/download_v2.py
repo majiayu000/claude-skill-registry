@@ -31,8 +31,9 @@ from pathlib import Path
 from typing import Dict, List, Optional, Tuple
 
 import aiohttp
-from listed_skills import load_listed_skills, source_identity
+from listed_skills import download_candidate_allowed, load_listed_skills, source_identity
 from official_sources import is_official_repo
+from security_blocklist import blocked_metadata_source, load_security_blocklist
 from utils import (
     build_legal_metadata,
     build_skill_key,
@@ -87,6 +88,7 @@ class SkillRegistry:
 
     def __init__(self, skills_dir: Path):
         self.skills_dir = skills_dir
+        self.security_blocklist = load_security_blocklist()
         # {category: {base_name: {dir_name: skill_info}}}
         self.registry: Dict[str, Dict[str, Dict[str, dict]]] = defaultdict(lambda: defaultdict(dict))
         self._scan_existing()
@@ -305,7 +307,7 @@ async def download_skill(
     category = skill.get("category", "other")
     stars = skill.get("stars", 0)
 
-    if not name or not repo:
+    if not name or not repo or blocked_metadata_source(skill, registry.security_blocklist):
         stats["skipped"] += 1
         return False
 
@@ -337,7 +339,7 @@ async def download_skill(
 
     for url in patterns[:8]:
         candidate = url.removeprefix(f"{GITHUB_RAW_BASE}/{repo}/").split("/", 1)[1]
-        if source_identity({"repo": repo, "path": candidate})[:2] in listed_locations:
+        if not download_candidate_allowed(repo, candidate, listed_locations, registry.security_blocklist):
             continue
         content, status = await fetch_url(session, url, semaphore)
 

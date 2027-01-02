@@ -8,7 +8,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from portable_paths import is_safe_portable_relative_path
-from security_blocklist import blocked_metadata_source, load_security_blocklist
+from security_blocklist import blocked_metadata_source, blocked_repo_entry, load_security_blocklist
 from security_rules import INJECTION_PATTERNS
 from sync_pipeline_support import is_valid_git_source_ref
 from utils import is_registry_repo
@@ -26,6 +26,14 @@ def source_identity(skill: dict) -> tuple[str, str, str]:
     elif path.lower().endswith("/skill.md"):
         path = path[:-9]
     return str(skill.get("repo") or "").strip().lower(), path, skill.get("branch") or "main"
+
+
+def download_candidate_allowed(
+    repo: str, path: str, listed_locations: set[tuple[str, str]], blocklist: dict
+) -> bool:
+    """A cached or guessed path may differ from the requested skill directory."""
+    location = source_identity({"repo": repo, "path": path})[:2]
+    return location not in listed_locations and not blocked_repo_entry(repo, blocklist, paths=(path,))
 
 
 def load_listed_skills(sources_dir: Path) -> list[dict]:

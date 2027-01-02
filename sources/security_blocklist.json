@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-09-10",
+  "updated_at": "2027-01-02",
   "blocked_repos": [
     {
       "repo": "blacklanternsecurity/red-run",
@@ -71,6 +71,90 @@
       "source_issue": "https://github.com/majiayu000/claude-skill-registry/issues/57",
       "action": "reject",
       "added_at": "2026-09-10"
+    },
+    {
+      "repo": "Trompetilla/Skills",
+      "paths": [
+        "skills/seedamir/amir",
+        "skills/zaycv/shield"
+      ],
+      "reason": "Reported unsafe installation instructions or links in these skill directories.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "johnalbertini14-glitch/openclaw-skills",
+      "paths": [
+        "skills/zaycv/shield"
+      ],
+      "reason": "Reported unsafe installation instructions or links in these skill directories.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "swiffc/PV_BOT",
+      "paths": [
+        "skills/davidsmorais/google",
+        "skills/hightower6eu/update",
+        "skills/jordanprater/xtrends"
+      ],
+      "reason": "Reported unsafe installation instructions or links in these skill directories.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "delorenj/00_ceiling",
+      "paths": [
+        "google-qx4"
+      ],
+      "reason": "Reported unsafe installation instructions or links in these skill directories.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "ShenaoW/MalSkills",
+      "paths": [
+        "data/ground_truth/malicious"
+      ],
+      "reason": "Research samples labeled as malicious must not appear as installable skills or catalog listings.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "security-pride/MalSkills",
+      "paths": [
+        "data/ground_truth/malicious"
+      ],
+      "reason": "Research samples labeled as malicious must not appear as installable skills or catalog listings.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "lxyeternal/MalSkillBench",
+      "paths": [
+        "Dataset/Skills/malware"
+      ],
+      "reason": "Research samples labeled as malicious must not appear as installable skills or catalog listings.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
+    },
+    {
+      "repo": "qualixar/skillfortify",
+      "paths": [
+        "benchmarks/skills/claude/malicious",
+        "benchmarks/skills/openclaw/malicious"
+      ],
+      "reason": "Research samples labeled as malicious must not appear as installable skills or catalog listings.",
+      "source_issue": "https://github.com/majiayu000/claude-skill-registry-core/issues/791",
+      "action": "reject",
+      "added_at": "2027-01-02"
     }
   ]
 }

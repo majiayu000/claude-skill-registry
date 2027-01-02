@@ -1,4 +1,5 @@
 import importlib.util
+import json
 from pathlib import Path
 
 import pytest
@@ -111,3 +112,58 @@ def test_blocked_metadata_source_matches_github_path_url():
     entry, field = result
     assert entry["repo"] == "openclaw/skills"
     assert field == "github_path"
+
+
+@pytest.mark.parametrize("paths", [[], "", None, ["."], ["../bad"], ["/"], ["safe/"], [1]])
+def test_bad_path_scope_never_becomes_a_whole_repo_block(tmp_path, paths):
+    path = tmp_path / "blocklist.json"
+    path.write_text(json.dumps([{"repo": "acme/tools", "paths": paths}]))
+    with pytest.raises(ValueError, match="paths"):
+        load_module().load_security_blocklist(path)
+
+
+def test_scoped_entries_preserve_unrelated_skills_and_match_source_aliases():
+    module = load_module()
+    blocklist = module.load_security_blocklist()
+    repo = "Trompetilla/Skills"
+    blocked = "skills/seedamir/amir"
+    for source in (
+        {"repo": repo, "path": blocked},
+        {"repo": repo.upper(), "github_path": blocked + "/SKILL.md"},
+        {"repo": repo, "path": "skills/zaycv/shield/SKILL.md"},
+        {"source_url": f"https://github.com/{repo}/blob/main/{blocked}/SKILL.md"},
+        {"github_path": f"https://github.com/{repo}/tree/main/{blocked}"},
+        {"github_path": f"{repo}/{blocked}/SKILL.md"},
+        {"source_url": f"https://raw.githubusercontent.com/{repo}/main/{blocked}/SKILL.md"},
+        {"source": f"github.com/{repo}", "path": "./" + blocked},
+    ):
+        assert module.blocked_metadata_source(source, blocklist)
+    for source in (
+        {"repo": repo},
+        {"repo": repo, "path": blocked + "-guide/SKILL.md"},
+        {"repo": "someone/else", "path": blocked},
+        {"repo": "lxyeternal/MalSkillBench", "path": "Dataset/Skills/benign/demo/SKILL.md"},
+    ):
+        assert module.blocked_metadata_source(source, blocklist) is None
+
+
+def test_purge_and_download_probes_respect_the_same_directories(tmp_path, monkeypatch):
+    monkeypatch.syspath_prepend(str(Path(__file__).resolve().parents[1] / "scripts"))
+    from listed_skills import download_candidate_allowed
+    from sync_pipeline_support import validate_existing_archive_sources
+
+    repo = "lxyeternal/MalSkillBench"
+    blocked = "Dataset/Skills/malware/demo/SKILL.md"
+    allowed = "Dataset/Skills/benign/demo/SKILL.md"
+    rules = load_module().load_security_blocklist()
+    assert not download_candidate_allowed(repo, blocked, set(), rules)
+    assert download_candidate_allowed(repo, allowed, set(), rules)
+    for name, path in (("body", blocked), ("listing", blocked), ("control", allowed)):
+        folder = tmp_path / "data" / name
+        folder.mkdir(parents=True)
+        (folder / "metadata.json").write_text(json.dumps({"repo": repo, "path": path}))
+        if name != "listing":
+            (folder / "SKILL.md").write_text("fixture")
+    removed = validate_existing_archive_sources(tmp_path, rules, remove_blocked=True)
+    assert len(removed) == 2
+    assert [item.name for item in (tmp_path / "data").iterdir()] == ["control"]

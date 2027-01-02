@@ -171,13 +171,19 @@ async def test_downloader_skips_published_listed_records(tmp_path, monkeypatch):
 
 @pytest.mark.asyncio
 @pytest.mark.parametrize("mode", ["guessed", "cached", "exact"])
-async def test_downloader_never_requests_listed_fallback_candidates(tmp_path, monkeypatch, mode):
+@pytest.mark.parametrize("blocked", [False, True])
+async def test_downloader_skips_listed_or_blocked_paths(tmp_path, monkeypatch, mode, blocked):
     import aiohttp
     import sync_download
     from sync_pipeline_support import build_manifest_key
 
     listed_path = "custom/demo/SKILL.md" if mode == "cached" else "skills/demo/SKILL.md"
-    listed = catalog(tmp_path / "sources", [entry(path=listed_path)])
+    if blocked:
+        rules = {"acme/tools": {"repo": "acme/tools", "paths": [listed_path.rsplit("/", 1)[0]]}}
+        monkeypatch.setattr(sync_download, "load_security_blocklist", lambda: rules)
+        listed = []
+    else:
+        listed = catalog(tmp_path / "sources", [entry(path=listed_path)])
     monkeypatch.setattr(sync_download, "load_listed_skills", lambda _: listed)
     registry = tmp_path / "registry.json"
     source = entry(path=listed_path if mode == "exact" else "")
@@ -226,7 +232,8 @@ async def test_downloader_never_requests_listed_fallback_candidates(tmp_path, mo
     assert not any(url.split("/", 6)[-1] == listed_path for url in requested)
     assert stats["downloaded"] == 0 and not list(archive.rglob("SKILL.md"))
     if mode == "exact":
-        assert requested == [] and stats["failed"] == 0 and stats["skipped"] == 1
+        assert requested == []
+        assert stats["failed"] == int(blocked) and stats["skipped"] == int(not blocked)
     else:
         assert requested  # Unrelated fallback paths are still probed.
     if mode == "cached":
@@ -234,10 +241,16 @@ async def test_downloader_never_requests_listed_fallback_candidates(tmp_path, mo
 
 
 @pytest.mark.asyncio
-async def test_standalone_downloader_skips_listed_fallback_urls(tmp_path, monkeypatch):
+@pytest.mark.parametrize("blocked", [False, True])
+async def test_standalone_downloader_skips_listed_or_blocked_fallbacks(tmp_path, monkeypatch, blocked):
     import download_v2
 
-    listed = catalog(tmp_path / "sources", [entry()])
+    if blocked:
+        rules = {"acme/tools": {"repo": "acme/tools", "paths": ["skills/demo"]}}
+        monkeypatch.setattr(download_v2, "load_security_blocklist", lambda: rules)
+        listed = []
+    else:
+        listed = catalog(tmp_path / "sources", [entry()])
     requested = []
 
     async def fetch(_session, url, _semaphore):

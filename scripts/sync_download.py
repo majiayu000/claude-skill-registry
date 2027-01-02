@@ -17,7 +17,7 @@ ROOT_DIR = SCRIPT_DIR.parent
 sys.path.insert(0, str(ROOT_DIR))
 sys.path.insert(0, str(SCRIPT_DIR))
 
-from listed_skills import load_listed_skills, source_identity  # noqa: I001  # line budget: paired resolver imports share one line below
+from listed_skills import download_candidate_allowed, load_listed_skills, source_identity  # noqa: I001  # line budget: paired resolver imports share one line below
 from security_blocklist import blocked_metadata_source, load_security_blocklist
 from sync_download_support import (
     GPL_SOURCE_LICENSES, ROOT_LEGAL_RETENTION_LICENSES,
@@ -429,7 +429,7 @@ async def download_skills(
             relative_candidates = build_relative_probe_order(relative_candidates, manifest_entry)
         relative_candidates = [
             candidate for candidate in relative_candidates
-            if source_identity({"repo": repo, "path": candidate})[:2] not in listed_locations
+            if download_candidate_allowed(repo, candidate, listed_locations, security_blocklist)
         ]
         if not relative_candidates:
             add_observation(skill, outcome="skipped", failure_reason="listed_source")

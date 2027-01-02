@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T06:33:16.035250Z",
+  "updated_at": "2027-01-02T07:22:39.557189Z",
   "archive_skill_md_count_raw": 118381,
   "archive_metadata_count_raw": 446672,
-  "indexed_skill_count_scan_shape": 403230,
-  "registry_skill_count_dedup": 403230,
+  "indexed_skill_count_scan_shape": 403228,
+  "registry_skill_count_dedup": 403228,
   "total_plugins": 5,
   "categories": 40,
   "category_counts": [
@@ -76,7 +76,7 @@
     {
       "name": "development",
       "code": "dev",
-      "count": 58956
+      "count": 58955
     },
     {
       "name": "devops",
@@ -156,7 +156,7 @@
     {
       "name": "planning",
       "code": "planning",
-      "count": 2445
+      "count": 2444
     },
     {
       "name": "platform",
@@ -257,7 +257,7 @@
     }
   ],
   "featured_count": 100,
-  "independent_skill_count": 258186,
+  "independent_skill_count": 258185,
   "static_skill_page_count": 5800,
   "asset_state_counts": {
     "verified": 209
@@ -270,25 +270,25 @@
   "index_size_bytes": 324,
   "index_size_gzip_bytes": 211,
   "search_shard_count": 17,
-  "search_largest_shard_bytes": 8388683,
-  "search_largest_shard_gzip_bytes": 1966359,
+  "search_largest_shard_bytes": 8388675,
+  "search_largest_shard_gzip_bytes": 1966340,
   "category_shard_count": 74,
   "category_largest_part_bytes": 8388692,
   "category_largest_part_gzip_bytes": 1962464,
-  "lite_index_count": 403230,
+  "lite_index_count": 403228,
   "lite_index_included_count": 5000,
   "lite_index_size_bytes": 4293099,
-  "lite_index_gzip_size_bytes": 820490,
+  "lite_index_gzip_size_bytes": 820492,
   "quality_index_size_bytes": 364,
-  "quality_index_gzip_size_bytes": 236,
+  "quality_index_gzip_size_bytes": 237,
   "quality_shard_count": 15,
-  "quality_largest_shard_bytes": 8388719,
-  "quality_largest_shard_gzip_bytes": 1551209,
+  "quality_largest_shard_bytes": 8388691,
+  "quality_largest_shard_gzip_bytes": 1551211,
   "security_index_size_bytes": 368,
-  "security_index_gzip_size_bytes": 238,
+  "security_index_gzip_size_bytes": 237,
   "security_shard_count": 23,
-  "security_largest_shard_bytes": 8388722,
-  "security_largest_shard_gzip_bytes": 1986524,
+  "security_largest_shard_bytes": 8388714,
+  "security_largest_shard_gzip_bytes": 1986522,
   "ranking_index_size_bytes": 364,
   "ranking_index_gzip_size_bytes": 237,
   "ranking_shard_count": 12,

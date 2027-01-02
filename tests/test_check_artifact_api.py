@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import subprocess
 import sys
@@ -726,3 +727,32 @@ def test_validator_rejects_half_gzip_twin_reference(tmp_path, kept):
     report = check_artifact_api.validate_artifact_api(tmp_path, docs)
 
     assert "invalid_entry_shape" in _codes(report)
+
+
+@pytest.mark.parametrize(
+    ("plain", "twin", "mismatch"),
+    [
+        ({"count": 1}, {"count": True}, True),
+        ({"part": 0}, {"part": False}, True),
+        ({"records": [{"flag": True}]}, {"records": [{"flag": 1}]}, True),
+        ({"rows": [False]}, {"rows": [0.0]}, True),
+        ({"a": [True, 1], "b": 0}, {"b": 0.0, "a": [True, 1.0]}, False),
+        ({"a": [False]}, {"a": []}, True),
+    ],
+)
+def test_check_file_entry_preserves_json_types(tmp_path, plain, twin, mismatch):
+    plain_path = tmp_path / "part.json"
+    compressed = tmp_path / "part.json.gz"
+    plain_path.write_text(json.dumps(plain), encoding="utf-8")
+    compressed.write_bytes(gzip.compress(json.dumps(twin).encode("utf-8")))
+    entry = {
+        "path": plain_path.name,
+        "gzip_path": compressed.name,
+        "bytes": plain_path.stat().st_size,
+        "gzip_bytes": compressed.stat().st_size,
+        "sha256": hashlib.sha256(plain_path.read_bytes()).hexdigest(),
+        "count": 1,
+    }
+    validator = check_artifact_api.ArtifactValidator(tmp_path, tmp_path)
+    validator.check_file_entry(tmp_path, entry, "test-part", allowed_fields=set(entry))
+    assert [err.code for err in validator.errors] == (["gzip_payload_mismatch"] if mismatch else [])

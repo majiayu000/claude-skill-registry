@@ -270,3 +270,40 @@ def test_backfill_replays_restored_pin_cache_without_observing_the_gap(tmp_path,
     with pytest.raises(ValueError, match="Pin artifact is missing at HEAD: install-pins.json"):
         sch.main()
     assert (history.read_bytes(), summary.read_bytes()) == previous_outputs
+
+
+@pytest.mark.parametrize("command", ["summary", "update", "backfill"])
+@pytest.mark.parametrize("target", ["history", "pins"])
+@pytest.mark.parametrize("alias", ["direct", "hardlink"])
+def test_summary_output_preserves_source_artifacts(tmp_path, monkeypatch, command, target, alias):
+    history = tmp_path / "history.json"
+    pins = tmp_path / "pins.json"
+    history.write_text(json.dumps({"schema_version": 1, "skills": {}}), encoding="utf-8")
+    pins.write_text(json.dumps({"pins": {"guide": pin()}}), encoding="utf-8")
+    output = history if target == "history" else pins
+    if alias == "hardlink":
+        linked = tmp_path / "report.json"
+        linked.hardlink_to(output)
+        output = linked
+    command_args = (["--repo", str(tmp_path), "--pins-path", "pins.json"]
+                    if command == "backfill" else ["--pins", str(pins)])
+    monkeypatch.setattr(sys, "argv", ["history", command, "--history", str(history),
+                                      "--summary", str(output), *command_args])
+    before = (history.read_bytes(), pins.read_bytes())
+    with pytest.raises(SystemExit) as exc:
+        sch.main()
+    assert exc.value.code == 2
+    assert (history.read_bytes(), pins.read_bytes()) == before
+
+
+@pytest.mark.parametrize("command", ["update", "backfill"])
+def test_history_output_cannot_replace_pin_cache(tmp_path, monkeypatch, command):
+    pins = tmp_path / "pins.json"
+    pins.write_text('{"pins": {}}', encoding="utf-8")
+    command_args = (["--repo", str(tmp_path), "--pins-path", "pins.json"]
+                    if command == "backfill" else ["--pins", str(pins)])
+    monkeypatch.setattr(sys, "argv", ["history", command, "--history", str(pins), *command_args])
+    with pytest.raises(SystemExit) as exc:
+        sch.main()
+    assert exc.value.code == 2
+    assert pins.read_text(encoding="utf-8") == '{"pins": {}}'

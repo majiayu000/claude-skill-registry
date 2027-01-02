@@ -102,7 +102,11 @@ def build_unified_registry(
     all_skills = []
     seen = set()
 
-    for source_file in sources_dir.glob("*.json"):
+    # First-wins deduplication must not let automatic discovery shadow a
+    # reviewed source row, especially its exact commit pin and license.
+    discovery_files = {"discovered.json", "github_search.json", "crawled.json", "skillsmp.json"}
+    source_files = sorted(sources_dir.glob("*.json"), key=lambda path: path.name in discovery_files)
+    for source_file in source_files:
         if source_file.name == "listed.json":
             continue
         if not include_skillsmp and source_file.name == "skillsmp.json":

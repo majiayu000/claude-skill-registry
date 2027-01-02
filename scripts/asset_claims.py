@@ -39,7 +39,12 @@ BUNDLED_ROOT_FILE_ALLOWLIST = {
     "NOTICE.txt",
 }
 
-_URL_RE = re.compile(r"https?://\S+")
+# Quoted URLs may contain shell punctuation. Keep a local path immediately
+# after an unquoted logical or pipeline operator visible to the asset check.
+_URL_RE = re.compile(
+    r"""(?:"https?://(?:\\[^\n]|[^"\\\n])*"|'https?://[^'\n]*'|https?://(?:(?!(?:&&|\|\|?)(?:\./)?[a-z0-9_.-]+/)\S)+)""",
+    re.IGNORECASE,
+)
 _ABSOLUTE_PATH_RE = re.compile(
     r"""(?<![a-z0-9_.~${})/\\-])(?:"(?:~?/|[a-z]:[\\/])[^"\n]*"|'(?:~?/|[a-z]:[\\/])[^'\n]*'|(?:~?/|[a-z]:[\\/])(?:\\[^\n]|[^\s`"'<>()\[\]&|;])*)""",
     re.IGNORECASE,

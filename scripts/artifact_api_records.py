@@ -21,7 +21,10 @@ def search_key_errors(
             continue
         install = record.get("i")
         branch = record.get("b")
-        if not isinstance(install, str) or not install or not isinstance(branch, str) or not branch:
+        if (
+            not isinstance(install, str) or not install or install != install.strip()
+            or not isinstance(branch, str) or not branch or branch != branch.strip()
+        ):
             errors.append("invalid_search_stable_key")
             continue
         key = (install, branch)

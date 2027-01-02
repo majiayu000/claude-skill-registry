@@ -74,7 +74,7 @@ def run_census(root: str) -> dict:
 
 
 def run_targets(root: str, min_stars: int) -> None:
-    seen: set[tuple[str, str]] = set()
+    seen: set[tuple[str, str, str | None]] = set()
     for dirpath, meta in _canonical_archive_rows(root):
         if not meta:
             continue
@@ -84,8 +84,17 @@ def run_targets(root: str, min_stars: int) -> None:
             continue
         if classify_skill_text(_read_skill(dirpath)) != "EXEC":
             continue
-        skill_dir = os.path.dirname(meta.get("path") or "")
-        key = (repo, skill_dir)
+        fallback_name = None
+        if "github_path" not in meta and meta.get("path") in (None, ""):
+            # The legacy verifier falls back to the skill name for undeclared paths.
+            skill_dir = ""
+            fallback_name = meta.get("name") or ""
+        else:
+            repo, source_path, error = canonical_source_identity_from_metadata(meta)
+            if error:
+                raise ValueError(f"invalid source identity for asset target {dirpath}: {error}")
+            skill_dir = _source_dir(source_path)
+        key = (repo.casefold(), skill_dir, fallback_name)
         if key in seen:
             continue
         seen.add(key)

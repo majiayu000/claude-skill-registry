@@ -65,6 +65,11 @@ def build_report(
         if item is None:
             missing_input_count += 1
             continue
+        for field in ("source_sha256", "metadata_sha256", "semantic_text_sha256"):
+            input_digest = item.get(field)
+            classified_digest = getattr(row, field)
+            if input_digest and classified_digest and input_digest != classified_digest:
+                raise ValueError(f"classification/workset {field} mismatch for {row.path}")
         matched_count += 1
         if statuses and row.status not in statuses:
             continue

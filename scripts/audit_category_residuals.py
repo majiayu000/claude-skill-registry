@@ -40,12 +40,17 @@ CONFLICT_METADATA_IDENTITY_FIELDS = (
 )
 
 
-def count_archive_categories(skills_dir: Path) -> Counter[str]:
+def count_archive_coverage(
+    skills_dir: Path, classified_paths: set[Path], from_categories: set[str]
+) -> tuple[Counter[str], int]:
     counts: Counter[str] = Counter()
+    covered = 0
     for _skill_dir, rel in iter_skill_dirs(skills_dir):
         category = rel.parts[0] if rel.parts else "other"
         counts[category] += 1
-    return counts
+        if (not from_categories or category in from_categories) and rel in classified_paths:
+            covered += 1
+    return counts, covered
 
 
 def standard_skill_rel(path: str) -> Path | None:
@@ -202,7 +207,8 @@ def build_report(
     to_categories = to_categories or set()
     target_statuses = target_statuses or {"active"}
     rows = load_classification_rows(classification_jsonl)
-    archive_counts = count_archive_categories(skills_dir)
+    classified_paths = {rel for row in rows if (rel := standard_skill_rel(row.path)) is not None}
+    archive_counts, covered = count_archive_coverage(skills_dir, classified_paths, from_categories)
     state = category_state(skills_dir)
     same_policy_plan = build_apply_plan(
         skills_dir=skills_dir,
@@ -384,7 +390,7 @@ def build_report(
         else sum(archive_counts.values())
     )
     scoped_archive_classification_gap = (
-        scoped_archive_skill_count - scoped_existing_source_count
+        scoped_archive_skill_count - covered
     )
     buckets = [
         {
@@ -423,6 +429,7 @@ def build_report(
             "classification_row_count": len(rows),
             "archive_skill_count": sum(archive_counts.values()),
             "scoped_archive_skill_count": scoped_archive_skill_count,
+            "scoped_classified_archive_skill_count": covered,
             "scoped_archive_classification_gap": scoped_archive_classification_gap,
             "classification_status_counts": sorted_counter(classification_status_counts),
             "archive_category_counts": sorted_counter(archive_counts),
@@ -450,9 +457,8 @@ def build_report(
             "primary_reason_counts are mutually exclusive and explain the current archive state first.",
             "all_blocker_reason_counts can exceed scoped_existing_source_count because one row may have multiple blockers.",
             "source directory missing usually means the classification row points at a pre-migration path that has already moved.",
-            "scoped_archive_classification_gap is scoped_archive_skill_count minus "
-            "scoped_existing_source_count; positive values indicate archive skills "
-            "not covered by the classification file or duplicate classification coverage.",
+            "scoped_archive_classification_gap counts actual scoped archive skills with no "
+            "classification row. Duplicate rows cover a skill only once.",
             "stable_key_conflicts detail is bounded by --conflict-detail-limit and includes "
             "content hashes so duplicate removal is not inferred from the stable key alone.",
         ],
@@ -465,7 +471,8 @@ def print_text_report(report: dict[str, Any], *, limit: int) -> None:
     print(f"Classification rows: {summary['classification_row_count']}")
     print(f"Archive skills: {summary['archive_skill_count']}")
     print(f"Scoped archive skills: {summary['scoped_archive_skill_count']}")
-    print(f"Scoped existing classified sources: {summary['scoped_existing_source_count']}")
+    print(f"Scoped classification rows with existing source directories: {summary['scoped_existing_source_count']}")
+    print(f"Scoped archive skills with classification rows: {summary['scoped_classified_archive_skill_count']}")
     print(f"Scoped archive/classification gap: {summary['scoped_archive_classification_gap']}")
     print(f"Candidate moves: {summary['candidate_move_count']}")
     print(f"Primary reasons: {summary['primary_reason_counts']}")

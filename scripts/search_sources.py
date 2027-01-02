@@ -62,7 +62,13 @@ def is_root_mounted_path(path: str) -> bool:
 def metadata_source_path(metadata: dict, archive_path: str) -> str:
     """Honor an explicit upstream root; archive folders are not source paths."""
     path = metadata.get("github_path", metadata.get("path", archive_path))
-    return "" if is_root_mounted_path(path) else path
+    if is_root_mounted_path(path):
+        return ""
+    # A Git directory can end in whitespace. Use its full file path so the
+    # stable key has no padding and the upstream directory name stays exact.
+    if isinstance(path, str) and path[-1].isspace():
+        return f"{path}/SKILL.md"
+    return path
 
 
 def has_install_location(path: str) -> bool:

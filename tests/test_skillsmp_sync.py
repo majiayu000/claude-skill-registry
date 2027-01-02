@@ -66,3 +66,41 @@ class SkillsMPSyncTests(TestCase):
 
         self.assertEqual([skill["name"] for skill in skills], ["only"])
         request.assert_called_once_with(page=1, limit=100)
+
+    def test_failed_later_page_cannot_return_partial_catalog(self):
+        for failed_page in (None, {}):
+            with self.subTest(failed_page=failed_page):
+                pages = [page(row("first", "", 10), total=3), failed_page]
+                with patch.object(self.syncer, "_request", side_effect=pages) as request:
+                    with self.assertRaisesRegex(RuntimeError, "incomplete at page 2 of 3"):
+                        self.syncer.sync(max_skills=10)
+                self.assertEqual(self.syncer.skills, [])
+                self.assertEqual(
+                    request.call_args_list, [call(page=1, limit=100), call(page=2, limit=100)]
+                )
+
+    def test_first_page_failure_still_returns_empty_for_legacy_fallback(self):
+        with patch.object(self.syncer, "_request", return_value=None) as request:
+            self.assertEqual(self.syncer.sync(max_skills=10), [])
+        request.assert_called_once_with(page=1, limit=100)
+
+    def test_valid_empty_later_page_can_complete_partial_limit(self):
+        pages = [page(row("first", "", 10), total=2), page(total=2)]
+        with patch.object(self.syncer, "_request", side_effect=pages) as request:
+            skills = self.syncer.sync(max_skills=10)
+        self.assertEqual([skill["name"] for skill in skills], ["first"])
+        self.assertEqual(request.call_count, 2)
+
+    def test_cli_does_not_save_incomplete_catalog(self):
+        from crawler.skillsmp_sync import main
+
+        pages = [page(row("first", "", 10), total=2), None]
+        with (
+            patch("crawler.skillsmp_sync.SkillsMPSync", return_value=self.syncer),
+            patch("sys.argv", ["skillsmp_sync.py", "--output", "unused.json"]),
+            patch.object(self.syncer, "_request", side_effect=pages),
+            patch.object(self.syncer, "save") as save,
+        ):
+            with self.assertRaisesRegex(RuntimeError, "incomplete at page 2 of 2"):
+                main()
+            save.assert_not_called()

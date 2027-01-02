@@ -24,8 +24,12 @@ from utils import (
 CONFIDENCE_ORDER = {"high": 0, "medium": 1, "low": 2}
 
 
+def _raise_walk_error(error: OSError) -> None:
+    raise error
+
+
 def iter_skill_dirs(skills_dir: Path):
-    for dirpath, dirnames, filenames in os.walk(skills_dir):
+    for dirpath, dirnames, filenames in os.walk(skills_dir, onerror=_raise_walk_error):
         dirnames[:] = sorted(name for name in dirnames if not name.startswith("."))
         if "SKILL.md" not in filenames:
             continue

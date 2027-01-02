@@ -3,8 +3,12 @@ from __future__ import annotations
 import hashlib
 import importlib
 import json
+import os
+import subprocess
 import sys
 from pathlib import Path
+from unittest import TestCase
+from unittest.mock import patch
 
 
 def _load_module():
@@ -204,3 +208,68 @@ def test_writes_each_workset_as_jsonl(tmp_path):
         encoding="utf-8"
     )
     assert json.loads(gap_rows)["path"] == "other/a"
+
+
+def test_unavailable_archive_does_not_replace_previous_worksets(tmp_path):
+    scripts_dir = Path(__file__).resolve().parents[1] / "scripts"
+    classification = tmp_path / "classification.jsonl"
+    _write_classification(classification, [])
+    report = tmp_path / "report.json"
+    out = tmp_path / "queues"
+    out.mkdir()
+    outputs = [report] + [
+        out / f"{name}.jsonl"
+        for name in ("classification_gap", "low_confidence", "review_target", "target_other")
+    ]
+    for path in outputs:
+        path.write_bytes(b"previous output\n")
+
+    def run(archive):
+        return subprocess.run(
+            [sys.executable, str(scripts_dir / "build_residual_category_worksets.py"),
+             "--skills-dir", str(archive), "--classification-jsonl", str(classification),
+             "--output", str(report), "--workset-output-dir", str(out)],
+            capture_output=True, text=True,
+        )
+
+    ordinary_file = tmp_path / "regular-file"
+    ordinary_file.touch()
+    for archive in (tmp_path / "missing", ordinary_file):
+        result = run(archive)
+        assert result.returncode != 0
+        assert str(archive) in result.stderr
+        assert all(path.read_bytes() == b"previous output\n" for path in outputs)
+
+    empty = tmp_path / "empty"
+    empty.mkdir()
+    result = run(empty)
+    assert result.returncode == 0, result.stderr
+    assert json.loads(report.read_text())["summary"]["archive_category_counts"] == {}
+    assert all(path.read_bytes() == b"" for path in outputs[1:])
+
+
+def test_incomplete_archive_scan_does_not_emit_partial_worksets(tmp_path):
+    worksets = _load_module()
+    archive = tmp_path / "skills"
+    _write_skill(archive, "other/a-readable")
+    unavailable = archive / "other" / "z-unreadable"
+    unavailable.mkdir()
+    classification = tmp_path / "classification.jsonl"
+    _write_classification(classification, [])
+    report = tmp_path / "report.json"
+    report.write_bytes(b"previous output\n")
+    out = tmp_path / "queues"
+    original_scandir = os.scandir
+
+    def scoped_scandir(path):
+        if Path(path) == unavailable:
+            raise PermissionError(13, "Permission denied", str(unavailable))
+        return original_scandir(path)
+
+    with patch.object(os, "scandir", scoped_scandir), TestCase().assertRaises(PermissionError):
+        worksets.main([
+            "--skills-dir", str(archive), "--classification-jsonl", str(classification),
+            "--output", str(report), "--workset-output-dir", str(out),
+        ])
+    assert report.read_bytes() == b"previous output\n"
+    assert not out.exists()

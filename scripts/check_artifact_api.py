@@ -15,6 +15,27 @@ import check_registry_shard_placement as registry_placement
 from artifact_api_records import is_int, search_key_errors
 
 
+def same_json_value(left: Any, right: Any) -> bool:
+    """Compare JSON structure without Python's bool/int equivalence."""
+    if left is right:
+        return True
+    if isinstance(left, bool) or isinstance(right, bool):
+        return False
+    if isinstance(left, dict):
+        return (
+            isinstance(right, dict)
+            and left.keys() == right.keys()
+            and all(same_json_value(value, right[key]) for key, value in left.items())
+        )
+    if isinstance(left, list):
+        return (
+            isinstance(right, list)
+            and len(left) == len(right)
+            and all(same_json_value(a, b) for a, b in zip(left, right, strict=True))
+        )
+    return left == right
+
+
 def parse_utc_timestamp(value: object) -> datetime | None:
     if not isinstance(value, str) or not value:
         return None
@@ -292,7 +313,7 @@ class ArtifactValidator:
             except (OSError, UnicodeDecodeError, json.JSONDecodeError, gzip.BadGzipFile):
                 self.error("invalid_gzip", owner, "gzip artifact is invalid")
                 return None
-            if plain_payload != gzip_payload:
+            if not same_json_value(plain_payload, gzip_payload):
                 self.error("gzip_payload_mismatch", owner, "gzip JSON differs from plain JSON")
         if not isinstance(plain_payload, dict):
             self.error("invalid_shape", owner, "payload must be an object")

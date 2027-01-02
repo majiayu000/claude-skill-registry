@@ -100,3 +100,30 @@ def test_builds_deterministic_sample_with_input_context(tmp_path):
     assert report["samples"][0]["path"] == "other/a/SKILL.md"
     assert report["samples"][0]["source_sha256"] == "source-a"
     assert report["samples"][0]["description"] == "A development helper"
+
+
+def test_cli_refuses_mismatched_workset_evidence_before_replacing_report(tmp_path):
+    from unittest import TestCase
+
+    sampler = _load_module()
+    workset = tmp_path / "workset.jsonl"
+    classification = tmp_path / "classification.jsonl"
+    output = tmp_path / "report.json"
+    args = [
+        "--workset-jsonl", str(workset), "--classification-jsonl", str(classification),
+        "--output", str(output),
+    ]
+    digests = dict(source_sha256="1" * 64, metadata_sha256="2" * 64, semantic_text_sha256="3" * 64)
+    path = "other/a/SKILL.md"
+    _write_jsonl(workset, [{"path": path, "content_excerpt": "Current excerpt", **digests}])
+    classified = {"path": path, "status": "ok", "llm_category": "development", **digests}
+    _write_jsonl(classification, [classified])
+    assert sampler.main(args) == 0
+    original = output.read_text(encoding="utf-8")
+    assert json.loads(original)["samples"][0]["content_excerpt"] == "Current excerpt"
+
+    for field in digests:
+        _write_jsonl(classification, [{**classified, field: "f" * 64}])
+        with TestCase().assertRaisesRegex(ValueError, f"{field} mismatch for {path}"):
+            sampler.main(args)
+        assert output.read_text(encoding="utf-8") == original

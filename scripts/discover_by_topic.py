@@ -478,6 +478,17 @@ class GitHubTopicDiscovery:
 
         try:
             result = self._request(url, params)
+            # A complete search response can still represent only the first page.
+            # Completing a repository from that page would omit its remaining skills.
+            if isinstance(result, dict) and (
+                result.get("incomplete_results") is True
+                or (
+                    isinstance(result.get("items"), list)
+                    and type(result.get("total_count")) is int
+                    and result["total_count"] > len(result["items"])
+                )
+            ):
+                raise IncompleteDiscoveryResults("per-repo search inventory is incomplete")
         except IncompleteDiscoveryResults:
             # An incomplete per-repo index can still have a complete authoritative tree.
             try:

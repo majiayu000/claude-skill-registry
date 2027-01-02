@@ -122,6 +122,10 @@ class SkillsMPSync:
 
             result = self._request(page=page, limit=100)
             if not result:
+                if page > 1:
+                    # A partial refresh must not replace the published source catalog.
+                    self.skills = []
+                    raise RuntimeError(f"SkillsMP sync incomplete at page {page} of {total_pages}")
                 break
 
             pagination = result.get('pagination', {})

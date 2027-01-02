@@ -35,8 +35,21 @@ def iter_skills(root: Path, layout: str = "auto") -> Iterable[Tuple[str, Path]]:
         return []
 
     if layout == "auto":
-        direct_skills = [d for d in root.iterdir() if d.is_dir() and (d / "SKILL.md").exists()]
-        layout = "flat" if len(direct_skills) >= 50 else "category"
+        directories = [d for d in root.iterdir() if d.is_dir()]
+        direct_skills = {d for d in directories if (d / "SKILL.md").exists()}
+        if direct_skills:
+            # Descendants of a flat skill can be bundled support guides,
+            # not category entries. Only inspect other top-level directories.
+            if any(
+                child.is_dir() and (child / "SKILL.md").exists()
+                for directory in directories
+                if directory not in direct_skills and not directory.name.startswith(".")
+                for child in directory.iterdir()
+            ):
+                raise ValueError(f"mixed flat and category layouts under {root}; select an explicit layout")
+            layout = "flat"
+        else:
+            layout = "category"
 
     if layout == "flat":
         for d in root.iterdir():

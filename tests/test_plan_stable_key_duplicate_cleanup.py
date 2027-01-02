@@ -475,3 +475,79 @@ def test_only_newest_source_replaces_shared_target(tmp_path):
     assert (root / "development" / "content-drift" / "SKILL.md").read_text(
         encoding="utf-8"
     ) == "newest source"
+
+
+def test_shared_target_tied_newest_sources_are_not_removed():
+    from itertools import permutations
+    from unittest.mock import patch
+
+    cleanup = _load_module()
+    target = "development/conflict"
+    safe = "development/safe"
+
+    def detail(source, dest, equal=False):
+        hashes = {"other/a": "a", "other/b": "b", "other/c": "d"}
+        return {
+            "source_path": source, "target_path": dest,
+            "target_category": "development", "target_exists": True,
+            "metadata_identity_equal": True, "skill_content_equal": equal,
+            "source_skill_sha256": hashes.get(source, "c") * 64,
+            "target_skill_sha256": "c" * 64,
+        }
+
+    candidates = [detail("other/a", target), detail("other/b", target)]
+    dates = {
+        "other/a": "2026-01-03T01:00:00+01:00",
+        "other/b": "2026-01-03T00:00:00Z",
+        target: "2026-01-01T00:00:00Z",
+    }
+
+    def read_metadata(path):
+        return {"downloaded_at": dates[path.as_posix()]}
+
+    for order in permutations(candidates):
+        details = [*order, detail("other/exact", safe, True)]
+        report = {"skills_dir": ".", "details": {"stable_key_conflicts": details}}
+        with patch.object(cleanup, "load_report", return_value=report), patch.object(
+            cleanup, "load_metadata", side_effect=read_metadata,
+        ):
+            for strategy in (
+                cleanup.CONTENT_DRIFT_PREFER_NEWER_DOWNLOADED_AT,
+                cleanup.CONTENT_DRIFT_PREFER_NEWER_OR_KEEP_TARGET,
+            ):
+                for limit in (None, 1):
+                    plan = cleanup.build_cleanup_plan(
+                        residual_report=Path("synthetic-report.json"),
+                        content_drift_strategy=strategy, limit=limit,
+                    )
+                    assert [row["source_path"] for row in plan["removals"]] == ["other/exact"]
+                    assert plan["summary"]["skipped_reasons"] == {
+                        "shared target has tied newest sources": 2
+                    }
+                    assert plan["summary"]["planned_remove_count"] == 1
+                    assert plan["summary"]["source_category_counts"] == {"other": 1}
+                    assert plan["summary"]["target_category_counts"] == {"development": 1}
+
+    # A tie among the runners-up must not block an unambiguous newest source.
+    dates["other/c"] = "2026-01-04T00:00:00Z"
+    for order in permutations([*candidates, detail("other/c", target)]):
+        report = {"skills_dir": ".", "details": {"stable_key_conflicts": list(order)}}
+        with patch.object(cleanup, "load_report", return_value=report), patch.object(
+            cleanup, "load_metadata", side_effect=read_metadata,
+        ):
+            for strategy in (
+                cleanup.CONTENT_DRIFT_PREFER_NEWER_DOWNLOADED_AT,
+                cleanup.CONTENT_DRIFT_PREFER_NEWER_OR_KEEP_TARGET,
+            ):
+                for limit in (None, 1, 2):
+                    plan = cleanup.build_cleanup_plan(
+                        residual_report=Path("synthetic-report.json"),
+                        content_drift_strategy=strategy, limit=limit,
+                    )
+                    # A bounded plan must still select the unique global winner.
+                    replacements = [r for r in plan["removals"]
+                                    if r["operation"] == "replace_target_remove_source"]
+                    assert [r["source_path"] for r in replacements] == ["other/c"]
+                    assert plan["removals"][-1] == replacements[0]
+                    assert plan["summary"]["planned_remove_count"] == (limit or 3)
+                    assert plan["summary"]["skipped_reasons"] == {}

@@ -266,6 +266,7 @@ def test_missing_source_skill_file_blocks_apply_plan(tmp_path):
 def test_plan_rejects_nonstandard_source_paths(tmp_path, source_path, reason):
     migrator = _load_module()
     skills_dir = tmp_path / "skills"
+    skills_dir.mkdir()
     outside = tmp_path / "outside"
     outside.mkdir()
     (outside / "SKILL.md").write_text("outside", encoding="utf-8")

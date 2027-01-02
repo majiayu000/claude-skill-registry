@@ -125,6 +125,19 @@ def build_report(main_dir: Path, *, category: str = "other") -> dict[str, Any]:
         if isinstance(category_manifest, Mapping)
         else None
     )
+    if "total_count" in category_manifest and "count" in category_manifest:
+        total = category_manifest["total_count"]
+        alias = category_manifest["count"]
+        manifest_category_count = total if is_int(total) else None
+        if manifest_category_count is None or not is_int(alias) or alias != total:
+            issues.append(
+                {
+                    "severity": "error",
+                    "code": "category-count-alias-mismatch",
+                    "path": f"docs/categories/{category}/manifest.json",
+                    "message": f"Expected equal nonnegative integer counts, got total_count={total!r}, count={alias!r}",
+                }
+            )
     if (
         stats_category_count is not None
         and manifest_category_count is not None

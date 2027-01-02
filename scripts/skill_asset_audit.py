@@ -19,13 +19,14 @@ DOC_EXTENSIONS = {".md", ".markdown", ".rst", ".txt", ".adoc"}
 
 _EXEC_REF_RE = re.compile(
     r"(?<![\w/])(?:\./)?[A-Za-z0-9_\-]+(?:/[A-Za-z0-9_.\-]+)*\."
-    r"(?:py|sh|bash|js|mjs|ts|tsx|rb|go|rs|pl|ps1|lua|php)\b"
+    # Match a final extension, allowing sentence punctuation but not a further suffix.
+    r"(?ai:" + "|".join(re.escape(ext[1:]) for ext in sorted(EXEC_EXTENSIONS)) + r")(?![\w/-]|\.[\w-])"
 )
 _DOC_REF_RE = re.compile(
     r"(?<![\w/])(?:\./)?(?:references|reference|docs|assets|templates)/"
     r"[A-Za-z0-9_.\-/]+\.(?:md|txt|json|yaml|yml|csv|html)\b"
 )
-_URL_RE = re.compile(r"https?://\S+")
+_URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
 
 
 def classify_skill_text(text: str) -> str:

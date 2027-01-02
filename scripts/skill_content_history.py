@@ -201,6 +201,14 @@ def git_snapshots(repo: Path, rel_path: str) -> list[tuple[str, str]]:
     return snapshots
 
 
+def same_artifact(left: Path, right: Path) -> bool:
+    """Compare existing files by inode, and not-yet-created outputs by path."""
+    try:
+        return left.samefile(right)
+    except FileNotFoundError:
+        return left.resolve() == right.resolve()
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -217,6 +225,12 @@ def main() -> int:
         command.add_argument("--history", type=Path, required=True, help="skill-content-history.json")
         command.add_argument("--summary", type=Path, help="Write summary JSON here")
     args = parser.parse_args()
+
+    pins_path = args.repo / args.pins_path if args.command == "backfill" else args.pins
+    if args.command != "summary" and same_artifact(args.history, pins_path):
+        parser.error("--history must not overwrite the pin cache")
+    if args.summary is not None and any(same_artifact(args.summary, path) for path in (args.history, pins_path)):
+        parser.error("--summary must be distinct from the history and pin cache")
 
     now = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
     history = load_history(args.history)

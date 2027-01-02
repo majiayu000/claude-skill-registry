@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2027-01-01T15:48:08.792447Z",
-  "total_count": 1900,
+  "updated_at": "2027-01-02T07:42:17.084178Z",
+  "total_count": 1920,
   "entries": {
     "Xquik-dev/x-twitter-scraper": {
       "repo": "Xquik-dev/x-twitter-scraper",
@@ -11311,113 +11311,237 @@
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/thejobsapi/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.202842Z"
     },
     "thejobsapi/skills:skills/job-board-builder": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/job-board-builder/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.296219Z"
     },
     "thejobsapi/skills:skills/job-location-compare": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/job-location-compare/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.334171Z"
     },
     "thejobsapi/skills:skills/job-alerts": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/job-alerts/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.340132Z"
     },
     "thejobsapi/skills:skills/competitor-hiring": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/competitor-hiring/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.345866Z"
     },
     "thejobsapi/skills:skills/remote-jobs": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/remote-jobs/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.351202Z"
     },
     "thejobsapi/skills:skills/jobs-api-evaluation": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/jobs-api-evaluation/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.356500Z"
     },
     "thejobsapi/skills:skills/contract-jobs": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/contract-jobs/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.361887Z"
     },
     "thejobsapi/skills:skills/internship-finder": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/internship-finder/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.367561Z"
     },
     "thejobsapi/skills:skills/part-time-jobs": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/part-time-jobs/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.373098Z"
     },
     "thejobsapi/skills:skills/resume-job-match": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/resume-job-match/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.378701Z"
     },
     "thejobsapi/skills:skills/entry-level-jobs": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/entry-level-jobs/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.397212Z"
     },
     "thejobsapi/skills:skills/salary-research": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/salary-research/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.457248Z"
     },
     "thejobsapi/skills:skills/job-market-trends": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/job-market-trends/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.463390Z"
     },
     "thejobsapi/skills:skills/hiring-intelligence": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/hiring-intelligence/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.468907Z"
     },
     "thejobsapi/skills:skills/job-skill-gap": {
       "repo": "thejobsapi/skills",
       "branch": "main",
       "relative_path": "skills/job-skill-gap/SKILL.md",
-      "commit_sha": "0cc549669c4ee9ddf3a31cabdf124f665ba1a5d1",
       "updated_at": "2027-01-01T15:48:00.513226Z"
+    },
+    "marginsystems/threejs-game-rendering:skills/threejs-game-loop": {
+      "repo": "marginsystems/threejs-game-rendering",
+      "branch": "main",
+      "relative_path": "skills/threejs-game-loop/SKILL.md",
+      "commit_sha": "2536def626b0db6bc4c07e71642f6905a717a2e9",
+      "updated_at": "2027-01-02T07:42:05.011692Z"
+    },
+    "leadsets/leadsets-skills:skills/enrich-company-domains": {
+      "repo": "leadsets/leadsets-skills",
+      "branch": "main",
+      "relative_path": "skills/enrich-company-domains/SKILL.md",
+      "commit_sha": "cc01ac40ba69ec0b19852bf938195ab4c41200ed",
+      "updated_at": "2027-01-02T07:42:07.177344Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/fetch-vergabeunterlagen": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/fetch-vergabeunterlagen/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.222858Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/profile-from-website": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/profile-from-website/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.225821Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/extract-requirements": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/extract-requirements/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.229104Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/find-partners": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/find-partners/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.232278Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/track-procedure": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/track-procedure/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.235202Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/deadline-pulse": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/deadline-pulse/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.237670Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/qualify-tender": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/qualify-tender/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.240596Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/draft-bid-outline": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/draft-bid-outline/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.243390Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/submission-check": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/submission-check/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.246129Z"
+    },
+    "krautdawg/vergabemeister-plugin:plugins/vergabemeister/skills/fill-forms": {
+      "repo": "krautdawg/vergabemeister-plugin",
+      "branch": "main",
+      "relative_path": "plugins/vergabemeister/skills/fill-forms/SKILL.md",
+      "commit_sha": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+      "updated_at": "2027-01-02T07:42:07.249374Z"
+    },
+    "zamb124/linnex-skills:linnex-contract-compare": {
+      "repo": "zamb124/linnex-skills",
+      "branch": "main",
+      "relative_path": "linnex-contract-compare/SKILL.md",
+      "commit_sha": "042f3ef08f7c497a0f7590fce55faf47863144b7",
+      "updated_at": "2027-01-02T07:42:07.419407Z"
+    },
+    "cubxxw/ci-replay:skills/ci-replay": {
+      "repo": "cubxxw/ci-replay",
+      "branch": "main",
+      "relative_path": "skills/ci-replay/SKILL.md",
+      "commit_sha": "7656b1962248d04dc439286f6eb77ccfd181ee08",
+      "updated_at": "2027-01-02T07:42:07.560471Z"
+    },
+    "primitivesystemsdev/examples:skills/first-fastapi-worker": {
+      "repo": "primitivesystemsdev/examples",
+      "branch": "main",
+      "relative_path": "skills/first-fastapi-worker/SKILL.md",
+      "commit_sha": "815a9e4f5939ffeb3825eea5676e4802809ea7ad",
+      "updated_at": "2027-01-02T07:42:08.606773Z"
+    },
+    "krautdawg/spiral-self-improvement-loops:plugins/spiral/skills/spiral": {
+      "repo": "krautdawg/spiral-self-improvement-loops",
+      "branch": "main",
+      "relative_path": "plugins/spiral/skills/spiral/SKILL.md",
+      "commit_sha": "36aa683b7767fa4a6d44d68f012e6f12feae0a23",
+      "updated_at": "2027-01-02T07:42:08.699114Z"
+    },
+    "Mary4Beauty/mary4beauty-skills:skills/mary4beauty": {
+      "repo": "Mary4Beauty/mary4beauty-skills",
+      "branch": "main",
+      "relative_path": "skills/mary4beauty/SKILL.md",
+      "commit_sha": "39775769dd39ed7d94393ce67680fe458e7963ce",
+      "updated_at": "2027-01-02T07:42:08.726557Z"
+    },
+    "neomundi-io/neomundi-measurement-mcp:skills/measure-execution": {
+      "repo": "neomundi-io/neomundi-measurement-mcp",
+      "branch": "main",
+      "relative_path": "skills/measure-execution/SKILL.md",
+      "commit_sha": "1ae144f86ca5d90ffb4e6008188ef2dfd1172a6c",
+      "updated_at": "2027-01-02T07:42:08.883214Z"
+    },
+    "hemreduru/scroll-drama:skills/scroll-drama": {
+      "repo": "hemreduru/scroll-drama",
+      "branch": "main",
+      "relative_path": "skills/scroll-drama/SKILL.md",
+      "commit_sha": "6cc8ef3276d2e7765259caed67ecaade68da8ff0",
+      "updated_at": "2027-01-02T07:42:09.037498Z"
+    },
+    "quanru/lifeos-skill:name:lifeos": {
+      "repo": "quanru/lifeos-skill",
+      "branch": "main",
+      "relative_path": "SKILL.md",
+      "commit_sha": "ed5addda784e13d6595d13f55c1e976707462055",
+      "updated_at": "2027-01-02T07:42:11.501649Z"
     }
   }
 }

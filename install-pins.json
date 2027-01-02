@@ -488,16 +488,6 @@
    "digest": "sha256:141830c0722d4becf786882f8c9cdf4b7b0586ae5ed18a24b90d145fe7ccdeda",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
-  "-nx1ywrspsrcpogfxetrhzah7plgw8qcw330bmxaq2e": {
-   "status": "bundled_files",
-   "path": "skills/kio-growth-marketing/references/seo/subskills/seo-ecommerce/SKILL.md",
-   "archive_path": "marketing/seo-ecommerce-toanpham2111-kio-agent-system/SKILL.md",
-   "repo": "toanpham2111/kio-agent-system",
-   "branch": "main",
-   "digest": "sha256:fd45d141609abf78992272ca94215c7267dddfe950a81deaa2245613e92e1740",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "9bc6fc1eb7bc62f66838812f8e02ef241a1698d5"
-  },
   "-opucuic4oc7lujerztjzxgnqhepeccfnlrolye8ycm": {
    "status": "bundled_files",
    "path": "plugins/dev-workflow/skills/guard/SKILL.md",
@@ -2086,14 +2076,6 @@
    "branch": "main",
    "digest": "sha256:09012780138c2734b3c90b82c27e84c6fddc86318b56d5816cec3e9c11c4cac2",
    "checked_at": "2026-12-26T10:38:52+00:00"
-  },
-  "1ho5lk3ihheusrxwd54trfja6dqcmu-ucnb5iwv3v68": {
-   "status": "ambiguous",
-   "archive_path": "other/seo-sitemap-lucaspmarie-a11y-claude-skills-vault/SKILL.md",
-   "repo": "lucaspmarie-a11y/claude-skills-vault",
-   "branch": "main",
-   "digest": "sha256:edcd695215fe9a30d2180ec2e19e4142ac3cc0b07b1da9e90ee0ed35a6138577",
-   "checked_at": "2027-01-02T05:59:20+00:00"
   },
   "1hptbgfpo3trzgptsmmm3rnbiteuorrxwnhbgs533nk": {
    "status": "bundled_files",
@@ -4751,6 +4733,16 @@
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "b1d99f6992140e907ba32e82aa82353a99bdacf4"
   },
+  "4p5eonsrgkeytddlwetaddxkdo84o-qxcmhc1rwbgeq": {
+   "status": "bundled_files",
+   "path": "skills/general/pulse/SKILL.md",
+   "archive_path": "ai-ml/pulse/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:509b6c7ae02699d6e785b9ad633c9926bf8da43825505f0b623598c6d1534c79",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078"
+  },
   "4qrrtvx4smmy2kp2rncov_w-hppymrz4htm7ujxu1du": {
    "status": "bundled_files",
    "path": ".claude/skills/scout/SKILL.md",
@@ -5430,6 +5422,16 @@
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "649003c7579f2e94cc1fa44facb58a128b834f10"
   },
+  "5idcaq6qdoiyyebypcebcshq1caousswe7aisjymoqy": {
+   "status": "bundled_files",
+   "path": "skills/ai-llm/eval/SKILL.md",
+   "archive_path": "other/eval-n2g7-agent-skills/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:fe47853dac048ae649fda8c3d9e2a7f2db8da041431eee1f4ca8bf136931c7da",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078"
+  },
   "5idzendlg8-wyu-qbvlcq1rppuxeyd5ovs6bbwsmlcc": {
    "status": "tree_truncated",
    "archive_path": "other/lsp-shivamchopra7-claude-skill-directo/SKILL.md",
@@ -5661,16 +5663,6 @@
    "branch": "main",
    "digest": "sha256:3037479dd6cffaf043f27cd6b6eaec3cb5fb209210241f73757d15790271b1f2",
    "checked_at": "2026-12-26T10:38:52+00:00"
-  },
-  "5q8hbf9utqmog-ggr18rccwdx5t2hbkexwrnwacj1xe": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-image-gen/SKILL.md",
-   "archive_path": "other/seo-image-gen-edheltzel-do-skills/SKILL.md",
-   "repo": "edheltzel/Do-Skills",
-   "branch": "master",
-   "digest": "sha256:bbd0d24f5263158b9a33c4fcdf13a4b7e49f018fd634462d2684a7698cab3a73",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "955c253c9a98b35bb0c07f0c79eda5e10c66efb9"
   },
   "5qqunys9iwvimbumeigbyahw-ns1ckzverl250jmmi8": {
    "status": "tree_truncated",
@@ -6266,16 +6258,6 @@
    "digest": "sha256:16c26328106d291403908fcb21f9ce09006d59db9cde090b8dd18533e73c319f",
    "checked_at": "2027-01-02T05:59:20+00:00"
   },
-  "6jinpkj_7yotjd4mchfcef3dzzi7ivoh3r6r7vrrge4": {
-   "status": "bundled_files",
-   "path": "skills/aeo/SKILL.md",
-   "archive_path": "other/aeo-beginwithu-agent-skills/SKILL.md",
-   "repo": "beginwithu/agent-skills",
-   "branch": "main",
-   "digest": "sha256:fd317f375fd18411444217eeef4b430731c67fc6eeccbf5b64f331078071d8fe",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "0ceec1a78ce90142bd73d8fe6c5f9f28aab5a809"
-  },
   "6jqdfk2jnkybegn2gbykspfmnc8irqh_9ywn-0x1im4": {
    "status": "tree_truncated",
    "archive_path": "other/hypogenic-salimipuria-blip-megaskillclaude/SKILL.md",
@@ -6369,6 +6351,14 @@
    "digest": "sha256:2087521d62e0f99d15db3a73389d0d8bcdf45b4913f3fcfc7ef2657eae6df4de",
    "checked_at": "2026-12-26T13:26:18+00:00",
    "commit": "72b50b3a8e3730d0d4f715cb8202740894414f74"
+  },
+  "6nlxroqhab0-tnbdf6z1kx1epyf72kkuyr4dmwfpvo0": {
+   "status": "tree_truncated",
+   "archive_path": "other/baoyu-infographic-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:4d5fffaab8d8136c961ca26066b5b39f7cb5ea9b10fb61903462fa0edd08bb5a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "6nyufg29vm1cxiqmtwa33o9xhwauafpk_zzsccofb-e": {
    "status": "pinned",
@@ -7526,14 +7516,6 @@
    "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
   },
-  "8-oejorxwkwet4tha-q2wwcqfzuv-1exp0fjywan6ho": {
-   "status": "upstream_changed",
-   "archive_path": "marketing/seo-meta-optimizer-rmyndharis-antigravity-skills-75fe4ea9/SKILL.md",
-   "repo": "rmyndharis/antigravity-skills",
-   "branch": "main",
-   "digest": "sha256:24e1978210f1a0067c81f49599e88f5eba22a4f5d2207d9fe80bc0c069407fe3",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "80czlo8egclz4iprfxxqxjltfarwrpxspy4atvhzli8": {
    "status": "ambiguous",
    "archive_path": "other/deploying-ransomware-canary-files-yanacuti1121-yana-ai-2/SKILL.md",
@@ -7597,6 +7579,18 @@
    "digest": "sha256:9c8038509545bd3070769af0692ee488e169e2dc6fb9998b5d8c7aa032ad5db7",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
+  },
+  "850-e7lmgbqlbpya8ushafviwxqn6uoeiy7wggm_cze": {
+   "status": "pinned",
+   "path": "skills/aws/aws-iam/SKILL.md",
+   "archive_path": "other/aws-iam-n2g7-agent-skills-2/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:37fefcc3082ec2f8525b625e53ee2513389f0539ef7c577e1c7f56f620ae5fdd",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078",
+   "name": "aws-iam",
+   "description": "Manage IAM users, roles, and policies. Implement least-privilege access and security best practices. Use when configuring AWS identity and access management."
   },
   "86ym_baehoazgshmlznxiaoqyovjkvamh8boifh-ct0": {
    "status": "bundled_files",
@@ -7853,14 +7847,6 @@
    "commit": "a8c49752471a3ae91b0ca6383102478f77c5cc8d",
    "name": "open-redirect",
    "description": "Open redirect playbook. Use when URL parameters, form actions, or JavaScript sinks control navigation targets and may redirect users to attacker-controlled destinations."
-  },
-  "8es0w7x8zgk4rglzahjsdtw7jilbginwn70k6f9-hci": {
-   "status": "upstream_changed",
-   "archive_path": "design/service-blueprinting-melodic-software-claude-code-plugins/SKILL.md",
-   "repo": "melodic-software/claude-code-plugins",
-   "branch": "main",
-   "digest": "sha256:a7f3d67f5bf746cc3f0306a5f338b4799f7e1e28a184888cc2e902f468a845bc",
-   "checked_at": "2026-12-28T16:11:29+00:00"
   },
   "8exuunh3sujbjdm3k-3_gxi6k3eq2nlwylokfxumtx0": {
    "status": "pinned",
@@ -8861,6 +8847,18 @@
    "digest": "sha256:4230e759e128c4b15b0974a4eaf5341fd192133985f269e90d9a32fef61b8171",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
+  "9hnaiqdltymql8nrk2hu14aq_dmw7n68shkih7vfmy8": {
+   "status": "pinned",
+   "path": ".github/skills/openspec-explore/SKILL.md",
+   "archive_path": "bash/openspec-explore-lucasmateuslid-ktagmanagement/SKILL.md",
+   "repo": "lucasmateuslid/ktagmanagement",
+   "branch": "master",
+   "digest": "sha256:2185e88065c00f69fab63e8e9680a97be51c1e7bcfc260b0631c5418666fcba8",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "bb09c0a0cc5142f14518ee861e4279c9d5e7fa4a",
+   "name": "openspec-explore",
+   "description": "Enter explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements. Use when the user wants to think through something before or during a change."
+  },
   "9hr83bz2nrkwd8gwtn_gy0nyr444vyvroiihvn6qpig": {
    "status": "bundled_files",
    "path": "skills/frontend/shadcn/SKILL.md",
@@ -9591,16 +9589,6 @@
    "digest": "sha256:bd914e98908b171b0952c14cf802594c3f226680fa51d13a66969912d38a5e70",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "_faiw19xx-unzppizqi-zu3tue7n_lbuj0brhypwttw": {
-   "status": "bundled_files",
-   "path": "skills/kio-growth-marketing/references/seo/subskills/seo-drift/SKILL.md",
-   "archive_path": "marketing/seo-drift-toanpham2111-kio-agent-system/SKILL.md",
-   "repo": "toanpham2111/kio-agent-system",
-   "branch": "main",
-   "digest": "sha256:9b0b81f3c4db0dc318b0a0f83d1376fa6c727fde00980f7b507b58b172b449b6",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "9bc6fc1eb7bc62f66838812f8e02ef241a1698d5"
-  },
   "_fe0gg_a2a6l9tiq6jcpl4afvraswwe7pk0wbmpyaue": {
    "status": "ambiguous",
    "archive_path": "data/sql-pro-popey-claude-code-skills/SKILL.md",
@@ -9740,16 +9728,6 @@
    "name": "pptx-generator",
    "description": "Create and edit PowerPoint presentations from scratch with PptxGenJS — MiniMax's production-tested deck pipeline."
   },
-  "_jgnoslz5ksh0ejaz4kznkffnjqoqytqw5cvfo-zfyq": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-flow/SKILL.md",
-   "archive_path": "other/seo-flow-edheltzel-do-skills/SKILL.md",
-   "repo": "edheltzel/Do-Skills",
-   "branch": "master",
-   "digest": "sha256:1c9203b8d83750fbc221f8cbf45fbb077efbc5d50dc2d30a0f826269868ce109",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "955c253c9a98b35bb0c07f0c79eda5e10c66efb9"
-  },
   "_ky9jo2ig2zqqmyllzvtbmkpy4gv6b0vgu50s6ifcp4": {
    "status": "ambiguous",
    "archive_path": "security/detecting-cloud-threats-with-guardduty-yanacuti1121-yana-ai-2/SKILL.md",
@@ -9862,16 +9840,6 @@
    "digest": "sha256:de5e02c90e1cb7fff329513a4273c7874ff137cc475f0a9ec437c66938f9ede2",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
-  "_rmm4wh2kcj8wju12fp2f2cmytf9qwlmcym7uyputcw": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-programmatic/SKILL.md",
-   "archive_path": "other/seo-programmatic-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:42ac4f8ef13e91982dc467622686c3fcce8ed5932747c3a0ad607847b2095f39",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
   "_rqkj03kgnbsd3mhx5bsgnwowrd-o5uyjhr9o_hg5au": {
    "status": "ambiguous",
    "archive_path": "bash/slo-architect-sinhoneyy-master-skills/SKILL.md",
@@ -9974,16 +9942,6 @@
    "name": "aidlc-user-stories",
    "description": "Run the AI-DLC `user-stories` stage (inception phase) in isolation, without advancing the main workflow. Packages `/aidlc --stage user-stories --single`: the engine emits one run-stage directive for user-stories and its gate, the conductor runs it, then the single-stage run commits a synthetic-id pair and stops. The main workflow's Current Stage is never touched."
   },
-  "_wgyzr8eqdgt8keiu1va6i5zxstz4rql2mx778sf6w8": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-maps/SKILL.md",
-   "archive_path": "other/seo-maps-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:2dec9479f49d7747fc44acfbfcf31c23bd1a4d91074fd8ea5d5995f16e3360b0",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
   "_wm3qc6vqebw9y2kx-lphzhyjbg4uyjnkqekcycvwca": {
    "status": "upstream_changed",
    "archive_path": "design/frontend-slides-zrwangems-dsh-zrwang-plugin/SKILL.md",
@@ -10071,16 +10029,6 @@
    "digest": "sha256:9bba755285a4c9ad72a4a41b9c7baef6fb516d329c0b44ed0573715f4479b906",
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "63c30c064c1f2ab1d3fc227702618400a4cd5509"
-  },
-  "a0fwzaymbmiwxeasu-mpbazdzpivfzgnfqswc7ckghi": {
-   "status": "bundled_files",
-   "path": "optional-skills/finance/polymarket/SKILL.md",
-   "archive_path": "other/polymarket-dian003-fox-v3/SKILL.md",
-   "repo": "dian003/fox-v3",
-   "branch": "main",
-   "digest": "sha256:6a7288650ad7c40cd590703b67502b63a90e7ff98820b142600a46cfd021c287",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "1080b1e9c552a1e14ac9239cfbc00d64b4c21ef0"
   },
   "a1-z4g_xfyilo8hhtsj96oatw-sjhb5qonfgyn0nbzg": {
    "status": "upstream_changed",
@@ -10225,16 +10173,6 @@
    "commit": "92b2495d39f45c9ddab6b2286b9aa244b4f1ad30",
    "name": "aidlc-reverse-engineering",
    "description": "Run the AI-DLC `reverse-engineering` stage (inception phase) in isolation, without advancing the main workflow. Packages `/aidlc --stage reverse-engineering --single`: the engine emits one run-stage directive for reverse-engineering and its gate, the conductor runs it, then the single-stage run commits a synthetic-id pair and stops. The main workflow's Current Stage is never touched."
-  },
-  "a7px0pmxzsvz6n9d9qfc2ehgbhywj6qgl0ay1_utkhc": {
-   "status": "bundled_files",
-   "path": "skills/creative/baoyu-infographic/SKILL.md",
-   "archive_path": "other/baoyu-infographic-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:89e25da6d8ea1cac79b18d9e6c4c3b8d7a522df2eef559f151f19c6ce5b2a002",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
   },
   "a8bknwxxjhafsxt_wi7ui0wt3pwg5bq8uyxs3ykzo-u": {
    "status": "upstream_unavailable",
@@ -10472,6 +10410,14 @@
    "branch": "main",
    "digest": "sha256:15d52359bc4befe8ddac99c651cae61ee299fc0cd070466cb6ab28d7fb3ce54b",
    "checked_at": "2026-12-26T13:26:18+00:00"
+  },
+  "aca-jwpqeqedkjiumdlkpyeck3b1yeanh4wibma0oow": {
+   "status": "tree_truncated",
+   "archive_path": "other/ascii-art-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:b69fdd300045a3e68b4886c5c5c714f904c9277ac40b2da371bf9e156fd9fa88",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "acjsooeupnteny6c0usz5o2nuekqrjfo3wzppdlmpk4": {
    "status": "pinned",
@@ -11296,6 +11242,14 @@
    "digest": "sha256:969305470b74114270f02632f951aae0c9bc3945f7f5c3a466aab27b4193cfd5",
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "7ad4ade6a0cd1156ae0e970cc232a3882d5dfaea"
+  },
+  "arsxafwsivajvizpd4hrrsn5k5i2zmr3lqy253wo0xi": {
+   "status": "tree_truncated",
+   "archive_path": "communication/yuanbao-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:09a35b811406e00e69b41b1ea86bf2b9d0ac9c0a7abc88f3832a7747717cc3c3",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "as3k86ohtws3olaq6wcwqfyne-lqh8beis_no2xbne0": {
    "status": "pinned",
@@ -12479,6 +12433,16 @@
    "digest": "sha256:0f5e7f6d49e111ada644e231cf0a05ac5a74fb5ffdf86f03f3d2049b03bee500",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
+  "bhzapw70s9l6zkc89ce4ngs967ziryjnjvezbbn61-s": {
+   "status": "bundled_files",
+   "path": "skills/performance/SKILL.md",
+   "archive_path": "performance/performance-qasimrazamalik-coder-qasim-skills/SKILL.md",
+   "repo": "qasimrazamalik-coder/qasim-skills",
+   "branch": "main",
+   "digest": "sha256:b0c220185d88c61f7770eb127d8facf86c86d2dd1fd82b86e15a4965a0137265",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "9188c115305a324e299fd01db44fddbc94c8d69a"
+  },
   "bicfaxjp_c9bdmsqortoonidyyz5wwvrchev6pwvfe8": {
    "status": "ambiguous",
    "archive_path": "productivity/blueprint-yanacuti1121-yana-ai/SKILL.md",
@@ -13000,16 +12964,6 @@
    "name": "openspec-apply-change",
    "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks."
   },
-  "bs7xgg2qkz_pl1wdffbk8jr6utnwhqqhsltqc5ilazu": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-local/SKILL.md",
-   "archive_path": "other/seo-local-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:0bd78c2d2b8156dee403f17ba981d8d783af523fb93a1dc53be7ebc9397681e9",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
   "bszaqo_kvrkpvwcvztgxljz-bw0th1tl1do69-gwule": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Branch not found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -13438,6 +13392,14 @@
    "branch": "main",
    "digest": "sha256:488d3cf07e582b66ff90d9d2adf6e67e9c1840143fb9b3690cbb74908a16317f",
    "checked_at": "2026-12-28T16:11:29+00:00"
+  },
+  "c4z_vhqsenfiford8m9-vyyiernbqbkz7saftooerhy": {
+   "status": "tree_truncated",
+   "archive_path": "other/php-shivamchopra7-claude-skill-directo/SKILL.md",
+   "repo": "shivamchopra7/claude-skill-directory",
+   "branch": "main",
+   "digest": "sha256:1406643c8c4801bff5f0dd81c4f252d95e4712b5d42133ddcacba5c13b6dba54",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "c5-j9girnjcv4larisnp2yotfvidxh9obr_i9zzkaro": {
    "status": "bundled_files",
@@ -14191,18 +14153,6 @@
    "name": "wgm",
    "description": "Turns a rough request into working software via a governed build loop: align first, plan, then iterate one task at a time with deterministic backpressure and holdout-scenario judging."
   },
-  "cnzyg3mhes4k7brlii8ehxs5pdw8_am_uleajzl0a7a": {
-   "status": "pinned",
-   "path": "skills/media/gif-search/SKILL.md",
-   "archive_path": "other/gif-search-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:a8349043740a8805d4ebfeb3a21f67ec0e9a9733a84f96403ca142c88a312b5d",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915",
-   "name": "gif-search",
-   "description": "Search/download GIFs from Tenor via curl + jq."
-  },
   "co355zpfowqnb_qndc8cftt56fbp114op67suqzoehy": {
    "status": "tree_truncated",
    "archive_path": "other/tardis-johnalbertini14-glit-openclaw-skills/SKILL.md",
@@ -14370,6 +14320,14 @@
    "commit": "525db438b323f9a889fdf5ccc8ea3bc8e50ddaee",
    "name": "threejs-postprocessing",
    "description": "Three.js post-processing: composer pass chains, built-in renderer effects, and the WebGPU/TSL node pipeline — bloom, depth of field, ambient occlusion, custom screen effects. Use when adding visual effects, color grading, blur, glow, or screen-space shaders, on WebGL or with WebGPU and TSL."
+  },
+  "csp9lhtzulxbuxedryakhieg85fx9ah6gc8hedecm2u": {
+   "status": "tree_truncated",
+   "archive_path": "documents/humanizer-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "ct_9e5ccys2m18efr1fwfllar0dmc7qilwdo0zx2th8": {
    "status": "upstream_changed",
@@ -14778,6 +14736,16 @@
    "digest": "sha256:83afc0f6ce5598ae56ab06c7e18090d6769ec0a9a2abb3a12df240a81c77ed02",
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "18a4763dd7a2ede960a2cb02bd12e91cf3eb71bd"
+  },
+  "d-g6zsuorv6cqtoxk8izt0czr5phevvcyp70sb5bays": {
+   "status": "bundled_files",
+   "path": "packs/domains/gamedev/skills/rpg/SKILL.md",
+   "archive_path": "design/rpg-sdf-01-gloriousagentskills/SKILL.md",
+   "repo": "SDF-01/GloriousAgentSkills",
+   "branch": "main",
+   "digest": "sha256:f33ea8698049050be589c50c532e06adeab52fbeacff81eafb909f230a38745b",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "ab521bccf1b28d40499cbaebaa941724f1cacff9"
   },
   "d-gigintrowghpmwlfpbn88eas_xxzw7krt1gmbmtim": {
    "status": "ambiguous",
@@ -15244,6 +15212,14 @@
    "name": "constitutional-ai",
    "description": "Anthropic's method for training harmless AI through self-improvement. Two-phase approach - supervised learning with self-critique/revision, then RLAIF (RL from AI Feedback). Use for safety alignment, reducing harmful outputs without human labels. Powers Claude's safety system."
   },
+  "dd1mlm4nbgay1wzqrnhaucru2y2wogymrlqureh8nzu": {
+   "status": "tree_truncated",
+   "archive_path": "marketing/looot-lingxling-awesome-skills-cn/SKILL.md",
+   "repo": "lingxling/awesome-skills-cn",
+   "branch": "main",
+   "digest": "sha256:605bddddc5326b7a60abcf73620b4a79bab607f956a4c05590254c2ef1c3a35a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "dd5za07m72kdfuktqfyrxgomtnxewuqlx4qvq2wpft4": {
    "status": "bundled_files",
    "path": "Skills/Anthropic-Cybersecurity-Skills/exploiting-adcs-with-certipy/SKILL.md",
@@ -15261,6 +15237,14 @@
    "branch": "main",
    "digest": "sha256:cd5a25f9e7cf023627ccb470dc5faa97542f29b4319496a32b839a8e1e988047",
    "checked_at": "2026-12-28T16:11:29+00:00"
+  },
+  "dde_z_-k6bhxag5zmqt2u5kwswjqga8rfro83kzqck0": {
+   "status": "tree_truncated",
+   "archive_path": "design/claude-design-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:1582b0d49e48bdf937b2f555098484e0979cdfa285c6cc9fa329ba8e416d347a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "ddo09vpohtvhn35wevnwwhbg_6trv6bgag_mfevwlje": {
    "status": "upstream_changed",
@@ -15315,6 +15299,14 @@
    "digest": "sha256:9678b14d5e7841d588b969f6a4696cd46bcc46c3e4ac1479edc7656a051aa5ff",
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
+  },
+  "deluoiq4vffulerwdkzkpi2n8-xpgfnjz5wzcs-lhrc": {
+   "status": "tree_truncated",
+   "archive_path": "other/blogwatcher-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:e52e9d0908086fd52706499a0ccf0dbdd2951b2fa97eaa24d1271d15113ab2c5",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "derxkjsghpxuefhwch_q7i3263kpvqqgjwj9jdoxh2q": {
    "status": "upstream_changed",
@@ -15430,6 +15422,16 @@
    "digest": "sha256:478ff04a7e3ecf9157b14fc2c24b4ae3fef7460debf27c4ecbe361bf26b0ac29",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "dgxwctov3ct_gwuuo8joy8xwdfarr8gexcr4qj93fvo": {
+   "status": "bundled_files",
+   "path": "skills/general/aeo/SKILL.md",
+   "archive_path": "other/aeo-n2g7-agent-skills/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:bb7c627fd55ed74d8947e20bbf6eb936f79e4265040d75ad1a1c49a68f4d73eb",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078"
+  },
   "dhatzydzto8rgkmhw66mgkgirnwgtzle5g9silnauuu": {
    "status": "bundled_files",
    "path": ".claude/skills/code-review/SKILL.md",
@@ -15488,6 +15490,14 @@
    "branch": "master",
    "digest": "sha256:8f6a286a6f31b394ee111ef0098fc0747a5c17d6eb3d0543e8fdc11338ebf6cc",
    "checked_at": "2026-12-28T16:11:29+00:00"
+  },
+  "dj6xrasnl0c8viiwlayyp7tmarseinlqmnsgx7nfmes": {
+   "status": "tree_truncated",
+   "archive_path": "bash/maps-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:8c961ecf662838e3ff287570d343db8b1587ca7a6d565ec53eeab13f89407b29",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "dj7qsyqht0eecee8qoay1coq6fjsdaflw6z9viv5dbm": {
    "status": "pinned",
@@ -15678,6 +15688,14 @@
    "branch": "main",
    "digest": "sha256:956251b2fca2f0a082c19a380382ce186fb49f0165752eab85f3bc2948671939",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "dmjvzjxbykqgclfwq1q1ggoj5cpjvgjnwqxq6prhbki": {
+   "status": "tree_truncated",
+   "archive_path": "creative/ascii-video-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:8a3953f315f09d091c62aa178ac8578bd3a4db29cf6711498b540b14505ade48",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "dmkuu3frffrtwqd-mht-o94nqdmamwbttmyhrzgfcxs": {
    "status": "bundled_files",
@@ -16151,6 +16169,14 @@
    "branch": "main",
    "digest": "sha256:7004c5efe84e4b51550ee105e4c9c7fa140463fdc06a5e3a46fa69db8b28bbad",
    "checked_at": "2026-12-26T10:38:52+00:00"
+  },
+  "dv4ushnev7d3hqwblekncyxxfneazgukyyhjtwalbgk": {
+   "status": "tree_truncated",
+   "archive_path": "development/petdex-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:ca52cda72a9c49d60c4a3c2dbfa6c64c87e62562857b598599cc496b30116fd1",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "dvpq2gas5blc2yhupm0r7vjx9ly5pprqwsbdl9flncu": {
    "status": "pinned",
@@ -17031,18 +17057,6 @@
    "name": "goal-loop",
    "description": "Draft and explain persistent goal-loop prompts for long-running agent work with clear stop conditions."
   },
-  "egcau4qll9pak_tjehodt8srlip-c2hoscd4ttuyza4": {
-   "status": "pinned",
-   "path": "skills/research/blogwatcher/SKILL.md",
-   "archive_path": "other/blogwatcher-akbaralfajar5-hermes-agent-share/SKILL.md",
-   "repo": "Akbaralfajar5/hermes-agent-share",
-   "branch": "main",
-   "digest": "sha256:b85be5a9b86b90287266dd142a0ae9740be926298fbcb772f56b8a4d6451bb12",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "cf4d8d9c329e0a98698b3af1d407ad55c540799a",
-   "name": "blogwatcher",
-   "description": "Monitor blogs and RSS/Atom feeds via blogwatcher-cli tool."
-  },
   "eghwecxsjwnqm6tjrkhkgbto3phuusgr9t_72feljus": {
    "status": "bundled_files",
    "path": ".agents/skills/elon-musk/SKILL.md",
@@ -17196,18 +17210,6 @@
    "branch": "main",
    "digest": "sha256:fe5b0aa9cb2a85400db9869f39cb907fdf830c04363fe6aeb90b9ce34fc26f8a",
    "checked_at": "2027-01-02T05:59:20+00:00"
-  },
-  "ejsh0lorxctcmeecek4u4fhl9whl6gx0zsd0jwhc1dm": {
-   "status": "pinned",
-   "path": "skills/note-taking/obsidian/SKILL.md",
-   "archive_path": "other/obsidian-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:7aea4e8f89f94ab2876d79898d10a5d4cdab31390c53f72ad6934b071179f826",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915",
-   "name": "obsidian",
-   "description": "Read, search, create, and edit notes in the Obsidian vault."
   },
   "ejza-2irfrdf3yt7jlplpzbtrcely2arqlce1oyfm0u": {
    "status": "bundled_files",
@@ -18071,6 +18073,16 @@
    "commit": "ea868734db309b254d2aad21a2e6bc04b71f2304",
    "name": "vscode-ext-commands",
    "description": "Guidelines for contributing commands in VS Code extensions. Indicates naming convention, visibility, localization and other relevant attributes, following VS Code extension development guidelines, libraries and good practices"
+  },
+  "ezwq3ziksar_zyxjam93vmf939xrfyuowfmcqh3vl9o": {
+   "status": "bundled_files",
+   "path": "skills/hyperframes/SKILL.md",
+   "archive_path": "other/hyperframes-sant1jmnz-claude-code-kit/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:141d20bef467038dfa6e9ea6bec1d25d6a2c7e5e79f5db603f8da3495b0140cb",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "f-cqwhekr6h-gv7qpzepcsyvfrjcfvjej4rwbaxbx08": {
    "status": "pinned",
@@ -19828,18 +19840,6 @@
    "digest": "sha256:7b247115cd3061b1357f205c582e4244ee6a143838ecd7b17ed6b69ea6027760",
    "checked_at": "2027-01-02T05:59:20+00:00"
   },
-  "g1hfezdueh6l9eq1nw9dd2qkqthrlry_4xpzpr35ixi": {
-   "status": "pinned",
-   "path": "hermes/skills/yuanbao/SKILL.md",
-   "archive_path": "communication/yuanbao-jleechanorg-jleechan-skills/SKILL.md",
-   "repo": "jleechanorg/jleechan-skills",
-   "branch": "main",
-   "digest": "sha256:239e4875f511124fab06e94ff21511fd8f857554c6ffd82dfb796ed275b4ff32",
-   "checked_at": "2027-01-02T05:59:20+00:00",
-   "commit": "b7269e58f84baa2fc2b8111d75c3d2142b9bb3d3",
-   "name": "yuanbao",
-   "description": "Yuanbao (元宝) groups: @mention users, query info/members."
-  },
   "g1neivkefnqv8zm_gmi1q352y4gebo7aj5vuxyr6cha": {
    "status": "bundled_files",
    "path": ".agents/skills/clerk-react-patterns/SKILL.md",
@@ -19861,16 +19861,6 @@
    "commit": "963ed18b0f63d8cc66041ff37f952e187e0e00a1",
    "name": "openspec-apply-change",
    "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks."
-  },
-  "g1udxarhxaly1uhirym5lxjufvcidrkj5wdkaa_yboc": {
-   "status": "bundled_files",
-   "path": ".opencode/skills/seo-schema/SKILL.md",
-   "archive_path": "other/seo-schema-gabry2734-getgabriele/SKILL.md",
-   "repo": "gabry2734/getGabriele",
-   "branch": "master",
-   "digest": "sha256:e599acee85529f2dad851795c2af789c1d0cc8089ac1426b8551b8692fdc8e0b",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "b1d99f6992140e907ba32e82aa82353a99bdacf4"
   },
   "g2ejpmgyajzcyxfd-ubxp95qa6bsg_7xnjiixeartok": {
    "status": "upstream_changed",
@@ -20032,16 +20022,6 @@
    "digest": "sha256:73cf631b3ca95ee359fa8e3ca8931513c79332fc00ece5de28db0bd3b2d66da3",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
-  "g4xuyszqrjxtmmyvt-zun779fmfg0lfvxsumywdtfcw": {
-   "status": "bundled_files",
-   "path": "skills/creative/humanizer/SKILL.md",
-   "archive_path": "documents/humanizer-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:887d5e3467a682da9b166e5293007f8bbbc299f8a6718ae00f26161b7d062b04",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
-  },
   "g5bdmm5abijfq91clsfg-ofra6rnklreq04x4jdkwoq": {
    "status": "bundled_files",
    "path": "skills/@itsmostafa/ec2/SKILL.md",
@@ -20101,6 +20081,14 @@
    "commit": "c7c37896b7fc03d8ed3c9aa2b6df5117b8f3f870",
    "name": "principle-redesign-from-first-principles",
    "description": "Apply when integrating a new requirement into an existing design."
+  },
+  "g7drf6saayixbj2kgq7np9tmk5y1icqonxhwsalusfo": {
+   "status": "upstream_changed",
+   "archive_path": "creative/logo-creator-resciencelab-opc-skills/SKILL.md",
+   "repo": "ReScienceLab/opc-skills",
+   "branch": "main",
+   "digest": "sha256:1c5e690f473156aea542656272fc97e6459c2b46d68bcd675b254605e0f9bd57",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "g7etftnpqoxrhhcn8-1esk_qdlbnguvh4jo_ft9qvgg": {
    "status": "ambiguous",
@@ -20185,16 +20173,6 @@
    "digest": "sha256:c10e8df202af781f64f8248abfdf2a7a385da357d1c5befb2be4b964a3af7b8d",
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "622303566a013e35565bc3a3f100a8b11180c722"
-  },
-  "g95sxuhiiztj0hsrjenhpsy1gsd7xxbowpeod16ruou": {
-   "status": "bundled_files",
-   "path": "skills/creative/ascii-video/SKILL.md",
-   "archive_path": "creative/ascii-video-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:3bd3f39985a52954e2693866608bd8105f4dc0efbca5b6baa3045c2b641bda26",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
   },
   "g9enpbzikjvgq54-epm8u_vok0bhhkoyyo98lksqsfc": {
    "status": "ambiguous",
@@ -20943,6 +20921,14 @@
    "digest": "sha256:985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
    "checked_at": "2027-01-01T08:54:49+00:00"
   },
+  "glfcexd5sfx47vlmr9fciyedzrjs9okcmjrfdmvhovk": {
+   "status": "tree_truncated",
+   "archive_path": "other/touchdesigner-mcp-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:925c387c16a3a0752e4670d48ab9bde94f930cd3dd27fe08cefda2e05c0765e9",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "glfht-ecm1fy0g-nsjchdo1sdmscigsilqnjkt03d0y": {
    "status": "pinned",
    "path": ".claude/skills/iru-java-javadoc/SKILL.md",
@@ -20954,18 +20940,6 @@
    "commit": "dfffd665bf85ffa15a37e06b6ed43d2ee649e41d",
    "name": "iru-java-javadoc",
    "description": "/iru-java-javadoc [ClassName1,ClassName2,... or file paths] audits Java classes for complete Javadoc (types, fields, constructors, methods, nested types, package-info.java), generates the missing Javadoc, and runs the project's Javadoc build. No argument means uncommitted and branch-only changes. Maven projects; follows the project's own conventions."
-  },
-  "glr2dx2lem5wxso_n7m1ecqlg4vfkxllfvtr5mewo1u": {
-   "status": "pinned",
-   "path": "claude/skills/openspec-explore/SKILL.md",
-   "archive_path": "bash/openspec-explore-kalliome-dotfiles/SKILL.md",
-   "repo": "kalliome/dotfiles",
-   "branch": "master",
-   "digest": "sha256:fc758110421ebfceb25bfc14ee1950017ccf5d05db7820383916a3d420c63c62",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "963ed18b0f63d8cc66041ff37f952e187e0e00a1",
-   "name": "openspec-explore",
-   "description": "Enter explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements. Use when the user wants to think through something before or during a change."
   },
   "glsp4us9elkm2mhycol4csyu7v2zj74gdlbvo8xrp3e": {
    "status": "ambiguous",
@@ -21547,6 +21521,14 @@
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "773a52944ba4747a18bd4ae9ade53fff041adcbc"
   },
+  "gxfqpd015wrnx2b4cpnxt-e46bumfg713z5yqnxvois": {
+   "status": "ambiguous",
+   "archive_path": "other/captions-overlay-heygen-com-hyperframes-2/SKILL.md",
+   "repo": "heygen-com/hyperframes",
+   "branch": "main",
+   "digest": "sha256:95edff863c75088bb9f603790fb9991e5ef1a2b1887ecff04e499031c7e46655",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "gxhm8c2ohsnhtrmh02anj_dm9h73sd-uu2o3r_pbbsc": {
    "status": "upstream_changed",
    "archive_path": "data/databases-haidonglethqb-oldschool/SKILL.md",
@@ -21849,6 +21831,18 @@
    "digest": "sha256:4d37269a740d7e4c75b0efe7703f3137d4b69e10fa803e06a66360f8b515dd56",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "h3xpkdtajx2hamzmbtahkeodgauee6ccgayy5dyia-y": {
+   "status": "pinned",
+   "path": ".github/skills/openspec-propose/SKILL.md",
+   "archive_path": "bash/openspec-propose-lucasmateuslid-ktagmanagement/SKILL.md",
+   "repo": "lucasmateuslid/ktagmanagement",
+   "branch": "master",
+   "digest": "sha256:88ad070e30256107d8989c2bf4b0ff9e4ee1c8976dd32829675c88f00618dad6",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "bb09c0a0cc5142f14518ee861e4279c9d5e7fa4a",
+   "name": "openspec-propose",
+   "description": "Propose a new change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation."
+  },
   "h43pzuycoalfni4jjdvr5vtkyshmqkrhwfqfhgphscw": {
    "status": "tree_truncated",
    "archive_path": "other/testing-strategy-seaxen-agentskills/SKILL.md",
@@ -21995,18 +21989,6 @@
    "commit": "cee8a909fad7d23f997c4accdb6106d59365e1dd",
    "name": "offensive-mobile",
    "description": "中文触发：手机 App 渗透、安卓 iOS ｜ Mobile (Android + iOS) application penetration testing methodology. Covers static analysis (apktool/jadx for Android, class-dump/Hopper/IDA for iOS), dynamic instrumentation with Frida and Objection, SSL pinning bypass strategies, root/jailbreak detection bypass, deep-link / URL-scheme abuse, exported component attacks (Android activities, services, providers, receivers; iOS XPC, URL schemes, universal links), insecure data storage (SharedPr…"
-  },
-  "h6vvoqbrttfwjyps-hpv3tq4sjnnbt3a8iy7ejzndz8": {
-   "status": "pinned",
-   "path": "skills/creative/claude-design/SKILL.md",
-   "archive_path": "design/claude-design-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:1582b0d49e48bdf937b2f555098484e0979cdfa285c6cc9fa329ba8e416d347a",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915",
-   "name": "claude-design",
-   "description": "Design one-off HTML artifacts (landing, deck, prototype)."
   },
   "h7lu2ksmkuz8s_smixlw11xpfaqqbsojvxdj_pdhalu": {
    "status": "pinned",
@@ -22498,6 +22480,14 @@
    "digest": "sha256:25173e949192ea29a27101452022d1f635901be47498fe910ec07aac64685c19",
    "checked_at": "2027-01-02T05:59:20+00:00"
   },
+  "hiabbuna8kyj8mb2ngyqr_rcddq6aoe2_blemck2krg": {
+   "status": "tree_truncated",
+   "archive_path": "other/obsidian-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:990f65438b74588f1624234d4f521499609111503a0c06df576d1c3f1a14f1f5",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "hibzpzpqafl_v9m_miejbwbl8uh4mk66u67kvi1ccwi": {
    "status": "tree_truncated",
    "archive_path": "security/legal-advisor/SKILL.md",
@@ -22578,6 +22568,14 @@
    "commit": "f37de8f681f0c0ca0e0ebab6e5fddf764ca7553d",
    "name": "resume",
    "description": "Resume a paused experiment. Checkout the experiment branch, read results history, continue iterating."
+  },
+  "hjs0m87jg3u58buwjxmofqrkok1gjtc2mqoto2_xfoo": {
+   "status": "tree_truncated",
+   "archive_path": "documents/btai/SKILL.md",
+   "repo": "sickn33/agentic-awesome-skills",
+   "branch": "main",
+   "digest": "sha256:7eeb32448791809f1081afcbf5725c4ba8b6f993eabbf3591fcdbc433f177fd0",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "hkblspiywhobcrrluyu4s2idlhpgel5hag_erhq14xc": {
    "status": "ambiguous",
@@ -22726,16 +22724,6 @@
    "digest": "sha256:d87943f6d751f72ae3b5b421f2c73a6034ef91497fb533caa851fc763dbeca47",
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "e56b95bd2c7f9316dbd3cb7cdcfeb035e76f7e71"
-  },
-  "hnnzg7p6lbk-fst826-apyyjn5zkbgvqbgnz537bkmw": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-hreflang/SKILL.md",
-   "archive_path": "security/seo-hreflang-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:b249aaad42738161927048c0fc24aa9e6750cdea56157416fcf46c83b0790174",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
   },
   "hnpg0dr5n2auz7irmpdwgzinrjm3zgdhqvna26i1exg": {
    "status": "pinned",
@@ -23410,16 +23398,6 @@
    "branch": "main",
    "digest": "sha256:190eeddbff1b823020662c98faa1df00f11a0a3e17b7a87a815c5001d0f3a99e",
    "checked_at": "2026-12-29T10:53:48+00:00"
-  },
-  "hzldwuyuzhuvrokx2gcy5zhmx2jn6zpio4a-e_cgwri": {
-   "status": "bundled_files",
-   "path": "skills/kio-growth-marketing/references/seo/subskills/seo-sxo/SKILL.md",
-   "archive_path": "marketing/seo-sxo-toanpham2111-kio-agent-system/SKILL.md",
-   "repo": "toanpham2111/kio-agent-system",
-   "branch": "main",
-   "digest": "sha256:52a2f488e190e08dc6fd9f5878a741693558ad2e5531e1124f1326dc83e7e1ec",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "9bc6fc1eb7bc62f66838812f8e02ef241a1698d5"
   },
   "hzmxpfl3j3wkkwkouqwxpbs7mltj9uhdsk3jfauxgfg": {
    "status": "pinned",
@@ -25077,16 +25055,6 @@
    "name": "principle-explain-the-number",
    "description": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think."
   },
-  "iuz5q9fsluhp4dqzj5-yvkgjj4fdrsggmbalazjqpso": {
-   "status": "bundled_files",
-   "path": "skills/creative/comfyui/SKILL.md",
-   "archive_path": "other/comfyui-akbaralfajar5-hermes-agent-share/SKILL.md",
-   "repo": "Akbaralfajar5/hermes-agent-share",
-   "branch": "main",
-   "digest": "sha256:f8fb7c879411f3942cf7c5cdae011a84af13e26279216782d7c27778d0e76f1f",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "cf4d8d9c329e0a98698b3af1d407ad55c540799a"
-  },
   "ivabav54tmi0nb03tydz1hnczuxs5shkpdxxyjwftak": {
    "status": "pinned",
    "path": "apps/desktop/skills/ai-md/SKILL.md",
@@ -26138,14 +26106,6 @@
    "digest": "sha256:4ffc97f404f98462a2264460123deab31c2e57c012948b39aac71c2116fcf857",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
-  "jjrj4vqx2s2x_hxiqufvacisj7362klpaj1xwkxb79k": {
-   "status": "tree_truncated",
-   "archive_path": "bash/himalaya-keenanario-3d-generated-ai-eval-5/SKILL.md",
-   "repo": "keenanario/3d-generated-ai-evaluation",
-   "branch": "main",
-   "digest": "sha256:0f6c9bb4c0a5c4f4627e139b6beb2b1ba0addd7145895196528b8125929e3837",
-   "checked_at": "2026-12-31T08:21:52+00:00"
-  },
   "jjrti5ow2ntm4vj5dlmawvom72ddn0wvuylgkf-ans0": {
    "status": "pinned",
    "path": "skills/cf-development/seo/SKILL.md",
@@ -26744,16 +26704,6 @@
    "name": "video",
    "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative."
   },
-  "jveq5gw4y1nhsl3os1pozzovbbi0lopsemhalzqqzoo": {
-   "status": "bundled_files",
-   "path": ".opencode/skills/seo-drift/SKILL.md",
-   "archive_path": "other/seo-drift-gabry2734-getgabriele/SKILL.md",
-   "repo": "gabry2734/getGabriele",
-   "branch": "master",
-   "digest": "sha256:7713189cf0e34f01f9a0245c02378f04605eb97dc32162265c0f411e9d25e692",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "b1d99f6992140e907ba32e82aa82353a99bdacf4"
-  },
   "jvg8ucgnxo3octuoo1mzyro865r1gzmxtmnxj0o2_c8": {
    "status": "pinned",
    "path": "vendor/pstack/skills/principle-encode-lessons-in-structure/SKILL.md",
@@ -27238,6 +27188,16 @@
    "commit": "29cd62e80278eeac7dc39bd3716437cc25ecdc51",
    "name": "to-prd",
    "description": "Turn the current conversation into a PRD and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed."
+  },
+  "k5nvydke5l4pusqobebp7er9plzyokqlm5mrxm-yeao": {
+   "status": "bundled_files",
+   "path": "skills/seo/SKILL.md",
+   "archive_path": "other/seo-qasimrazamalik-coder-qasim-skills/SKILL.md",
+   "repo": "qasimrazamalik-coder/qasim-skills",
+   "branch": "main",
+   "digest": "sha256:57cd16566c2c706186b643644dec2884da89c42f296843364c65a40a4d566ae6",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "9188c115305a324e299fd01db44fddbc94c8d69a"
   },
   "k63ccvbx7e-dgf81cx45x8a0oulghpzv5vq6knr_xsu": {
    "status": "ambiguous",
@@ -29437,14 +29397,6 @@
    "digest": "sha256:cc19fd41d1b6397f50755e330cb9b00087d093e5f4afbe63f9332cdc0f16577e",
    "checked_at": "2026-12-28T16:11:29+00:00"
   },
-  "lhsa7prxhfkq2j0rc2rsbzq0mbmpwm3vkbfzpfvb_z0": {
-   "status": "ambiguous",
-   "archive_path": "other/aws-iam-ibrdot-swe-re-expert/SKILL.md",
-   "repo": "ibrdot/swe-re-expert",
-   "branch": "main",
-   "digest": "sha256:09f6f0c30974c8fe936964c969270da0787e8c8de2052897518d29a76b4c53b0",
-   "checked_at": "2026-12-26T10:38:52+00:00"
-  },
   "lhttwu0vx_c_ldiy7ff4t9oehh6tz8x0c-l-tgzh3n4": {
    "status": "pinned",
    "path": ".claude/skills/aidlc-bugfix/SKILL.md",
@@ -30193,6 +30145,14 @@
    "name": "devfleet",
    "description": "Orchestrate multi-agent coding tasks via Claude DevFleet — plan projects, dispatch parallel agents in isolated worktrees, monitor progress, and read structured reports. Use when dispatching parallel coding agents across isolated worktrees and tracking their reports."
   },
+  "luxp8slj80lb5ije83_4jm5xjc8rq04w6fczavsbr3c": {
+   "status": "tree_truncated",
+   "archive_path": "bash/himalaya-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:0f6c9bb4c0a5c4f4627e139b6beb2b1ba0addd7145895196528b8125929e3837",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "lvae1lufv3tyu5iqdj515qzwk6efou0mmfvgymni1k4": {
    "status": "bundled_files",
    "path": ".claude/skills/design-guide/SKILL.md",
@@ -30316,6 +30276,14 @@
    "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499",
    "name": "copywriting",
    "description": "Write and rewrite marketing copy for landing pages, homepages, and ads. Useful as a copy chief partner during launches."
+  },
+  "lxhx8awkadjfym2gyizdkdol3e0mhxsvdwq8qyftb0w": {
+   "status": "tree_truncated",
+   "archive_path": "other/comfyui-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:f8fb7c879411f3942cf7c5cdae011a84af13e26279216782d7c27778d0e76f1f",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "lxrvtbfy4f_nuobrph9tkpdmc-lfsjbj74mdknr8brc": {
    "status": "upstream_changed",
@@ -30460,18 +30428,6 @@
    "digest": "sha256:6734db5dcac51923f7c89b3f768d72de2a73a91967d24440858c8d36a9ad5da4",
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499"
-  },
-  "m1nxdcftszuozgmjatq4ockkktxkv6sqxo2hepud8k4": {
-   "status": "pinned",
-   "path": "skills/community/seo/SKILL.md",
-   "archive_path": "other/seo-orlandoneto-agent-skills/SKILL.md",
-   "repo": "orlandoneto/agent-skills",
-   "branch": "main",
-   "digest": "sha256:57cd16566c2c706186b643644dec2884da89c42f296843364c65a40a4d566ae6",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "940b1467995e760171c620c0e44bea478d6a0173",
-   "name": "seo",
-   "description": "Optimize for search engine visibility and ranking. Use when asked to \"improve SEO\", \"optimize for search\", \"fix meta tags\", \"add structured data\", \"sitemap optimization\", or \"search engine optimization\"."
   },
   "m22mqjxa-pwqslzybyngxedkvvn7omodqlbn-biirz4": {
    "status": "ambiguous",
@@ -31629,6 +31585,16 @@
    "branch": "main",
    "digest": "sha256:ea31ecf99756565ac314c6b22d212ac2ac843a7c3f82ad434be0a4f91e72b186",
    "checked_at": "2026-12-26T10:38:52+00:00"
+  },
+  "mqvd3j4dkw6noam4zun6knke_krcddvqran6hxs9k_u": {
+   "status": "bundled_files",
+   "path": "skills/motion-doctrine/SKILL.md",
+   "archive_path": "other/motion-doctrine/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:525be802c788109447400c0d02fc2a2e04f3798d534d285ff1239a510b32956b",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91"
   },
   "mqy5yklisuhzeaxwhyh1jm_7bswcbp6axqbrmwvnhkc": {
    "status": "pinned",
@@ -33316,6 +33282,14 @@
    "digest": "sha256:705e267bc47ea61e4c6f94d121efeebdb994055f482673b8a72f4a0dd62f1968",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
+  "nohjz9d9taf8r5a9ydrp5vvwpbmg-rir8fzi5tkncom": {
+   "status": "tree_truncated",
+   "archive_path": "other/heartmula-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:d6f8322ba9ab47564ff73dc0ee8d8158d78cea4de557e5b0abe5c6921a12fa57",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "nolavgcmxq4z9_9f-g1eyzkvx21jebgfqtrohk3byso": {
    "status": "pinned",
    "path": "skills/community/ad-creative/SKILL.md",
@@ -33619,18 +33593,6 @@
    "digest": "sha256:d68f78ad741627ce7dcdf2ce78c73c8cf31d23db7d89555e0bdd0cd35c413811",
    "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
-  },
-  "nv0vlgkh9uwsu1gsoht_iqdyhcemkmhwz4kn78vo5-u": {
-   "status": "pinned",
-   "path": "optional-skills/creative/heartmula/SKILL.md",
-   "archive_path": "other/heartmula-dian003-fox-v3/SKILL.md",
-   "repo": "dian003/fox-v3",
-   "branch": "main",
-   "digest": "sha256:faf24624f5902815aedb98b4c9925af6f3238e5b7702d8e4539b73572eddfc38",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "1080b1e9c552a1e14ac9239cfbc00d64b4c21ef0",
-   "name": "heartmula",
-   "description": "HeartMuLa: Suno-like song generation from lyrics + tags."
   },
   "nv3daxvyfoxlre0ns1br9unmb-si26gogcfvkhvh5oy": {
    "status": "pinned",
@@ -33981,18 +33943,6 @@
    "digest": "sha256:ccb0c95183ee1143d6e5c2bfb32f8a43738d0197ee7d3af6a95fb0e628ad8f8d",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "e7e336ac628c3e3bd771aff1aaa469c93778f94a"
-  },
-  "o0tbzzjlbpa_kdx3qqzcyb-fagrxjpchldobao6tfbq": {
-   "status": "pinned",
-   "path": "skills/looot/SKILL.md",
-   "archive_path": "marketing/looot-huytran1120-vietnam-agentic-skil/SKILL.md",
-   "repo": "huytran1120/vietnam-agentic-skills",
-   "branch": "main",
-   "digest": "sha256:605bddddc5326b7a60abcf73620b4a79bab607f956a4c05590254c2ef1c3a35a",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "816da5094af301b1536fde76c204a6d2c0506159",
-   "name": "looot",
-   "description": "Search, price and run 2,500+ data API endpoints (work emails, company search, SERP, web pages) from one prepaid balance via the looot MCP server."
   },
   "o1gpefq8ixzlmmzkwqhr83ktmgifschfzlbwkysbcwy": {
    "status": "bundled_files",
@@ -34892,6 +34842,18 @@
    "digest": "sha256:e1bb42de009212f875caee036e4434c40829198bd1bed2493ab7b3914d7bb236",
    "checked_at": "2027-01-02T05:59:20+00:00"
   },
+  "olxffjshnyybsvr-pxetafwtcmuhov33b7yzmr5tw9q": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-propose/SKILL.md",
+   "archive_path": "productivity/openspec-propose-rostyslav-melnychuk--meridian-workspace/SKILL.md",
+   "repo": "rostyslav-melnychuk-official/meridian-workspace",
+   "branch": "main",
+   "digest": "sha256:c8179809e950cac132faf29d27ae059e72115148695585552814fed376353ac1",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "154fa13bc6cd325e8ce29e8b99a68193a42e7f0f",
+   "name": "openspec-propose",
+   "description": "Propose a new OpenSpec change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation. Also use when the user says \"openspec propose\" or \"opsx propose\"."
+  },
   "olxkaq1nn7b-vux9s160pjlqzm0njozo0icwsqpw2n4": {
    "status": "upstream_unavailable",
    "error": "GitHub API 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/branches/branches#get-a-branch\",\"status\":\"404\"}",
@@ -35593,16 +35555,6 @@
    "commit": "a995de898c102b6d5e1d0805144d3a7089019a96",
    "name": "tmux",
    "description": "Expert tmux session, window, and pane management for terminal multiplexing, persistent remote workflows, and shell scripting automation."
-  },
-  "oys6naotsud5u9ianirasedplb8lr4t-qeisf7yry-g": {
-   "status": "bundled_files",
-   "path": "skills/seo-content-brief/SKILL.md",
-   "archive_path": "other/seo-content-brief-zhtyyx-codex-seo/SKILL.md",
-   "repo": "zhtyyx/codex-seo",
-   "branch": "main",
-   "digest": "sha256:7b8a2382ed618eeca5c6fa2ef5a9df18f4e8df54d5602d14b159bfd62aeb8558",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "f8fcfad14c89e0584b5cd68a3e49ae97651dee1e"
   },
   "oytlxyrgzpkfjcigf8ws9t8jiyvz21kzjul7tbxz4-m": {
    "status": "pinned",
@@ -36444,6 +36396,14 @@
    "digest": "sha256:ab3f3e4f505440f85b74ba3a2a2b1b15440860eaa6420a7654d3e5638dee8a6b",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "pj4rxtrekgwcq7sp3ibre1r3kyfxlfd5hhxmg2p7zny": {
+   "status": "tree_truncated",
+   "archive_path": "bash/linear-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:e7b6fbb8b55f84903759a4b01462938453d5ccc92318bdbdd637f6704a8726ff",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "pjfl4mjbldckhl14cetr6yvt0e4pgvvjugnuamafhwm": {
    "status": "upstream_changed",
    "archive_path": "data/azure-eventhub-py/SKILL.md",
@@ -36471,18 +36431,6 @@
    "branch": "main",
    "digest": "sha256:5bd59d080da3a579b15d18376e4c920efcb4e049468aefe4fcee21c0e687be71",
    "checked_at": "2026-12-29T10:53:48+00:00"
-  },
-  "pkdwzhevgmqqel3gh01i1udmgg7gpfjs9dwsicmczdi": {
-   "status": "pinned",
-   "path": "skills/seo-geo/SKILL.md",
-   "archive_path": "other/seo-geo-huytran1120-vietnam-agentic-skil/SKILL.md",
-   "repo": "huytran1120/vietnam-agentic-skills",
-   "branch": "main",
-   "digest": "sha256:3dcdceded59538ef424516c780a80dbfbdac5efce15d33b11f3a0625e9876f50",
-   "checked_at": "2027-01-02T05:59:20+00:00",
-   "commit": "816da5094af301b1536fde76c204a6d2c0506159",
-   "name": "seo-geo",
-   "description": "Optimize content for AI Overviews, ChatGPT, Perplexity, and other AI search systems. Use when improving GEO, AI citations, llms.txt readiness, crawler accessibility, and passage-level citability."
   },
   "pkhw4guqnlvylefe_2ij2vv3mnwc2bd1vhbfq0s2rxu": {
    "status": "bundled_files",
@@ -37554,18 +37502,6 @@
    "digest": "sha256:9d963a6e5253e90f16be19f2a3daecf61573cd9fa0f450386bf93ad97e8702e1",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "q6auyr-1mzurb04ub-qgryxsqq6yxu1xcllygbe916c": {
-   "status": "pinned",
-   "path": "claude/skills/openspec-propose/SKILL.md",
-   "archive_path": "bash/openspec-propose-kalliome-dotfiles/SKILL.md",
-   "repo": "kalliome/dotfiles",
-   "branch": "master",
-   "digest": "sha256:271af996c5694c72068667c57992e494468f7e4557f9ece6eb41b5e8a656e847",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "963ed18b0f63d8cc66041ff37f952e187e0e00a1",
-   "name": "openspec-propose",
-   "description": "Propose a new change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation."
-  },
   "q6dedx6e90wrbdzp8e9xxe4hwhhao9g3qpeyijyewdq": {
    "status": "upstream_changed",
    "archive_path": "other/hyperframes-heygen-com-hyperframes/SKILL.md",
@@ -38532,18 +38468,6 @@
    "digest": "sha256:8a0c915ebf85df3c3f55e1d4838072217c17ff7820dbbf1f4241639bea8dd351",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "qsay2hpk1p5gibalieiifg4ecijronymnwb6avnu2mw": {
-   "status": "pinned",
-   "path": "skills/creative/ascii-art/SKILL.md",
-   "archive_path": "other/ascii-art-akbaralfajar5-hermes-agent-share/SKILL.md",
-   "repo": "Akbaralfajar5/hermes-agent-share",
-   "branch": "main",
-   "digest": "sha256:b69fdd300045a3e68b4886c5c5c714f904c9277ac40b2da371bf9e156fd9fa88",
-   "checked_at": "2026-12-29T10:53:48+00:00",
-   "commit": "cf4d8d9c329e0a98698b3af1d407ad55c540799a",
-   "name": "ascii-art",
-   "description": "ASCII art: pyfiglet, cowsay, boxes, image-to-ascii."
-  },
   "qshgqw-g9__vj0z_hkj2sl9ct9sylzluyvxphxuvbv8": {
    "status": "tree_truncated",
    "archive_path": "development/paper-compile-lisresearchgroup-math-rsi-2/SKILL.md",
@@ -38695,6 +38619,18 @@
    "branch": "main",
    "digest": "sha256:5322d625c2de19baa10bf521b6e323ffd7c7b59980c277b7152efacaab7ad389",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "qvihvm6rakjxl8v3l5bz-l3brzc6d2rzhlbso2mpmpk": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-explore/SKILL.md",
+   "archive_path": "bash/openspec-explore-rostyslav-melnychuk--meridian-workspace/SKILL.md",
+   "repo": "rostyslav-melnychuk-official/meridian-workspace",
+   "branch": "main",
+   "digest": "sha256:87a5fd0b430b73fb63d2736396f22ca27ac48c032746958d33eb06bcbca88ce3",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "154fa13bc6cd325e8ce29e8b99a68193a42e7f0f",
+   "name": "openspec-explore",
+   "description": "Enter OpenSpec explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements in a project that uses OpenSpec. Use when the user wants to think through something before or during an OpenSpec change. Also use when the user says \"openspec explore\" or \"opsx explore\"."
   },
   "qw99l0g3h7i8b2o9e7yjats0dbjgy4mziygmvbl5xso": {
    "status": "bundled_files",
@@ -39441,18 +39377,6 @@
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "e7e336ac628c3e3bd771aff1aaa469c93778f94a"
   },
-  "rfkyc-jyts6hdym0txb-l6r46cmzb8r--mfnt5obs1s": {
-   "status": "pinned",
-   "path": "skills/community/performance/SKILL.md",
-   "archive_path": "performance/performance-orlandoneto-agent-skills/SKILL.md",
-   "repo": "orlandoneto/agent-skills",
-   "branch": "main",
-   "digest": "sha256:b0c220185d88c61f7770eb127d8facf86c86d2dd1fd82b86e15a4965a0137265",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "940b1467995e760171c620c0e44bea478d6a0173",
-   "name": "performance",
-   "description": "Optimize web performance for faster loading and better user experience. Use when asked to \"speed up my site\", \"optimize performance\", \"reduce load time\", \"fix slow loading\", \"improve page speed\", or \"performance audit\"."
-  },
   "rfrbswdp9g5kppz_zjv89fluzk8rsuvp1ob_dpjzbjw": {
    "status": "bundled_files",
    "path": "skills/AI-Research-SKILLs-main/AI-Research-SKILLs-main/16-prompt-engineering/instructor/SKILL.md",
@@ -39555,6 +39479,14 @@
    "name": "apple-design",
    "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking, leading), reduced-motion, or the design foundations (feedback, spatial consistency, restraint) behind Apple-style interfaces."
   },
+  "rgoshtxtomgmtx6lb9cevxxxvynegltrdoh58p2mk1w": {
+   "status": "tree_truncated",
+   "archive_path": "other/figma-lingxling-awesome-skills-cn/SKILL.md",
+   "repo": "lingxling/awesome-skills-cn",
+   "branch": "main",
+   "digest": "sha256:659cd96e5799790a19f047b79cd043d8cc9db5a254549bbeb03fa1665a2ab66a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "rgv3imk6js9asutropemcrl9-yfutjrlkcrsohgi4gy": {
    "status": "ambiguous",
    "archive_path": "data/design-postgres-tables-helixdevelopment-helixagent/SKILL.md",
@@ -39600,16 +39532,6 @@
    "commit": "0d68b87deb95202317683400d0bf0ab20832187d",
    "name": "clerk-auth",
    "description": "Expert patterns for Clerk auth implementation, middleware, organizations, webhooks, and user sync Use when: adding authentication, clerk auth, user authentication, sign in, sign up."
-  },
-  "rieo_oidmlnmdhc6lpygnatmnpnhqo5cqmjqm0k19ts": {
-   "status": "bundled_files",
-   "path": "skills/figma/SKILL.md",
-   "archive_path": "other/figma-costrict-plugins-rep-sickn33-agentic-awes/SKILL.md",
-   "repo": "costrict-plugins-repo/sickn33-agentic-awesome-skills-agentic-awesome-skills",
-   "branch": "main",
-   "digest": "sha256:659cd96e5799790a19f047b79cd043d8cc9db5a254549bbeb03fa1665a2ab66a",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "2a0288ee48d8f6c0e4d9c0d378c6f78c511d4ebd"
   },
   "riho1albs7k7ajpqw5mpldve1j9hfuxdxagtciaheee": {
    "status": "pinned",
@@ -39905,18 +39827,6 @@
    "digest": "sha256:417c51b39c800b3b9daa9a813485a701b031d399303fa85c7af29cd06d26c160",
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "343c3cfbc3fa563d72765388dfc94c24dae64ba8"
-  },
-  "robywxgeg0dkmbky73rakc4cnro0kwtvuovegbndibi": {
-   "status": "pinned",
-   "path": "optional-skills/smart-home/openhue/SKILL.md",
-   "archive_path": "bash/openhue-dian003-fox-v3/SKILL.md",
-   "repo": "dian003/fox-v3",
-   "branch": "main",
-   "digest": "sha256:65a27110487bf296285ac1730a81fd0b5be3451a7a9abac767588be2986e454c",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "1080b1e9c552a1e14ac9239cfbc00d64b4c21ef0",
-   "name": "openhue",
-   "description": "Control Philips Hue lights, scenes, rooms via OpenHue CLI."
   },
   "roc5tlidffu3r_rhhdmwzssowl3b3i7ozu6z2vjywwg": {
    "status": "ambiguous",
@@ -40903,6 +40813,18 @@
    "digest": "sha256:6c8d62f93b0be7f76694393a8a2695e0af9eaded279daa0bec00db26b2ea83bb",
    "checked_at": "2026-12-26T10:38:52+00:00"
   },
+  "s8t6i70rwe7mlqdbsznilgix188k2fmfr6vfofjmk8a": {
+   "status": "pinned",
+   "path": ".github/skills/openspec-archive-change/SKILL.md",
+   "archive_path": "other/openspec-archive-change-lucasmateuslid-ktagmanagement/SKILL.md",
+   "repo": "lucasmateuslid/ktagmanagement",
+   "branch": "master",
+   "digest": "sha256:e111d71216167eea10cec26abe8f6e15d925efeef2fd9925ffa219f55145acce",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "bb09c0a0cc5142f14518ee861e4279c9d5e7fa4a",
+   "name": "openspec-archive-change",
+   "description": "Archive a completed change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete."
+  },
   "s8zakhy2qypheqqkbxg37astimdazdtfmfquqsxj_du": {
    "status": "upstream_changed",
    "archive_path": "data/rust-best-practices/SKILL.md",
@@ -41271,6 +41193,14 @@
    "digest": "sha256:ee31b50b25192efcfcbe3252d7e15d88ec27bbd94817640b0357090f94c0e297",
    "checked_at": "2027-01-01T08:54:49+00:00",
    "commit": "632452547ab6bd8179d3ae6c45a531ea25c4723f"
+  },
+  "sfkoqz2xjyerkelkpdjdm8d5ik-eaqnjhqw6xo-dn2o": {
+   "status": "tree_truncated",
+   "archive_path": "other/pixel-art-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:01f351726675bb5ec258ca891bcd03ad6dbb51d4c16fe8e4ed25621ec2f1de04",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "sfnhae6rievuvd7viipdlotnl8fd8h23wr3e2fdgejk": {
    "status": "pinned",
@@ -41809,14 +41739,6 @@
    "digest": "sha256:1bc97925e4a498b7700f0e80dd6c7a28b3bf6e8c40dc3c2d36331fe3d8aa3120",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "sq3qm4p6c_nwtkj4tlq4boest1irxrwmx5obawzzmhm": {
-   "status": "upstream_changed",
-   "archive_path": "data/session-handoff/SKILL.md",
-   "repo": "vjrivmon/Setup-Software-IA",
-   "branch": "main",
-   "digest": "sha256:8964e1b846170ac9cdbaa4c3c510e3493e08917620761cbb492c46d8d3567e64",
-   "checked_at": "2026-12-28T16:11:29+00:00"
-  },
   "sq5tnowekubcv8xhcn5m-xnjiorgoviaratoydleklo": {
    "status": "bundled_files",
    "path": ".claude/skills/iru-php-code-one-task/SKILL.md",
@@ -41898,6 +41820,14 @@
    "branch": "main",
    "digest": "sha256:3a7bf7e47e544adc82b01d95e3a94e60474d3ed8f2a107adc52d1f2211fba03d",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "sraap2e-9pmuifsgvaamj7pqkzfpulqrftqej8ysvbc": {
+   "status": "tree_truncated",
+   "archive_path": "creative/baoyu-comic-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:99713e25b4df03ef4c750b248b5d747856364efe5286590abe8814695ac64c46",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "srbihxbbfelvlvugsiv0obvddtnymmng4gxcwdtl6si": {
    "status": "bundled_files",
@@ -43085,16 +43015,6 @@
    "digest": "sha256:587cebee6bac6e310a89dcfab5f2f405f35745925a07ccf559093bedd058e642",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
-  "tinj0fn9vwbxyvypyvixvubm1yeiynt9m5bf8u2skiw": {
-   "status": "bundled_files",
-   "path": ".claude/skills/seo-page/SKILL.md",
-   "archive_path": "quality/seo-page-saurabhchandanshive0-aurax-frontend-app/SKILL.md",
-   "repo": "saurabhchandanshive05/Aurax-frontend-app",
-   "branch": "main",
-   "digest": "sha256:e4a173501317d8d604083947c61b9e1f903652d76d0fa9973e392f6a8d12adc9",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "454ce5b269e9316a624185fd8d0ad1f28d4ecb85"
-  },
   "tior_qqhbkeyhtizb9krtd2iworauyoaxezqx983y3e": {
    "status": "bundled_files",
    "path": "skills/graphql/SKILL.md",
@@ -43153,18 +43073,6 @@
    "digest": "sha256:c9312749a57d7f1dcb28d1919dbfce6426c5184d1b6063a649a7f5ddccbeb329",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "17442c79d6ab553aa69d0c131d9e974b51b09b33"
-  },
-  "tjcqbztmdw81ovwmypm-i4hua2xxsy_t2_0iccmkml0": {
-   "status": "pinned",
-   "path": "claude/skills/openspec-archive-change/SKILL.md",
-   "archive_path": "other/openspec-archive-change-kalliome-dotfiles/SKILL.md",
-   "repo": "kalliome/dotfiles",
-   "branch": "master",
-   "digest": "sha256:c76d32e1c2d9b8aed666c9a5285cb95a18cabfab00d7ac2f2cedab220618642e",
-   "checked_at": "2026-12-26T10:38:52+00:00",
-   "commit": "963ed18b0f63d8cc66041ff37f952e187e0e00a1",
-   "name": "openspec-archive-change",
-   "description": "Archive a completed change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete."
   },
   "tjfbaqhz9zzotyv46cxcqjr9urco5vg2rexikqtylmi": {
    "status": "pinned",
@@ -43245,6 +43153,14 @@
    "digest": "sha256:2e26e67284d47c6a74aedf9dca7543f4c8817dafc59a11abb156d4f7feedb2c2",
    "checked_at": "2026-12-31T08:21:52+00:00",
    "commit": "978710e254e7b37f1cefd47be2507fc826ce72bc"
+  },
+  "tmcwakjpxjk-eycou3olc2ok3zarllisptqpfhcnoks": {
+   "status": "tree_truncated",
+   "archive_path": "design/design-md-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:7ed56bba40ffc9573fa51b33b2424f37fb5f774e9ecb7e76e737797afd0b62ae",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "tmhrnvrevo5qqxleg7xawpxtwsrajrnncjuvdhyu7xu": {
    "status": "upstream_changed",
@@ -43528,16 +43444,6 @@
    "name": "unslop",
    "description": "Cut AI tells from any writing. Use for /unslop."
   },
-  "tqzmgsjvv7u1etwfjne7ngdka-yqr4yzvxfcpjhgsq0": {
-   "status": "bundled_files",
-   "path": ".opencode/skills/seo-local/SKILL.md",
-   "archive_path": "other/seo-local-gabry2734-getgabriele/SKILL.md",
-   "repo": "gabry2734/getGabriele",
-   "branch": "master",
-   "digest": "sha256:756c670a33dbae29ff14f4ab9b2f1d3760a8ad02ea6fcf2d87188a0ac1ff7064",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "b1d99f6992140e907ba32e82aa82353a99bdacf4"
-  },
   "tr45ymtu4fwkxb40w3wvnobzadxwdsyzty9watnfqyq": {
    "status": "ambiguous",
    "archive_path": "other/debugging-strategies-yanacuti1121-yana-ai-2/SKILL.md",
@@ -43600,6 +43506,14 @@
    "branch": "main",
    "digest": "sha256:668a20e36f74d7fe1c2a4749a504559379fafaa26f7b8304b23cba5468a458fa",
    "checked_at": "2027-01-02T05:59:20+00:00"
+  },
+  "trzxocivhfh2ekz8hlihexurqvz5qhwh_rlfb-vjl8e": {
+   "status": "tree_truncated",
+   "archive_path": "other/p5js-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:6a9722e2633ecdb3736e304f56c646258c5e777fd2c15a59c0d2b3ffa91b665a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "tsbnjgndfhuooznkqgt3yhnd530agi43jab8io52ryu": {
    "status": "ambiguous",
@@ -43894,16 +43808,6 @@
    "digest": "sha256:09eb147f793e4647949edd32dbad278f0554dfb56e0d46b699cd4c2c55bf0357",
    "checked_at": "2026-12-28T16:11:29+00:00",
    "commit": "16da88d78d0d335fa00bfe51cbec8d76dcb9ae68"
-  },
-  "twbyalc7krp9z4q4tcwahgh9dezq4u5tx2wtdyj1uqo": {
-   "status": "bundled_files",
-   "path": "skills/creative/design-md/SKILL.md",
-   "archive_path": "design/design-md-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:7ed56bba40ffc9573fa51b33b2424f37fb5f774e9ecb7e76e737797afd0b62ae",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
   },
   "twcjpxbbtfczq27gzyasuofm2e9fnmlwnflqyoxnfu0": {
    "status": "bundled_files",
@@ -44988,6 +44892,16 @@
    "digest": "sha256:1c2125c955ddc950ee9faafa198568031c07beaf08a97412b90dccc23405615d",
    "checked_at": "2026-12-26T13:26:18+00:00"
   },
+  "ujidfc5pjarycz4uf9g42u-ivod8gvqvwn-wbgqapxw": {
+   "status": "bundled_files",
+   "path": "skills/general/brief/SKILL.md",
+   "archive_path": "other/brief-n2g7-agent-skills/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:0e3a230d6ee2de906326e43980e0e10f3854ba76d4572b066c9173a3b4c37601",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078"
+  },
   "ujir33u6isonzkhkdlgqjyhxqqucd84elb0jbduzvsw": {
    "status": "bundled_files",
    "path": "skills/video/video/SKILL.md",
@@ -45598,6 +45512,16 @@
    "digest": "sha256:e29048dfd0d65432c591a6c5f3e8a37db7d3132abe9fc3390e1a029a6a222874",
    "checked_at": "2027-01-02T05:59:20+00:00"
   },
+  "uuadkp0abltqd92vxpeza-0b_mx3cw9ywg9uyiqvqxs": {
+   "status": "bundled_files",
+   "path": "skills/general/solo/SKILL.md",
+   "archive_path": "bash/solo-n2g7-agent-skills/SKILL.md",
+   "repo": "n2g7/agent-skills",
+   "branch": "main",
+   "digest": "sha256:c780c09c1e0635ac8e7c7fb4a04e3dbf22e73432161bc21331b5916aa6ab65c0",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "537817b9683dcdaaf452b0b0b2c67059ffe7c078"
+  },
   "uugrfl_w1ezseilpxywd5ldmrc2etgyeg18mb3pnjli": {
    "status": "ambiguous",
    "archive_path": "devops/source-ec0040a5e4598b8022ba835a-gutsofpratik-horizon-skills/SKILL.md",
@@ -45854,6 +45778,14 @@
    "archive_path": "other/dispatching-parallel-agents-wasdqwerty81972-stai-project/SKILL.md",
    "digest": "sha256:1968923066f3b707eb01d1992cdf4c42284c3855f70253b9cd5000ff45fca13c",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "uyrapn2yehz4rnoi6tathjzkconeopinhisozcwksjs": {
+   "status": "tree_truncated",
+   "archive_path": "platform/spotify-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:84b4c86e75f082882188bff3591eca78d222c0b337ef421a762e1a36139b66eb",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "uysykph5rux0mbrzbxbxoz_m540jvl2jmngtyvfpkng": {
    "status": "upstream_changed",
@@ -46660,6 +46592,14 @@
    "branch": "main",
    "digest": "sha256:6b3cceaf675afd4cc92f020ed8e2c49ae2f0d362a72f50f07e280a48e6463258",
    "checked_at": "2026-12-26T10:38:52+00:00"
+  },
+  "vixh6fd66_bzvxbwwh8j86gtmyxfipjd0dpt36ta1ug": {
+   "status": "tree_truncated",
+   "archive_path": "other/polymarket-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:e175e4e60605a81778d5548f312b664f474a77e63e1c648bedba59db3bc802b3",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "vj1juryuc-5tlylmipqril08hqoplpddey1d3macajw": {
    "status": "bundled_files",
@@ -47997,6 +47937,14 @@
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "9bc6fc1eb7bc62f66838812f8e02ef241a1698d5"
   },
+  "w9mnnxk8heltqoeal8t6gpcay7mjckjmlzyslrisyhm": {
+   "status": "tree_truncated",
+   "archive_path": "other/manim-video-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:e277cac2d0c4f544376dcf93384e8c9317af0f249a1defeb00bb1a073aa7ced6",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "w9x4klfes-j3yny9o6_pvo2gaoybemwwphycywgcl9i": {
    "status": "upstream_changed",
    "archive_path": "data/image-gen/SKILL.md",
@@ -48048,6 +47996,14 @@
    "branch": "main",
    "digest": "sha256:be749992b02b12197c32184673b722f83e1f0ea092baaa93e34749a20ccedcda",
    "checked_at": "2026-12-26T10:38:52+00:00"
+  },
+  "wa_euhhc0zds91pllkdygysp_f04pvlbtj9qjet1-tk": {
+   "status": "tree_truncated",
+   "archive_path": "other/gif-search-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:a8349043740a8805d4ebfeb3a21f67ec0e9a9733a84f96403ca142c88a312b5d",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "wabk6oayhb_udjlozw3qokjxtkjmit5zwharmq-wveg": {
    "status": "ambiguous",
@@ -48653,6 +48609,18 @@
    "digest": "sha256:adea0fa5ed0b77a75112f64737f4aa562fcc231d242370f8cbdb25d050be19ad",
    "checked_at": "2026-12-29T10:53:48+00:00",
    "commit": "6626a706d9d413029d6e30cb3a3d6a7f9d0feeac"
+  },
+  "wld-t9m4csfhjxnkte8_cea7fi2mjyjkblrdrgbqlqe": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-update-change/SKILL.md",
+   "archive_path": "other/openspec-update-change-rostyslav-melnychuk--meridian-workspace/SKILL.md",
+   "repo": "rostyslav-melnychuk-official/meridian-workspace",
+   "branch": "main",
+   "digest": "sha256:792a830a5cbd64145c9c3dfd82ff6879d87a8bc2d71dc9246823c193842186b9",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "154fa13bc6cd325e8ce29e8b99a68193a42e7f0f",
+   "name": "openspec-update-change",
+   "description": "Update an OpenSpec change by revising its existing planning artifacts and keeping them coherent with one another. Use when the user wants to revise a change's plan, fold new decisions into it, or reconcile its artifacts after an edit. Also use when the user says \"openspec update change\" or \"opsx update\". If the user means the openspec update CLI command, which refreshes generated files, run that command instead. Never edits code."
   },
   "wldw7imy1vx8trm_xn_rfgodq5ihdoiqewenuydyz7m": {
    "status": "ambiguous",
@@ -49752,6 +49720,18 @@
    "branch": "main",
    "digest": "sha256:0d0587194b7716f09ddcf67607b719b2f230bc3de96283eddc4c87b8d58cd06c",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "xefx_e1-maifagziatwybxwdw_hk44_utk0eyxdndzi": {
+   "status": "pinned",
+   "path": "skills/threejs-react-three-fiber/SKILL.md",
+   "archive_path": "other/threejs-react-three-fiber/SKILL.md",
+   "repo": "Badhon-00/MDCP",
+   "branch": "main",
+   "digest": "sha256:07c0f09516dce50c91c3d23c5baca83c35d161e1abe3d8460782aba56e9476fa",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "14ee15e46f9434b8abea6cc7cfacaf135148c665",
+   "name": "threejs-react-three-fiber",
+   "description": "Building three.js scenes from React with React Three Fiber and drei: renderer setup, the scene graph as JSX, frame-loop, state and loading hooks, pointer events, and adaptive performance, on WebGL or with WebGPU and TSL. Use when writing React components that render three.js."
   },
   "xel1igfj2x18ksc3z5f3lsnxpvsybop8kytx4ibfcog": {
    "status": "upstream_changed",
@@ -51332,6 +51312,18 @@
    "checked_at": "2026-12-26T10:38:52+00:00",
    "commit": "709123ddbeed36a98d7fd579138be2004f888e09"
   },
+  "yeyibqr-qsadh93jrzow--gm_2s0krezeb4vjigdmgc": {
+   "status": "pinned",
+   "path": ".claude/skills/openspec-apply-change/SKILL.md",
+   "archive_path": "other/openspec-apply-change-rostyslav-melnychuk--meridian-workspace/SKILL.md",
+   "repo": "rostyslav-melnychuk-official/meridian-workspace",
+   "branch": "main",
+   "digest": "sha256:5c1792e226e0a5ef2c42296d7c549c0379a5ebdd721284f9869968687f7d000b",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "154fa13bc6cd325e8ce29e8b99a68193a42e7f0f",
+   "name": "openspec-apply-change",
+   "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks. Also use when the user says \"openspec apply\", \"opsx apply\", or \"openspec implement\"."
+  },
   "yfcgeajx-j_uyntimlhh6qbkkkffrq2n7lcfy5do-yy": {
    "status": "ambiguous",
    "archive_path": "other/agent-harness-construction-yanacuti1121-yana-ai-2/SKILL.md",
@@ -52100,6 +52092,14 @@
    "name": "trigger-cost-savings",
    "description": "Analyze Trigger.dev tasks, schedules, and runs for cost optimization opportunities. Use when asked to reduce spend, optimize costs, audit usage, right-size machines, or review task efficiency. Combines static source analysis with live run analysis via the Trigger.dev MCP tools (list_runs, get_run_details, get_current_worker)."
   },
+  "ytqr4e_9q8snkehfflk5eo6plxdmduxzg_-5wqlxuoi": {
+   "status": "tree_truncated",
+   "archive_path": "development/spike-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:891bc0a6fbb7aa6cb4164e48e2d20aae56aad7bbd83d20d093ba89a8ed2b48ab",
+   "checked_at": "2027-01-02T08:13:47+00:00"
+  },
   "ytr2kmkxaq_wxswtqvugltbgi-9rjh2hzummu05dr7s": {
    "status": "ambiguous",
    "archive_path": "security/configuring-windows-event-logging-for-detection-yanacuti1121-yana-ai-2/SKILL.md",
@@ -52717,16 +52717,6 @@
    "name": "ketchup",
    "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
   },
-  "z7vbhvohdlaubugxcmpt13wxjxkftklegxq6tzr5ng0": {
-   "status": "bundled_files",
-   "path": ".opencode/skills/seo-ecommerce/SKILL.md",
-   "archive_path": "marketing/seo-ecommerce-gabry2734-getgabriele/SKILL.md",
-   "repo": "gabry2734/getGabriele",
-   "branch": "master",
-   "digest": "sha256:9bbea14749731c19909f7688b515315f581661a9f78459c0047247cf5b583dd5",
-   "checked_at": "2026-12-28T16:11:29+00:00",
-   "commit": "b1d99f6992140e907ba32e82aa82353a99bdacf4"
-  },
   "z7x8zglxtmfhvcvzezdkkqqr2icxtlbrucyn6asv9zo": {
    "status": "tree_truncated",
    "archive_path": "other/huggingface-spaces-salimipuria-blip-megaskillclaude/SKILL.md",
@@ -52815,6 +52805,14 @@
    "branch": "main",
    "digest": "sha256:1676c94122b69c2ff5363c071de5675b96e3baa643c2daca8ab0bee326e80d4b",
    "checked_at": "2026-12-29T10:53:48+00:00"
+  },
+  "zaewzubgwedimuvdmxvwd97tberextdvsg0d5wqdxrs": {
+   "status": "tree_truncated",
+   "archive_path": "bash/bash-shivamchopra7-claude-skill-directo/SKILL.md",
+   "repo": "shivamchopra7/claude-skill-directory",
+   "branch": "main",
+   "digest": "sha256:a32322b200594b6f8edbcb0c2446091c3ae94f9dd6b4f0e444e422033c749e5a",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "zaj5gr9ayu32i0fs0ewmygfo7m3ptyac1w9s4ujxwxg": {
    "status": "pinned",
@@ -53180,6 +53178,18 @@
    "digest": "sha256:9351b6666a4749c0740406ea363aaccb99a087ff45cc5e8b99a0f367facf3ef4",
    "checked_at": "2026-12-29T10:53:48+00:00"
   },
+  "zglheqrvouzgpcuivcmxvx3ud5uxc23dhsflq2pvrzu": {
+   "status": "pinned",
+   "path": "skills/oversized-cursor/SKILL.md",
+   "archive_path": "design/oversized-cursor/SKILL.md",
+   "repo": "sant1jmnz/claude-code-kit",
+   "branch": "main",
+   "digest": "sha256:51fe46f15c212f6d23ce2cd3a512a06426f7a1d6c069a3bddb422466486ff3a2",
+   "checked_at": "2027-01-02T08:13:47+00:00",
+   "commit": "2e2eb50d04c1f6b94c5d5a9a54bf18994688cc91",
+   "name": "oversized-cursor",
+   "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion to carry the viewer's eye and segment them out of the stale state. Covers cursor size/look (incl. brand-motif cursors), the off-screen entry law, tip-targeting and the click tap, click-ignites-the-next-beat, and exit / cross-scene handoff."
+  },
   "zgpuya8cyjscoxv5eocyfhv_ycfkmdnuerio8tsot5q": {
    "status": "ambiguous",
    "archive_path": "other/building-threat-intelligence-enrichment-in-splunk-yanacuti1121-yana-ai-2/SKILL.md",
@@ -53273,16 +53283,6 @@
    "branch": "main",
    "digest": "sha256:bb4ec46eadb0e1aafbe911920763d11079ecb897dacddb90e81a5896d7020bf5",
    "checked_at": "2026-12-28T16:11:29+00:00"
-  },
-  "zhzoak_1sltqnnrhvs1rfsgsxztieda3ukqptuzla7w": {
-   "status": "bundled_files",
-   "path": "skills/creative/manim-video/SKILL.md",
-   "archive_path": "other/manim-video-jenilutfifauzi-omp-enhanced/SKILL.md",
-   "repo": "jenilutfifauzi/omp-enhanced",
-   "branch": "main",
-   "digest": "sha256:467376469fc2043e2674a843509f8eea52660791e76fb2e142074ecd4abc7e69",
-   "checked_at": "2026-12-31T08:21:52+00:00",
-   "commit": "d7a5e86aa8a14de17f51f38e6ed6ddf17f533915"
   },
   "zi6rkbitjemzxdrwtwszdvfduvyv_gzw3th8o1cqbyw": {
    "status": "pinned",
@@ -53926,6 +53926,14 @@
    "commit": "ce1962a7ffdfd0d911e898508786a9c339bd5499",
    "name": "shader-dev",
    "description": "GLSL shader techniques for ray marching, fluid simulation, particle systems, and procedural generation. Useful for hero visuals and motion stills."
+  },
+  "zuxenufp4jalh1tvh0qh3jehkihwehtq8iduhm5b5l0": {
+   "status": "tree_truncated",
+   "archive_path": "bash/openhue-miqui-hermes-skills-backup/SKILL.md",
+   "repo": "miqui/hermes-skills-backup",
+   "branch": "main",
+   "digest": "sha256:65a27110487bf296285ac1730a81fd0b5be3451a7a9abac767588be2986e454c",
+   "checked_at": "2027-01-02T08:13:47+00:00"
   },
   "zvv384ivp_jf7camx-zv6daffamhs3drtoikppdxzvu": {
    "status": "ambiguous",

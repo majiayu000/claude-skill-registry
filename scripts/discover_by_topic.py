@@ -464,8 +464,8 @@ class GitHubTopicDiscovery:
         return sorted(paths)
 
     def get_skill_files_from_repo(self, repo):
-        """Find all SKILL.md files in a repository"""
-        if is_registry_repo(repo):
+        """Skip the 2026-08-27 registry copy during discovery only, keeping existing listings visible."""
+        if is_registry_repo(repo) or repo.casefold() == "shivamchopra7/claude-skill-directory":
             return []
         skills = []
 

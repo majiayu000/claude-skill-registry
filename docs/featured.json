@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-02T17:24:40.197022Z",
+  "updated_at": "2027-01-02T20:19:42.097398Z",
   "count": 100,
   "skills": [
     {
@@ -707,7 +707,7 @@
         "Claude Code"
       ],
       "canonical_id": "a9bd9ahhlcl2dgfmyqzuuoqo_du4utfpajwgxji5sxa",
-      "copies": 1,
+      "copies": 2,
       "is_canonical": true
     },
     {
@@ -2294,9 +2294,10 @@
       "compatible_agents": [
         "Claude Code"
       ],
-      "canonical_id": "pxy68_v8lfjoatgojcyt-e_ioz_lonyiwbzuaalxqs8",
-      "copies": 3,
-      "is_canonical": true
+      "canonical_id": "1ebz6tpre2hifn3xnb2o8mzl7dnuhluwbi-tvbvvvc8",
+      "copies": 4,
+      "is_canonical": false,
+      "u": "skills/agent-memory-947af469fc85/"
     },
     {
       "name": "guide",
@@ -2740,9 +2741,9 @@
       "compatible_agents": [
         "Claude Code"
       ],
-      "canonical_id": "xyq8ykygk4qkzqkhwbzv4k63pwb2rtet98zi77t1cha",
-      "copies": 1,
-      "is_canonical": true
+      "canonical_id": "2pry-nyibl_jfa4iwesns_bjtz7vdm-5y7iewfwm3tg",
+      "copies": 2,
+      "is_canonical": false
     },
     {
       "name": "browser-extension-developer",
